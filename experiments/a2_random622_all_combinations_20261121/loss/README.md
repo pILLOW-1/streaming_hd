@@ -28,3 +28,7 @@ AUROC (%), Qwen only. Bold marks the highest available value in each column befo
 | Original Streaming | 78.20 | **77.14** | 87.07 | 90.24 | 89.66 |
 | Original A2 | 74.12 | 76.42 | **88.69** | 91.83 | 91.48 |
 | A2 + post-error ranking |  |  | 87.27 | **92.48** | **91.49** |
+
+## Updated annotations and split
+
+[Updated annotations, seed43 results](seed43_updated_labels/README.md). Kept separate from the historical tables above.
