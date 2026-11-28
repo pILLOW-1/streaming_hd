@@ -1,0 +1,31 @@
+{
+  "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+  "configuration": "A2 + post-error ranking",
+  "domain": "Logic",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8922162818857283,
+      "AP": 0.1464095015237268
+    },
+    "prefix": {
+      "AUROC": 0.8435625636544881,
+      "AP": 0.4719813219020239
+    }
+  },
+  "selected_layer": 48,
+  "selected_epoch": 14,
+  "selected_lambda": 0.1,
+  "thresholds": [
+    0.19279326498508453,
+    0.14703789353370667
+  ],
+  "verified_candidates": 192,
+  "TEST_positions": 10228,
+  "split_sha256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "checkpoint_sha256": "ab96764f6bfb357d657fb971ec724cfff65d02b6ee85dd35960b4a55966ce261",
+  "prediction_sha256": "0b88efd41108556f1fdc1a238a90b4a3d6d119605e28a75683224283c7f6d513",
+  "completion_sha256": "805515e25b74c16464aee88975f7d404077d7d76cc65a451df8e4bab6fb4f81e",
+  "TEST_model_replayed": false,
+  "replay_requirement": "WAIVED_BY_DIRECT_HUMAN_NOT_PASS",
+  "job_id": "386191.hpc-head01"
+}

@@ -17,4 +17,4 @@ Only TRAIN positions with an earlier Prefix error enter the auxiliary groups: N=
 | Thresholds/TEST | Per-task VAL F1 threshold; one frozen TEST pass |
 | Acceptance | Independent saved-prediction CPU checks of all192 selection records, selected VAL, thresholds, TEST IDs/labels/coverage and metrics; no model replay |
 
-Factuality completed and independently accepted. Logic remains in progress. Original A2 results are reused from the active seed43 comparison, not refitted. This is exploratory single-seed evidence, not a robust improvement or mechanism claim.
+Logic and Factuality completed and independently accepted. Original A2 results are reused from the active seed43 comparison, not refitted. This is exploratory single-seed evidence, not a robust improvement or mechanism claim.
