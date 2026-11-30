@@ -7,6 +7,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
 | Qwen SAPLMA |  | **86.34** |  |  |  |
+| Qwen Streaming | **79.75** |  |  |  |  |
 
 ## Prefix
 

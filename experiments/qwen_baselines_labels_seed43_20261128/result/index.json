@@ -18,6 +18,13 @@
     },
     {
       "model": "qwen3_8_27b",
+      "domain": "Math",
+      "method": "Streaming",
+      "level": "step",
+      "file": "qwen3_8_27b.Math.streaming.step.json"
+    },
+    {
+      "model": "qwen3_8_27b",
       "domain": "Science",
       "method": "Global Mean",
       "level": "prefix",
