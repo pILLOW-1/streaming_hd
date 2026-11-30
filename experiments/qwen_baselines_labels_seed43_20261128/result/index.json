@@ -19,6 +19,13 @@
     {
       "model": "qwen3_8_27b",
       "domain": "Math",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Math.llm_check.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Math",
       "method": "Streaming",
       "level": "answer",
       "file": "qwen3_8_27b.Math.streaming.answer.json"
