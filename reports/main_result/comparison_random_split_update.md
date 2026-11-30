@@ -165,7 +165,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td>79.10</td>
 <td>84.56</td>
 <td>83.85</td>
 <td></td>

@@ -124,6 +124,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Logic",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Logic.icr_probe.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
       "method": "Streaming",
       "level": "prefix",
       "file": "gemma_4_31b_it.Logic.prefix.json"
