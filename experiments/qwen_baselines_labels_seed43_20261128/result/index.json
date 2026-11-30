@@ -39,6 +39,13 @@
     },
     {
       "model": "qwen3_8_27b",
+      "domain": "Multi-hop",
+      "method": "Streaming",
+      "level": "step",
+      "file": "qwen3_8_27b.Multi-hop.streaming.step.json"
+    },
+    {
+      "model": "qwen3_8_27b",
       "domain": "Science",
       "method": "Global Mean",
       "level": "prefix",
