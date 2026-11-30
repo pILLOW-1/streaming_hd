@@ -12,5 +12,4 @@ AUROC (%). Incomplete cells stay blank. These are existing saved results, with n
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| Qwen joint A2 |  | | | | |
-
+| Qwen joint A2 | **60.94** | | | | |

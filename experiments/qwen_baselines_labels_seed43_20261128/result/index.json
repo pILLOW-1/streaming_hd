@@ -5,6 +5,13 @@
       "model": "qwen3_8_27b",
       "domain": "Math",
       "method": "A2",
+      "level": "prefix",
+      "file": "Math.A2.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Math",
+      "method": "A2",
       "level": "step",
       "file": "Math.A2.step.json"
     }
