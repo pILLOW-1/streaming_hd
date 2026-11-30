@@ -1,0 +1,95 @@
+{
+  "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+  "domain": "Factuality",
+  "method": "Simple Streaming (Step + Prefix conditioned)",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9018114021536708,
+      "AP": 0.514358819592959,
+      "positions": 3897,
+      "positive": 404,
+      "negative": 3493
+    },
+    "prefix": {
+      "AUROC": 0.8986692083550074,
+      "AP": 0.8462369958737692,
+      "positions": 3897,
+      "positive": 1833,
+      "negative": 2064
+    }
+  },
+  "selection": {
+    "arm": "SimpleStreaming",
+    "domain": "Factuality",
+    "layer": 47,
+    "epoch": 3,
+    "metrics": {
+      "mean_AUROC": 0.8925746544011275,
+      "mean_AP": 0.6651773328840432,
+      "mean_BCE": 0.3214650120221212,
+      "step_AUROC": 0.8966361242789261,
+      "prefix_AUROC": 0.8885131845233287
+    },
+    "trained_epochs": 13,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "088f8df29ab8b768ea14405fd58195a41294b7798c3b0c33d8287f359edbc7f9",
+    "val_prediction_sha256": "4f73f95adf2ff67afd1fe13a6e9637fc43eccfa700df5b32b0880568b3501203",
+    "path": "layer_47/best.pt"
+  },
+  "validated_candidates": 64,
+  "all_candidate_BCE_recomputed": true,
+  "validator_SHA256": "717c3addfa567644df7a2d175e4a61ed81d7b081f649c08995cb08802ef43627",
+  "independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+  "thresholds": [
+    0.31750422716140747,
+    0.3681522607803345
+  ],
+  "prediction_SHA256": "f92c350b1ac14cac9bba1076a062c1c847e6bc8ba3533a5e226b09489bbe4b90",
+  "completion_SHA256": "4b69a8faaaaa41a1b380af2f2982e6f5525832ffedc7a75c65faee426b34cdcf",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false,
+  "experiment": "simple_streaming_framework_exploration/structure/step_and_prefix_conditioned_seed43_20261130",
+  "structural_change": {
+    "parameters": 20484,
+    "stop_gradient": true,
+    "all_original_steps": true
+  },
+  "history_diagnostics": {
+    "history": "At least one earlier retained Prefix=1, current excluded; full positive pool fixed",
+    "states": {
+      "N": 404,
+      "U": 1429,
+      "R": 2064
+    },
+    "step": {
+      "overall": 0.9018114021536708,
+      "A_pre": 0.931049016453992,
+      "A_post": 0.8752723988947229,
+      "positive_pool": 404,
+      "negative_pre": 1662,
+      "negative_post": 1831,
+      "decomposition": {
+        "A_N_U_post_negative": 0.8657997489889834,
+        "A_N_R_post_negative": 0.9080002890800029,
+        "w_U": 0.7755324959038776,
+        "w_R": 0.22446750409612237
+      }
+    },
+    "prefix": {
+      "overall": 0.8986692083550074,
+      "A_pre": 0.9452825773635134,
+      "A_post": 0.7111950016127684,
+      "positive_pool": 1833,
+      "negative_pre": 1653,
+      "negative_post": 411,
+      "decomposition": {
+        "A_N_R_post_negative": 0.6887873093878731,
+        "A_U_R_post_negative": 0.7175299964755099,
+        "v_N": 0.2204037097654119,
+        "v_U": 0.7795962902345881
+      }
+    }
+  },
+  "worker_SHA256": "587ab625362562b9453ee846c207a7510f7e8df02501c923e2b708ac77ebc018"
+}

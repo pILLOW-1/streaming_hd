@@ -1,0 +1,26 @@
+{
+  "experiment": "simple_streaming_framework_exploration/structure/step_and_prefix_conditioned_seed43_20261130",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "outputs": 4,
+  "domains": 2,
+  "pending_domains": [],
+  "entries": [
+    {
+      "file": "Logic.json",
+      "SHA256": "40d5576cecc8e211333f7379a04bec94158e51092803418b17f8c37ac8422b29"
+    },
+    {
+      "file": "Factuality.json",
+      "SHA256": "467effb859132df66257b4c6ce79fee2c36c6578817ad91c98c0b0acef4ce27c"
+    }
+  ],
+  "baseline_reference": "../../../references/baselines_seed43.json",
+  "matched_control": "../../../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+  "TEST_model_replayed": false,
+  "auxiliary_reports": [
+    {
+      "file": "validation.json",
+      "SHA256": "847a02b979691199f736ca1c66b5d194b492e57a8376beb93edb8104dc838027"
+    }
+  ]
+}

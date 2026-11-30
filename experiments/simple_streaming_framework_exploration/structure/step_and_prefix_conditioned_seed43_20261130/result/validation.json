@@ -1,0 +1,48 @@
+{
+  "status": "SCOPED_SOURCE_AND_SAVED_NUMERIC_GATES_PASS",
+  "candidate_fits": 128,
+  "validated_domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "all_candidate_BCE_recomputed": true,
+  "TEST_calls": 2,
+  "TEST_model_replayed": false,
+  "independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+  "worker_SHA256": "587ab625362562b9453ee846c207a7510f7e8df02501c923e2b708ac77ebc018",
+  "configuration": {
+    "parameters": 20484,
+    "stop_gradient": true,
+    "all_original_steps": true
+  },
+  "model_gate": {
+    "status": "PASS",
+    "initial_control_equivalence": true,
+    "Step_heads_copied": true,
+    "Step_probability_mixture": true,
+    "Prefix_unchanged": true,
+    "sequential_recurrence_reference": true,
+    "first_gate_zero": true,
+    "previous_gate_detached": true,
+    "both_Step_branch_gradients_nonzero": true,
+    "gradients_finite": true,
+    "parameters": 20484,
+    "worker_SHA256": "587ab625362562b9453ee846c207a7510f7e8df02501c923e2b708ac77ebc018",
+    "native_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+    "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+  },
+  "TEST_completion_times": {
+    "Logic": "2026-11-30T21:57:14+11:00",
+    "Factuality": "2026-11-30T21:55:31+11:00"
+  },
+  "deadline": "2026-11-30T22:41:22.462093+11:00",
+  "training_and_TEST_within_hour": true,
+  "scope_limits": [
+    "Two domains and one seed; descriptive comparison only",
+    "Joint VAL layer and epoch selection",
+    "No global ARA epistemic seal claimed"
+  ],
+  "source_manifest_SHA256": "c7557946eed22fee0857d90254ea23de54a08005719d46b13f4ed9620ebec85e",
+  "source_files": 20
+}

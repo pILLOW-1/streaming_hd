@@ -62,6 +62,24 @@
       "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "step_and_prefix_conditioned_seed43_20261130",
+      "configuration": "Simple Streaming (Step + Prefix conditioned)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Factuality",
+        "Logic"
+      ],
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "step_and_prefix_conditioned_seed43_20261130/README.md",
+      "result_index": "step_and_prefix_conditioned_seed43_20261130/result/index.json",
+      "source": "step_and_prefix_conditioned_seed43_20261130/code",
+      "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ]
 }
