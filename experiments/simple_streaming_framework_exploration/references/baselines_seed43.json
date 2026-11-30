@@ -1,0 +1,609 @@
+{
+  "model": "qwen3_8_27b",
+  "split_seed": 43,
+  "canonical_full_split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "domain_order": [
+    "Math",
+    "Science",
+    "Logic",
+    "Multi-hop",
+    "Factuality"
+  ],
+  "eligibility": "Same model/domain/task, independently accepted seed43 TEST baseline results; Streaming included; this framework and A2 excluded",
+  "excluded_methods": [
+    "A2",
+    "Simple Streaming"
+  ],
+  "baseline_entries": [
+    {
+      "level": "step",
+      "domain": "Logic",
+      "method": "SAPLMA",
+      "AUROC": 0.8872505360382649,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "5bb1df421317a6484eab5cd4deab95e10c5bc98e21f7bc8e50929416ccec9f83"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Logic",
+      "method": "SAPLMA",
+      "AUROC": 0.8317551941438495,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "23ec710f8cca8e83e79ff699c994576c4e389715fa920646f4c87afb666cc363"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Logic",
+      "method": "Streaming",
+      "AUROC": 0.892160767228652,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "fbdafbbcd10771f8b2d824773bf2360867c02062850934d248a0f4264dbaa0ab"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Logic",
+      "method": "Streaming",
+      "AUROC": 0.8396285759318768,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "1c2986d47b130c7050b6224e3edd5dc1056c6a8f94903f470c37736bbf583945"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Factuality",
+      "method": "SAPLMA",
+      "AUROC": 0.8791238771744337,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "024eb39634d2027889a75bbe990d334798d645723ceaa7ab7411a59c9ba07509"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Factuality",
+      "method": "SAPLMA",
+      "AUROC": 0.8652691081253674,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "0d12798df53c158aadc356f105fc0438a357fe3676c44e2308c066b36cbdea04"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Factuality",
+      "method": "Streaming",
+      "AUROC": 0.8855369862780724,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "d1fe25e28bd46fb56bca948087346a4de017450f334fce02edb82969e5325420"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Factuality",
+      "method": "Streaming",
+      "AUROC": 0.8889422812604406,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": "c3d7020402d5f2e9b75cdba5bbe218b7cdb72e9a1000257f60caab3c0d7de3c4"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Factuality",
+      "method": "ICR Probe",
+      "AUROC": 0.8043729938212868,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Factuality",
+      "method": "Global Mean",
+      "AUROC": 0.8905435237696494,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Factuality",
+      "method": "HaMI",
+      "AUROC": 0.8791277746440548,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Factuality",
+      "method": "Global Mean",
+      "AUROC": 0.7620899507643292,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Logic",
+      "method": "ICR Probe",
+      "AUROC": 0.8083374123496673,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Logic",
+      "method": "Global Mean",
+      "AUROC": 0.8280695654922288,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Logic",
+      "method": "HaMI",
+      "AUROC": 0.9027745260134442,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Logic",
+      "method": "Global Mean",
+      "AUROC": 0.7487567532775773,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Factuality",
+      "method": "LLM-Check",
+      "AUROC": 0.8117474847435263,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Logic",
+      "method": "LLM-Check",
+      "AUROC": 0.8251779206623352,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "PASS_INDEPENDENT_CETUS_CPU_SAVED_PREDICTIONS",
+          "source_acceptance_SHA256": null
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Science",
+      "method": "Global Mean",
+      "AUROC": 0.6081242532855436,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "source_acceptance_SHA256": "311343b1403c754bfee0f332c77f7d48d467966f5026fb4152a21dc5b2e152ea"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Science.global_mean_step.json",
+          "SHA256": "06f20457e09e18a557d0ee80bbf7c56fdba87db804871e973e7508366c18aff6",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": null,
+          "prediction_SHA256": "896482d680aeca880a47887d0155ac2d9cf08e49e1dea9c8fcc0286944a9a98f"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Multi-hop",
+      "method": "Global Mean",
+      "AUROC": 0.9124048788277235,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "source_acceptance_SHA256": "63773e70206a95d9246b1e8ffae796fd4816f15414f78591215bce60f8ab58ee"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.global_mean_prefix.json",
+          "SHA256": "e1da81f7abd9395bdd30a87f282c59facd07823dc70bc58de922e87916b7bca4",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": null,
+          "prediction_SHA256": "5fe26826a25defe22855f49f2e695ba9c751b0e2c74a2a727ede338554482a39"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Multi-hop",
+      "method": "Global Mean",
+      "AUROC": 0.7179355599110075,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "source_acceptance_SHA256": "901c6541023b3860ad91008a0c027737b34c3b01acc5371b2956b7790db043c1"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.global_mean_step.json",
+          "SHA256": "f1dc29eae6d63c7ff9e562a93781153044c4996b51257e6084f06aa70ec1a737",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": null,
+          "prediction_SHA256": "4fa98930505f754fa56dc9e8477a7e320914611fe28fca800d933d553d87c5e7"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Multi-hop",
+      "method": "SAPLMA",
+      "AUROC": 0.8824160727480129,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "source_acceptance_SHA256": "2700e78580e2e852151c9dd811923a95aad1fa64d9db15e637a7582dffe6638b"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.saplma_prefix.json",
+          "SHA256": "dc4f7e103fd48d61a5dc4bdc2aa0387b73dfcf88b22f900859cca6269c011812",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": null,
+          "prediction_SHA256": "67bffdb3f8fa40285bf57bb1fcf46e68f9702ff8baf8c42c9b1135cc24c5fc23"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Multi-hop",
+      "method": "SAPLMA",
+      "AUROC": 0.9199343090562367,
+      "sources": [
+        {
+          "kind": "published_main_comparison",
+          "commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "source_acceptance_SHA256": "a9d730217566083be020b27aa895426bf9a84f0e4aae89f1453ad9f1be0ac02d"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.saplma_step.json",
+          "SHA256": "351033be12a0abd55a73bf1ba5646c2de147c80d71f103fbd3e0388f65a992c2",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": null,
+          "prediction_SHA256": "805dafbc1f26088c908e1de87d3deabc972940d65320022c564a876a5c89bb7f"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Math",
+      "method": "Streaming",
+      "AUROC": 0.677177100236512,
+      "sources": [
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Math.Streaming_prefix.json",
+          "SHA256": "937d547665ba10d914f649eb05547c7e936562473d3d2afa532de21669d0f06f",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "64660c1924f68c0abb12e7a99e01f2c65d157390ccc291efa7109ab51840657f"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Math.streaming_prefix.json",
+          "SHA256": "dbb7b752133efc4052e96c84838452cb174bce33e91dbb092bafe1131b1d959d",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "64660c1924f68c0abb12e7a99e01f2c65d157390ccc291efa7109ab51840657f"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Math",
+      "method": "Streaming",
+      "AUROC": 0.7975440986426755,
+      "sources": [
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Math.Streaming_step.json",
+          "SHA256": "9446e34dcf409e912f91760bbd6209dd60e1a1ba51a0e66cd41564af06ff8681",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "2a4d36ccfd778c0c9f20ee2c59af40f6c1b08c3475447d867e5cf0663c96c182"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Math.streaming_step.json",
+          "SHA256": "32d594bdd36d6c1415c0ebc3f4ec772df919faf69b28196ed5b536eb0b01b756",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "2a4d36ccfd778c0c9f20ee2c59af40f6c1b08c3475447d867e5cf0663c96c182"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Multi-hop",
+      "method": "Streaming",
+      "AUROC": 0.9164427949646263,
+      "sources": [
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.Streaming_prefix.json",
+          "SHA256": "64626d823bf84652b8cde82b10efa752e7a122b160257b760bc49db0d21f2260",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "243f6a9500af4d51aac5664bebe5862bbc838fd695d608e54a2232959ac2cb9c"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Multi-hop",
+      "method": "Streaming",
+      "AUROC": 0.9227102074083349,
+      "sources": [
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.Streaming_step.json",
+          "SHA256": "5414182f322ef504ffa68a481f596695ad1fc0fd17ea899dee17969776c3c10a",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "2204cc3202b057f469b0176c5087e139a69c73f9926c16f0ad74cccc4bbb39da"
+        },
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.streaming_step.json",
+          "SHA256": "8d79700eaa8953dd339c245620af810dcdb57d8888a2dff8e36dbecb8a3636f0",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "2204cc3202b057f469b0176c5087e139a69c73f9926c16f0ad74cccc4bbb39da"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Multi-hop",
+      "method": "ICR Probe",
+      "AUROC": 0.8058961953944439,
+      "sources": [
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Multi-hop.icr_probe_prefix.json",
+          "SHA256": "4efa8a882bc249c62e51ef289d891a4e1c390a742fc5c783b32e38adbe8f1eda",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "d9a2b083cca186396936e01df5319c6259821b19b183e74e1bf1a131680a393b"
+        }
+      ]
+    },
+    {
+      "level": "prefix",
+      "domain": "Science",
+      "method": "Global Mean",
+      "AUROC": 0.7397638690298121,
+      "sources": [
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Science.global_mean_prefix.json",
+          "SHA256": "e2575e5e8635e6d017a3abb3f7d224a9e0d5d8e06d0a78cc65ca4bcd9bc26e37",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "7d2d7e564bdc3f8873be2639c4735074712ba20957a5ae4dfd27987e094b883c"
+        }
+      ]
+    },
+    {
+      "level": "step",
+      "domain": "Science",
+      "method": "SAPLMA",
+      "AUROC": 0.8633841939807181,
+      "sources": [
+        {
+          "kind": "independently_accepted_durable_result",
+          "file": "Science.saplma_step.json",
+          "SHA256": "3858ccc38967b5f20aaf49fddb03f6fd91a944a4a86d814924436ac55bc8284b",
+          "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+          "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+          "prediction_SHA256": "76afede2da152364510c64df970c5982be1de130ee3cdecba0a94cf31e91a4bd"
+        }
+      ]
+    }
+  ],
+  "aggregates": {
+    "step": {
+      "Math": {
+        "Streaming": 0.7975440986426755,
+        "Best baseline": 0.7975440986426755,
+        "best_methods": [
+          "Streaming"
+        ],
+        "Simple Streaming (fixed exponential)": null
+      },
+      "Science": {
+        "Streaming": null,
+        "Best baseline": 0.8633841939807181,
+        "best_methods": [
+          "SAPLMA"
+        ],
+        "Simple Streaming (fixed exponential)": null
+      },
+      "Logic": {
+        "Streaming": 0.892160767228652,
+        "Best baseline": 0.9027745260134442,
+        "best_methods": [
+          "HaMI"
+        ],
+        "Simple Streaming (fixed exponential)": 0.9043747963456874
+      },
+      "Multi-hop": {
+        "Streaming": 0.9227102074083349,
+        "Best baseline": 0.9227102074083349,
+        "best_methods": [
+          "Streaming"
+        ],
+        "Simple Streaming (fixed exponential)": null
+      },
+      "Factuality": {
+        "Streaming": 0.8855369862780724,
+        "Best baseline": 0.8855369862780724,
+        "best_methods": [
+          "Streaming"
+        ],
+        "Simple Streaming (fixed exponential)": 0.9019091932096158
+      }
+    },
+    "prefix": {
+      "Math": {
+        "Streaming": 0.677177100236512,
+        "Best baseline": 0.677177100236512,
+        "best_methods": [
+          "Streaming"
+        ],
+        "Simple Streaming (fixed exponential)": null
+      },
+      "Science": {
+        "Streaming": null,
+        "Best baseline": 0.7397638690298121,
+        "best_methods": [
+          "Global Mean"
+        ],
+        "Simple Streaming (fixed exponential)": null
+      },
+      "Logic": {
+        "Streaming": 0.8396285759318768,
+        "Best baseline": 0.8396285759318768,
+        "best_methods": [
+          "Streaming"
+        ],
+        "Simple Streaming (fixed exponential)": 0.8404362003723722
+      },
+      "Multi-hop": {
+        "Streaming": 0.9164427949646263,
+        "Best baseline": 0.9164427949646263,
+        "best_methods": [
+          "Streaming"
+        ],
+        "Simple Streaming (fixed exponential)": null
+      },
+      "Factuality": {
+        "Streaming": 0.8889422812604406,
+        "Best baseline": 0.8905435237696494,
+        "best_methods": [
+          "Global Mean"
+        ],
+        "Simple Streaming (fixed exponential)": 0.8900011418566589
+      }
+    }
+  },
+  "source_main_commit": "c2777ba1844c7ef52483a95227e21cb1d75081ec",
+  "uncompleted_framework_domains_left_blank": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
+}

@@ -1,6 +1,6 @@
 # Simple Streaming framework exploration
 
-Maintain the Simple Streaming framework and its experiments here as an independent research direction. This directory is not an A2 exploration tree. Existing methods, including A2, are external comparison references when their data and evaluation protocols match.
+Maintain the Simple Streaming framework and its experiments here as an independent research direction. External baselines provide comparisons under the same corrected-label seed43 protocol.
 
 Executable source stays under `ours/simple_streaming_framework_exploration/`; this directory contains framework definitions, experiment records, indices and verified numeric results. Do not publish raw samples, feature banks or weights.
 
@@ -41,16 +41,27 @@ No further experiment is launched or authorized by this index.
 
 ## Step TEST AUROC (%)
 
-| Configuration | Logic | Factuality |
-|---|---:|---:|
-| Simple Streaming: fixed exponential | 90.44 | 90.19 |
-| A2 external reference | 87.48 | 90.19 |
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Streaming | **79.75** |  | 89.22 | **92.27** | 88.55 |
+| Best baseline | **79.75** | **86.34** | 90.28 | **92.27** | 88.55 |
+| Simple Streaming (fixed exponential) |  |  | **90.44** |  | **90.19** |
 
 ## Prefix TEST AUROC (%)
 
-| Configuration | Logic | Factuality |
-|---|---:|---:|
-| Simple Streaming: fixed exponential | 84.04 | 89.00 |
-| A2 external reference | 83.87 | 90.04 |
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
+| Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | **89.05** |
+| Simple Streaming (fixed exponential) |  |  | **84.04** |  | 89.00 |
+
+Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; the framework has only been run on Logic and Factuality. Bold uses exact values before rounding.
+
+| Best baseline method | Math | Science | Logic | Multi-hop | Fact |
+|---|---|---|---|---|---|
+| Step | Streaming | SAPLMA | HaMI | Streaming | Streaming |
+| Prefix | Streaming | Global Mean | Streaming | Streaming | Global Mean |
+
+[Exact baseline values, methods and provenance](references/baselines_seed43.json).
 
 Updated labels, whole-question-family random6:2:2 split seed43 and training seed42. Each domain independently searches64 layers with joint mean Step/Prefix VAL selection. The experiment records include exact metrics, selected layers, thresholds, hashes, history diagnostics and execution provenance. The framework name is independent of the historical execution identifier retained in numeric provenance.

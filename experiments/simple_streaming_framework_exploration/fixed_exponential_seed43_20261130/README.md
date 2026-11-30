@@ -42,17 +42,28 @@ N=(Y=1,C=1), U=(Y=0,C=1), R=(Y=0,C=0). The conditional r_t is not the final Pref
 
 ## Step TEST AUROC (%)
 
-| Configuration | Logic | Factuality |
-|---|---:|---:|
-| Simple Streaming: fixed exponential | 90.44 | 90.19 |
-| A2 external reference, reused | 87.48 | 90.19 |
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Streaming | **79.75** |  | 89.22 | **92.27** | 88.55 |
+| Best baseline | **79.75** | **86.34** | 90.28 | **92.27** | 88.55 |
+| Simple Streaming (fixed exponential) |  |  | **90.44** |  | **90.19** |
 
 ## Prefix TEST AUROC (%)
 
-| Configuration | Logic | Factuality |
-|---|---:|---:|
-| Simple Streaming: fixed exponential | 84.04 | 89.00 |
-| A2 external reference, reused | 83.87 | 90.04 |
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
+| Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | **89.05** |
+| Simple Streaming (fixed exponential) |  |  | **84.04** |  | 89.00 |
+
+Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; the framework has only been run on Logic and Factuality. Bold uses exact values before rounding.
+
+| Best baseline method | Math | Science | Logic | Multi-hop | Fact |
+|---|---|---|---|---|---|
+| Step | Streaming | SAPLMA | HaMI | Streaming | Streaming |
+| Prefix | Streaming | Global Mean | Streaming | Streaming | Global Mean |
+
+[Baseline reference snapshot](../references/baselines_seed43.json).
 
 [Exact results and diagnostics](result/RESULTS.md), [numeric index](result/index.json).
 
