@@ -1,12 +1,12 @@
-# Independently accepted baselines on corrected seed43 labels
+# Independently accepted current seed43 baselines
 
-AUROC (%). Blank cells are incomplete. Each generator has its own dataset; bold compares methods within the same generator/domain using full precision.
+AUROC (%). Blank cells are unfinished. Each generator/domain fits independently; thresholds use own VAL, followed by one frozen selected TEST. Original A2 is cancelled; historical JSON records are preserved separately and excluded from these tables.
 
 ## Step
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| DS-L8 Streaming |  |  | **90.82** |  | **84.79** |
+| DS-L8 Streaming |  | **87.50** | **90.82** |  | **84.79** |
 | Gemma-4-31B Streaming | **85.51** |  | **87.35** | **87.51** | **86.60** |
 
 ## Prefix
@@ -19,3 +19,4 @@ AUROC (%). Blank cells are incomplete. Each generator has its own dataset; bold 
 | Gemma-4-31B SAPLMA |  |  |  | 84.45 |  |
 | Gemma-4-31B Streaming | **87.71** |  | **83.56** | **93.47** | **88.77** |
 
+Method-specific validation scope is retained in each JSON. In particular, Qwen Multi-hop Streaming Prefix records the directly approved selected-VAL recovery and immutable nonselected-VAL snapshot limitation; do not claim all nonselected VAL predictions were replayed or independently recomputed. Streaming Answer is a CPU derivation from the frozen Prefix scores, with its own Answer VAL threshold and no new fit.

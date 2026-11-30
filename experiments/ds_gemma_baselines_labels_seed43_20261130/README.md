@@ -24,3 +24,7 @@ The original training objectives and native readout rules are retained. Compatib
 ## Additional independently accepted baselines
 
 The result index also records SAPLMA, ICR Probe and LLM-Check configurations as they pass independent saved-prediction validation. ICR uses the original probe over native attention components; its recorded layer0 identifies that probe input, with the feature width retained in each result. LLM-Check preserves its own VAL-selected layer and score sign. These configurations retain their original training/scoring recipes; the Streaming parameter table above applies only to Streaming. Each result binds its model-specific seed43 assignment and frozen scientific source contract. No detector or backbone replay was used for publication.
+
+## Current independently accepted seed43 baseline results
+
+The [result index](result/index.json) and [tables](result/RESULTS.md) contain only completed configurations, with method-specific immutable source, selection, threshold and validation scope in each JSON. Streaming, Compact, ICR Probe and LLM-Check retain their own recipes. Original A2 execution is cancelled; existing archive files remain historical. No inference was repeated for publication.
