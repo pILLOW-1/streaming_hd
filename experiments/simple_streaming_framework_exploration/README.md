@@ -27,6 +27,7 @@ The scientific question is how to distinguish newly introduced errors from inher
 |---|---|---|---|---|
 | fixed_exponential_seed43_20261130 | Fixed exponential readouts, linear heads, three-state CE | Qwen five domains | Logic/Factuality/Multi-hop accepted; Math/Science unfinished | [Experiment](fixed_exponential_seed43_20261130/README.md), [results](fixed_exponential_seed43_20261130/result/RESULTS.md), [numeric index](fixed_exponential_seed43_20261130/result/index.json) |
 | previous_state_conditioned_seed43_20261130 | Previous predicted Prefix state mixes two conditional Prefix heads | Qwen Logic, Factuality | Independently CPU accepted | [Structure exploration](structure/README.md), [results](structure/previous_state_conditioned_seed43_20261130/result/RESULTS.md) |
+| relation_readout_r64_k4_seed43_20261130 | Causal Step-summary relation readout r64 k4 | Qwen Factuality | Partial independently CPU accepted | [Experiment](structure/relation_readout_r64_k4_seed43_20261130/README.md), [results](structure/relation_readout_r64_k4_seed43_20261130/result/RESULTS.md) |
 | previous_state_current_step_seed43_20261130 | Previous-state branches read [c;e] | Qwen Logic, Fact | Independently CPU accepted | [Experiment](structure/previous_state_current_step_seed43_20261130/README.md), [results](structure/previous_state_current_step_seed43_20261130/result/RESULTS.md) |
 
 Completed configurations are recorded below; further execution requires its own existing or new authorization.
@@ -50,6 +51,7 @@ Completed configurations are recorded below; further execution requires its own 
 | Simple Streaming (fixed exponential) |  |  | 90.44 | **93.52** | 90.19 |
 | Simple Streaming (previous-state conditioned) |  |  | **91.19** |  | **90.36** |
 | Simple Streaming (previous-state + current-Step input) |  |  | 91.17 |  | **90.36** |
+| Simple Streaming (relation readout r64 k4) |  |  |  |  | 90.08 |
 
 ## Prefix TEST AUROC (%)
 
@@ -60,6 +62,7 @@ Completed configurations are recorded below; further execution requires its own 
 | Simple Streaming (fixed exponential) |  |  | 84.04 | 90.78 | 89.00 |
 | Simple Streaming (previous-state conditioned) |  |  | **84.88** |  | **89.77** |
 | Simple Streaming (previous-state + current-Step input) |  |  | 83.64 |  | 89.21 |
+| Simple Streaming (relation readout r64 k4) |  |  |  |  | 89.66 |
 
 Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; verified fixed-exponential results cover Logic, Factuality and Multi-hop; Math and Science remain unfinished. Bold uses exact values before rounding.
 
