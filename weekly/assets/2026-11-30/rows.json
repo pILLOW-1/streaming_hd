@@ -2,6 +2,531 @@
  {
   "model": "deepseek_r1_distill_llama_8b",
   "domain": "Factuality",
+  "method": "Global Mean",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Factuality/global_mean/prefix/test.npz",
+  "n": 743,
+  "AUROC": 0.7077953132472501,
+  "A_pre": 0.7150868618512775,
+  "A_post": 0.6176926054974835,
+  "r": 0.0748663101604278,
+  "n_pos": 369,
+  "n_neg_pre": 346,
+  "n_neg_post": 28,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 20,
+     "auroc": 0.6097560975609756
+    },
+    {
+     "bin": "2",
+     "n_neg": 1,
+     "auroc": null
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 3,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 6,
+     "auroc": null
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 0,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 3,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 25,
+     "auroc": 0.6096476964769648
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 0,
+     "auroc": null
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 3,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 16,
+     "auroc": null
+    },
+    {
+     "bin": "1",
+     "n_neg": 6,
+     "auroc": null
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 6,
+     "auroc": null
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Factuality",
+  "method": "Global Mean",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Factuality/global_mean/step/test.npz",
+  "n": 743,
+  "AUROC": 0.7751598582657924,
+  "A_pre": 0.7593741834334988,
+  "A_post": 0.8012979989183342,
+  "r": 0.37653239929947463,
+  "n_pos": 172,
+  "n_neg_pre": 356,
+  "n_neg_post": 215,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 102,
+     "auroc": 0.7115253077975376
+    },
+    {
+     "bin": "2",
+     "n_neg": 52,
+     "auroc": 0.8044499105545617
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 48,
+     "auroc": 0.9654796511627907
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 91,
+     "auroc": 0.6719269102990033
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 65,
+     "auroc": 0.8275491949910555
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 35,
+     "auroc": 0.9591362126245847
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 7,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 132,
+     "auroc": 0.7152484143763214
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 53,
+     "auroc": 0.9073058358929355
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 30,
+     "auroc": 0.9926356589147287
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 151,
+     "auroc": 0.7363699368550747
+    },
+    {
+     "bin": "1",
+     "n_neg": 52,
+     "auroc": 0.9449910554561717
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Factuality",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Factuality/llm_check/prefix/reports/test_predictions.npz",
+  "n": 743,
+  "AUROC": 0.6774198223265655,
+  "A_pre": 0.6962733211147141,
+  "A_post": 0.4444444444444444,
+  "r": 0.0748663101604278,
+  "n_pos": 369,
+  "n_neg_pre": 346,
+  "n_neg_post": 28,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 20,
+     "auroc": 0.5245257452574525
+    },
+    {
+     "bin": "2",
+     "n_neg": 1,
+     "auroc": null
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 3,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 6,
+     "auroc": null
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 0,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 3,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 25,
+     "auroc": 0.49517615176151764
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 0,
+     "auroc": null
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 3,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 16,
+     "auroc": null
+    },
+    {
+     "bin": "1",
+     "n_neg": 6,
+     "auroc": null
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 6,
+     "auroc": null
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Factuality",
+  "method": "SAPLMA",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Factuality/saplma/prefix/test.npz",
+  "n": 743,
+  "AUROC": 0.7568004289668565,
+  "A_pre": 0.767713081755095,
+  "A_post": 0.6219512195121951,
+  "r": 0.0748663101604278,
+  "n_pos": 369,
+  "n_neg_pre": 346,
+  "n_neg_post": 28,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 20,
+     "auroc": 0.5689701897018971
+    },
+    {
+     "bin": "2",
+     "n_neg": 1,
+     "auroc": null
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 3,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 6,
+     "auroc": null
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 0,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 3,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 25,
+     "auroc": 0.603360433604336
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 0,
+     "auroc": null
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 3,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 16,
+     "auroc": null
+    },
+    {
+     "bin": "1",
+     "n_neg": 6,
+     "auroc": null
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 6,
+     "auroc": null
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Factuality",
+  "method": "SAPLMA",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Factuality/saplma/step/test.npz",
+  "n": 743,
+  "AUROC": 0.8327190160061907,
+  "A_pre": 0.8082538541938855,
+  "A_post": 0.8732287723093564,
+  "r": 0.37653239929947463,
+  "n_pos": 172,
+  "n_neg_pre": 356,
+  "n_neg_post": 215,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 102,
+     "auroc": 0.8071705426356589
+    },
+    {
+     "bin": "2",
+     "n_neg": 52,
+     "auroc": 0.8978085867620751
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 48,
+     "auroc": 0.9619670542635659
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 91,
+     "auroc": 0.7929338103756708
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 65,
+     "auroc": 0.9054561717352415
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 35,
+     "auroc": 0.9579734219269103
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 7,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 132,
+     "auroc": 0.8228505990133897
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 53,
+     "auroc": 0.9477841158402808
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 30,
+     "auroc": 0.9631782945736435
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 151,
+     "auroc": 0.8434852918527646
+    },
+    {
+     "bin": "1",
+     "n_neg": 52,
+     "auroc": 0.9363819320214669
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Factuality",
   "method": "Streaming",
   "level": "prefix",
   "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/deepseek_r1_distill_llama_8b/Factuality/Streaming_prefix/test.npz",
@@ -205,6 +730,636 @@
      "bin": "\u22652",
      "n_neg": 12,
      "auroc": null
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Logic",
+  "method": "Global Mean",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Logic/global_mean/prefix/test.npz",
+  "n": 9424,
+  "AUROC": 0.9397784516640024,
+  "A_pre": 0.95636619620906,
+  "A_post": 0.7837251132225834,
+  "r": 0.09608225491934054,
+  "n_pos": 3783,
+  "n_neg_pre": 5099,
+  "n_neg_post": 542,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 299,
+     "auroc": 0.8850180838940622
+    },
+    {
+     "bin": "2",
+     "n_neg": 81,
+     "auroc": 0.714385016790515
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 57,
+     "auroc": 0.5781914474263905
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 61,
+     "auroc": 0.4720904131078206
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 41,
+     "auroc": 0.7371230730546798
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 67,
+     "auroc": 0.7190810420538071
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 81,
+     "auroc": 0.7630367172177023
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 128,
+     "auroc": 0.8244345592122654
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 225,
+     "auroc": 0.7957552794666197
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 243,
+     "auroc": 0.8617292653184215
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 156,
+     "auroc": 0.8078888685550065
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 143,
+     "auroc": 0.6248121426551244
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 39,
+     "auroc": 0.7928316286761965
+    },
+    {
+     "bin": "1",
+     "n_neg": 260,
+     "auroc": 0.8167581691372334
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 243,
+     "auroc": 0.7469195632616785
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Logic",
+  "method": "Global Mean",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Logic/global_mean/step/test.npz",
+  "n": 9424,
+  "AUROC": 0.8106567613499575,
+  "A_pre": 0.905900711303764,
+  "A_post": 0.6811087387788242,
+  "r": 0.4236981814074325,
+  "n_pos": 571,
+  "n_neg_pre": 5102,
+  "n_neg_post": 3751,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 1195,
+     "auroc": 0.7460580791241967
+    },
+    {
+     "bin": "2",
+     "n_neg": 760,
+     "auroc": 0.6762720066365564
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 996,
+     "auroc": 0.6182769607325976
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 751,
+     "auroc": 0.657642699401382
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 447,
+     "auroc": 0.5085352045353926
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 641,
+     "auroc": 0.5371532549568182
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 727,
+     "auroc": 0.6085970943131696
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 718,
+     "auroc": 0.7042938889403821
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 1218,
+     "auroc": 0.8498155225614613
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 544,
+     "auroc": 0.6560182085093231
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 1155,
+     "auroc": 0.5870342150552308
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 1369,
+     "auroc": 0.6756091539070666
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 683,
+     "auroc": 0.8712028164608082
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 2928,
+     "auroc": 0.6773378360272937
+    },
+    {
+     "bin": "1",
+     "n_neg": 395,
+     "auroc": 0.7194440133897891
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 428,
+     "auroc": 0.6715264251927263
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Logic",
+  "method": "ICR",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Logic/icr_probe/prefix/reports/test_predictions.npz",
+  "n": 9424,
+  "AUROC": 0.902906892313428,
+  "A_pre": 0.9238111820010838,
+  "A_post": 0.7062445802887847,
+  "r": 0.09608225491934054,
+  "n_pos": 3783,
+  "n_neg_pre": 5099,
+  "n_neg_post": 542,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 299,
+     "auroc": 0.8280814451555409
+    },
+    {
+     "bin": "2",
+     "n_neg": 81,
+     "auroc": 0.5528207738975207
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 57,
+     "auroc": 0.5399548302424049
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 61,
+     "auroc": 0.3522531775024592
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 41,
+     "auroc": 0.6710508500802692
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 67,
+     "auroc": 0.6441661636306967
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 81,
+     "auroc": 0.6785162993639512
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 128,
+     "auroc": 0.7776339049696008
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 225,
+     "auroc": 0.7005128205128205
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 243,
+     "auroc": 0.796000952931079
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 156,
+     "auroc": 0.731450415827894
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 143,
+     "auroc": 0.5262242383574659
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 39,
+     "auroc": 0.7077139971668124
+    },
+    {
+     "bin": "1",
+     "n_neg": 260,
+     "auroc": 0.7262317249232396
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 243,
+     "auroc": 0.684623325707709
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Logic",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Logic/llm_check/prefix/reports/test_predictions.npz",
+  "n": 9424,
+  "AUROC": 0.8736723873580868,
+  "A_pre": 0.8974726531514501,
+  "A_post": 0.6497654587965388,
+  "r": 0.09608225491934054,
+  "n_pos": 3783,
+  "n_neg_pre": 5099,
+  "n_neg_post": 542,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 299,
+     "auroc": 0.7340681821597589
+    },
+    {
+     "bin": "2",
+     "n_neg": 81,
+     "auroc": 0.577655724276572
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 57,
+     "auroc": 0.5086003403963252
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 61,
+     "auroc": 0.42642884691219995
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 41,
+     "auroc": 0.6862794401139888
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 67,
+     "auroc": 0.6397078840531679
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 81,
+     "auroc": 0.6757195119165337
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 128,
+     "auroc": 0.7012085315886862
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 225,
+     "auroc": 0.6074978705906541
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 243,
+     "auroc": 0.7503179156481944
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 156,
+     "auroc": 0.6288507289696822
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 143,
+     "auroc": 0.5017126674541424
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 39,
+     "auroc": 0.7269905176328649
+    },
+    {
+     "bin": "1",
+     "n_neg": 260,
+     "auroc": 0.6902682039081722
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 243,
+     "auroc": 0.594035043061389
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Logic",
+  "method": "SAPLMA",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Logic/saplma/prefix/test.npz",
+  "n": 9424,
+  "AUROC": 0.9326161416947396,
+  "A_pre": 0.9497196845312404,
+  "A_post": 0.7717103023528252,
+  "r": 0.09608225491934054,
+  "n_pos": 3783,
+  "n_neg_pre": 5099,
+  "n_neg_post": 542,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 299,
+     "auroc": 0.8539991884128697
+    },
+    {
+     "bin": "2",
+     "n_neg": 81,
+     "auroc": 0.7045097789656781
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 57,
+     "auroc": 0.6799022404014265
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 61,
+     "auroc": 0.4945723534535432
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 41,
+     "auroc": 0.6737458334139249
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 67,
+     "auroc": 0.6554696777808026
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 81,
+     "auroc": 0.7095648825316637
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 128,
+     "auroc": 0.8045140265662173
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 225,
+     "auroc": 0.8278861573706935
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 243,
+     "auroc": 0.8048808346631944
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 156,
+     "auroc": 0.792336837539058
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 143,
+     "auroc": 0.6928419188530212
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 39,
+     "auroc": 0.7291662430441177
+    },
+    {
+     "bin": "1",
+     "n_neg": 260,
+     "auroc": 0.8058714085280303
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 243,
+     "auroc": 0.7419873834535919
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Logic",
+  "method": "SAPLMA",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Logic/saplma/step/test.npz",
+  "n": 9424,
+  "AUROC": 0.9095593863024061,
+  "A_pre": 0.957853484193898,
+  "A_post": 0.8438711731746024,
+  "r": 0.4236981814074325,
+  "n_pos": 571,
+  "n_neg_pre": 5102,
+  "n_neg_post": 3751,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 1195,
+     "auroc": 0.8834680403608145
+    },
+    {
+     "bin": "2",
+     "n_neg": 760,
+     "auroc": 0.841144345100931
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 996,
+     "auroc": 0.823147229900337
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 751,
+     "auroc": 0.8060822580983674
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 447,
+     "auroc": 0.756449887751384
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 641,
+     "auroc": 0.7751269770580665
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 727,
+     "auroc": 0.8279304388883134
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 718,
+     "auroc": 0.8545751235432145
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 1218,
+     "auroc": 0.9153373650927851
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 544,
+     "auroc": 0.8413934531781189
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 1155,
+     "auroc": 0.8077664308837689
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 1369,
+     "auroc": 0.848573427879529
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 683,
+     "auroc": 0.8974750828861031
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 2928,
+     "auroc": 0.8404773525499316
+    },
+    {
+     "bin": "1",
+     "n_neg": 395,
+     "auroc": 0.8597707774501763
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 428,
+     "auroc": 0.8524150121937247
     }
    ]
   }
@@ -420,6 +1575,1896 @@
   }
  },
  {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Math",
+  "method": "Global Mean",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Math/global_mean/step/test.npz",
+  "n": 49215,
+  "AUROC": 0.6584710268319707,
+  "A_pre": 0.9234798703253847,
+  "A_post": 0.6219769215562867,
+  "r": 0.878959375274195,
+  "n_pos": 3627,
+  "n_neg_pre": 5518,
+  "n_neg_post": 40070,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 2309,
+     "auroc": 0.7739466751397625
+    },
+    {
+     "bin": "2",
+     "n_neg": 2076,
+     "auroc": 0.7771598873360946
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 3910,
+     "auroc": 0.7608446737561497
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 31501,
+     "auroc": 0.5816468537718554
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 3000,
+     "auroc": 0.5155940170940171
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 4910,
+     "auroc": 0.5250392086506666
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 6917,
+     "auroc": 0.5521909733669447
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 8145,
+     "auroc": 0.5997604251450862
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 17098,
+     "auroc": 0.7072954179095625
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 890,
+     "auroc": 0.7183957398165445
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 2567,
+     "auroc": 0.6812550205364712
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 6526,
+     "auroc": 0.6331509870678259
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 30087,
+     "auroc": 0.6116435024762167
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 14866,
+     "auroc": 0.5759358179277198
+    },
+    {
+     "bin": "1",
+     "n_neg": 5215,
+     "auroc": 0.692068118069417
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 19989,
+     "auroc": 0.6379317695590032
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Math",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Math/llm_check/prefix/reports/test_predictions.npz",
+  "n": 49215,
+  "AUROC": 0.8424976958874415,
+  "A_pre": 0.9586094091034775,
+  "A_post": 0.6896445819096702,
+  "r": 0.43169850283944244,
+  "n_pos": 39530,
+  "n_neg_pre": 5504,
+  "n_neg_post": 4181,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 688,
+     "auroc": 0.9099984777531342
+    },
+    {
+     "bin": "2",
+     "n_neg": 425,
+     "auroc": 0.8678021458014018
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 725,
+     "auroc": 0.7185072533300767
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 2093,
+     "auroc": 0.541961453674077
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 236,
+     "auroc": 0.682127283719295
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 422,
+     "auroc": 0.7108999344189967
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 678,
+     "auroc": 0.7160195348441533
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 875,
+     "auroc": 0.7368489176394059
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 1970,
+     "auroc": 0.6559482934634236
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 519,
+     "auroc": 0.9222977890014998
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 1084,
+     "auroc": 0.877886732763103
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 1186,
+     "auroc": 0.7069345373057541
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 1392,
+     "auroc": 0.4415789259430492
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 95,
+     "auroc": 0.8903718694662281
+    },
+    {
+     "bin": "1",
+     "n_neg": 663,
+     "auroc": 0.894918917186443
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 3423,
+     "auroc": 0.644314176824548
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Math",
+  "method": "Streaming",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/deepseek_r1_distill_llama_8b/Math/Streaming_prefix/test.npz",
+  "n": 49215,
+  "AUROC": 0.8973480431727417,
+  "A_pre": 0.9843529729223904,
+  "A_post": 0.7828120151071913,
+  "r": 0.43169850283944244,
+  "n_pos": 39530,
+  "n_neg_pre": 5504,
+  "n_neg_post": 4181,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 688,
+     "auroc": 0.9293057708599297
+    },
+    {
+     "bin": "2",
+     "n_neg": 425,
+     "auroc": 0.8992042082707102
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 725,
+     "auroc": 0.8494580981707477
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 2093,
+     "auroc": 0.6675330740597627
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 236,
+     "auroc": 0.6971257080012176
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 422,
+     "auroc": 0.7182970100097952
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 678,
+     "auroc": 0.7405061836460416
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 875,
+     "auroc": 0.7817518412778721
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 1970,
+     "auroc": 0.8219279067109604
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 519,
+     "auroc": 0.9452341993373975
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 1084,
+     "auroc": 0.8889995850692127
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 1186,
+     "auroc": 0.7861577263879249
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 1392,
+     "auroc": 0.636711114939621
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 95,
+     "auroc": 0.8931713422184351
+    },
+    {
+     "bin": "1",
+     "n_neg": 663,
+     "auroc": 0.9224198434165548
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 3423,
+     "auroc": 0.7527085601715572
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Math",
+  "method": "Streaming",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/deepseek_r1_distill_llama_8b/Math/Streaming_step/test.npz",
+  "n": 49215,
+  "AUROC": 0.8587679393812587,
+  "A_pre": 0.9419891868535019,
+  "A_post": 0.8473076238446517,
+  "r": 0.878959375274195,
+  "n_pos": 3627,
+  "n_neg_pre": 5518,
+  "n_neg_post": 40070,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 2309,
+     "auroc": 0.8928290695009984
+    },
+    {
+     "bin": "2",
+     "n_neg": 2076,
+     "auroc": 0.8968567206027582
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 3910,
+     "auroc": 0.8814672141377858
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 31501,
+     "auroc": 0.8359433265811046
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 3000,
+     "auroc": 0.7802879330943847
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 4910,
+     "auroc": 0.8092652301672734
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 6917,
+     "auroc": 0.823076600212875
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 8145,
+     "auroc": 0.8454017283578265
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 17098,
+     "auroc": 0.8807019819220832
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 890,
+     "auroc": 0.8719881785485265
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 2567,
+     "auroc": 0.8735285041881169
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 6526,
+     "auroc": 0.8510181242749728
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 30087,
+     "auroc": 0.8435355821211035
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 14866,
+     "auroc": 0.8308164924181989
+    },
+    {
+     "bin": "1",
+     "n_neg": 5215,
+     "auroc": 0.861419348494473
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 19989,
+     "auroc": 0.8558905702520174
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "Global Mean",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Multi-hop/global_mean/prefix/test.npz",
+  "n": 3850,
+  "AUROC": 0.8663274140587602,
+  "A_pre": 0.9094840763335366,
+  "A_post": 0.6363339821797694,
+  "r": 0.1579961464354528,
+  "n_pos": 2293,
+  "n_neg_pre": 1311,
+  "n_neg_post": 246,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 117,
+     "auroc": 0.672272728967016
+    },
+    {
+     "bin": "2",
+     "n_neg": 65,
+     "auroc": 0.576597671844074
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 20,
+     "auroc": 0.4643044047099869
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 26,
+     "auroc": 0.7424100103995438
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 57,
+     "auroc": 0.6727798563132646
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 62,
+     "auroc": 0.6420522487795957
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 63,
+     "auroc": 0.6216227441696259
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 38,
+     "auroc": 0.5241467165515183
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 122,
+     "auroc": 0.7664881714126386
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 120,
+     "auroc": 0.518218491059747
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 40,
+     "auroc": 0.7324247710423026
+    },
+    {
+     "bin": "1",
+     "n_neg": 90,
+     "auroc": 0.7602655424722585
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 116,
+     "auroc": 0.5070454306209302
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "Global Mean",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Multi-hop/global_mean/step/test.npz",
+  "n": 3850,
+  "AUROC": 0.726184899027927,
+  "A_pre": 0.8103656923427518,
+  "A_post": 0.669187037434445,
+  "r": 0.5962713936430318,
+  "n_pos": 578,
+  "n_neg_pre": 1321,
+  "n_neg_post": 1951,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 589,
+     "auroc": 0.7106570282162601
+    },
+    {
+     "bin": "2",
+     "n_neg": 365,
+     "auroc": 0.5901170782575722
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 391,
+     "auroc": 0.626611739926902
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 552,
+     "auroc": 0.6955738177623991
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.5564709543948299
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 482,
+     "auroc": 0.6092621573891944
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 437,
+     "auroc": 0.6512969839975296
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 340,
+     "auroc": 0.7100244249949115
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 314,
+     "auroc": 0.8775428118043771
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 437,
+     "auroc": 0.6504220344753866
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 778,
+     "auroc": 0.6017803613203939
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 604,
+     "auroc": 0.7076582873118082
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 132,
+     "auroc": 0.9525663206459054
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 1420,
+     "auroc": 0.6647107558847897
+    },
+    {
+     "bin": "1",
+     "n_neg": 238,
+     "auroc": 0.6510460585618331
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 293,
+     "auroc": 0.7056166373395373
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "ICR",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Multi-hop/icr_probe/prefix/reports/test_predictions.npz",
+  "n": 3850,
+  "AUROC": 0.8413814796421826,
+  "A_pre": 0.8852598513101426,
+  "A_post": 0.6075418647775662,
+  "r": 0.1579961464354528,
+  "n_pos": 2293,
+  "n_neg_pre": 1311,
+  "n_neg_post": 246,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 117,
+     "auroc": 0.6514363670927125
+    },
+    {
+     "bin": "2",
+     "n_neg": 65,
+     "auroc": 0.4586332986681875
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 20,
+     "auroc": 0.5177060619276057
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 26,
+     "auroc": 0.7330504210137878
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 57,
+     "auroc": 0.6717087091912074
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 62,
+     "auroc": 0.6301084647524725
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 63,
+     "auroc": 0.5483770481589932
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 38,
+     "auroc": 0.48668717148300317
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 122,
+     "auroc": 0.735552965904785
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 120,
+     "auroc": 0.49176115714493385
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 40,
+     "auroc": 0.7496075010902747
+    },
+    {
+     "bin": "1",
+     "n_neg": 90,
+     "auroc": 0.7069438387362504
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 116,
+     "auroc": 0.48143149315006695
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Multi-hop/llm_check/prefix/reports/test_predictions.npz",
+  "n": 3850,
+  "AUROC": 0.7123584918608225,
+  "A_pre": 0.7244304374771092,
+  "A_post": 0.6480238548569524,
+  "r": 0.1579961464354528,
+  "n_pos": 2293,
+  "n_neg_pre": 1311,
+  "n_neg_post": 246,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 117,
+     "auroc": 0.6712812312463424
+    },
+    {
+     "bin": "2",
+     "n_neg": 65,
+     "auroc": 0.7218021402932
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 20,
+     "auroc": 0.3961840383776712
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 26,
+     "auroc": 0.6344224898520581
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 57,
+     "auroc": 0.609061904652604
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 62,
+     "auroc": 0.6350674563538399
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 63,
+     "auroc": 0.6772786742259049
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 38,
+     "auroc": 0.6884109532444281
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 122,
+     "auroc": 0.6863368913228428
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 120,
+     "auroc": 0.6172917575228958
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 40,
+     "auroc": 0.6847252507631924
+    },
+    {
+     "bin": "1",
+     "n_neg": 90,
+     "auroc": 0.7110141978000678
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 116,
+     "auroc": 0.586496383295487
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "SAPLMA",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Multi-hop/saplma/prefix/test.npz",
+  "n": 3850,
+  "AUROC": 0.8639911310315581,
+  "A_pre": 0.9121316725895781,
+  "A_post": 0.6074372693138183,
+  "r": 0.1579961464354528,
+  "n_pos": 2293,
+  "n_neg_pre": 1311,
+  "n_neg_post": 246,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 117,
+     "auroc": 0.669492062427082
+    },
+    {
+     "bin": "2",
+     "n_neg": 65,
+     "auroc": 0.46951591801133885
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 20,
+     "auroc": 0.363388573920628
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 26,
+     "auroc": 0.6772451273105438
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 57,
+     "auroc": 0.6123212523240067
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 62,
+     "auroc": 0.6139301942799262
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 63,
+     "auroc": 0.5662160197703154
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 38,
+     "auroc": 0.6100947965203021
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 122,
+     "auroc": 0.7269344333788508
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 120,
+     "auroc": 0.4992477104230266
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 40,
+     "auroc": 0.7204208460532054
+    },
+    {
+     "bin": "1",
+     "n_neg": 90,
+     "auroc": 0.6941997383340602
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 116,
+     "auroc": 0.5011617065431523
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "SAPLMA",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Multi-hop/saplma/step/test.npz",
+  "n": 3850,
+  "AUROC": 0.8425869916498169,
+  "A_pre": 0.8730030463447792,
+  "A_post": 0.821992625554458,
+  "r": 0.5962713936430318,
+  "n_pos": 578,
+  "n_neg_pre": 1321,
+  "n_neg_post": 1951,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 589,
+     "auroc": 0.811633112248195
+    },
+    {
+     "bin": "2",
+     "n_neg": 365,
+     "auroc": 0.7892401763283879
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 391,
+     "auroc": 0.7974406853157993
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 552,
+     "auroc": 0.8715805375858784
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.7446083008366745
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 482,
+     "auroc": 0.8078292581372309
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 437,
+     "auroc": 0.8013904175211611
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 340,
+     "auroc": 0.8589863627111745
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 314,
+     "auroc": 0.9255063584069821
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 437,
+     "auroc": 0.7840101985066472
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 778,
+     "auroc": 0.789674527001183
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 604,
+     "auroc": 0.8593860995898165
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 132,
+     "auroc": 0.967114920834644
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 1420,
+     "auroc": 0.8263450947901945
+    },
+    {
+     "bin": "1",
+     "n_neg": 238,
+     "auroc": 0.7950045069931087
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 293,
+     "auroc": 0.8228208368270015
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "Streaming",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/deepseek_r1_distill_llama_8b/Multi-hop/Streaming_prefix/test.npz",
+  "n": 3850,
+  "AUROC": 0.8661291058962787,
+  "A_pre": 0.9120538314633168,
+  "A_post": 0.6213839220816979,
+  "r": 0.1579961464354528,
+  "n_pos": 2293,
+  "n_neg_pre": 1311,
+  "n_neg_post": 246,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 117,
+     "auroc": 0.6609711459253543
+    },
+    {
+     "bin": "2",
+     "n_neg": 65,
+     "auroc": 0.5622999765171592
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 20,
+     "auroc": 0.4451155691234191
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 26,
+     "auroc": 0.7410345868697373
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 57,
+     "auroc": 0.6563453990405582
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 62,
+     "auroc": 0.632021721086617
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 63,
+     "auroc": 0.6180577187991056
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 38,
+     "auroc": 0.47523354832786285
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 122,
+     "auroc": 0.7445253908903077
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 120,
+     "auroc": 0.509125599651112
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 40,
+     "auroc": 0.7383231574356738
+    },
+    {
+     "bin": "1",
+     "n_neg": 90,
+     "auroc": 0.7431554974075689
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 116,
+     "auroc": 0.48658210144818564
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Multi-hop",
+  "method": "Streaming",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/deepseek_r1_distill_llama_8b/Multi-hop/Streaming_step/test.npz",
+  "n": 3850,
+  "AUROC": 0.8716571771812421,
+  "A_pre": 0.8973279653402974,
+  "A_post": 0.8542757773052236,
+  "r": 0.5962713936430318,
+  "n_pos": 578,
+  "n_neg_pre": 1321,
+  "n_neg_post": 1951,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 589,
+     "auroc": 0.8489581191509861
+    },
+    {
+     "bin": "2",
+     "n_neg": 365,
+     "auroc": 0.815096933213253
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 391,
+     "auroc": 0.8310870007699184
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 552,
+     "auroc": 0.8958897497617972
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.7802905475915857
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 482,
+     "auroc": 0.8376968800700656
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 437,
+     "auroc": 0.8358737222173834
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 340,
+     "auroc": 0.8940107877060859
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 314,
+     "auroc": 0.9513752672294096
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 437,
+     "auroc": 0.825061563190359
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 778,
+     "auroc": 0.8240987004207398
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 604,
+     "auroc": 0.8854980636586539
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 132,
+     "auroc": 0.9859887805389536
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 1420,
+     "auroc": 0.8523453872021054
+    },
+    {
+     "bin": "1",
+     "n_neg": 238,
+     "auroc": 0.8353348259719112
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 293,
+     "auroc": 0.8790167341781121
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Science",
+  "method": "Global Mean",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Science/global_mean/step/test.npz",
+  "n": 31527,
+  "AUROC": 0.6204630680840816,
+  "A_pre": 0.6907521958536846,
+  "A_post": 0.6120384465518257,
+  "r": 0.8929714108783157,
+  "n_pos": 2460,
+  "n_neg_pre": 3111,
+  "n_neg_post": 25956,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 2164,
+     "auroc": 0.5538143568820162
+    },
+    {
+     "bin": "2",
+     "n_neg": 1830,
+     "auroc": 0.4636107779110578
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 3088,
+     "auroc": 0.4963360003580606
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 18703,
+     "auroc": 0.6526968196485151
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 1980,
+     "auroc": 0.5158096205962059
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 3439,
+     "auroc": 0.5206256781962992
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 4953,
+     "auroc": 0.5441280557566327
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 5926,
+     "auroc": 0.5924215390905174
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 9658,
+     "auroc": 0.7111802507546715
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 836,
+     "auroc": 0.4375955479052398
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 2375,
+     "auroc": 0.3995925545571245
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 5923,
+     "auroc": 0.448560489699106
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 16822,
+     "auroc": 0.7082620344245293
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 15536,
+     "auroc": 0.5874562254569508
+    },
+    {
+     "bin": "1",
+     "n_neg": 3741,
+     "auroc": 0.6303705043866797
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 6679,
+     "auroc": 0.6589510320541145
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Science",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/deepseek_r1_distill_llama_8b/Science/llm_check/prefix/reports/test_predictions.npz",
+  "n": 31527,
+  "AUROC": 0.9024979369894999,
+  "A_pre": 0.9576022585154124,
+  "A_post": 0.7654674314118093,
+  "r": 0.28680027643400136,
+  "n_pos": 27186,
+  "n_neg_pre": 3096,
+  "n_neg_post": 1245,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 381,
+     "auroc": 0.8942671202736162
+    },
+    {
+     "bin": "2",
+     "n_neg": 258,
+     "auroc": 0.7991017378415817
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 138,
+     "auroc": 0.8371329765853481
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 328,
+     "auroc": 0.4928113779868763
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 84,
+     "auroc": 0.8121696041029521
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 168,
+     "auroc": 0.7975141704588846
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 287,
+     "auroc": 0.7895715692976837
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 323,
+     "auroc": 0.7716550291433466
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 383,
+     "auroc": 0.7178869710815292
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 338,
+     "auroc": 0.9389546133430147
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 435,
+     "auroc": 0.8509815312310004
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 302,
+     "auroc": 0.6862466462334772
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 170,
+     "auroc": 0.342451997351578
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 92,
+     "auroc": 0.8962205610944252
+    },
+    {
+     "bin": "1",
+     "n_neg": 459,
+     "auroc": 0.8747923407328551
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 694,
+     "auroc": 0.6758284958078312
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Science",
+  "method": "Streaming",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/deepseek_r1_distill_llama_8b/Science/Streaming_prefix/test.npz",
+  "n": 31527,
+  "AUROC": 0.9258979279363694,
+  "A_pre": 0.978966548702393,
+  "A_post": 0.7939296950917035,
+  "r": 0.28680027643400136,
+  "n_pos": 27186,
+  "n_neg_pre": 3096,
+  "n_neg_post": 1245,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 381,
+     "auroc": 0.9306389462848814
+    },
+    {
+     "bin": "2",
+     "n_neg": 258,
+     "auroc": 0.841601168978333
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 138,
+     "auroc": 0.7816739114441896
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 328,
+     "auroc": 0.5406892087570181
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 84,
+     "auroc": 0.7946478929981468
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 168,
+     "auroc": 0.7891129406592329
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 287,
+     "auroc": 0.7948315014568628
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 323,
+     "auroc": 0.8022141472835113
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 383,
+     "auroc": 0.7882226184226676
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 338,
+     "auroc": 0.9389143472297131
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 435,
+     "auroc": 0.8725719627495897
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 302,
+     "auroc": 0.7036417751053206
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 170,
+     "auroc": 0.46482824204499723
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 92,
+     "auroc": 0.8859947095531907
+    },
+    {
+     "bin": "1",
+     "n_neg": 459,
+     "auroc": 0.902655305891617
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 694,
+     "auroc": 0.709815809374676
+    }
+   ]
+  }
+ },
+ {
+  "model": "deepseek_r1_distill_llama_8b",
+  "domain": "Science",
+  "method": "Streaming",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/deepseek_r1_distill_llama_8b/Science/Streaming_step/test.npz",
+  "n": 31527,
+  "AUROC": 0.8749914061737376,
+  "A_pre": 0.8833234026650778,
+  "A_post": 0.8739927607320456,
+  "r": 0.8929714108783157,
+  "n_pos": 2460,
+  "n_neg_pre": 3111,
+  "n_neg_post": 25956,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 2164,
+     "auroc": 0.8591668169454337
+    },
+    {
+     "bin": "2",
+     "n_neg": 1830,
+     "auroc": 0.8463994402239104
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 3088,
+     "auroc": 0.8616829110324782
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 18703,
+     "auroc": 0.8805944353086262
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 1980,
+     "auroc": 0.8384076537735075
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 3439,
+     "auroc": 0.8525859521462327
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 4953,
+     "auroc": 0.8589297116472073
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 5926,
+     "auroc": 0.8787174611536868
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 9658,
+     "auroc": 0.8937365207157973
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 836,
+     "auroc": 0.8305626872058194
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 2375,
+     "auroc": 0.8367525887890458
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 5923,
+     "auroc": 0.8487452798721808
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 16822,
+     "auroc": 0.8902984187373677
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 15536,
+     "auroc": 0.8646899961694005
+    },
+    {
+     "bin": "1",
+     "n_neg": 3741,
+     "auroc": 0.8755110911173266
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 6679,
+     "auroc": 0.8947814530922671
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Factuality",
+  "method": "ICR",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Factuality/icr_probe/prefix/reports/test_predictions.npz",
+  "n": 3599,
+  "AUROC": 0.83851765232045,
+  "A_pre": 0.9004266833411307,
+  "A_post": 0.5488373887906598,
+  "r": 0.17608337904552934,
+  "n_pos": 1776,
+  "n_neg_pre": 1502,
+  "n_neg_post": 321,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 107,
+     "auroc": 0.6530689568072746
+    },
+    {
+     "bin": "2",
+     "n_neg": 61,
+     "auroc": 0.5614292571259785
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 38,
+     "auroc": 0.5997807017543859
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 24,
+     "auroc": 0.7511026651651652
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 35,
+     "auroc": 0.6827702702702703
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 61,
+     "auroc": 0.7292035888347363
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 73,
+     "auroc": 0.6179732815006788
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 128,
+     "auroc": 0.34890554617117114
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 201,
+     "auroc": 0.5716826901528395
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 38,
+     "auroc": 0.5844298245614035
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 65,
+     "auroc": 0.4976957726957727
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 30,
+     "auroc": 0.7864864864864864
+    },
+    {
+     "bin": "1",
+     "n_neg": 149,
+     "auroc": 0.5989630570167483
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 142,
+     "auroc": 0.44603318106839235
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Factuality",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Factuality/llm_check/prefix/reports/test_predictions.npz",
+  "n": 3599,
+  "AUROC": 0.9042255365623441,
+  "A_pre": 0.9390174961912645,
+  "A_post": 0.7414295136257754,
+  "r": 0.17608337904552934,
+  "n_pos": 1776,
+  "n_neg_pre": 1502,
+  "n_neg_post": 321,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 107,
+     "auroc": 0.8997063652437485
+    },
+    {
+     "bin": "2",
+     "n_neg": 61,
+     "auroc": 0.6718450007384433
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 38,
+     "auroc": 0.28265765765765766
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 24,
+     "auroc": 0.9089480105105106
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 35,
+     "auroc": 0.8752574002574003
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 61,
+     "auroc": 0.8581819524442476
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 73,
+     "auroc": 0.7593483894853758
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 128,
+     "auroc": 0.6075670396959459
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 201,
+     "auroc": 0.8735881403791852
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 38,
+     "auroc": 0.8724217638691323
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 65,
+     "auroc": 0.3183731808731809
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 30,
+     "auroc": 0.8680930930930931
+    },
+    {
+     "bin": "1",
+     "n_neg": 149,
+     "auroc": 0.8505691093778343
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 142,
+     "auroc": 0.6001498858012942
+    }
+   ]
+  }
+ },
+ {
   "model": "gemma_4_31b_it",
   "domain": "Factuality",
   "method": "Streaming",
@@ -625,6 +3670,951 @@
      "bin": "\u22652",
      "n_neg": 1416,
      "auroc": 0.9322348771096477
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "Global Mean",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Logic/global_mean/prefix/test.npz",
+  "n": 6631,
+  "AUROC": 0.8431094254597699,
+  "A_pre": 0.8987681008946843,
+  "A_post": 0.38570928502669116,
+  "r": 0.10848400556328233,
+  "n_pos": 879,
+  "n_neg_pre": 5128,
+  "n_neg_post": 624,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 348,
+     "auroc": 0.374746642605887
+    },
+    {
+     "bin": "2",
+     "n_neg": 92,
+     "auroc": 0.4018400356135925
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 28,
+     "auroc": 0.38310580204778155
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 53,
+     "auroc": 0.15263914826024427
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 30,
+     "auroc": 0.6376564277588168
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 48,
+     "auroc": 0.6144292756920743
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 93,
+     "auroc": 0.5698924731182796
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 115,
+     "auroc": 0.5107780580699411
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 338,
+     "auroc": 0.23763555950481652
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 402,
+     "auroc": 0.4239241788780783
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 76,
+     "auroc": 0.5101790311957368
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 115,
+     "auroc": 0.26452985111539795
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 31,
+     "auroc": 0.03453337737164667
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 26,
+     "auroc": 0.7123917038592806
+    },
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.3889310243121392
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 220,
+     "auroc": 0.3415658289378426
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "Global Mean",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Logic/global_mean/step/test.npz",
+  "n": 6631,
+  "AUROC": 0.7665997549712562,
+  "A_pre": 0.8322208285877677,
+  "A_post": 0.5278171230720806,
+  "r": 0.21557251908396946,
+  "n_pos": 81,
+  "n_neg_pre": 5138,
+  "n_neg_post": 1412,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 829,
+     "auroc": 0.6103292677478444
+    },
+    {
+     "bin": "2",
+     "n_neg": 211,
+     "auroc": 0.606927622725411
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 88,
+     "auroc": 0.32842312008978675
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 156,
+     "auroc": 0.2277619499841722
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 85,
+     "auroc": 0.4978939724037763
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 140,
+     "auroc": 0.4768077601410935
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 225,
+     "auroc": 0.4660905349794239
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 265,
+     "auroc": 0.4360587002096436
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 697,
+     "auroc": 0.5965247887772995
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 504,
+     "auroc": 0.5469454242602391
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 336,
+     "auroc": 0.49691358024691357
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 414,
+     "auroc": 0.5932188226874218
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 158,
+     "auroc": 0.36115017971558055
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 564,
+     "auroc": 0.5707468698012433
+    },
+    {
+     "bin": "1",
+     "n_neg": 427,
+     "auroc": 0.6228207129846474
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 421,
+     "auroc": 0.3739479780651594
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "ICR",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Logic/icr_probe/prefix/reports/test_predictions.npz",
+  "n": 6631,
+  "AUROC": 0.7910207024988885,
+  "A_pre": 0.8438681915877317,
+  "A_post": 0.35672274729441966,
+  "r": 0.10848400556328233,
+  "n_pos": 879,
+  "n_neg_pre": 5128,
+  "n_neg_post": 624,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 348,
+     "auroc": 0.34229074313810104
+    },
+    {
+     "bin": "2",
+     "n_neg": 92,
+     "auroc": 0.33005638818815847
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 28,
+     "auroc": 0.3682350073135056
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 53,
+     "auroc": 0.11904608581793204
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 30,
+     "auroc": 0.5196814562002275
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 48,
+     "auroc": 0.5260949943117179
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 93,
+     "auroc": 0.4934737666214051
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 115,
+     "auroc": 0.4876094376020181
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 338,
+     "auroc": 0.23604687952285747
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 402,
+     "auroc": 0.3883738305061722
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 76,
+     "auroc": 0.4976049338362972
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 115,
+     "auroc": 0.2380274026809121
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 31,
+     "auroc": 0.04121252156042424
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 26,
+     "auroc": 0.6093900411306554
+    },
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.3614617380260156
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 220,
+     "auroc": 0.3187196194022133
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Logic/llm_check/prefix/reports/test_predictions.npz",
+  "n": 6631,
+  "AUROC": 0.7789778022503129,
+  "A_pre": 0.8270456074215665,
+  "A_post": 0.3839590443686007,
+  "r": 0.10848400556328233,
+  "n_pos": 879,
+  "n_neg_pre": 5128,
+  "n_neg_post": 624,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 348,
+     "auroc": 0.326562969937102
+    },
+    {
+     "bin": "2",
+     "n_neg": 92,
+     "auroc": 0.4433026660731068
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 28,
+     "auroc": 0.3799772468714448
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 53,
+     "auroc": 0.16442355163457617
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 30,
+     "auroc": 0.6069017823284035
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 48,
+     "auroc": 0.6240993553280243
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 93,
+     "auroc": 0.5931349162660403
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 115,
+     "auroc": 0.5493990206262057
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 338,
+     "auroc": 0.2162254040699827
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 402,
+     "auroc": 0.39264711708805233
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 76,
+     "auroc": 0.6165798455182324
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 115,
+     "auroc": 0.28219815007172183
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 31,
+     "auroc": 0.07849829351535836
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 26,
+     "auroc": 0.6946267611796622
+    },
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.3525681540471074
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 220,
+     "auroc": 0.4011790257524046
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "SAPLMA",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Logic/saplma/prefix/test.npz",
+  "n": 6631,
+  "AUROC": 0.8170741620661993,
+  "A_pre": 0.8687139379773143,
+  "A_post": 0.3927011318222922,
+  "r": 0.10848400556328233,
+  "n_pos": 879,
+  "n_neg_pre": 5128,
+  "n_neg_post": 624,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 348,
+     "auroc": 0.3746943365632315
+    },
+    {
+     "bin": "2",
+     "n_neg": 92,
+     "auroc": 0.41508384033239354
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 28,
+     "auroc": 0.3804241833252072
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 53,
+     "auroc": 0.18970957563268723
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 30,
+     "auroc": 0.5890405764125901
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 48,
+     "auroc": 0.5676668562760713
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 93,
+     "auroc": 0.5544912963166844
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 115,
+     "auroc": 0.5195231735668002
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 338,
+     "auroc": 0.26276161049067326
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 402,
+     "auroc": 0.4175425489163964
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 76,
+     "auroc": 0.45937369019819174
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 115,
+     "auroc": 0.34023841321659987
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 31,
+     "auroc": 0.10172850379830453
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 26,
+     "auroc": 0.6631661853504857
+    },
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.3869657077848204
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 220,
+     "auroc": 0.3705915813424346
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "SAPLMA",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Logic/saplma/step/test.npz",
+  "n": 6631,
+  "AUROC": 0.8881217604372821,
+  "A_pre": 0.9100961607773597,
+  "A_post": 0.8081610883782744,
+  "r": 0.21557251908396946,
+  "n_pos": 81,
+  "n_neg_pre": 5138,
+  "n_neg_post": 1412,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 829,
+     "auroc": 0.8295879313169221
+    },
+    {
+     "bin": "2",
+     "n_neg": 211,
+     "auroc": 0.8163360833187058
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 88,
+     "auroc": 0.7683782267115601
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 156,
+     "auroc": 0.7902025957581513
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 85,
+     "auroc": 0.7872185911401598
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 140,
+     "auroc": 0.8134038800705468
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 225,
+     "auroc": 0.8020301783264746
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 265,
+     "auroc": 0.7983228511530398
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 697,
+     "auroc": 0.8153816178684663
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 504,
+     "auroc": 0.7975945522241819
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 336,
+     "auroc": 0.7974353321575544
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 414,
+     "auroc": 0.8283533130554065
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 158,
+     "auroc": 0.8117674636661979
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 564,
+     "auroc": 0.8317791787058927
+    },
+    {
+     "bin": "1",
+     "n_neg": 427,
+     "auroc": 0.7965998785670917
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 421,
+     "auroc": 0.788246678983021
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "Streaming",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/gemma_4_31b_it/Logic/Streaming_prefix/test.npz",
+  "n": 6631,
+  "AUROC": 0.8355743305785909,
+  "A_pre": 0.8895897559451866,
+  "A_post": 0.3916783349377206,
+  "r": 0.10848400556328233,
+  "n_pos": 879,
+  "n_neg_pre": 5128,
+  "n_neg_post": 624,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 348,
+     "auroc": 0.3856164920952493
+    },
+    {
+     "bin": "2",
+     "n_neg": 92,
+     "auroc": 0.4126230400158283
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 28,
+     "auroc": 0.3364212579229644
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 53,
+     "auroc": 0.19720093588340096
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 30,
+     "auroc": 0.6214258627227911
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 48,
+     "auroc": 0.590443686006826
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 93,
+     "auroc": 0.5446805387353665
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 115,
+     "auroc": 0.49270415986545973
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 338,
+     "auroc": 0.2665885790065365
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 402,
+     "auroc": 0.43416025673679387
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 76,
+     "auroc": 0.4622328004311119
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 115,
+     "auroc": 0.2737201365187713
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 31,
+     "auroc": 0.10539836324268781
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 26,
+     "auroc": 0.6815874682768881
+    },
+    {
+     "bin": "1",
+     "n_neg": 378,
+     "auroc": 0.39916692248887925
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 220,
+     "auroc": 0.34454959147791914
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Logic",
+  "method": "Streaming",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/gemma_4_31b_it/Logic/Streaming_step/test.npz",
+  "n": 6631,
+  "AUROC": 0.8734671567241542,
+  "A_pre": 0.9013907510728583,
+  "A_post": 0.7718584968348896,
+  "r": 0.21557251908396946,
+  "n_pos": 81,
+  "n_neg_pre": 5138,
+  "n_neg_post": 1412,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 829,
+     "auroc": 0.80781545518176
+    },
+    {
+     "bin": "2",
+     "n_neg": 211,
+     "auroc": 0.7788894739921596
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 88,
+     "auroc": 0.6585297418630752
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 156,
+     "auroc": 0.7384457106679329
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 85,
+     "auroc": 0.7642701525054466
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 140,
+     "auroc": 0.7491181657848325
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 225,
+     "auroc": 0.7713580246913581
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 265,
+     "auroc": 0.7424178895877009
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 697,
+     "auroc": 0.7887064491559949
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 504,
+     "auroc": 0.7812071330589849
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 336,
+     "auroc": 0.7472442680776014
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 414,
+     "auroc": 0.7735432695175046
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 158,
+     "auroc": 0.7899671823722456
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 564,
+     "auroc": 0.7936914455826986
+    },
+    {
+     "bin": "1",
+     "n_neg": 427,
+     "auroc": 0.7840518113742158
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 421,
+     "auroc": 0.7302425148822616
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Math",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Math/llm_check/prefix/reports/test_predictions.npz",
+  "n": 11466,
+  "AUROC": 0.8338208908555942,
+  "A_pre": 0.9336532848075323,
+  "A_post": 0.5052324222271608,
+  "r": 0.23302411873840445,
+  "n_pos": 6076,
+  "n_neg_pre": 4134,
+  "n_neg_post": 1256,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 361,
+     "auroc": 0.6795871864964376
+    },
+    {
+     "bin": "2",
+     "n_neg": 113,
+     "auroc": 0.5671042896176455
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 467,
+     "auroc": 0.4980063379914375
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 247,
+     "auroc": 0.14918721831164228
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 52,
+     "auroc": 0.6426165999898719
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 91,
+     "auroc": 0.6498111828921572
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 147,
+     "auroc": 0.5979285064914709
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 195,
+     "auroc": 0.5804172785739606
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 771,
+     "auroc": 0.44221294643123976
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 252,
+     "auroc": 0.7007305610416209
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 212,
+     "auroc": 0.7200181350690003
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 267,
+     "auroc": 0.4853509725746043
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 525,
+     "auroc": 0.33477193642433933
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 50,
+     "auroc": 0.8349703752468729
+    },
+    {
+     "bin": "1",
+     "n_neg": 351,
+     "auroc": 0.6609278671490653
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 855,
+     "auroc": 0.42203242360894555
     }
    ]
   }
@@ -842,6 +4832,636 @@
  {
   "model": "gemma_4_31b_it",
   "domain": "Multi-hop",
+  "method": "Global Mean",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Multi-hop/global_mean/prefix/test.npz",
+  "n": 1865,
+  "AUROC": 0.9304231359756582,
+  "A_pre": 0.9583690088384386,
+  "A_post": 0.4800822667279008,
+  "r": 0.05842911877394636,
+  "n_pos": 821,
+  "n_neg_pre": 983,
+  "n_neg_post": 61,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 31,
+     "auroc": 0.6762406192291069
+    },
+    {
+     "bin": "2",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 14,
+     "auroc": null
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 20,
+     "auroc": 0.7857490864799026
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 26,
+     "auroc": 0.4611168368781036
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 12,
+     "auroc": null
+    },
+    {
+     "bin": "1",
+     "n_neg": 21,
+     "auroc": 0.6387680528971638
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 28,
+     "auroc": 0.2848007656168436
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Multi-hop",
+  "method": "Global Mean",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Multi-hop/global_mean/step/test.npz",
+  "n": 1865,
+  "AUROC": 0.7791988416988417,
+  "A_pre": 0.8763000082149018,
+  "A_post": 0.6409032409032409,
+  "r": 0.4125,
+  "n_pos": 185,
+  "n_neg_pre": 987,
+  "n_neg_post": 693,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 311,
+     "auroc": 0.6467541496480403
+    },
+    {
+     "bin": "2",
+     "n_neg": 193,
+     "auroc": 0.6094384539980395
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 151,
+     "auroc": 0.6942187220332916
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 21,
+     "auroc": 0.33513513513513515
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 128,
+     "auroc": 0.5260135135135136
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 152,
+     "auroc": 0.5688122332859175
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 161,
+     "auroc": 0.6256504952157126
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 152,
+     "auroc": 0.6939544807965861
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 100,
+     "auroc": 0.8414594594594594
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 198,
+     "auroc": 0.5598416598416598
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 291,
+     "auroc": 0.619671217609362
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 192,
+     "auroc": 0.737302927927928
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 549,
+     "auroc": 0.6218776153202382
+    },
+    {
+     "bin": "1",
+     "n_neg": 47,
+     "auroc": 0.6640598044853364
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 97,
+     "auroc": 0.7373641682920034
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Multi-hop",
+  "method": "ICR",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Multi-hop/icr_probe/prefix/reports/test_predictions.npz",
+  "n": 1865,
+  "AUROC": 0.8455719359159235,
+  "A_pre": 0.8732186512986296,
+  "A_post": 0.40005191589624806,
+  "r": 0.05842911877394636,
+  "n_pos": 821,
+  "n_neg_pre": 983,
+  "n_neg_post": 61,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 31,
+     "auroc": 0.535774625751444
+    },
+    {
+     "bin": "2",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 14,
+     "auroc": null
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 20,
+     "auroc": 0.6109013398294763
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 26,
+     "auroc": 0.3819919422842687
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 12,
+     "auroc": null
+    },
+    {
+     "bin": "1",
+     "n_neg": 21,
+     "auroc": 0.6026332579316745
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 28,
+     "auroc": 0.18601009222202888
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Multi-hop",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Multi-hop/llm_check/prefix/reports/test_predictions.npz",
+  "n": 1865,
+  "AUROC": 0.7536855810827838,
+  "A_pre": 0.7727766674142518,
+  "A_post": 0.44603741938060343,
+  "r": 0.05842911877394636,
+  "n_pos": 821,
+  "n_neg_pre": 983,
+  "n_neg_post": 61,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 31,
+     "auroc": 0.594750697418569
+    },
+    {
+     "bin": "2",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 14,
+     "auroc": null
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 20,
+     "auroc": 0.6959805115712546
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 26,
+     "auroc": 0.4761079359130516
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 12,
+     "auroc": null
+    },
+    {
+     "bin": "1",
+     "n_neg": 21,
+     "auroc": 0.5577402702859463
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 28,
+     "auroc": 0.27048895075691665
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Multi-hop",
+  "method": "SAPLMA",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Multi-hop/saplma/prefix/test.npz",
+  "n": 1865,
+  "AUROC": 0.8445114125844102,
+  "A_pre": 0.8612552243189024,
+  "A_post": 0.5746890038138216,
+  "r": 0.05842911877394636,
+  "n_pos": 821,
+  "n_neg_pre": 983,
+  "n_neg_post": 61,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 31,
+     "auroc": 0.7152960590939452
+    },
+    {
+     "bin": "2",
+     "n_neg": 4,
+     "auroc": null
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1,
+     "auroc": null
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 14,
+     "auroc": null
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 9,
+     "auroc": null
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 17,
+     "auroc": null
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 20,
+     "auroc": 0.7912302070645554
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 26,
+     "auroc": 0.5964115056685093
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 15,
+     "auroc": null
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 0,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 12,
+     "auroc": null
+    },
+    {
+     "bin": "1",
+     "n_neg": 21,
+     "auroc": 0.7119656632445914
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 28,
+     "auroc": 0.42504785105272314
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Multi-hop",
+  "method": "SAPLMA",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Multi-hop/saplma/step/test.npz",
+  "n": 1865,
+  "AUROC": 0.8933558558558559,
+  "A_pre": 0.9052602754730414,
+  "A_post": 0.8764010764010765,
+  "r": 0.4125,
+  "n_pos": 185,
+  "n_neg_pre": 987,
+  "n_neg_post": 693,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 311,
+     "auroc": 0.8781263578691232
+    },
+    {
+     "bin": "2",
+     "n_neg": 193,
+     "auroc": 0.8832096345049713
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 151,
+     "auroc": 0.8758546626096295
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 21,
+     "auroc": 0.7588159588159589
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 128,
+     "auroc": 0.8448057432432432
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 152,
+     "auroc": 0.8768136557610242
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 161,
+     "auroc": 0.8765485982877287
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 152,
+     "auroc": 0.8844238975817923
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 100,
+     "auroc": 0.9037837837837838
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 198,
+     "auroc": 0.8675402675402676
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 291,
+     "auroc": 0.874914089347079
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 192,
+     "auroc": 0.8868806306306306
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 12,
+     "auroc": null
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 549,
+     "auroc": 0.8755772165608231
+    },
+    {
+     "bin": "1",
+     "n_neg": 47,
+     "auroc": 0.9102932719953997
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 97,
+     "auroc": 0.864641961549178
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Multi-hop",
   "method": "Streaming",
   "level": "prefix",
   "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/gemma_4_31b_it/Multi-hop/Streaming_prefix/test.npz",
@@ -1045,6 +5665,426 @@
      "bin": "\u22652",
      "n_neg": 97,
      "auroc": 0.8501532460295347
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Science",
+  "method": "ICR",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Science/icr_probe/prefix/reports/test_predictions.npz",
+  "n": 9091,
+  "AUROC": 0.7558984026340999,
+  "A_pre": 0.844883672054746,
+  "A_post": 0.49061503300676845,
+  "r": 0.251180205111509,
+  "n_pos": 2948,
+  "n_neg_pre": 4600,
+  "n_neg_post": 1543,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 427,
+     "auroc": 0.753772652598197
+    },
+    {
+     "bin": "2",
+     "n_neg": 121,
+     "auroc": 0.531468315821344
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 243,
+     "auroc": 0.3627164402454618
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 428,
+     "auroc": 0.2002093927135774
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 108,
+     "auroc": 0.6075462334790693
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 173,
+     "auroc": 0.6331283676206461
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 270,
+     "auroc": 0.6188112467963214
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 343,
+     "auroc": 0.526707833744081
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 649,
+     "auroc": 0.36075958629600285
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 601,
+     "auroc": 0.7259615927321492
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 515,
+     "auroc": 0.42745517777397213
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 198,
+     "auroc": 0.3145772514836287
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 229,
+     "auroc": 0.16720683995662813
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 72,
+     "auroc": 0.7630172998643148
+    },
+    {
+     "bin": "1",
+     "n_neg": 454,
+     "auroc": 0.7332500493129068
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 1017,
+     "auroc": 0.36301497340329725
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Science",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/fits/gemma_4_31b_it/Science/llm_check/prefix/reports/test_predictions.npz",
+  "n": 9091,
+  "AUROC": 0.7442365812893121,
+  "A_pre": 0.8496489882602797,
+  "A_post": 0.4299805397686053,
+  "r": 0.251180205111509,
+  "n_pos": 2948,
+  "n_neg_pre": 4600,
+  "n_neg_post": 1543,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 427,
+     "auroc": 0.6894508721031843
+    },
+    {
+     "bin": "2",
+     "n_neg": 121,
+     "auroc": 0.4398051066979154
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 243,
+     "auroc": 0.2237270437933788
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 428,
+     "auroc": 0.19128919971087638
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 108,
+     "auroc": 0.61010289461782
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 173,
+     "auroc": 0.5940835758150916
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 270,
+     "auroc": 0.5635760590984472
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 343,
+     "auroc": 0.46247987467908275
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 649,
+     "auroc": 0.2835073476991008
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 601,
+     "auroc": 0.6661427020095408
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 515,
+     "auroc": 0.31760087470854026
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 198,
+     "auroc": 0.2609284843002618
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 229,
+     "auroc": 0.20908261392521316
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 72,
+     "auroc": 0.7509328358208955
+    },
+    {
+     "bin": "1",
+     "n_neg": 454,
+     "auroc": 0.6622319918230235
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 1017,
+     "auroc": 0.3035786473905613
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Science",
+  "method": "Streaming",
+  "level": "prefix",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/gemma_4_31b_it/Science/Streaming_prefix/test.npz",
+  "n": 9091,
+  "AUROC": 0.7889965213960977,
+  "A_pre": 0.8692791723202171,
+  "A_post": 0.549657445407148,
+  "r": 0.251180205111509,
+  "n_pos": 2948,
+  "n_neg_pre": 4600,
+  "n_neg_post": 1543,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 427,
+     "auroc": 0.7569002443604842
+    },
+    {
+     "bin": "2",
+     "n_neg": 121,
+     "auroc": 0.6021115310001458
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 243,
+     "auroc": 0.4371813770652908
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 428,
+     "auroc": 0.28758607134252273
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 108,
+     "auroc": 0.6455569375345495
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 173,
+     "auroc": 0.6569928863303033
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 270,
+     "auroc": 0.6512927785315845
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 343,
+     "auroc": 0.5705394970548793
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 649,
+     "auroc": 0.45176798456240996
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 601,
+     "auroc": 0.7515216610940156
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 515,
+     "auroc": 0.541167946674395
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 198,
+     "auroc": 0.35154119211107
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 229,
+     "auroc": 0.2102631937572953
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 72,
+     "auroc": 0.7522048846675712
+    },
+    {
+     "bin": "1",
+     "n_neg": 454,
+     "auroc": 0.7175521073048853
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 1017,
+     "auroc": 0.46036777763101894
+    }
+   ]
+  }
+ },
+ {
+  "model": "gemma_4_31b_it",
+  "domain": "Science",
+  "method": "Streaming",
+  "level": "step",
+  "file": "ds_gemma_baselines_labels_seed43_20261130/checkpoints/gemma_4_31b_it/Science/Streaming_step/test.npz",
+  "n": 9091,
+  "AUROC": 0.8094511480787254,
+  "A_pre": 0.8585992966969078,
+  "A_post": 0.7547817960151975,
+  "r": 0.4734090909090909,
+  "n_pos": 291,
+  "n_neg_pre": 4634,
+  "n_neg_post": 4166,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 1309,
+     "auroc": 0.7806279025199583
+    },
+    {
+     "bin": "2",
+     "n_neg": 467,
+     "auroc": 0.7029147074622693
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 788,
+     "auroc": 0.7124042772166693
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 1162,
+     "auroc": 0.7576388026332133
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 294,
+     "auroc": 0.7268041237113402
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 499,
+     "auroc": 0.7385630367263737
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 762,
+     "auroc": 0.7299158481478475
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 972,
+     "auroc": 0.7559465727659694
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 1639,
+     "auroc": 0.7756080838831825
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 840,
+     "auroc": 0.790414825724104
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 1236,
+     "auroc": 0.7504893292852456
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 1086,
+     "auroc": 0.7114889281261668
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 1004,
+     "auroc": 0.7770823920811599
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 1552,
+     "auroc": 0.7503542707336947
+    },
+    {
+     "bin": "1",
+     "n_neg": 645,
+     "auroc": 0.7698233836809718
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 1969,
+     "auroc": 0.7533443634059886
     }
    ]
   }
@@ -2102,6 +7142,111 @@
  {
   "model": "qwen3_8_27b",
   "domain": "Math",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "qwen_baselines_labels_seed43_20261128/fits/qwen3_8_27b/Math/llm_check/prefix/reports/test_predictions.npz",
+  "n": 93819,
+  "AUROC": 0.6484671189969694,
+  "A_pre": 0.9645114556814909,
+  "A_post": 0.5663978521009888,
+  "r": 0.7938546531495615,
+  "n_pos": 58703,
+  "n_neg_pre": 7239,
+  "n_neg_post": 27877,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 2079,
+     "auroc": 0.8844588140705886
+    },
+    {
+     "bin": "2",
+     "n_neg": 1547,
+     "auroc": 0.8974196590352093
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 1206,
+     "auroc": 0.8395028361703512
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 22512,
+     "auroc": 0.4909350676113181
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 1468,
+     "auroc": 0.5509989764668132
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 2589,
+     "auroc": 0.5560151251265717
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 4275,
+     "auroc": 0.5658522966189301
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 5850,
+     "auroc": 0.5713506509881482
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 13695,
+     "auroc": 0.5680659649716464
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 1640,
+     "auroc": 0.9198581906521585
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 2585,
+     "auroc": 0.8922883909827561
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 4129,
+     "auroc": 0.8009321727490153
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 19523,
+     "auroc": 0.4439528278634748
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 81,
+     "auroc": 0.9396674155715431
+    },
+    {
+     "bin": "1",
+     "n_neg": 2324,
+     "auroc": 0.8606911969682678
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 25472,
+     "auroc": 0.5383602983905353
+    }
+   ]
+  }
+ },
+ {
+  "model": "qwen3_8_27b",
+  "domain": "Math",
   "method": "Streaming",
   "level": "prefix",
   "file": "qwen_baselines_labels_seed43_20261128/checkpoints/Math/Streaming_prefix/test.npz",
@@ -2620,6 +7765,111 @@
      "bin": "\u22652",
      "n_neg": 596,
      "auroc": 0.5387395630758351
+    }
+   ]
+  }
+ },
+ {
+  "model": "qwen3_8_27b",
+  "domain": "Multi-hop",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "qwen_baselines_labels_seed43_20261128/fits/qwen3_8_27b/Multi-hop/llm_check/prefix/reports/test_predictions.npz",
+  "n": 10143,
+  "AUROC": 0.7383009455101841,
+  "A_pre": 0.7849488793901638,
+  "A_post": 0.5519902216401451,
+  "r": 0.20024125452352232,
+  "n_pos": 5998,
+  "n_neg_pre": 3315,
+  "n_neg_post": 830,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 320,
+     "auroc": 0.6648549516505502
+    },
+    {
+     "bin": "2",
+     "n_neg": 147,
+     "auroc": 0.563382805606404
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 175,
+     "auroc": 0.45879674177106655
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 152,
+     "auroc": 0.3640094943928678
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 74,
+     "auroc": 0.6189044996980976
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 117,
+     "auroc": 0.5890211267003531
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 184,
+     "auroc": 0.6146423807935979
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 198,
+     "auroc": 0.5985033731782649
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 257,
+     "auroc": 0.43517359223502516
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 205,
+     "auroc": 0.7569734626989484
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 297,
+     "auroc": 0.61472679445337
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 292,
+     "auroc": 0.3922711680149091
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 36,
+     "auroc": 0.16264680819532437
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 42,
+     "auroc": 0.8127153495609648
+    },
+    {
+     "bin": "1",
+     "n_neg": 192,
+     "auroc": 0.6247038943536735
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 596,
+     "auroc": 0.5101924355098232
     }
    ]
   }
@@ -3250,6 +8500,111 @@
      "bin": "\u22652",
      "n_neg": 17242,
      "auroc": 0.4960709792583668
+    }
+   ]
+  }
+ },
+ {
+  "model": "qwen3_8_27b",
+  "domain": "Science",
+  "method": "LLM-Check",
+  "level": "prefix",
+  "file": "qwen_baselines_labels_seed43_20261128/fits/qwen3_8_27b/Science/llm_check/prefix/reports/test_predictions.npz",
+  "n": 32454,
+  "AUROC": 0.7122637676006799,
+  "A_pre": 0.9242289327590679,
+  "A_post": 0.5552217777869562,
+  "r": 0.5744202037882102,
+  "n_pos": 16457,
+  "n_neg_pre": 6808,
+  "n_neg_post": 9189,
+  "bins": {
+   "n_err": [
+    {
+     "bin": "1",
+     "n_neg": 2078,
+     "auroc": 0.7878662467001384
+    },
+    {
+     "bin": "2",
+     "n_neg": 613,
+     "auroc": 0.807428841448588
+    },
+    {
+     "bin": "3\u20134",
+     "n_neg": 1055,
+     "auroc": 0.6378773693442655
+    },
+    {
+     "bin": "\u22655",
+     "n_neg": 5006,
+     "auroc": 0.3844393836832515
+    }
+   ],
+   "d_err": [
+    {
+     "bin": "1",
+     "n_neg": 290,
+     "auroc": 0.5741606653074994
+    },
+    {
+     "bin": "2\u20133",
+     "n_neg": 616,
+     "auroc": 0.5881744948859247
+    },
+    {
+     "bin": "4\u20137",
+     "n_neg": 1194,
+     "auroc": 0.5959375985068035
+    },
+    {
+     "bin": "8\u201315",
+     "n_neg": 1789,
+     "auroc": 0.6047795408214093
+    },
+    {
+     "bin": "\u226516",
+     "n_neg": 5300,
+     "auroc": 0.5244548571978891
+    }
+   ],
+   "c_P": [
+    {
+     "bin": "1\u20133",
+     "n_neg": 1094,
+     "auroc": 0.8988655716704071
+    },
+    {
+     "bin": "4\u201315",
+     "n_neg": 1793,
+     "auroc": 0.7784438893821927
+    },
+    {
+     "bin": "16\u201363",
+     "n_neg": 1892,
+     "auroc": 0.6446013578085037
+    },
+    {
+     "bin": "\u226564",
+     "n_neg": 4410,
+     "auroc": 0.34087036690271094
+    }
+   ],
+   "n_res": [
+    {
+     "bin": "0",
+     "n_neg": 114,
+     "auroc": 0.9016069523020652
+    },
+    {
+     "bin": "1",
+     "n_neg": 1623,
+     "auroc": 0.7807758384207152
+    },
+    {
+     "bin": "\u22652",
+     "n_neg": 7452,
+     "auroc": 0.5007985155347672
     }
    ]
   }

@@ -36,7 +36,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 MODELS = {"qwen3_8_27b": "Qwen3.8-27B", "deepseek_r1_distill_llama_8b": "DS-L8", "gemma_4_31b_it": "Gemma-4-31B"}
 DOMS = ["Math", "Science", "Logic", "Multi-hop", "Factuality"]
 CANON = {"streaming": "Streaming", "saplma": "SAPLMA", "global_mean": "Global Mean", "globalmean": "Global Mean", "global mean": "Global Mean",
-         "hami": "HaMI", "icr": "ICR", "icr_probe": "ICR", "llmcheck": "LLM-Check"}
+         "hami": "HaMI", "icr": "ICR", "icr_probe": "ICR", "llmcheck": "LLM-Check", "llm_check": "LLM-Check"}
 METHODS = ["SAPLMA", "Streaming", "Global Mean", "HaMI", "ICR", "LLM-Check"]
 COL = dict(zip(METHODS, ["#2a9d8f", "#3f74b8", "#b08637", "#8e5ea2", "#c0504d", "#7f7f7f"]))
 DIMS = [("n_err", "Earlier new errors", [(1, 1), (2, 2), (3, 4), (5, 10**9)], ["1", "2", "3–4", "≥5"]),
@@ -54,8 +54,12 @@ def accepted():
     """(model, domain, method, level) -> TEST prediction file, from the result indices of both experiments."""
     found = {}
     for root in (QW, DG):
-        for e in json.loads((root / "result/INDEX.json").read_text())["entries"]:
-            r = json.loads((root / "result" / e["file"]).read_text())
+        # every accepted result file (the INDEX can lag behind newly accepted results)
+        for f in sorted((root / "result").glob("*.json")):
+            if f.name.upper().startswith("INDEX"):
+                continue
+            e = {"file": f.name}
+            r = json.loads(f.read_text())
             stem = e["file"][:-5]
             model = r.get("model", "qwen3_8_27b")
             parts = stem.split(".")
