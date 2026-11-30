@@ -69,7 +69,7 @@ Best baseline is the per-column maximum over independently accepted baseline TES
 
 ## Provenance and limits
 
-The user named this independent direction Simple Streaming after execution. The immutable execution receipt retains the earlier internal identifier; this naming change does not change the computation, data or accepted results. The executable source is maintained separately under `ours/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/`.
+The user named this independent direction Simple Streaming after execution. The immutable execution receipt retains the earlier internal identifier; this naming change does not change the computation, data or accepted results. The executable source is maintained in the local [code/](code/) subdirectory.
 
 The original disk-based feature loader was used for all128 candidate fits. A no-disk retained-pool loader was checked bitwise on six native TRAIN trajectories and used for selected TEST input preparation. Both use the same pooling functions and feature values. A reclaimable-file-cache admission stall was corrected without stopping a fit. Source versions and hashes are retained.
 

@@ -2,7 +2,7 @@
 
 Maintain the Simple Streaming framework and its experiments here as an independent research direction. External baselines provide comparisons under the same corrected-label seed43 protocol.
 
-Executable source stays under `ours/simple_streaming_framework_exploration/`; this directory contains framework definitions, experiment records, indices and verified numeric results. Do not publish raw samples, feature banks or weights.
+Each experiment keeps executable source in its own `code/` subdirectory alongside its definition and verified numeric results. Do not publish raw samples, feature banks or weights.
 
 ## Framework
 
