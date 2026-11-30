@@ -1,0 +1,34 @@
+{
+  "configuration": "previous_state_conditioned",
+  "newly_accepted_domains": [
+    "Multi-hop"
+  ],
+  "pending_domains": [
+    "Math",
+    "Science"
+  ],
+  "split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "training_seed": 42,
+  "scientific_worker_SHA256": "851eb686a414bb1cc78939315d42e3786f820afcde5c11073768296b0cf6c15b",
+  "source_loader_SHA256": "122a9ca820b187499e855087a8ad8fb4beab729e496cde4697a6cbd2de63e8ea",
+  "gate": {
+    "status": "PASS",
+    "initial_control_equivalence": true,
+    "sequential_recurrence_bitwise": true,
+    "first_gate_zero": true,
+    "own_predictions": true,
+    "previous_gate_detached": true,
+    "gradients_finite": true,
+    "parameters": 15363,
+    "worker_SHA256": "851eb686a414bb1cc78939315d42e3786f820afcde5c11073768296b0cf6c15b",
+    "native_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+    "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+    "current_parameter_update_gate": true,
+    "supervised_position_minibatches": true,
+    "adapter_SHA256": "4b04f22d6373ae4da985ce13d46bd5e37227ae89ebac00e57b7190e08adcddd2"
+  },
+  "fit_PBS_id": "399173.hpc-head01",
+  "no_backbone_forward": true,
+  "TEST_model_replayed": false
+}

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+P=/shared/homes/u26487468/agent_uncertainty_quantification
+W=$P/workspaces/streaming_hd/experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/code/cetus_remaining
+R=$P/experiments/streaming_hd/runs/simple_streaming_previous_state_seed43_20261130_cetus_remaining
+export PYTHONUNBUFFERED=1
+exec >"$R/logs/entry.$SIMPLE_DOMAIN.$PBS_JOBID.log" 2>&1
+/usr/bin/python3.12 -u "$W/entry.py"
