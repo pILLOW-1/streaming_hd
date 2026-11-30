@@ -5,6 +5,13 @@
     {
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Factuality",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Factuality.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Factuality",
       "method": "LLM-Check",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Factuality.llm_check.prefix.json"
