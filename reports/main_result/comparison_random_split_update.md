@@ -227,7 +227,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>Streaming</td>
 <td></td>
 <td></td>
-<td></td>
+<td><strong>94.13</strong></td>
 <td></td>
 <td></td>
 <td></td>
