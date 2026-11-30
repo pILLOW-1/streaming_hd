@@ -60,6 +60,13 @@
     },
     {
       "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "Streaming",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.streaming.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
       "domain": "Science",
       "method": "Streaming",
       "level": "prefix",
