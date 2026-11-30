@@ -41,6 +41,13 @@
       "model": "qwen3_8_27b",
       "domain": "Multi-hop",
       "method": "Streaming",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Multi-hop.streaming.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Multi-hop",
+      "method": "Streaming",
       "level": "step",
       "file": "qwen3_8_27b.Multi-hop.streaming.step.json"
     },
