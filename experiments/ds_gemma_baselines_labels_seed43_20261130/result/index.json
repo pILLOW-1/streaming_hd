@@ -38,6 +38,13 @@
       "file": "deepseek_r1_distill_llama_8b.Logic.step.json"
     },
     {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.llm_check.prefix.json"
+    },
+    {
       "model": "gemma_4_31b_it",
       "domain": "Factuality",
       "method": "Streaming",
