@@ -26,6 +26,13 @@
     {
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Logic",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Logic.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Logic",
       "method": "ICR Probe",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Logic.icr_probe.prefix.json"
