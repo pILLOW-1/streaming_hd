@@ -29,6 +29,12 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Factuality",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Factuality.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Factuality",
       "level": "step",
       "file": "gemma_4_31b_it.Factuality.step.json"
     },

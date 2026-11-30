@@ -13,6 +13,6 @@ AUROC (%). Blank cells are incomplete. Generator datasets differ; these are desc
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| DS-L8 Streaming |  |  | **94.13** |  | **76.72** |
-| Gemma-4-31B Streaming |  |  |  | **93.47** |  |
+| DS-L8 Streaming |  |  | **94.13** |  | 76.72 |
+| Gemma-4-31B Streaming |  |  |  | **93.47** | **88.77** |
 
