@@ -16,7 +16,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| DS-L8 ICR Probe |  |  | 90.29 |  |  |
+| DS-L8 ICR Probe |  |  | 90.29 | 84.14 |  |
 | DS-L8 LLM-Check |  |  | 87.37 | 71.24 | 67.74 |
 | DS-L8 Streaming | **89.73** | **92.59** | **94.13** | **86.61** | **76.72** |
 | Gemma-4-31B Global Mean |  |  |  | 93.04 |  |

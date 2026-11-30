@@ -3763,6 +3763,63 @@
       "independent_validation": "Method-specific stored CPU acceptance, current model-specific43 labels, IDs/coverage, frozen VAL selection and threshold; preserve explicitly recorded exception/limitation fields",
       "validated_candidate_layers": 32,
       "no_model_replay": true
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+      "split_seed": 43,
+      "training_seed": 42,
+      "metrics": {
+        "AUROC": 0.8413814796421826,
+        "AP": 0.8838291733444097,
+        "ACC": 0.7574025974025974,
+        "F1": 0.810624493106245,
+        "precision": 0.7574838954149299,
+        "recall": 0.8717836894897514,
+        "FPR": 0.4110468850353243,
+        "TP": 1999,
+        "FP": 640,
+        "TN": 917,
+        "FN": 294,
+        "steps": 3850,
+        "positive": 2293,
+        "negative": 1557,
+        "missing": 0,
+        "threshold": 0.4986885190010071,
+        "TPR_at_1pct_FPR": 0.16921064108155254
+      },
+      "selection": {
+        "layer": 0,
+        "feature_width": 32,
+        "recipe": {
+          "method_key": "icr_probe",
+          "level": "prefix",
+          "layers": [
+            0
+          ],
+          "seed": 42,
+          "select_weights_by_val_auroc": true,
+          "score_sign": 1,
+          "selection_tie_breaker": "VAL_BCE"
+        }
+      },
+      "threshold": 0.4986885190010071,
+      "source_experiment": "ds_gemma_baselines_labels_seed43_20261130",
+      "source_acceptance_SHA256": "85a5a5a99b2d57b90a69c2de499130fee361469b4189560820f9e5fef6b6020b",
+      "assignment_SHA256": "d61aeb2036a88ab0d4fc1ceeae97e084b338f02fdc555585253695dbb0ce5ef7",
+      "canonical_three_model_manifest_SHA256": "6b3479c29a92e3ac53259e1b691f08a95c60981ac9797bd3be2cc219936dc4fb",
+      "dataset_repo": "pillow-streaming/streaming-hd-v1",
+      "dataset_revision": "30a774ebe1fad3d500e5f1441b8bb1f2717e597d",
+      "prediction_SHA256": "d1ab3e0c92661a537fc398d038a8589d88d65d7602471ee8abb23061a735e5f0",
+      "TEST_model_replayed": false,
+      "publication_inference_replayed": false,
+      "independent_validation": "Method-specific stored CPU acceptance, current model-specific43 labels, IDs/coverage, frozen VAL selection and threshold; preserve explicitly recorded exception/limitation fields",
+      "source_contract_SHA256": "a610375458f59c57936aeff201a332b6057d887c79061801157730e651a6f0be",
+      "layer_semantics": "One original probe across all true native full-attention components, not an independent scalar-layer shortcut",
+      "no_model_replay": true
     }
   ],
   "previous_seed42_results_withdrawn": true,
