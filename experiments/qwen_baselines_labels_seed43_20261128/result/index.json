@@ -32,6 +32,13 @@
     },
     {
       "model": "qwen3_8_27b",
+      "domain": "Multi-hop",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Multi-hop.icr_probe.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
       "domain": "Science",
       "method": "Global Mean",
       "level": "prefix",
