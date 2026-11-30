@@ -177,7 +177,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>LLM-Check</td>
 <td></td>
 <td></td>
-<td></td>
+<td>87.37</td>
 <td></td>
 <td></td>
 <td></td>

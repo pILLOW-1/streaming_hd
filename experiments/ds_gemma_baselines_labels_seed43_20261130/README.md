@@ -1,4 +1,4 @@
-# Streaming on corrected seed43 labels
+# Baselines on corrected seed43 labels
 
 Measure the existing Streaming baseline on the accepted corrected labels, independently for every generator/domain. The full pool is split by question family with random seed43 before detector training. This is an exploratory split of previously inspected data. Only independently accepted TEST outputs appear in [the results](result/RESULTS.md); missing cells stay blank. No proposed method or A2 is introduced.
 
@@ -20,3 +20,7 @@ Measure the existing Streaming baseline on the accepted corrected labels, indepe
 | TEST | selected frozen detector once | selected frozen detector once |
 
 The original training objectives and native readout rules are retained. Compatible immutable feature banks are reused with position and byte-hash checks; machine paths, raw samples and weights are excluded from this publication. Independent validation uses saved full VAL/TEST predictions and CPU metric calculations without detector replay. Each result records the model-specific assignment, immutable dataset revision, selected checkpoint and prediction hashes.
+
+## Additional independently accepted baselines
+
+The result index also records SAPLMA, ICR Probe and LLM-Check configurations as they pass independent saved-prediction validation. ICR uses the original probe over native attention components; its recorded layer0 identifies that probe input, with the feature width retained in each result. LLM-Check preserves its own VAL-selected layer and score sign. These configurations retain their original training/scoring recipes; the Streaming parameter table above applies only to Streaming. Each result binds its model-specific seed43 assignment and frozen scientific source contract. No detector or backbone replay was used for publication.
