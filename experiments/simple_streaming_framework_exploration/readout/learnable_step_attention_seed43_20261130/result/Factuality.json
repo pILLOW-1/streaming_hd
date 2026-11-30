@@ -1,0 +1,102 @@
+{
+  "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+  "domain": "Factuality",
+  "method": "Simple Streaming (learnable Step aggregation)",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8908828973363984,
+      "AP": 0.47821355905553903,
+      "positions": 3897,
+      "positive": 404,
+      "negative": 3493
+    },
+    "prefix": {
+      "AUROC": 0.8959213514507923,
+      "AP": 0.8409108882188358,
+      "positions": 3897,
+      "positive": 1833,
+      "negative": 2064
+    }
+  },
+  "selection": {
+    "arm": "SimpleStreaming",
+    "domain": "Factuality",
+    "layer": 47,
+    "epoch": 2,
+    "metrics": {
+      "mean_AUROC": 0.8888574962583332,
+      "mean_AP": 0.6692961759989431,
+      "mean_BCE": 0.31837497710885393,
+      "step_AUROC": 0.8893252650683512,
+      "prefix_AUROC": 0.8883897274483152
+    },
+    "trained_epochs": 12,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "68cb3c0a3214488187ac5393cf86f8519516b4e6352a21fa927f20077625b722",
+    "val_prediction_sha256": "14e47767bbac0add61a8c91904b9a2cead6b8cded9d80c5b22dd6442bce1385b",
+    "path": "layer_47/best.pt"
+  },
+  "validated_candidates": 64,
+  "all_candidate_BCE_recomputed": true,
+  "validator_SHA256": "51aaad5318feb533bdb988bf6057d9b7238dbed5eb62ea4ed9722fb397dd3090",
+  "independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+  "thresholds": [
+    0.30444613099098206,
+    0.3831419050693512
+  ],
+  "prediction_SHA256": "ac2af167d298526bc87d8661704423b728688fb64634a50fb42a4ea7c3946e83",
+  "completion_SHA256": "8e76594682719a46854784eb2ebd7b67dee27296f02d9e496ea45e2f489af723",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false,
+  "experiment": "simple_streaming_framework_exploration/readout/learnable_step_attention_seed43_20261130",
+  "readout_change": {
+    "parameters": 1327108,
+    "stop_gradient": true,
+    "all_original_steps": true,
+    "aggregation": "previous_MLP_BN_ReLU_Dropout_softmax",
+    "arm": "learnable_step_fixed_token_prefix"
+  },
+  "history_diagnostics": {
+    "history": "At least one earlier retained Prefix=1, current excluded; full positive pool fixed",
+    "states": {
+      "N": 404,
+      "U": 1429,
+      "R": 2064
+    },
+    "step": {
+      "overall": 0.8908828973363984,
+      "A_pre": 0.9281448451704376,
+      "A_post": 0.8570602008316616,
+      "positive_pool": 404,
+      "negative_pre": 1662,
+      "negative_post": 1831,
+      "decomposition": {
+        "A_N_U_post_negative": 0.8466113512759726,
+        "A_N_R_post_negative": 0.8931608489316085,
+        "w_U": 0.7755324959038776,
+        "w_R": 0.22446750409612237
+      }
+    },
+    "prefix": {
+      "overall": 0.8959213514507923,
+      "A_pre": 0.9464060286163233,
+      "A_post": 0.6928771389091315,
+      "positive_pool": 1833,
+      "negative_pre": 1653,
+      "negative_post": 411,
+      "decomposition": {
+        "A_N_R_post_negative": 0.6526101515261015,
+        "A_U_R_post_negative": 0.7042612277144107,
+        "v_N": 0.2204037097654119,
+        "v_U": 0.7795962902345881
+      }
+    }
+  },
+  "worker_SHA256": "004c8323f401e7cccef3ea0d2d2859d34c34f4c6d8b90de9e9852e2ad23cfe98",
+  "runtime_versions": {
+    "worker_v1.py": "c16f0d40ba7feb5174c7e91850b2a98321bb0ba8c4183dfb981219c08e2d0d40",
+    "worker_v2.py": "3f5e0cf0e3f6a13cc599118f8499880b7b8bbcb2c8835a5d4aff98497e6b7dce",
+    "worker_v3.py": "004c8323f401e7cccef3ea0d2d2859d34c34f4c6d8b90de9e9852e2ad23cfe98"
+  }
+}

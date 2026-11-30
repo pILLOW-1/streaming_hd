@@ -1,0 +1,26 @@
+{
+  "experiment": "simple_streaming_framework_exploration/readout/learnable_step_attention_seed43_20261130",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "outputs": 4,
+  "domains": 2,
+  "pending_domains": [],
+  "entries": [
+    {
+      "file": "Logic.json",
+      "SHA256": "199938a27216f4f493a25ed3485104ee5dc870cc22f4a34b625f797d93e46a32"
+    },
+    {
+      "file": "Factuality.json",
+      "SHA256": "108f0cb004f98e3308fdc61ce0891736ef2b17ab9740ef2ea9ab2a4d69ce87d0"
+    }
+  ],
+  "baseline_reference": "../../../references/baselines_seed43.json",
+  "matched_control": "../../../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+  "TEST_model_replayed": false,
+  "auxiliary_reports": [
+    {
+      "file": "validation.json",
+      "SHA256": "477d6baa5fa5ae92aa30014ace02efe4cff8c6dcc972baf5c1fee553fa588f8e"
+    }
+  ]
+}

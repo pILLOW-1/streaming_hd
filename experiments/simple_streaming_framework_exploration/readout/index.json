@@ -55,6 +55,24 @@
       "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "learnable_step_attention_seed43_20261130",
+      "configuration": "Simple Streaming (learnable Step aggregation)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Factuality",
+        "Logic"
+      ],
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "learnable_step_attention_seed43_20261130/README.md",
+      "result_index": "learnable_step_attention_seed43_20261130/result/index.json",
+      "source": "learnable_step_attention_seed43_20261130/code",
+      "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ]
 }

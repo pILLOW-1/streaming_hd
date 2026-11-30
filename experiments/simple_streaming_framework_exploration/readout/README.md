@@ -7,6 +7,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | relation_readout_r64_k4_seed43_20261130 | Causal relation readout r64 k4 | Qwen Logic, Fact | Independently CPU accepted | [Experiment](relation_readout_r64_k4_seed43_20261130/README.md), [results](relation_readout_r64_k4_seed43_20261130/result/RESULTS.md) |
 | relation_readout_c_memory_r16_k4_seed43_20261130 | Prefix c + causal relation memory, r16 k4 | Qwen Factuality, Logic | Complete independently accepted | [Experiment](relation_readout_c_memory_r16_k4_seed43_20261130/README.md), [results](relation_readout_c_memory_r16_k4_seed43_20261130/result/RESULTS.md) |
 | learnable_prefix_step_attention_seed43_20261130 | Legacy MLP Prefix aggregation over Steps | Qwen Factuality, Logic | Complete independently accepted | [Experiment](learnable_prefix_step_attention_seed43_20261130/README.md), [results](learnable_prefix_step_attention_seed43_20261130/result/RESULTS.md) |
+| learnable_step_attention_seed43_20261130 | Legacy MLP Step aggregation | Qwen Factuality, Logic | Complete independently accepted | [Experiment](learnable_step_attention_seed43_20261130/README.md), [results](learnable_step_attention_seed43_20261130/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -18,7 +19,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned) |  |  | 91.19 | **93.52** | **90.36** |
 | Simple Streaming (relation readout r64 k4) |  |  | **91.55** |  | 90.08 |
 | Simple Streaming (c + relation readout r16 k4) |  |  | 89.54 |  | 90.19 |
-| Simple Streaming (learnable Step aggregation) |  |  |  |  |  |
+| Simple Streaming (learnable Step aggregation) |  |  | 90.44 |  | 89.09 |
 | Simple Streaming (learnable Prefix over Steps) |  |  | 91.31 |  | 89.86 |
 
 ## Prefix TEST AUROC (%)
@@ -31,7 +32,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned) |  |  | **84.88** | 90.49 | **89.77** |
 | Simple Streaming (relation readout r64 k4) |  |  | 81.98 |  | 89.66 |
 | Simple Streaming (c + relation readout r16 k4) |  |  | 80.89 |  | 88.77 |
-| Simple Streaming (learnable Step aggregation) |  |  |  |  |  |
+| Simple Streaming (learnable Step aggregation) |  |  | 83.52 |  | 89.59 |
 | Simple Streaming (learnable Prefix over Steps) |  |  | 83.49 |  | 88.42 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
