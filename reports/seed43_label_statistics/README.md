@@ -1,5 +1,7 @@
 # Seed43 label statistics
 
+> Current three-model statistics: [dataset/seed43](../dataset/seed43/README.md). This earlier Qwen-only report is retained as its original validation receipt.
+
 Question-family random 6:2:2 split, seed43; detector training seed42. Qwen uses the accepted updated labels. DeepSeek and Gemma remain blank until their corrected source, per-model seed43 assignment and immutable Hugging Face release are accepted. No seed42 statistics are substituted.
 
 Step and Prefix hallucination rates use retained positions as their denominator. Answer rates use trajectories. All fractions below show their numerator and denominator.
