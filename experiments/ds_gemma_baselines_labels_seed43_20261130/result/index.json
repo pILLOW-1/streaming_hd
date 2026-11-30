@@ -131,6 +131,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Logic",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Logic.llm_check.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
       "method": "Streaming",
       "level": "prefix",
       "file": "gemma_4_31b_it.Logic.prefix.json"
