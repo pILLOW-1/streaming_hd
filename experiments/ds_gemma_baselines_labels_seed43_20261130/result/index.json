@@ -138,6 +138,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Logic",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "gemma_4_31b_it.Logic.global_mean.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
       "method": "ICR Probe",
       "level": "prefix",
       "file": "gemma_4_31b_it.Logic.icr_probe.prefix.json"
