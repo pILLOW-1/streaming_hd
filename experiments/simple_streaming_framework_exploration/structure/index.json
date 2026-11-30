@@ -18,6 +18,24 @@
       "source": "previous_state_conditioned_seed43_20261130/code",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "previous_state_current_step_seed43_20261130",
+      "configuration": "Simple Streaming (previous-state + current-Step input)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "specification": "previous_state_current_step_seed43_20261130/README.md",
+      "result_index": "previous_state_current_step_seed43_20261130/result/index.json",
+      "source": "previous_state_current_step_seed43_20261130/code",
+      "control": "previous_state_conditioned_seed43_20261130",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ]
 }

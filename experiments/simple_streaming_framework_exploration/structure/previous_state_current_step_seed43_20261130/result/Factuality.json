@@ -1,0 +1,169 @@
+{
+  "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+  "domain": "Factuality",
+  "method": "Simple Streaming (previous-state + current-Step input)",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9035801447307628,
+      "AP": 0.5201996076180591,
+      "positions": 3897,
+      "positive": 404,
+      "negative": 3493
+    },
+    "prefix": {
+      "AUROC": 0.8921093475769378,
+      "AP": 0.8296740008261623,
+      "positions": 3897,
+      "positive": 1833,
+      "negative": 2064
+    }
+  },
+  "selection": {
+    "arm": "SimpleStreaming",
+    "domain": "Factuality",
+    "layer": 47,
+    "epoch": 4,
+    "metrics": {
+      "mean_AUROC": 0.8942668289423336,
+      "mean_AP": 0.6731962183517892,
+      "mean_BCE": 0.321146845085064,
+      "step_AUROC": 0.9016023392477256,
+      "prefix_AUROC": 0.8869313186369415
+    },
+    "trained_epochs": 14,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "64f895754f5a70cd3414cd71943f0f4cef06bc768d37a946434b018975768151",
+    "val_prediction_sha256": "90e43fd3c7140ee120010a07e1c386a0cb30812b7af90f58d9c652a8793be267",
+    "path": "layer_47/best.pt"
+  },
+  "validated_candidates": 64,
+  "thresholds": [
+    0.24829302728176117,
+    0.23036807775497437
+  ],
+  "prediction_SHA256": "fc3d4dc1c29e2f53a4e32a8c0a56e0d0b113838be120b8dc76e00821e3bb91a3",
+  "completion_SHA256": "12b871a163b016a0ca4aac59ef4b149da634647640e3e8e03079bf265cdc6ee9",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false,
+  "experiment": "simple_streaming_framework_exploration/structure/previous_state_current_step_seed43_20261130",
+  "history_diagnostics": {
+    "history": "At least one earlier retained Prefix=1, current excluded; full positive pool fixed",
+    "states": {
+      "N": 404,
+      "U": 1429,
+      "R": 2064
+    },
+    "step": {
+      "overall": 0.9035801447307628,
+      "A_pre": 0.9334661805530734,
+      "A_post": 0.8764525687959293,
+      "positive_pool": 404,
+      "negative_pre": 1662,
+      "negative_post": 1831,
+      "decomposition": {
+        "A_N_U_post_negative": 0.8679019662529633,
+        "A_N_R_post_negative": 0.905994796559948,
+        "w_U": 0.7755324959038776,
+        "w_R": 0.22446750409612237
+      }
+    },
+    "prefix": {
+      "overall": 0.8921093475769378,
+      "A_pre": 0.9400541065212649,
+      "A_post": 0.6992804265672724,
+      "positive_pool": 1833,
+      "negative_pre": 1653,
+      "negative_post": 411,
+      "decomposition": {
+        "A_N_R_post_negative": 0.6719363542193636,
+        "A_U_R_post_negative": 0.7070110110519155,
+        "v_N": 0.2204037097654119,
+        "v_U": 0.7795962902345881
+      }
+    }
+  },
+  "comparison_to_previous_state": {
+    "step": {
+      "control_AUROC": 0.9035801447307628,
+      "delta_AUROC_percentage_points": 0.0,
+      "control_A_post": 0.8764525687959293,
+      "delta_A_post_percentage_points": 0.0
+    },
+    "prefix": {
+      "control_AUROC": 0.8977040487276756,
+      "delta_AUROC_percentage_points": -0.5594701150737791,
+      "control_A_post": 0.7032857998069988,
+      "delta_A_post_percentage_points": -0.4005373239726384
+    }
+  },
+  "provenance": {
+    "canonical_full_split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+    "model_gate": {
+      "status": "PASS",
+      "initial_control_equivalence": true,
+      "zero_initialized_current_step_columns": true,
+      "current_step_gradients_nonzero": true,
+      "sequential_recurrence_bitwise": true,
+      "first_gate_zero": true,
+      "own_predictions": true,
+      "previous_gate_detached": true,
+      "gradients_finite": true,
+      "parameters": 25603,
+      "worker_SHA256": "2d5c8ce79f5aa509a0125e657e76d1f39ec89a7d0f4413c93039d560ba94e8c6",
+      "native_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+    },
+    "native_source_manifest": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707"
+    },
+    "return_archive": {
+      "path": "/workspace/qwen_relation/results/simple_streaming_prev_current_step_seed43_20261130/returned_numeric_artifacts.tar.gz",
+      "bytes": 64834218,
+      "SHA256": "02c51695a7f0737b760c6f051ef1138d30aba52a6620ea312427cef49188cfdd"
+    },
+    "dispatcher_recovery": {
+      "scope": "DISPATCHER_ONLY_FIX",
+      "failure": "Shared lock creation returned EEXIST; card1 dispatcher exited before first fit",
+      "old_controller_SHA256": "02fbb4eb6edd8b819c7a7335df523a26dad89f19ba436941f91cc44f23ef7beb",
+      "new_controller_SHA256": "7e976e6b98e43412d4f95ed427a7171c3e96ae1267ff5a4da400ab4c746ac5fb",
+      "worker_SHA256": "2d5c8ce79f5aa509a0125e657e76d1f39ec89a7d0f4413c93039d560ba94e8c6",
+      "science_changed": false,
+      "healthy_fit_processes_preserved_and_adopted": true,
+      "completed_layers_skipped": true
+    },
+    "teardown": {
+      "status": "BOTH_OWNED_PODS_TERMINATED",
+      "pods": [
+        "7kdf5dqbr7m7pq",
+        "pr9qgt3y3rujzh"
+      ],
+      "network_volume": {
+        "id": "fcsu28qkr3",
+        "name": "qwen-logic-token-bank",
+        "size": 1000,
+        "dataCenterId": "EU-RO-1"
+      },
+      "time": 1796022508.5063496,
+      "all_artifacts_returned_and_independently_accepted": true
+    },
+    "all_candidate_epochs_selection_and_no_duplicate_fits_checked": true,
+    "initialization": "Matched Step/c weights and bias; added e columns zero; untied branches",
+    "followup_owner": "current local chat; not handed off to Cetus",
+    "single_seed_point_estimate": true,
+    "mechanism_established": false,
+    "control_retrained": false,
+    "replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION"
+  }
+}

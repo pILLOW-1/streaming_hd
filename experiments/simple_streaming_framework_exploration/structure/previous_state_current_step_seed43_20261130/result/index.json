@@ -1,0 +1,25 @@
+{
+  "experiment": "simple_streaming_framework_exploration/structure/previous_state_current_step_seed43_20261130",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "outputs": 4,
+  "domains": 2,
+  "entries": [
+    {
+      "file": "Logic.json",
+      "SHA256": "11b281843eb7901bac9c6e4ed10806e4a14e3573f38c1f1b4849000d9cdd9ea4"
+    },
+    {
+      "file": "Factuality.json",
+      "SHA256": "84afe8af85b773ca85fc7834fc37f10f2e626c2ea3f2d921f9d8fc4e8590c746"
+    }
+  ],
+  "auxiliary_reports": [
+    {
+      "file": "history_diagnostics.json",
+      "SHA256": "4d1e93a37ca97fdd4d3ae04c44b759d9a1864e5cc7c0c9eab7fd9a51caa3721e"
+    }
+  ],
+  "baseline_reference": "../../../references/baselines_seed43.json",
+  "matched_control": "../../previous_state_conditioned_seed43_20261130/result/index.json",
+  "TEST_model_replayed": false
+}
