@@ -250,6 +250,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Science",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Science.llm_check.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Science",
       "method": "Streaming",
       "level": "prefix",
       "file": "gemma_4_31b_it.Science.streaming.prefix.json"
