@@ -28,6 +28,12 @@
     },
     {
       "model": "gemma_4_31b_it",
+      "domain": "Factuality",
+      "level": "step",
+      "file": "gemma_4_31b_it.Factuality.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
       "domain": "Multi-hop",
       "level": "prefix",
       "file": "gemma_4_31b_it.Multi-hop.prefix.json"
