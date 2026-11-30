@@ -2,7 +2,8 @@
 """Figures for the 2026-11-30 weekly report: does the post-error challenge persist on the corrected seed43 labels?
 
   weekly/assets/2026-11-30/history_split.png   A_pre vs A_post per baseline (mean over available combinations), Step / Prefix
-  weekly/assets/2026-11-30/neg_<dim>.png       negatives after the first error binned by one history dimension
+  weekly/assets/2026-11-30/history_dims.png    summary: per baseline, mean over combinations of the binned post-error AUROC
+  weekly/assets/2026-11-30/neg_<dim>.png       appendix: the same per model x level x domain
   weekly/assets/2026-11-30/rows.json           every number behind the figures
 
 Definitions (as in the 2026-11-21 report). Post = some strictly earlier Prefix = 1 in the trajectory. For each level,
@@ -193,4 +194,31 @@ for dim, dname, bins, labs in DIMS:
     fig.supxlabel(f"pre = before any error;  bins = {dname.lower()}", fontsize=10, color=INK)
     fig.tight_layout(rect=(0, 0.01, 1, 0.975))
     fig.savefig(OUT / f"neg_{dim}.png", dpi=130, facecolor="white"); plt.close(fig)
+
+# ------------------------------------------------------------------ Summary figure: 4 dimensions, mean over combinations
+fig, axes = plt.subplots(2, 4, figsize=(15, 6.6), sharey=True)
+short = {"n_err": "Accumulation: earlier new errors", "d_err": "Distance: steps since latest new error",
+         "c_P": "Persistence: earlier steps with Prefix = 1", "n_res": "State changes: earlier resolutions"}
+for i, level in enumerate(("step", "prefix")):
+    for j, (dim, _, bins, labs) in enumerate(DIMS):
+        ax = axes[i, j]
+        for mt in METHODS:
+            got = [r for r in rows if r["method"] == mt and r["level"] == level]
+            if not got: continue
+            ys, ns = [], []
+            for k in range(len(labs) + 1):
+                v = [r["A_pre"] if k == 0 else r["bins"][dim][k - 1]["auroc"] for r in got]
+                v = [x for x in v if x is not None]
+                ys.append(np.mean(v) if v else np.nan); ns.append(len(v))
+            ax.plot(range(len(ys)), ys, marker="o", ms=4, lw=1.8, color=COL[mt], label=f"{mt}")
+        ax.axhline(0.5, color=MUTED, lw=0.8, ls=":"); ax.axvline(0.5, color="#dcdcd8", lw=0.8)
+        ax.set_xticks(range(len(labs) + 1), ["pre"] + labs, fontsize=9); ax.set_ylim(0.1, 1.0)
+        ax.grid(axis="y", color=GRID, lw=0.7); ax.spines[["top", "right"]].set_visible(False)
+        if i == 0: ax.set_title(short[dim], fontsize=10.5, color=INK)
+        if j == 0: ax.set_ylabel(("Step" if level == "step" else "Prefix") + " AUROC", fontsize=11)
+used = [mt for mt in METHODS if any(r["method"] == mt for r in rows)]
+fig.legend(handles=[Line2D([], [], color=COL[mt], marker="o", lw=1.8, ms=4, label=mt) for mt in used],
+           loc="upper center", ncol=len(used), frameon=False, bbox_to_anchor=(0.5, 1.0))
+fig.tight_layout(rect=(0, 0, 1, 0.94), w_pad=1.5)
+fig.savefig(OUT / "history_dims.png", dpi=170, facecolor="white"); plt.close(fig)
 print("done", len(rows), "rows", flush=True)

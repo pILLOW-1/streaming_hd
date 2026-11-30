@@ -138,7 +138,7 @@ def page(title: str, body: str, depth: int, description: str = "") -> str:
 def build_post(src: Path, meta: dict, body: str) -> tuple[str, list]:
     body = strip_title_block(body, meta.get("cover"))
     body, store = protect(body)
-    md = markdown.Markdown(extensions=["tables", "fenced_code", "footnotes", "toc", "sane_lists", "attr_list"],
+    md = markdown.Markdown(extensions=["tables", "fenced_code", "footnotes", "toc", "sane_lists", "attr_list", "md_in_html"],
                            extension_configs={"toc": {"permalink": False}})
     out = restore(rewrite(md.convert(body)), store)
     sections = [(t["id"], t["name"]) for t in md.toc_tokens]

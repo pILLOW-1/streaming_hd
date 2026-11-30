@@ -163,3 +163,8 @@ img { max-width: 100%; display: block; }
   .post-deck { font-size: 18px; }
   .prose { font-size: 16.5px; }
 }
+
+/* collapsible appendix blocks */
+details.appendix { border-top: 1px solid #e3e3df; padding: .6rem 0; margin: .4rem 0; }
+details.appendix > summary { cursor: pointer; font-weight: 600; }
+details.appendix[open] > summary { margin-bottom: .8rem; }
