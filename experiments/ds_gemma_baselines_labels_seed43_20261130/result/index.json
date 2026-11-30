@@ -41,6 +41,13 @@
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Math",
       "method": "Streaming",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Math.streaming.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Math",
+      "method": "Streaming",
       "level": "step",
       "file": "deepseek_r1_distill_llama_8b.Math.streaming.step.json"
     },
