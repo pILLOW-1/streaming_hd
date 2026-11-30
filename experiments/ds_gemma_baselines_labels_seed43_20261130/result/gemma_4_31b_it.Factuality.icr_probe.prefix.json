@@ -1,0 +1,66 @@
+{
+  "model": "gemma_4_31b_it",
+  "domain": "Factuality",
+  "method": "ICR Probe",
+  "level": "prefix",
+  "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+  "split_seed": 43,
+  "training_seed": 42,
+  "metrics": {
+    "AUROC": 0.83851765232045,
+    "AP": 0.7615706231948397,
+    "ACC": 0.8046679633231453,
+    "F1": 0.8083946579449441,
+    "precision": 0.7834125726360275,
+    "recall": 0.8350225225225225,
+    "FPR": 0.22490400438837083,
+    "TP": 1483,
+    "FP": 410,
+    "TN": 1413,
+    "FN": 293,
+    "steps": 3599,
+    "positive": 1776,
+    "negative": 1823,
+    "missing": 0,
+    "threshold": 0.31321704387664795,
+    "TPR_at_1pct_FPR": 0.013513513513513514
+  },
+  "selection": {
+    "layer": 0,
+    "feature_width": 60,
+    "recipe": {
+      "method_key": "icr_probe",
+      "level": "prefix",
+      "layers": [
+        0
+      ],
+      "seed": 42,
+      "select_weights_by_val_auroc": true,
+      "score_sign": 1,
+      "selection_tie_breaker": "VAL_BCE",
+      "icr_singleton_policy": "merge_final_17",
+      "direct_human_exception_SHA256": "fc621b5dfaf919be5c9fb4f39fafd5a04809684e14d5a442a07fce5f86e55766"
+    }
+  },
+  "threshold": 0.31321704387664795,
+  "source_experiment": "ds_gemma_baselines_labels_seed43_20261130",
+  "source_acceptance_SHA256": "3f59930b6a0750bdbdf2322ea69f960afe40fa521802204ac69017194ec80c16",
+  "assignment_SHA256": "af34bf543c0cfa642f4126f2566d03a4aef4a5f6b777c7079e3d8333ff724686",
+  "canonical_three_model_manifest_SHA256": "6b3479c29a92e3ac53259e1b691f08a95c60981ac9797bd3be2cc219936dc4fb",
+  "dataset_repo": "pillow-streaming/streaming-hd-v1",
+  "dataset_revision": "30a774ebe1fad3d500e5f1441b8bb1f2717e597d",
+  "prediction_SHA256": "16263b65d19499b7bcc90125c18b913a79363fbaf4d7cc7343c1fe6e125f9ee2",
+  "TEST_model_replayed": false,
+  "independent_validation": "Saved full predictions, actual labels/IDs and coverage, own VAL selection/threshold and CPU metrics; no model replay",
+  "source_contract_SHA256": "eaf62eb31ead95565f84ca6021aef422f09b656e239fe82e0aa8f5962426e3d3",
+  "layer_semantics": "One original probe across all true native full-attention components, not an independent scalar-layer shortcut",
+  "batch_policy_amendment": {
+    "approval_SHA256": "fc621b5dfaf919be5c9fb4f39fafd5a04809684e14d5a442a07fce5f86e55766",
+    "original_training_SHA256": "41cd65d2d0391d361505dbfa3478bc55e236ccb2a2b467c3a999d50d293a0633",
+    "amended_fit_function_SHA256": "ca76ffca8121f159325c72b7008a055161ab46f0f11aac77a2e6d167e76e9723",
+    "TRAIN_positions": 9089,
+    "model": "gemma_4_31b_it",
+    "domain": "Factuality",
+    "policy": "Only final16+1 merged to17; all shuffled examples retained in order, original seed/optimizer/epochs/VAL/TEST preserved"
+  }
+}
