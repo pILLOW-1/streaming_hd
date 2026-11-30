@@ -4,6 +4,12 @@
   "results": [
     {
       "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Factuality",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Factuality.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
       "domain": "Logic",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Logic.prefix.json"
