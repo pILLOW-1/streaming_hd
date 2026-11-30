@@ -1,6 +1,6 @@
 # Simple Streaming: relation readout (r64, k4)
 
-Status: PARTIAL_INDEPENDENT_CPU_ACCEPTED. Completed: Factuality. Pending: Logic. Each completed domain has64 verified candidates and one frozen selected TEST.
+Status: COMPLETE_INDEPENDENT_CPU_ACCEPTED. Completed: Factuality, Logic. Pending: none. Each completed domain has64 verified candidates and one frozen selected TEST.
 
 ## Motivation
 
@@ -38,9 +38,9 @@ Control results are reused without refitting or replay. r and k are not selected
 | Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
 | Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
 | Simple Streaming (fixed exponential) |  |  | 90.44 | **93.52** | 90.19 |
-| Simple Streaming (previous-state conditioned) |  |  | **91.19** |  | **90.36** |
+| Simple Streaming (previous-state conditioned) |  |  | 91.19 | **93.52** | **90.36** |
 | Simple Streaming (previous-state + current-Step input) |  |  | 91.17 |  | **90.36** |
-| Simple Streaming (relation readout r64 k4) |  |  |  |  | 90.08 |
+| Simple Streaming (relation readout r64 k4) |  |  | **91.55** |  | 90.08 |
 
 ## Prefix TEST AUROC (%)
 
@@ -49,8 +49,18 @@ Control results are reused without refitting or replay. r and k are not selected
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
 | Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | 89.05 |
 | Simple Streaming (fixed exponential) |  |  | 84.04 | 90.78 | 89.00 |
-| Simple Streaming (previous-state conditioned) |  |  | **84.88** |  | **89.77** |
+| Simple Streaming (previous-state conditioned) |  |  | **84.88** | 90.49 | **89.77** |
 | Simple Streaming (previous-state + current-Step input) |  |  | 83.64 |  | 89.21 |
-| Simple Streaming (relation readout r64 k4) |  |  |  |  | 89.66 |
+| Simple Streaming (relation readout r64 k4) |  |  | 81.98 |  | 89.66 |
 
 Missing metrics stay empty. Tables are synchronized with current published references when verified results become available. No motivation-document adoption.
+
+## Outcome and limits
+
+Logic selects layer36 epoch10: Step91.55%, Prefix81.98%. Fact selects layer50 epoch6: Step90.08%, Prefix89.66%. Relative to the previous-state-conditioned control, Step/Prefix changes are +0.36/-2.90pp in Logic and -0.28/-0.11pp in Fact. Prefix A_post is55.74% in Logic (-0.27pp) and70.41% in Fact (+0.08pp), using the original fixed-positive-pool history masks. These masks are unchanged; retrieval itself reads all original historical steps, including masked ones.
+
+This two-domain, single-seed experiment does not show an overall Prefix AUROC gain. It does not establish that historical relations are absent or intrinsically harmful. Retrieval, branch inputs and added capacity are not separately isolated. Step uses the unchanged head/objective but the jointly selected layer/epoch differs, so its metric changes do not demonstrate improved Step learning. r64/k4 were fixed before training; no TEST tuning, additional control fit or model replay occurred. No unified motivation adoption.
+
+All128 candidate epoch histories, saved VAL IDs/labels/checkpoint hashes, global VAL ranking, own VAL thresholds and the two once-only frozen TEST prediction files passed independent CPU checks. Source synthetic gates verified causal/trajectory isolation, empty-history memory, selected-score gradients, detached own-state recurrence and equivalence of linear aggregation. Learned query/key projections and branch weights are refreshed at each optimizer update; no stale epoch-level gates. The experiment adds680963 parameters in total versus15363 in the control.
+
+Four distinct4090 GPUs were used after direct approval to add two cards; each ran resource-admitted independent layer fits with automatic refill. One empty container that did not start was replaced before owning any fit. Final candidate ownership and epoch-history checks found no duplicate or missing fit. Ancillary source manifests are refreshed for final publication; the executed scientific worker remained unchanged after its model gate.

@@ -1,0 +1,36 @@
+{
+  "status": "SCOPED_SOURCE_AND_SAVED_NUMERIC_GATES_PASS",
+  "worker_SHA256": "d3476aaee534a9a2c5cf5ae20b2511a8feb16c6b7d79c2a47c52d73edf3eef6d",
+  "source_files": 24,
+  "source_manifest_SHA256": "a7d5a1da5d8379a8c4296c6ef5378fe566e00872eaacdeb930d8a927db5f5c4c",
+  "candidate_fits": 128,
+  "independent_CPU_accepted_domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "TEST_model_replayed": false,
+  "extra_VAL_inference": false,
+  "fixed_hyperparameters": {
+    "r": 64,
+    "k": 4
+  },
+  "comparison_deltas": {
+    "Logic": {
+      "Step_AUROC_pp": 0.36462670415916554,
+      "Prefix_AUROC_pp": -2.898456821827311,
+      "Prefix_A_post_pp": -0.26728989015297744
+    },
+    "Factuality": {
+      "Step_AUROC_pp": -0.27962572953544873,
+      "Prefix_AUROC_pp": -0.11081560283687786,
+      "Prefix_A_post_pp": 0.08488603767373704
+    }
+  },
+  "scope_limits": [
+    "Two domains, one seed",
+    "Added capacity and input/aggregation changes are confounded",
+    "No mechanism or statistical-significance claim",
+    "No global ARA epistemic seal claimed"
+  ],
+  "public_category": "readout"
+}

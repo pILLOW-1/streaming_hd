@@ -6,7 +6,7 @@ for domain in ['Logic','Factuality']:
  acceptance=returned/'reports'/('INDEPENDENT_ACCEPTANCE.'+domain+'.json')
  if not acceptance.exists():continue
  row=json.loads(acceptance.read_text())[0];assert row['status']=='INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED' and row['validated_candidates']==64
- row['method']='Simple Streaming (relation readout r64 k4)';row['experiment']='simple_streaming_framework_exploration/structure/'+root.name
+ row['method']='Simple Streaming (relation readout r64 k4)';row['experiment']='simple_streaming_framework_exploration/readout/'+root.name
  row['retrieval']={'r':64,'k':4,'causal':True,'values':'original e_i','parameters':680963,'history_includes_masked_steps':True}
  diag=returned/'reports'/('HISTORY_STATE_DIAGNOSTICS.'+domain+'.json')
  if diag.exists():row['history_diagnostics']=json.loads(diag.read_text())[domain]
@@ -14,7 +14,7 @@ for domain in ['Logic','Factuality']:
  (result/(domain+'.json')).write_text(json.dumps(row,indent=2)+'\n')
 files=sorted(result.glob('*.json'));files=[p for p in files if p.name!='index.json'];domains=[p.stem for p in files];assert domains
 status='COMPLETE_INDEPENDENT_CPU_ACCEPTED' if len(domains)==2 else 'PARTIAL_INDEPENDENT_CPU_ACCEPTED'
-index={'experiment':'simple_streaming_framework_exploration/structure/'+root.name,'status':status,'outputs':2*len(domains),'domains':len(domains),'pending_domains':[d for d in ['Logic','Factuality']if d not in domains],'entries':[{'file':p.name,'SHA256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in files],'baseline_reference':'../../../references/baselines_seed43.json','matched_control':'../../previous_state_conditioned_seed43_20261130/result/index.json','TEST_model_replayed':False}
+index={'experiment':'simple_streaming_framework_exploration/readout/'+root.name,'status':status,'outputs':2*len(domains),'domains':len(domains),'pending_domains':[d for d in ['Logic','Factuality']if d not in domains],'entries':[{'file':p.name,'SHA256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in files],'baseline_reference':'../../../references/baselines_seed43.json','matched_control':'../../../structure/previous_state_conditioned_seed43_20261130/result/index.json','TEST_model_replayed':False}
 (result/'index.json').write_text(json.dumps(index,indent=2)+'\n')
 config=json.loads((root/'config.json').read_text());config['status']=status;config['completed_domains']=domains;(root/'config.json').write_text(json.dumps(config,indent=2)+'\n')
 text=(root/'README.md').read_text();a=text.index('Status:');b=text.index('\n\n## Motivation',a)

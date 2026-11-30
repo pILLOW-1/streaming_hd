@@ -1,7 +1,7 @@
 {
-  "experiment_id": "simple_streaming_framework_exploration/structure/relation_readout_r64_k4_seed43_20261130",
+  "experiment_id": "simple_streaming_framework_exploration/readout/relation_readout_r64_k4_seed43_20261130",
   "framework": "simple_streaming",
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "control": "previous_state_conditioned_seed43_20261130",
   "proposed_model": "Qwen3.8-27B",
   "proposed_domains": [
@@ -151,6 +151,7 @@
     "immediate_completion_teardown": true
   },
   "completed_domains": [
-    "Factuality"
+    "Factuality",
+    "Logic"
   ]
 }
