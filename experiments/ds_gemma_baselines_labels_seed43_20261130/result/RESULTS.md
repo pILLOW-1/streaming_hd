@@ -1,0 +1,18 @@
+# Accepted Streaming results on corrected seed43 labels
+
+AUROC (%). Blank cells are incomplete. Generator datasets differ; these are descriptive values. Bold uses full precision.
+
+## Step
+
+| Configuration | Math | Science | Logic | Multi-hop | Factuality |
+|---|---:|---:|---:|---:|---:|
+| DS-L8 Streaming |  |  | **90.82** |  |  |
+| Gemma-4-31B Streaming |  |  |  |  |  |
+
+## Prefix
+
+| Configuration | Math | Science | Logic | Multi-hop | Factuality |
+|---|---:|---:|---:|---:|---:|
+| DS-L8 Streaming |  |  |  |  |  |
+| Gemma-4-31B Streaming |  |  |  |  |  |
+

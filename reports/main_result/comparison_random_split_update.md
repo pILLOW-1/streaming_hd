@@ -2,7 +2,7 @@
 
 Updated annotations; question-family random 6:2:2 split, seed43; training seed42. The previous seed42 results are withdrawn from this table. Labels are unchanged by the re-split. This is an exploratory split of previously inspected data.
 
-AUROC (%), higher is better. Bold marks the highest available value in each column before rounding. Only completed independently verified seed43 TEST results are shown. Missing cells remain blank. A2 is listed separately. DeepSeek/Gemma seed43 labels await completed TRAIN review.
+AUROC (%), higher is better. Bold marks the highest available value in each column before rounding. Only completed independently verified seed43 TEST results are shown. Missing cells remain blank. A2 is listed separately. DeepSeek/Gemma use the accepted three-model seed43 release; only independently accepted configurations are filled.
 
 <h2>Step-level (AUROC)</h2>
 <table>
@@ -82,7 +82,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>Streaming</td>
 <td></td>
 <td></td>
-<td></td>
+<td><strong>90.82</strong></td>
 <td></td>
 <td></td>
 <td></td>
