@@ -2,6 +2,12 @@
 
 AUROC (%). Blank cells are unfinished. Each generator/domain fits independently; thresholds use own VAL, followed by one frozen selected TEST. Original A2 is cancelled; historical JSON records are preserved separately and excluded from these tables.
 
+## Step
+
+| Configuration | Math | Science | Logic | Multi-hop | Factuality |
+|---|---:|---:|---:|---:|---:|
+| Qwen SAPLMA |  | **86.34** |  |  |  |
+
 ## Prefix
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
