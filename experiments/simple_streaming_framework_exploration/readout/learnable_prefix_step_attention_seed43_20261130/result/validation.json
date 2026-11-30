@@ -1,0 +1,83 @@
+{
+  "status": "SCOPED_SOURCE_AND_SAVED_NUMERIC_GATES_PASS",
+  "candidate_fits": 128,
+  "validated_domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "all_candidate_BCE_recomputed": true,
+  "TEST_calls": 2,
+  "TEST_model_replayed": false,
+  "independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+  "parameters": 1327108,
+  "worker_versions": {
+    "worker_v1.py": "299b56620fedd395164b789fe31935024fbafa6087393e4542c30abb926c50a1",
+    "worker_v2.py": "42dc63cc5583583f80a6217dcc53e2d1c701df3df4a9d784970487c624dec9cc",
+    "worker_v3.py": "828340e9b5b4f8eadc455dbc63d2847aa108d8939caea9f0443fcd228a079ebf"
+  },
+  "active_runtime": "worker_v3.py",
+  "model_gate": {
+    "status": "PASS",
+    "legacy_MLP_BN_ReLU_dropout_softmax": true,
+    "legacy_pool_reference_outputs_gradients_BN_RNG": true,
+    "streaming_O_steps_prefix": true,
+    "GPU_cached_BF16_token_batch_staging": true,
+    "max_log_probability_error": 1.1920928955078125e-07,
+    "max_parameter_gradient_error": 2.9802322387695312e-08,
+    "previous_gate_detached": true,
+    "causality_eval": true,
+    "all_original_steps": true,
+    "parameters": 1327108,
+    "worker_SHA256": "828340e9b5b4f8eadc455dbc63d2847aa108d8939caea9f0443fcd228a079ebf",
+    "legacy_scorer_SHA256": "0adc19925f810c1b7b3faff874c296a96935bdbdb99232806feb6dd4adfd799c",
+    "native_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+    "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+  },
+  "runtime_equivalence": {
+    "RUNTIME_EQUIVALENCE.V2.json": {
+      "status": "PASS",
+      "cached_token_batches_bitwise_equal": true,
+      "token_dtype": "original BF16 to original FP32",
+      "no_BN_dropout_batch_change": true,
+      "long_causal_scan_reference": true,
+      "max_gradient_error": 1.3113021850585938e-06
+    },
+    "RUNTIME_EQUIVALENCE.V3.json": {
+      "status": "PASS",
+      "used_training_inputs_bitwise_equal": true,
+      "no_MLP_BN_dropout_RNG_or_batch_change": true,
+      "unused_fixed_input_transfer_removed": true,
+      "FP32_unchanged": true,
+      "worker_v3_SHA256": "828340e9b5b4f8eadc455dbc63d2847aa108d8939caea9f0443fcd228a079ebf"
+    }
+  },
+  "archive_receipts": {
+    "Logic": {
+      "domain": "Logic",
+      "path": "/workspace/qwen_relation/results/simple_streaming_learnable_prefix_step_attention_seed43_20261130/returned_Logic.tar.gz",
+      "bytes": 1270080749,
+      "SHA256": "a9dbd6e2cb04aec79afbefd1e5aa8d899b6de556807380d652f4395e6f5e9f82"
+    },
+    "Factuality": {
+      "domain": "Factuality",
+      "path": "/workspace/qwen_relation/results/simple_streaming_learnable_prefix_step_attention_seed43_20261130/returned_Factuality.tar.gz",
+      "bytes": 1260947528,
+      "SHA256": "b9690d8810f796b564949e20231f5d242bf4781c12c813fca2e711e1e39550a7"
+    }
+  },
+  "TEST_completion_times": {
+    "Logic": "2026-12-01T00:26:49+11:00",
+    "Factuality": "2026-12-01T00:25:03+11:00"
+  },
+  "deadline": "2026-12-01T00:39:14.677100+11:00",
+  "training_and_TEST_within_hour": true,
+  "scope_limits": [
+    "Two domains and one seed; no mechanism inference",
+    "Original Step summaries fixed; Prefix aggregation unit changes from tokens to Steps, so effect is not attributable solely to learnability",
+    "Existing Step/Prefix heads and original BN/dropout/batch preserved",
+    "No global ARA epistemic seal claimed"
+  ],
+  "source_manifest_SHA256": "7f2307b5248eba9483d88048d898833909617b4638fbadd308ca11e22e69a99c",
+  "source_files": 24
+}
