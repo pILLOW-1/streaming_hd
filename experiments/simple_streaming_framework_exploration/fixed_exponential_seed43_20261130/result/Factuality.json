@@ -1,0 +1,90 @@
+{
+  "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+  "domain": "Factuality",
+  "method": "Simple Streaming",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9019091932096158,
+      "AP": 0.5184457423663572,
+      "positions": 3897,
+      "positive": 404,
+      "negative": 3493
+    },
+    "prefix": {
+      "AUROC": 0.8900011418566589,
+      "AP": 0.8330898082596973,
+      "positions": 3897,
+      "positive": 1833,
+      "negative": 2064
+    }
+  },
+  "selection": {
+    "arm": "A2",
+    "domain": "Factuality",
+    "layer": 47,
+    "epoch": 3,
+    "metrics": {
+      "mean_AUROC": 0.8928071270680114,
+      "mean_AP": 0.6723317681183143,
+      "mean_BCE": 0.31650737229988907,
+      "step_AUROC": 0.900983160029425,
+      "prefix_AUROC": 0.8846310941065976
+    },
+    "trained_epochs": 13,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "16dc83083b4121806aec0bd4ac253220eec1f626f46ba5dbc3375a3649e1cd03",
+    "val_prediction_sha256": "3ac172b47febda4a0e36c6501156fbd7845690d65be27f588623b3b29717f736",
+    "path": "layer_47/best.pt"
+  },
+  "validated_candidates": 64,
+  "thresholds": [
+    0.2758048474788666,
+    0.30616235733032227
+  ],
+  "prediction_SHA256": "7a8af2740eef2921d6f132becbb15f9465c610814f2c9d7374cf9bd66921c431",
+  "completion_SHA256": "58cb3ab84caccbec33537dc0155dec2fa4cbbef86dc406097b7342a8e0b34725",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false,
+  "model": "Qwen3.8-27B",
+  "canonical_full_split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "history_diagnostics": {
+    "history": "At least one earlier retained Prefix=1, current excluded; full positive pool fixed",
+    "states": {
+      "N": 404,
+      "U": 1429,
+      "R": 2064
+    },
+    "step": {
+      "overall": 0.9019091932096158,
+      "A_pre": 0.9316685729944836,
+      "A_post": 0.8748965830498943,
+      "positive_pool": 404,
+      "negative_pre": 1662,
+      "negative_post": 1831,
+      "decomposition": {
+        "A_N_U_post_negative": 0.8662878259656952,
+        "A_N_R_post_negative": 0.9046397340463973,
+        "w_U": 0.7755324959038776,
+        "w_R": 0.22446750409612237
+      }
+    },
+    "prefix": {
+      "overall": 0.8900011418566589,
+      "A_pre": 0.93734481999532,
+      "A_post": 0.6995897064230656,
+      "positive_pool": 1833,
+      "negative_pre": 1653,
+      "negative_post": 411,
+      "decomposition": {
+        "A_N_R_post_negative": 0.7038736720387367,
+        "A_U_R_post_negative": 0.6983785642895939,
+        "v_N": 0.2204037097654119,
+        "v_U": 0.7795962902345881
+      }
+    }
+  },
+  "configuration": "fixed_exponential_seed43_20261130",
+  "reference_retrained": false,
+  "execution_identity": "A2_without_error_memory"
+}

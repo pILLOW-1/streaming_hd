@@ -1,0 +1,197 @@
+{
+  "experiment_id": "simple_streaming_framework_exploration/fixed_exponential_seed43_20261130",
+  "authorization": "Direct human: run Qwen Logic and Factuality A2 without error memory on RunPod, target completion within one hour",
+  "domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "arm": "fixed_exponential",
+  "split_seed": 43,
+  "training_seed": 42,
+  "candidate_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "batch": 256,
+  "max_epochs": 100,
+  "patience": 10,
+  "selection": "Joint mean Step/Prefix VAL AUROC, mean AP, lower mean marginal BCE",
+  "TEST": "Frozen selected joint model once per domain; independent saved-prediction CPU verification",
+  "reference": "Accepted original A2 reused; no refit",
+  "pods": [
+    "ikrmm5u7vexvzh",
+    "yqt4upc7fmj6m5"
+  ],
+  "GPU": "2xRTX4090 24GB",
+  "cost_USD_per_hour": 1.78,
+  "volume": "fcsu28qkr3",
+  "two_domain_split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "canonical_full_split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "canonical_two_domain_digest": {
+    "Logic": "fa7f69ac358a12f853c59c3026b7700aa2f9f9bb880ec8009773f18b23900734",
+    "Factuality": "471bb292ab7be692d41cb96a707cc7c180c212d9530a26dfff8b5a6b94f88493"
+  },
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED_BOTH_PODS_STOPPED",
+  "source": {
+    "worker.py": "a092caba2fde448d28c7b914128673e3c733dc352a7ee68f256ea5c42cd225ee",
+    "worker_disk.py": "5c424d3043d65aab57e2948dfc0185249a41031417fe19f4a211a382ac967109",
+    "controller.py": "d08a2f22e03f7dc6132a0464ca0feb7c782021c54da18d163d4ab0f04bbfc41b",
+    "accept_saved.py": "3c9b4d1390fe1976eb14660163b89050ba3631206b386fa6eb1dc13bbe2e2be3",
+    "diagnose_saved.py": "25cbc8a4c309217c10e56227ed13d43573815b775cf48228a02e9cef69da85f2",
+    "README.md": "f62468a0d46aa0da8fb80a93ce705d899aa342ffffb505df92d832df89a1aa6e"
+  },
+  "native_gates": {
+    "MODEL_GATE.json": {
+      "status": "PASS_IDENTICAL_INITIAL_HEADS_ZERO_MEMORY_EQUIVALENCE_AND_GRADIENTS",
+      "parameters": 10242,
+      "source_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+    },
+    "INPUT_GATE.json": {
+      "status": "PASS_EXACT_CANONICAL43_TWO_DOMAIN_ID_POSITION_LABEL_MEMBERSHIP",
+      "domains": {
+        "Logic": {
+          "rows": 1000,
+          "canonical_digest": "fa7f69ac358a12f853c59c3026b7700aa2f9f9bb880ec8009773f18b23900734"
+        },
+        "Factuality": {
+          "rows": 1015,
+          "canonical_digest": "471bb292ab7be692d41cb96a707cc7c180c212d9530a26dfff8b5a6b94f88493"
+        }
+      },
+      "canonical_full_split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+      "two_domain_split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+    },
+    "NO_DISK_FEATURE_GATE.json": {
+      "status": "PASS_NATIVE_TRAIN_RETAINED_POOLS_BITWISE_EQUAL",
+      "trajectories": [
+        {
+          "domain": "Logic",
+          "native_tokens": 165,
+          "retained_steps": 18,
+          "step_maxabs": 0,
+          "prefix_maxabs": 0
+        },
+        {
+          "domain": "Logic",
+          "native_tokens": 334,
+          "retained_steps": 39,
+          "step_maxabs": 0,
+          "prefix_maxabs": 0
+        },
+        {
+          "domain": "Logic",
+          "native_tokens": 4281,
+          "retained_steps": 250,
+          "step_maxabs": 0,
+          "prefix_maxabs": 0
+        },
+        {
+          "domain": "Factuality",
+          "native_tokens": 291,
+          "retained_steps": 18,
+          "step_maxabs": 0,
+          "prefix_maxabs": 0
+        },
+        {
+          "domain": "Factuality",
+          "native_tokens": 272,
+          "retained_steps": 12,
+          "step_maxabs": 0,
+          "prefix_maxabs": 0
+        },
+        {
+          "domain": "Factuality",
+          "native_tokens": 11486,
+          "retained_steps": 754,
+          "step_maxabs": 0,
+          "prefix_maxabs": 0
+        }
+      ],
+      "source_pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "source_architecture_SHA256": "5c424d3043d65aab57e2948dfc0185249a41031417fe19f4a211a382ac967109",
+      "new_loader_SHA256": "a092caba2fde448d28c7b914128673e3c733dc352a7ee68f256ea5c42cd225ee",
+      "backbone_forward": false
+    },
+    "CONTROLLER_MEMORY_ACCOUNTING_FIX.json": {
+      "old_pid": 403,
+      "new_pid": 896,
+      "old_SHA256": "418c505f25b601b868d7ddc2bb661920397bf1241de13e77278c4c72369d9892",
+      "new_SHA256": "d08a2f22e03f7dc6132a0464ca0feb7c782021c54da18d163d4ab0f04bbfc41b",
+      "running_fit_processes_stopped": 0,
+      "reason": "Subtract reclaimable file cache; retain shared memory and reserve observed fit peaks"
+    }
+  },
+  "paid_GPU_state": "BOTH_EXITED_AFTER_FROZEN_TEST_AND_ARTIFACT_RETURN",
+  "execution_identity": "a2_without_error_memory_20261130",
+  "framework": "Simple Streaming",
+  "identity_note": "User-selected independent public framework name; unchanged accepted computation and preserved original execution identity",
+  "historical_config_SHA256": "123a196b25dc0b5c43b7d70856abfac863c3c72ef0e279461486f2bdbc39fa23"
+}

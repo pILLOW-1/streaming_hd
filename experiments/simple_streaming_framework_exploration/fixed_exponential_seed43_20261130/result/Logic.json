@@ -1,0 +1,90 @@
+{
+  "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+  "domain": "Logic",
+  "method": "Simple Streaming",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9043747963456874,
+      "AP": 0.1893659568632628,
+      "positions": 10228,
+      "positive": 123,
+      "negative": 10105
+    },
+    "prefix": {
+      "AUROC": 0.8404362003723722,
+      "AP": 0.46611933707542463,
+      "positions": 10228,
+      "positive": 1355,
+      "negative": 8873
+    }
+  },
+  "selection": {
+    "arm": "A2",
+    "domain": "Logic",
+    "layer": 35,
+    "epoch": 2,
+    "metrics": {
+      "mean_AUROC": 0.8958203280466789,
+      "mean_AP": 0.3355891756527983,
+      "mean_BCE": 0.1533415314575359,
+      "step_AUROC": 0.9365922679389511,
+      "prefix_AUROC": 0.8550483881544066
+    },
+    "trained_epochs": 12,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "fef2f75e5e434789671c10f8e40145c1d5483910761aeef9c213b2c0fad9aa8e",
+    "val_prediction_sha256": "04ff078b30b7af5ee35f7e4e5ea80fec6f8e1484bdcc839301365e2e7113b4d1",
+    "path": "layer_35/best.pt"
+  },
+  "validated_candidates": 64,
+  "thresholds": [
+    0.08851964771747589,
+    0.2880343496799469
+  ],
+  "prediction_SHA256": "6fe1dcdb7976c6bd3d54cad4af2ad2d73fe51a2d493672e16e029f6f85b7dac7",
+  "completion_SHA256": "e4c4f682199a6cc267a5a2a01d7935b3b116965ddd8fb6665c035c9b6f690d70",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false,
+  "model": "Qwen3.8-27B",
+  "canonical_full_split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "history_diagnostics": {
+    "history": "At least one earlier retained Prefix=1, current excluded; full positive pool fixed",
+    "states": {
+      "N": 123,
+      "U": 1232,
+      "R": 8873
+    },
+    "step": {
+      "overall": 0.9043747963456874,
+      "A_pre": 0.9334455848139117,
+      "A_post": 0.8393820825816327,
+      "positive_pool": 123,
+      "negative_pre": 6982,
+      "negative_post": 3123,
+      "decomposition": {
+        "A_N_U_post_negative": 0.8212978856466142,
+        "A_N_R_post_negative": 0.8510069582547483,
+        "w_U": 0.3912904258725584,
+        "w_R": 0.6087095741274415
+      }
+    },
+    "prefix": {
+      "overall": 0.8404362003723722,
+      "A_pre": 0.9288465406168691,
+      "A_post": 0.516187440675038,
+      "positive_pool": 1355,
+      "negative_pre": 6972,
+      "negative_post": 1901,
+      "decomposition": {
+        "A_N_R_post_negative": 0.5252135162067033,
+        "A_U_R_post_negative": 0.5152862983938734,
+        "v_N": 0.0907749077490775,
+        "v_U": 0.9092250922509225
+      }
+    }
+  },
+  "configuration": "fixed_exponential_seed43_20261130",
+  "reference_retrained": false,
+  "execution_identity": "A2_without_error_memory"
+}

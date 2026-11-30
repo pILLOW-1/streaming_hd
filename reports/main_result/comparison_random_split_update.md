@@ -2,7 +2,7 @@
 
 Updated annotations; question-family random 6:2:2 split, seed43; training seed42. The previous seed42 results are withdrawn from this table. Labels are unchanged by the re-split. This is an exploratory split of previously inspected data.
 
-AUROC (%), higher is better. Bold marks the highest available value in each column before rounding. Only completed independently verified seed43 TEST results are shown. Missing cells remain blank. A2 is listed separately. DeepSeek/Gemma use the accepted three-model seed43 release; only independently accepted configurations are filled.
+AUROC (%), higher is better. Bold marks the highest available value in each column before rounding. Only completed independently verified seed43 TEST results are shown. Missing cells remain blank. DeepSeek/Gemma use the accepted three-model seed43 release; only independently accepted configurations are filled.
 
 <h2>Step-level (AUROC)</h2>
 <table>
@@ -94,25 +94,9 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td></td>
 <td>89.22</td>
 <td></td>
-<td>88.55</td>
+<td><strong>88.55</strong></td>
 </tr>
-<tr><td>A2</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td><strong>78.43</strong></td>
-<td></td>
-<td>87.48</td>
-<td></td>
-<td><strong>90.19</strong></td>
-</tr>
+
 <tr><td>Ours</td>
 <td></td>
 <td></td>
@@ -222,7 +206,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td></td>
 <td>82.81</td>
 <td><strong>91.24</strong></td>
-<td>89.05</td>
+<td><strong>89.05</strong></td>
 </tr>
 <tr><td>Streaming</td>
 <td></td>
@@ -241,23 +225,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td></td>
 <td>88.89</td>
 </tr>
-<tr><td>A2</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td><strong>60.94</strong></td>
-<td></td>
-<td>83.87</td>
-<td></td>
-<td><strong>90.04</strong></td>
-</tr>
+
 <tr><td>Ours</td>
 <td></td>
 <td></td>
