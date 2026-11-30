@@ -54,6 +54,13 @@
     {
       "model": "qwen3_8_27b",
       "domain": "Multi-hop",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Multi-hop.llm_check.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Multi-hop",
       "method": "Streaming",
       "level": "answer",
       "file": "qwen3_8_27b.Multi-hop.streaming.answer.json"
