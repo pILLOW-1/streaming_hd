@@ -44,6 +44,24 @@
       "control": "previous_state_conditioned_seed43_20261130",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "previous_state_full_gradient_seed43_20261130",
+      "configuration": "Simple Streaming (full recurrent gradients)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Factuality",
+        "Logic"
+      ],
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "previous_state_full_gradient_seed43_20261130/README.md",
+      "result_index": "previous_state_full_gradient_seed43_20261130/result/index.json",
+      "source": "previous_state_full_gradient_seed43_20261130/code",
+      "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ]
 }
