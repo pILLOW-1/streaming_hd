@@ -68,6 +68,13 @@
     {
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Multi-hop",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
       "method": "LLM-Check",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Multi-hop.llm_check.prefix.json"

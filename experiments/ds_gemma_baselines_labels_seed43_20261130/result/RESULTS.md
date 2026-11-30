@@ -6,6 +6,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
+| DS-L8 Global Mean |  |  |  | 72.62 |  |
 | DS-L8 Streaming | **85.88** | **87.50** | **90.82** | **87.17** | **84.79** |
 | Gemma-4-31B Global Mean |  |  |  | 77.92 |  |
 | Gemma-4-31B SAPLMA |  |  |  | **89.34** |  |
