@@ -6,7 +6,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| DS-L8 Streaming |  | **87.50** | **90.82** |  | **84.79** |
+| DS-L8 Streaming | **85.88** | **87.50** | **90.82** |  | **84.79** |
 | Gemma-4-31B Streaming | **85.51** |  | **87.35** | **87.51** | **86.60** |
 
 ## Prefix
