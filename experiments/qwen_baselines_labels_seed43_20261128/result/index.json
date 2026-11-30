@@ -20,6 +20,13 @@
       "model": "qwen3_8_27b",
       "domain": "Math",
       "method": "Streaming",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Math.streaming.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Math",
+      "method": "Streaming",
       "level": "step",
       "file": "qwen3_8_27b.Math.streaming.step.json"
     },
