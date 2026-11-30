@@ -1,0 +1,63 @@
+{
+  "status": "SCOPED_SOURCE_AND_SAVED_NUMERIC_GATES_PASS",
+  "candidate_fits": 128,
+  "validated_domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "all_candidate_BCE_recomputed": true,
+  "TEST_calls": 2,
+  "TEST_model_replayed": false,
+  "independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+  "worker_SHA256": "6378afccd30cab848393418caf37df50469c91d0b3304f93f24fa53b545485ea",
+  "validator_SHA256": "fd232989fa3d919fd911e0781e8638816896165386688b9daca7628bad4b765b",
+  "source_files": 25,
+  "source_manifest_SHA256": "fc03fc57dcea5f548289f4499f9128f805fda6ecd9934c3dfcb960b584a3ad54",
+  "configuration": {
+    "branch_inputs": [
+      "c_t",
+      "m_t"
+    ],
+    "r": 16,
+    "k": 4,
+    "parameters": 189443
+  },
+  "control_deltas_pp": {
+    "Logic": {
+      "step": {
+        "overall": -1.64806121094363,
+        "A_pre": -1.98058654891905,
+        "A_post": -0.9046440128186117
+      },
+      "prefix": {
+        "overall": -3.996792791099324,
+        "A_pre": -4.020033745948471,
+        "A_post": -3.911555580574222
+      }
+    },
+    "Factuality": {
+      "step": {
+        "overall": -0.1670951521146935,
+        "A_pre": -0.179760755858982,
+        "A_post": -0.15559857460349935
+      },
+      "prefix": {
+        "overall": -0.9969835953259953,
+        "A_pre": -1.2320669423808717,
+        "A_post": -0.05150239658704425
+      }
+    }
+  },
+  "scope_limits": [
+    "Two domains, one seed; no mechanism or statistical-significance claim",
+    "Primary control is previous-state conditioned with c only",
+    "Secondary r64[e;m] comparison changes direct input, rank and initialization placement",
+    "Step metrics use jointly selected layer and epoch",
+    "No global ARA epistemic seal claimed"
+  ],
+  "TEST_completion_times": {
+    "Logic": "2026-11-30T21:26:04+11:00",
+    "Factuality": "2026-11-30T21:22:58+11:00"
+  },
+  "training_and_TEST_within_hour": true
+}

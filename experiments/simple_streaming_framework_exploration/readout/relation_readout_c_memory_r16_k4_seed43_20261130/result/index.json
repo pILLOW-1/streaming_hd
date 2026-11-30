@@ -1,0 +1,26 @@
+{
+  "experiment": "simple_streaming_framework_exploration/readout/relation_readout_c_memory_r16_k4_seed43_20261130",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "outputs": 4,
+  "domains": 2,
+  "pending_domains": [],
+  "entries": [
+    {
+      "file": "Logic.json",
+      "SHA256": "24482f192025bd82c882193e40cb094d025d4d1f42d6d5e74d48005f3d7d096b"
+    },
+    {
+      "file": "Factuality.json",
+      "SHA256": "5d9125983dacc8c5d4da3553d96bba6115046ae092bf4c20a071041baeb0d8a1"
+    }
+  ],
+  "baseline_reference": "../../../references/baselines_seed43.json",
+  "matched_control": "../../../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+  "TEST_model_replayed": false,
+  "auxiliary_reports": [
+    {
+      "file": "validation.json",
+      "SHA256": "af188e53dbbe64fccde27674bde040d88178c0ab7c600b57073b4a2e26ded9e9"
+    }
+  ]
+}

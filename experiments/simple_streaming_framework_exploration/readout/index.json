@@ -19,6 +19,24 @@
       "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "relation_readout_c_memory_r16_k4_seed43_20261130",
+      "configuration": "Simple Streaming (c + relation readout r16 k4)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Factuality",
+        "Logic"
+      ],
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "relation_readout_c_memory_r16_k4_seed43_20261130/README.md",
+      "result_index": "relation_readout_c_memory_r16_k4_seed43_20261130/result/index.json",
+      "source": "relation_readout_c_memory_r16_k4_seed43_20261130/code",
+      "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ]
 }
