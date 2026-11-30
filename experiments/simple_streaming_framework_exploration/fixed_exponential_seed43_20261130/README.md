@@ -1,6 +1,6 @@
 # Simple Streaming: fixed exponential readouts
 
-Status: PARTIAL current five-domain scope. Logic, Factuality and Multi-hop are independently CPU accepted after64 candidates and one frozen selected TEST per domain. Math and Science remain unfinished. Original Logic/Factuality results were reused without refitting.
+Status: PARTIAL current five-domain scope. Logic, Factuality, Multi-hop and Math are independently CPU accepted after64 candidates and one frozen selected TEST per domain. Science remains unfinished. Original Logic/Factuality results were reused without refitting.
 
 ## Motivation and configuration
 
@@ -46,7 +46,7 @@ N=(Y=1,C=1), U=(Y=0,C=1), R=(Y=0,C=0). The conditional r_t is not the final Pref
 |---|---:|---:|---:|---:|---:|
 | Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
 | Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
-| Simple Streaming (fixed exponential) |  |  | **90.44** | **93.52** | **90.19** |
+| Simple Streaming (fixed exponential) | 79.53 |  | **90.44** | **93.52** | **90.19** |
 
 ## Prefix TEST AUROC (%)
 
@@ -54,9 +54,9 @@ N=(Y=1,C=1), U=(Y=0,C=1), R=(Y=0,C=0). The conditional r_t is not the final Pref
 |---|---:|---:|---:|---:|---:|
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
 | Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | **89.05** |
-| Simple Streaming (fixed exponential) |  |  | **84.04** | 90.78 | 89.00 |
+| Simple Streaming (fixed exponential) | 61.34 |  | **84.04** | 90.78 | 89.00 |
 
-Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; verified fixed-exponential results cover Logic, Factuality and Multi-hop; Math and Science remain unfinished. Bold uses exact values before rounding.
+Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; verified fixed-exponential results cover Logic, Factuality, Multi-hop and Math; Science remains unfinished. Bold uses exact values before rounding.
 
 | Best baseline method | Math | Science | Logic | Multi-hop | Fact |
 |---|---|---|---|---|---|
@@ -78,3 +78,7 @@ Single-seed point estimates and independent joint VAL selection limit interpreta
 ## Cetus continuation
 
 Multi-hop completed all64 independent candidates and one frozen selected TEST on one RTX A5500 allocation in376 seconds. The unchanged executed two-head architecture, objective, initialization, optimizer, batch, epoch budget, joint VAL selection and threshold rules were reused. The input adapter consumed SHA-verified retained RAW FP32 exponential Step/Prefix rows directly, without history-only buffers, intermediate feature files, normalization or backbone extraction. Independent CPU validation checked all candidate VAL metrics including marginal BCE, frozen selection and thresholds, exact IDs/labels/coverage, saved hashes and all TEST metrics. [Execution extension](code/CETUS_REMAINING_EXTENSION.json).
+
+## Math Cetus completion
+
+Math independently validated all64 candidates and one frozen selected TEST, selecting layer33 epoch1. Step/Prefix AUROC are79.5323433567563%/61.34010787528409%. The original six completed candidates and full-state continuation were reused. Independent saved-prediction CPU acceptance checked all VAL metrics including BCE, joint selection, thresholds, IDs/labels, coverage, checkpoint and prediction hashes, and TEST metrics. Science remains unfinished. The historical private arm string is provenance of the no-memory implementation, not a resumption of cancelled original A2. [Exact numeric record](result/Math.json).

@@ -92,11 +92,24 @@
   "thresholds": "Each output own VAL F1max",
   "TEST": "Selected frozen joint model once",
   "completed_new_domains": [
-    "Multi-hop"
+    "Multi-hop",
+    "Math"
   ],
   "unfinished_domains": [
-    "Math",
     "Science"
   ],
-  "scientific_recipe_changes": []
+  "scientific_recipe_changes": [],
+  "Math_execution": {
+    "platform": "Cetus",
+    "fit_PBS_id": "398172.hpc-head01",
+    "CPU_acceptance_PBS_id": "398172.hpc-head01",
+    "GPU": "Quadro RTX6000 24GiB",
+    "profiled_candidate_parallelism": 1,
+    "predecessor_six_completed_candidates_reused": true,
+    "foreign_GPU_process_preserved": true,
+    "elapsed_seconds": 8785.331213474274,
+    "backbone_forward": false,
+    "TEST_once": true,
+    "legacy_arm_name_is_execution_provenance_not_original_A2": true
+  }
 }
