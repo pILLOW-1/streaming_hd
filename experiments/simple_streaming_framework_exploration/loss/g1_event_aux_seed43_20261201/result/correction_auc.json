@@ -1,0 +1,71 @@
+{
+  "definition": {
+    "population": "valid immediately previous original Prefix=1 AND current Step=0; TEST only",
+    "positive": "correction: current Prefix=0",
+    "negative": "continuation: current Prefix=1",
+    "score": "1-r; r=(saved Prefix probability - saved Step probability)/(1-saved Step probability), computed float64",
+    "scope": "effective conditional r, not isolated g1 branch output",
+    "model_inference_repeated": false,
+    "clipping": false
+  },
+  "domains": {
+    "Logic": {
+      "configurations": {
+        "Previous-state conditioned": {
+          "AUROC": 0.4792653070997169,
+          "positions": 1285,
+          "correction": 362,
+          "continuation": 923,
+          "unknown_previous_labels_all_TEST": 0,
+          "undefined_conditional_scores": 0,
+          "r_min": 0.000385344908358047,
+          "r_max": 0.9201431486847507,
+          "source_prediction_SHA256": "ee6a3620e4f52273621e203735e4f621a5dd947ffcfe8d87f950af139ab568d7",
+          "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+        },
+        "g1 event supervision": {
+          "AUROC": 0.4929427820642512,
+          "positions": 1285,
+          "correction": 362,
+          "continuation": 923,
+          "unknown_previous_labels_all_TEST": 0,
+          "undefined_conditional_scores": 0,
+          "r_min": 0.00016608545373620183,
+          "r_max": 0.7399923771481233,
+          "source_prediction_SHA256": "350d1d3f4b5cbd882aa866d7811b257283902d6d5c5491e9b01ee3fd0696dcaf",
+          "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+        }
+      },
+      "delta_percentage_points": 1.3677474964534309
+    },
+    "Factuality": {
+      "configurations": {
+        "Previous-state conditioned": {
+          "AUROC": 0.6882541135729248,
+          "positions": 1482,
+          "correction": 151,
+          "continuation": 1331,
+          "unknown_previous_labels_all_TEST": 0,
+          "undefined_conditional_scores": 0,
+          "r_min": 0.002619045661566291,
+          "r_max": 0.9985188314969798,
+          "source_prediction_SHA256": "560573bf600f6cfb76febe062e871c29c7a34e16c544024961041dcfdab02b17",
+          "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+        },
+        "g1 event supervision": {
+          "AUROC": 0.6910155686358412,
+          "positions": 1482,
+          "correction": 151,
+          "continuation": 1331,
+          "unknown_previous_labels_all_TEST": 0,
+          "undefined_conditional_scores": 0,
+          "r_min": 0.0038849756513187955,
+          "r_max": 0.9984165764917619,
+          "source_prediction_SHA256": "e81a04e0d193d655254ec1209747f0d817aeeea6f119d47cc97a1ec2ed6ee4e6",
+          "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+        }
+      },
+      "delta_percentage_points": 0.27614550629164736
+    }
+  }
+}
