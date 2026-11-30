@@ -160,7 +160,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>ICR Probe</td>
 <td></td>
 <td></td>
-<td></td>
+<td>90.29</td>
 <td></td>
 <td></td>
 <td></td>
