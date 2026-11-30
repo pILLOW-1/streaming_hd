@@ -1,0 +1,33 @@
+{
+  "status": "PASS_INDEPENDENT_SAVED_ONLY_ACCEPTANCE",
+  "candidate_fits": 128,
+  "frozen_TEST_calls": 2,
+  "source_files": 23,
+  "source_manifest_SHA256": "444aec6a9f890298a8a84737adbafe98405d0b90ae50bdac6856a5f3e6b0c0a0",
+  "worker_SHA256": "a194023e3902ae03b685434d4afa4fbeb34c673f7000fc68e490106581b3f8aa",
+  "auxiliary_masks": {
+    "Logic": {
+      "positions": 28956,
+      "eligible": 3479,
+      "unknown_previous_label": 0,
+      "layers": 64
+    },
+    "Factuality": {
+      "positions": 12132,
+      "eligible": 5098,
+      "unknown_previous_label": 1,
+      "layers": 64
+    }
+  },
+  "deadline_sydney": "2026-12-01T11:19:00+11:00",
+  "TEST_finished_sydney": {
+    "Logic": "2026-12-01T10:37:59+11:00",
+    "Factuality": "2026-12-01T10:38:09+11:00"
+  },
+  "training_and_TEST_within_hour": true,
+  "all_candidate_VAL_AUROC_AP_BCE_recomputed": true,
+  "all_candidate_epoch_and_selection_checked": true,
+  "TEST_ID_label_coverage_hash_checked": true,
+  "model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+  "new_scientific_hypothesis_adopted": false
+}

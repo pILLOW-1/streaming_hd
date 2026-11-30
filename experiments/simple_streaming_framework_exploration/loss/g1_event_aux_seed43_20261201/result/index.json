@@ -1,0 +1,26 @@
+{
+  "experiment": "simple_streaming_framework_exploration/loss/g1_event_aux_seed43_20261201",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "outputs": 4,
+  "domains": 2,
+  "pending_domains": [],
+  "entries": [
+    {
+      "file": "Logic.json",
+      "SHA256": "5a7da84e71e430ed133bce93f629458600cfaacb8449d67f66e36102da76e67e"
+    },
+    {
+      "file": "Factuality.json",
+      "SHA256": "05181ce3c99b3e899aa95947688170964042e2d509f8c20719016a0a875c7488"
+    }
+  ],
+  "baseline_reference": "../../../references/baselines_seed43.json",
+  "matched_control": "../../../structure/previous_state_conditioned_seed43_20261130/result/index.json",
+  "TEST_model_replayed": false,
+  "auxiliary_reports": [
+    {
+      "file": "validation.json",
+      "SHA256": "06074e646f2f04425f3ec6d6a3b3a6a92d416d5bb4020d0730c853bccfc56654"
+    }
+  ]
+}
