@@ -40,6 +40,12 @@
     },
     {
       "model": "gemma_4_31b_it",
+      "domain": "Math",
+      "level": "step",
+      "file": "gemma_4_31b_it.Math.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
       "domain": "Multi-hop",
       "level": "prefix",
       "file": "gemma_4_31b_it.Multi-hop.prefix.json"
