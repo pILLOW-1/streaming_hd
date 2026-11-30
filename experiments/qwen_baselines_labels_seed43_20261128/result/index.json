@@ -1,5 +1,6 @@
 {
   "experiment_id": "qwen_baselines_labels_seed43_20261128",
+  "split_seed": 43,
   "results": [
     {
       "model": "qwen3_8_27b",
@@ -14,6 +15,13 @@
       "method": "A2",
       "level": "step",
       "file": "Math.A2.step.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Science",
+      "method": "Global Mean",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Science.global_mean.prefix.json"
     }
   ]
 }

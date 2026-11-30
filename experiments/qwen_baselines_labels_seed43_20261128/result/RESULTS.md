@@ -1,3 +1,17 @@
+# Independently accepted current seed43 baselines
+
+AUROC (%). Blank cells are unfinished. Each generator/domain fits independently; thresholds use own VAL, followed by one frozen selected TEST. Original A2 is cancelled; historical JSON records are preserved separately and excluded from these tables.
+
+## Prefix
+
+| Configuration | Math | Science | Logic | Multi-hop | Factuality |
+|---|---:|---:|---:|---:|---:|
+| Qwen Global Mean |  | **73.98** |  |  |  |
+
+Method-specific validation scope is retained in each JSON. In particular, Qwen Multi-hop Streaming Prefix records the directly approved selected-VAL recovery and immutable nonselected-VAL snapshot limitation; do not claim all nonselected VAL predictions were replayed or independently recomputed. Streaming Answer is a CPU derivation from the frozen Prefix scores, with its own Answer VAL threshold and no new fit.
+
+## Preserved historical archive
+
 # Previously completed joint A2 on seed43
 
 AUROC (%). Incomplete cells stay blank. These are existing saved results, with no new A2 training.
