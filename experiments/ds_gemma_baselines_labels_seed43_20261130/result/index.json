@@ -187,6 +187,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Multi-hop",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Multi-hop.llm_check.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Multi-hop",
       "method": "Streaming",
       "level": "prefix",
       "file": "gemma_4_31b_it.Multi-hop.prefix.json"
