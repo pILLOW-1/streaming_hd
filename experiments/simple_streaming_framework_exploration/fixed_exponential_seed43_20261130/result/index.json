@@ -1,8 +1,8 @@
 {
   "experiment": "simple_streaming_framework_exploration/fixed_exponential_seed43_20261130",
-  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
-  "outputs": 4,
-  "domains": 2,
+  "status": "PARTIAL_CURRENT_FIVE_DOMAIN_SCOPE",
+  "outputs": 6,
+  "domains": 3,
   "entries": [
     {
       "file": "Factuality.json",
@@ -11,6 +11,10 @@
     {
       "file": "Logic.json",
       "SHA256": "77455d9e778d43f36d620a34dbadd0cbb0e0e5493b9d74f9a992c40251093e76"
+    },
+    {
+      "file": "Multi-hop.json",
+      "SHA256": "9568787447e8746e2b5a34248322b2c3e5454184032f2894fc932cf806a3ce3c"
     }
   ],
   "auxiliary_reports": [
@@ -19,5 +23,21 @@
       "SHA256": "946efa6ec8d0e81ad17b47e02852fc221f358b16b2c04103a00596a99aeb2055"
     }
   ],
-  "baseline_reference": "../../references/baselines_seed43.json"
+  "baseline_reference": "../../references/baselines_seed43.json",
+  "completed_domains": [
+    "Logic",
+    "Factuality",
+    "Multi-hop"
+  ],
+  "pending_domains": [
+    "Math",
+    "Science"
+  ],
+  "requested_domains": [
+    "Math",
+    "Science",
+    "Logic",
+    "Multi-hop",
+    "Factuality"
+  ]
 }

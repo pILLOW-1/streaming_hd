@@ -1,4 +1,4 @@
-# Completed Simple Streaming: fixed exponential readouts
+# Verified Simple Streaming: fixed exponential readouts (partial five-domain scope)
 
 Updated labels, question-family random 6:2:2 seed43; training seed42. AUROC (%). Each domain independently searched64 layers using original joint VAL selection, then evaluated its selected frozen model once. External baseline results are reused without refitting.
 
@@ -6,9 +6,9 @@ Updated labels, question-family random 6:2:2 seed43; training seed42. AUROC (%).
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Streaming | **79.75** |  | 89.22 | **92.27** | 88.55 |
-| Best baseline | **79.75** | **86.34** | 90.28 | **92.27** | 88.55 |
-| Simple Streaming (fixed exponential) |  |  | **90.44** |  | **90.19** |
+| Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
+| Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
+| Simple Streaming (fixed exponential) |  |  | **90.44** | **93.52** | **90.19** |
 
 ## Prefix TEST AUROC (%)
 
@@ -16,9 +16,9 @@ Updated labels, question-family random 6:2:2 seed43; training seed42. AUROC (%).
 |---|---:|---:|---:|---:|---:|
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
 | Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | **89.05** |
-| Simple Streaming (fixed exponential) |  |  | **84.04** |  | 89.00 |
+| Simple Streaming (fixed exponential) |  |  | **84.04** | 90.78 | 89.00 |
 
-Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; the framework has only been run on Logic and Factuality. Bold uses exact values before rounding.
+Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; verified fixed-exponential results cover Logic, Factuality and Multi-hop; Math and Science remain unfinished. Bold uses exact values before rounding.
 
 | Best baseline method | Math | Science | Logic | Multi-hop | Fact |
 |---|---|---|---|---|---|

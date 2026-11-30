@@ -1,6 +1,6 @@
 # Simple Streaming: fixed exponential readouts
 
-Status: COMPLETE, independently CPU accepted. Qwen Logic and Factuality each completed64 candidate layers and one frozen selected TEST on RunPod. Both paid GPUs stopped. Other domains were not run.
+Status: PARTIAL current five-domain scope. Logic, Factuality and Multi-hop are independently CPU accepted after64 candidates and one frozen selected TEST per domain. Math and Science remain unfinished. Original Logic/Factuality results were reused without refitting.
 
 ## Motivation and configuration
 
@@ -26,7 +26,7 @@ N=(Y=1,C=1), U=(Y=0,C=1), R=(Y=0,C=0). The conditional r_t is not the final Pref
 | Parameter | Setting |
 |---|---|
 | Backbone / features | Frozen Qwen3.8-27B; verified native BF16 source hidden states; original unnormalized FP32 exponential readouts |
-| Domains | Logic, Factuality |
+| Domains | Math, Science, Logic, Multi-hop, Factuality; unfinished cells remain blank |
 | Data | Corrected labels; whole-question-family random6:2:2 seed43 |
 | Canonical full split SHA256 | eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2 |
 | Equivalent two-domain view SHA256 | 61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac |
@@ -44,9 +44,9 @@ N=(Y=1,C=1), U=(Y=0,C=1), R=(Y=0,C=0). The conditional r_t is not the final Pref
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Streaming | **79.75** |  | 89.22 | **92.27** | 88.55 |
-| Best baseline | **79.75** | **86.34** | 90.28 | **92.27** | 88.55 |
-| Simple Streaming (fixed exponential) |  |  | **90.44** |  | **90.19** |
+| Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
+| Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
+| Simple Streaming (fixed exponential) |  |  | **90.44** | **93.52** | **90.19** |
 
 ## Prefix TEST AUROC (%)
 
@@ -54,9 +54,9 @@ N=(Y=1,C=1), U=(Y=0,C=1), R=(Y=0,C=0). The conditional r_t is not the final Pref
 |---|---:|---:|---:|---:|---:|
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
 | Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | **89.05** |
-| Simple Streaming (fixed exponential) |  |  | **84.04** |  | 89.00 |
+| Simple Streaming (fixed exponential) |  |  | **84.04** | 90.78 | 89.00 |
 
-Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; the framework has only been run on Logic and Factuality. Bold uses exact values before rounding.
+Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; verified fixed-exponential results cover Logic, Factuality and Multi-hop; Math and Science remain unfinished. Bold uses exact values before rounding.
 
 | Best baseline method | Math | Science | Logic | Multi-hop | Fact |
 |---|---|---|---|---|---|
@@ -74,3 +74,7 @@ The user named this independent direction Simple Streaming after execution. The 
 The original disk-based feature loader was used for all128 candidate fits. A no-disk retained-pool loader was checked bitwise on six native TRAIN trajectories and used for selected TEST input preparation. Both use the same pooling functions and feature values. A reclaimable-file-cache admission stall was corrected without stopping a fit. Source versions and hashes are retained.
 
 Single-seed point estimates and independent joint VAL selection limit interpretation. Step differences can arise through checkpoint/layer selection; they do not prove a direct change in Step optimization or a representation mechanism. No unified motivation document was changed.
+
+## Cetus continuation
+
+Multi-hop completed all64 independent candidates and one frozen selected TEST on one RTX A5500 allocation in376 seconds. The unchanged executed two-head architecture, objective, initialization, optimizer, batch, epoch budget, joint VAL selection and threshold rules were reused. The input adapter consumed SHA-verified retained RAW FP32 exponential Step/Prefix rows directly, without history-only buffers, intermediate feature files, normalization or backbone extraction. Independent CPU validation checked all candidate VAL metrics including marginal BCE, frozen selection and thresholds, exact IDs/labels/coverage, saved hashes and all TEST metrics. [Execution extension](code/CETUS_REMAINING_EXTENSION.json).

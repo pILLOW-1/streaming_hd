@@ -1,0 +1,92 @@
+{
+  "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+  "domain": "Multi-hop",
+  "selection": {
+    "arm": "A2",
+    "domain": "Multi-hop",
+    "layer": 47,
+    "epoch": 2,
+    "metrics": {
+      "mean_AUROC": 0.9208477064052398,
+      "mean_AP": 0.7655264202377643,
+      "mean_BCE": 0.2537533715367317,
+      "step_AUROC": 0.9346328015234534,
+      "prefix_AUROC": 0.9070626112870264
+    },
+    "trained_epochs": 12,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "0b6cd62bc974a5044c8a0124cf499718f75a831ebec1351a2ab4dc8a74c034c5",
+    "val_prediction_sha256": "cf95fc65fa9789758933f41faff208ced9dee2ae416fb8f370477dcdbaaae7e3",
+    "path": "layer_47/best.pt"
+  },
+  "validated_candidates": 64,
+  "thresholds": [
+    0.26166531443595886,
+    0.47439101338386536
+  ],
+  "prediction_SHA256": "f3878351acbe33b67e8e30929168d1d2317d88258fceabbb0f3c878dca021bcc",
+  "completion_SHA256": "d03af69cb0cd2ac45e609d4a63be1346149f8251de638637d0fca186cf6c20b0",
+  "split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false,
+  "metrics": {
+    "step": {
+      "AUROC": 0.9352210124339058,
+      "AP": 0.6439604385995592,
+      "TPR_at_1pct_FPR": 0.421875,
+      "ACC": 0.9424233461500542,
+      "F1": 0.5910364145658263,
+      "precision": 0.5828729281767956,
+      "recall": 0.5994318181818182,
+      "FPR": 0.0319949147155419,
+      "TP": 422,
+      "FP": 302,
+      "TN": 9137,
+      "FN": 282,
+      "positions": 10143,
+      "positive": 704,
+      "threshold": 0.26166531443595886
+    },
+    "prefix": {
+      "AUROC": 0.9077597035763026,
+      "AP": 0.9167255503142088,
+      "TPR_at_1pct_FPR": 0.148216072024008,
+      "ACC": 0.8536922015182885,
+      "F1": 0.8826691967109425,
+      "precision": 0.8393984962406015,
+      "recall": 0.930643547849283,
+      "FPR": 0.25765983112183355,
+      "TP": 5582,
+      "FP": 1068,
+      "TN": 3077,
+      "FN": 416,
+      "positions": 10143,
+      "positive": 5998,
+      "threshold": 0.47439101338386536
+    }
+  },
+  "method": "Simple Streaming",
+  "model": "qwen3_8_27b",
+  "configuration": "fixed_exponential",
+  "canonical_full_split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "execution_identity": "simple_streaming_fixed_exponential_seed43_20261130_cetus_remaining",
+  "source_acceptance_SHA256": "da41c2d41ad95f3b8d2d11db25cd52da32aba95cdb96f6a7d5fb6b345c124739",
+  "reference_retrained": false,
+  "training_seed": 42,
+  "split_seed": 43,
+  "parameter_count": 10242,
+  "source_model_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "all_candidate_BCE_recomputed": true,
+  "matched_original_numeric_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+  "matched_original_architecture_SHA256": "5c424d3043d65aab57e2948dfc0185249a41031417fe19f4a211a382ac967109",
+  "source_raw_pool_manifest_SHA256": "8e6601d7ea2542590121db593428b3164321cce18196066e8f5539942899e701",
+  "execution": {
+    "platform": "Cetus",
+    "GPU": "RTX A5500 24GiB",
+    "fit_PBS_id": "397602.hpc-head01",
+    "CPU_acceptance_PBS_id": "397820.hpc-head01",
+    "fit_and_selected_TEST_walltime_seconds": 376,
+    "source": "Verified retained RAW FP32 fixed exponential Step/Prefix pools, no L2, no backbone forward",
+    "TEST_once": true
+  }
+}

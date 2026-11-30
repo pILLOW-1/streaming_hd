@@ -11,13 +11,21 @@
       ],
       "domains": [
         "Logic",
-        "Factuality"
+        "Factuality",
+        "Multi-hop"
       ],
-      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "status": "PARTIAL_CURRENT_FIVE_DOMAIN_SCOPE",
       "result_index": "fixed_exponential_seed43_20261130/result/index.json",
       "source": "fixed_exponential_seed43_20261130/code",
       "reference_retrained": false,
-      "TEST_model_replayed": false
+      "TEST_model_replayed": false,
+      "requested_domains": [
+        "Math",
+        "Science",
+        "Logic",
+        "Multi-hop",
+        "Factuality"
+      ]
     },
     {
       "id": "previous_state_conditioned_seed43_20261130",
