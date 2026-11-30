@@ -62,6 +62,13 @@
       "model": "gemma_4_31b_it",
       "domain": "Logic",
       "method": "Streaming",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Logic.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
+      "method": "Streaming",
       "level": "step",
       "file": "gemma_4_31b_it.Logic.step.json"
     },

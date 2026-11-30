@@ -15,5 +15,5 @@ AUROC (%). Blank cells are incomplete. Each generator has its own dataset; bold 
 |---|---:|---:|---:|---:|---:|
 | DS-L8 LLM-Check |  |  | 87.37 | **71.24** |  |
 | DS-L8 Streaming |  |  | **94.13** |  | **76.72** |
-| Gemma-4-31B Streaming | **87.71** |  |  | **93.47** | **88.77** |
+| Gemma-4-31B Streaming | **87.71** |  | **83.56** | **93.47** | **88.77** |
 
