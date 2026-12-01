@@ -1,5 +1,5 @@
 {
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configurations": [
     "PrefixAdapterOnly",
     "PrefixAdapterResidual"
@@ -11,8 +11,18 @@
   "results": [
     {
       "configuration": "PrefixAdapterOnly",
+      "domain": "Logic",
+      "path": "PrefixAdapterOnly/Logic.json"
+    },
+    {
+      "configuration": "PrefixAdapterOnly",
       "domain": "Factuality",
       "path": "PrefixAdapterOnly/Factuality.json"
+    },
+    {
+      "configuration": "PrefixAdapterResidual",
+      "domain": "Logic",
+      "path": "PrefixAdapterResidual/Logic.json"
     },
     {
       "configuration": "PrefixAdapterResidual",
@@ -20,8 +30,8 @@
       "path": "PrefixAdapterResidual/Factuality.json"
     }
   ],
-  "accepted_candidates": 128,
-  "TEST_executions": 2,
+  "accepted_candidates": 256,
+  "TEST_executions": 4,
   "TEST_model_replayed": false,
   "reference_retrained": false,
   "unrequested_domains": [

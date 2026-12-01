@@ -4,8 +4,8 @@ Isolate Step from token adaptation, then test an additional zero-initialized Pre
 
 | Configuration | Step | Conditional Prefix logit | Weight decay | Status |
 |---|---|---|---|---|
-| A: Prefix adapter only | Original frozen pool e_t | wP^T adapted_prefix+betaP | All1e-4 | Fact accepted; Logic running |
-| A+B: Prefix adapter residual | Original frozen pool e_t | wP^T c_t+betaP+wResidual^T adapted_prefix | Adapter/residual1e-3; others1e-4 | Fact accepted; Logic running |
+| A: Prefix adapter only | Original frozen pool e_t | wP^T adapted_prefix+betaP | All1e-4 | Logic/Fact accepted |
+| A+B: Prefix adapter residual | Original frozen pool e_t | wP^T c_t+betaP+wResidual^T adapted_prefix | Adapter/residual1e-3; others1e-4 | Logic/Fact accepted |
 
 The backbone and original exponential pooling weights are frozen; original linear head parameters remain trainable. Adapted Prefix uses rank64 h+U GELU(Vh) and query score .003*j+uP^T adapted_h. Only the Prefix conditional branch trains the adapter. No true history labels enter the forward pass. Controls reuse fixed exponential and previously accepted shared-adapter dual-query results, without retraining.
 
@@ -29,8 +29,8 @@ The backbone and original exponential pooling weights are frozen; original linea
 | Best baseline | 79.75 | 86.34 | 90.28 | 92.27 | 88.55 |
 | Simple Streaming (fixed exponential) | 79.53 |  | 90.44 | 93.52 | 90.19 |
 | Simple Streaming (shared adapter, dual queries) |  |  | 89.25 |  | 88.97 |
-| Simple Streaming (Prefix adapter only) |  |  |  |  | 90.07 |
-| Simple Streaming (Prefix adapter residual) |  |  |  |  | 90.19 |
+| Simple Streaming (Prefix adapter only) |  |  | 90.98 |  | 90.07 |
+| Simple Streaming (Prefix adapter residual) |  |  | 91.22 |  | 90.19 |
 
 ## Prefix TEST AUROC (%)
 
@@ -40,7 +40,7 @@ The backbone and original exponential pooling weights are frozen; original linea
 | Best baseline | 67.72 | 73.98 | 83.96 | 91.64 | 89.05 |
 | Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
 | Simple Streaming (shared adapter, dual queries) |  |  | 84.61 |  | 89.05 |
-| Simple Streaming (Prefix adapter only) |  |  |  |  | 87.83 |
-| Simple Streaming (Prefix adapter residual) |  |  |  |  | 88.26 |
+| Simple Streaming (Prefix adapter only) |  |  | 84.99 |  | 87.83 |
+| Simple Streaming (Prefix adapter residual) |  |  | 81.82 |  | 88.26 |
 
 Missing domain cells are unrequested for this run. Controls reused without retraining. No additional detector replay, mechanism claim or motivation-document adoption.

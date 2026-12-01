@@ -1,0 +1,25 @@
+{
+  "domain": "Logic",
+  "configuration": "Prefix adapter only",
+  "history": "Any earlier retained Prefix=1; excludes current; full positive pool fixed",
+  "prediction_SHA256": "1c6e36a3b6f60934bc75c56ab96b6e147385daf2c07dd786e05f0f7edfe35b64",
+  "levels": {
+    "step": {
+      "overall": 0.9097999460944635,
+      "A_pre": 0.9382686722885561,
+      "A_post": 0.8461532453941254,
+      "positive_pool": 123,
+      "negative_pre": 6982,
+      "negative_post": 3123
+    },
+    "prefix": {
+      "overall": 0.8499057840798175,
+      "A_pre": 0.9196780797412105,
+      "A_post": 0.5940128617488174,
+      "positive_pool": 1355,
+      "negative_pre": 6972,
+      "negative_post": 1901
+    }
+  },
+  "U_R_prefix_post": 0.5938035859458795
+}

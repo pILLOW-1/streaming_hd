@@ -1,5 +1,5 @@
 {
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "model": "Qwen3.8-27B",
   "domains": [
     "Logic",
@@ -104,8 +104,8 @@
     "PrefixAdapterResidual": 675842
   },
   "resume_requires_new_user_instruction": false,
-  "actual_training_fits": 128,
-  "actual_TEST_executions": 2,
+  "actual_training_fits": 256,
+  "actual_TEST_executions": 4,
   "GPU_runtime_gate": "PASS",
   "CPU_source_node": "NOT_AUTHORIZED_NOT_USED",
   "resumed": "2026-12-02T09:54:42.996635+11:00",
