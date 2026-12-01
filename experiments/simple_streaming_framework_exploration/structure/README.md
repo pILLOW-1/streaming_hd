@@ -27,8 +27,8 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | Simple Streaming (Step + Prefix conditioned) |  |  | 90.81 |  | 90.18 |
 | BoundedMaxPrefix |  |  | 89.85 |  | 90.33 |
 | RelativeStepW3 |  |  | 90.12 |  | 89.56 |
-| Simple Streaming (Prefix-only history PoE) |  |  | 90.74 |  | 90.19 |
 | Simple Streaming (history PoE) |  |  | **91.20** |  | 89.30 |
+| Simple Streaming (Prefix-only history PoE) |  |  | 90.74 |  | 90.19 |
 
 ## Prefix TEST AUROC (%)
 
@@ -43,8 +43,8 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | Simple Streaming (Step + Prefix conditioned) |  |  | 84.83 |  | **89.87** |
 | BoundedMaxPrefix |  |  | 83.26 |  | 87.50 |
 | RelativeStepW3 |  |  | 84.07 |  | 88.83 |
-| Simple Streaming (Prefix-only history PoE) |  |  | 84.32 |  | 88.53 |
 | Simple Streaming (history PoE) |  |  | 84.38 |  | 88.44 |
+| Simple Streaming (Prefix-only history PoE) |  |  | 84.32 |  | 88.53 |
 
 
 Best baseline includes Streaming and excludes this framework and A2. It is the per-domain/task maximum over accepted baseline results, not one model. Blank cells remain unfinished. [Baseline provenance](../references/baselines_seed43.json); [fixed Simple control](../fixed_exponential_seed43_20261130/README.md). No new execution is authorized by this index.

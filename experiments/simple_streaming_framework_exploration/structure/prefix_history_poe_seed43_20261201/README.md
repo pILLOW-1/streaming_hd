@@ -38,3 +38,12 @@ History Prefix BCE is masked by Y=0 and averaged over the full position batch. O
 | Simple Streaming (Prefix-only history PoE) | 61.34 |  | 84.04 | 90.78 | 89.00 |
 
 Logic/Fact: 128 independent candidates and two frozen TEST evaluations passed saved-prediction CPU acceptance. Other domains were not requested for this run. No new reference training, extra model replay, mechanism claim or motivation-document adoption.
+
+## Fixed-positive-pool history diagnostics
+
+History means an earlier retained Prefix label is1, excluding the current position. Keep all task positives; split only negatives by history. AUROC in percent, saved TEST predictions only.
+
+| Domain | Step A_pre | Step A_post | Prefix A_pre | Prefix A_post |
+|---|---:|---:|---:|---:|
+| Logic | 93.34 | 84.94 | 92.58 | 54.05 |
+| Factuality | 93.17 | 87.49 | 93.16 | 69.91 |

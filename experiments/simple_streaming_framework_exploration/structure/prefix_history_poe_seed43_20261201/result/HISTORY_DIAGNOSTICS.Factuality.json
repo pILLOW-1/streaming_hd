@@ -1,0 +1,25 @@
+{
+  "domain": "Factuality",
+  "configuration": "Prefix-only PoE",
+  "history": "Any earlier retained Prefix=1; excludes current; full positive pool fixed",
+  "prediction_SHA256": "18ed09a5b446e4cd44745729f73bcc84538bf74ca6a57557fee270043ae4cbb4",
+  "levels": {
+    "step": {
+      "overall": 0.9019091932096158,
+      "A_pre": 0.9316685729944836,
+      "A_post": 0.8748965830498943,
+      "positive_pool": 404,
+      "negative_pre": 1662,
+      "negative_post": 1831
+    },
+    "prefix": {
+      "overall": 0.8852687803702153,
+      "A_pre": 0.9315665049147692,
+      "A_post": 0.6990640634063526,
+      "positive_pool": 1833,
+      "negative_pre": 1653,
+      "negative_post": 411
+    }
+  },
+  "U_R_prefix_post": 0.6986850416894397
+}
