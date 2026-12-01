@@ -1,0 +1,84 @@
+[
+  {
+    "domain": "Logic",
+    "reference_source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Logic.json",
+    "reference_SHA256": "77455d9e778d43f36d620a34dbadd0cbb0e0e5493b9d74f9a992c40251093e76",
+    "TEST_AUROC": {
+      "step": {
+        "AUROC": 0.907420861442657,
+        "AP": 0.21099071255186902,
+        "positions": 10228,
+        "positive": 123,
+        "negative": 10105
+      },
+      "prefix": {
+        "AUROC": 0.8432464173621788,
+        "AP": 0.4509248048259323,
+        "positions": 10228,
+        "positive": 1355,
+        "negative": 8873
+      }
+    },
+    "fixed_AUROC": {
+      "step": {
+        "AUROC": 0.9043747963456874,
+        "AP": 0.1893659568632628,
+        "positions": 10228,
+        "positive": 123,
+        "negative": 10105
+      },
+      "prefix": {
+        "AUROC": 0.8404362003723722,
+        "AP": 0.46611933707542463,
+        "positions": 10228,
+        "positive": 1355,
+        "negative": 8873
+      }
+    },
+    "delta_AUROC_percentage_points": {
+      "step": 0.30460650969695857,
+      "prefix": 0.28102169898065466
+    }
+  },
+  {
+    "domain": "Factuality",
+    "reference_source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Factuality.json",
+    "reference_SHA256": "b1b55012e28054c8f0033454704e3da640adb71314ec7d754ed2d685c0380558",
+    "TEST_AUROC": {
+      "step": {
+        "AUROC": 0.9019091932096158,
+        "AP": 0.5184457423663572,
+        "positions": 3897,
+        "positive": 404,
+        "negative": 3493
+      },
+      "prefix": {
+        "AUROC": 0.8852687803702153,
+        "AP": 0.823850695741277,
+        "positions": 3897,
+        "positive": 1833,
+        "negative": 2064
+      }
+    },
+    "fixed_AUROC": {
+      "step": {
+        "AUROC": 0.9019091932096158,
+        "AP": 0.5184457423663572,
+        "positions": 3897,
+        "positive": 404,
+        "negative": 3493
+      },
+      "prefix": {
+        "AUROC": 0.8900011418566589,
+        "AP": 0.8330898082596973,
+        "positions": 3897,
+        "positive": 1833,
+        "negative": 2064
+      }
+    },
+    "delta_AUROC_percentage_points": {
+      "step": 0.0,
+      "prefix": -0.4732361486443626
+    }
+  }
+]

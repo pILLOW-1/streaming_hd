@@ -1,0 +1,18 @@
+{
+  "scope": "Bounded semantic review of this experiment record, not an ARA Level2 seal",
+  "configuration": "Simple Streaming (Prefix-only history PoE)",
+  "evidence_relevance": "Two corrected-seed43 held-out domains; saved-prediction checks reproduce all64candidate VAL rankings and frozen TEST metrics. Full source/state and input causality checks passed.",
+  "falsifiability": "Matched fixed-exponential controls are retained; aggregate AUROC gains or losses can reject simple performance expectations. Recovery-specific mechanism is not established by aggregate AUROC.",
+  "scope_calibration": "One model, one split/seed and two domains; no cross-domain generalization, statistical significance or bias-removal mechanism claim.",
+  "argument_coherence": "A separately supervised history prior changes the combined training score while preserving the feature construction. History priors remain at inference; this is not residual-only inference. Historical pooled features are not a proven pure nuisance channel.",
+  "exploration_integrity": "Domains and128candidates were frozen before training; joint VAL selection and once-only TEST preserved. Report all gains and losses; additional Prefix-only arm was explicitly requested by the user.",
+  "methodological_rigor": "Batch, optimizer, frozen readouts and common main-head initialization matched. Extra heads use zero initialization and isolated auxiliary gradients. Final Step metrics may change through joint layer/epoch selection even when the Step formula is unchanged.",
+  "mechanism_claim": false,
+  "additional_inference": false,
+  "motivation_document_updated": false,
+  "remaining_limits": [
+    "No multi-seed replication or uncertainty intervals",
+    "No independent evidence that the learned prior isolates only error-history amount",
+    "No correction/inheritance-specific explanation inferred from aggregate AUROC"
+  ]
+}

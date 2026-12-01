@@ -131,17 +131,16 @@
         "Qwen3.8-27B"
       ],
       "domains": [
+        "Logic",
         "Factuality"
       ],
-      "pending_domains": [
-        "Logic"
-      ],
+      "pending_domains": [],
       "unrequested_domains": [
         "Math",
         "Science",
         "Multi-hop"
       ],
-      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
       "specification": "prefix_history_poe_seed43_20261201/README.md",
       "source": "prefix_history_poe_seed43_20261201/code",
       "result_index": "prefix_history_poe_seed43_20261201/result/index.json",

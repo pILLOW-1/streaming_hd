@@ -1,5 +1,5 @@
 {
-  "status": "RUNNING_AUTOMATIC_CONTINUATION",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configuration": "Simple Streaming (Prefix-only history PoE)",
   "model": "Qwen",
   "domains": [
@@ -94,5 +94,10 @@
   "runtime_worker_SHA256": "7ce9caef6c944daa838c70e3ef70045bdf3f5244759e3f9ec311d67b50f7b6f1",
   "shared_owned_cards_with": "history_poe_seed43_20261201",
   "new_cards_created": 0,
-  "inherited_configuration_created": "2026-12-01T20:33:18.149791+11:00"
+  "inherited_configuration_created": "2026-12-01T20:33:18.149791+11:00",
+  "unrequested_domains": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
 }
