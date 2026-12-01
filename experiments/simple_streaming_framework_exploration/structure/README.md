@@ -11,6 +11,7 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | step_and_prefix_conditioned_seed43_20261130 | Step and Prefix state-conditioned branches | Qwen Factuality, Logic | Complete independently accepted | [Experiment](step_and_prefix_conditioned_seed43_20261130/README.md), [results](step_and_prefix_conditioned_seed43_20261130/result/RESULTS.md) |
 | previous_state_full_gradient_seed43_20261130 | Full recurrent gradients | Qwen Factuality, Logic | Complete independently accepted | [Experiment](previous_state_full_gradient_seed43_20261130/README.md), [results](previous_state_full_gradient_seed43_20261130/result/RESULTS.md) |
 | bounded_memory_relative_step_seed43_20261201 | Bounded max-q Prefix and W=3 relative Step, independent fixed-exponential modifications | Qwen Logic, Fact | Independently CPU accepted | [Results](bounded_memory_relative_step_seed43_20261201/result/RESULTS.md) |
+| history_poe_seed43_20261201 | Previous-Prefix history PoE with isolated BCE supervision | Qwen Logic, Fact | Accepted: Factuality | [Results](history_poe_seed43_20261201/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -25,6 +26,7 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | Simple Streaming (Step + Prefix conditioned) |  |  | 90.81 |  | 90.18 |
 | BoundedMaxPrefix |  |  | 89.85 |  | 90.33 |
 | RelativeStepW3 |  |  | 90.12 |  | 89.56 |
+| Simple Streaming (history PoE) |  |  |  |  | 89.30 |
 
 ## Prefix TEST AUROC (%)
 
@@ -39,6 +41,7 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | Simple Streaming (Step + Prefix conditioned) |  |  | 84.83 |  | **89.87** |
 | BoundedMaxPrefix |  |  | 83.26 |  | 87.50 |
 | RelativeStepW3 |  |  | 84.07 |  | 88.83 |
+| Simple Streaming (history PoE) |  |  |  |  | 88.44 |
 
 
 Best baseline includes Streaming and excludes this framework and A2. It is the per-domain/task maximum over accepted baseline results, not one model. Blank cells remain unfinished. [Baseline provenance](../references/baselines_seed43.json); [fixed Simple control](../fixed_exponential_seed43_20261130/README.md). No new execution is authorized by this index.

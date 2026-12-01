@@ -1,0 +1,38 @@
+# Previous-Prefix history PoE
+
+Ask whether separately supervised historical priors change the main heads' training signal while preserving fixed-exponential readouts and valid ordered state probabilities.
+
+| Configuration | Main heads | History branches | Loss | Status |
+|---|---|---|---|---|
+| Simple Streaming (history PoE) | Original fixed-exponential linear Step/conditional Prefix, bitwise matched initialization | Two zero-initialized linear heads on previous ORIGINAL Step Prefix pool; CE gradients stopped | Three-state CE plus two history BCE terms | Fact independently accepted; Logic running |
+
+History Prefix BCE is masked by Y=0 and averaged over the full position batch. Both priors participate during training and inference. No true history labels enter forward computation. The previous input is zero only at original Step0; gaps in supervised retained positions must not shift the preceding original Step. No MIL, HaMI, explicit A2 memory, recovery loss, prior removal at TEST or new sampling policy.
+
+| Training parameter | Value |
+|---|---|
+| Model / data | Frozen Qwen3.8-27B, corrected whole-question-family random622 seed43 |
+| Domains / candidates | Logic, Factuality; layers1-64 independently |
+| Batch / optimizer | 256 positions; Adam lr.001 wd.0001 |
+| Seed / epochs / patience | 42 / 100 / 10 |
+| Pooling | Step fixed3, Prefix fixed.003; original raw unnormalized features |
+| Initialization | Original two main heads exactly matched, then history weights/biases zero |
+| Selection | Joint VAL mean AUROC, AP, lower marginal BCE |
+| TEST | One selected frozen model/domain |
+
+## Step TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Streaming | 79.75 |  | 89.22 | 92.27 | 88.55 |
+| Best baseline | 79.75 | 86.34 | 90.28 | 92.27 | 88.55 |
+| Simple Streaming (fixed exponential) | 79.53 |  | 90.44 | 93.52 | 90.19 |
+| Simple Streaming (history PoE) |  |  |  |  | 89.30 |
+
+## Prefix TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Streaming | 67.72 |  | 83.96 | 91.64 | 88.89 |
+| Best baseline | 67.72 | 73.98 | 83.96 | 91.64 | 89.05 |
+| Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
+| Simple Streaming (history PoE) |  |  |  |  | 88.44 |

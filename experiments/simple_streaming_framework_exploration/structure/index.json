@@ -99,6 +99,29 @@
       "result_index": "bounded_memory_relative_step_seed43_20261201/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "history_poe_seed43_20261201",
+      "configuration": "Simple Streaming (history PoE)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Factuality"
+      ],
+      "pending_domains": [
+        "Math",
+        "Science",
+        "Logic",
+        "Multi-hop"
+      ],
+      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "history_poe_seed43_20261201/README.md",
+      "source": "history_poe_seed43_20261201/code",
+      "result_index": "history_poe_seed43_20261201/result/index.json",
+      "matched_control": "../fixed_exponential_seed43_20261130/result/index.json",
+      "TEST_model_replayed": false,
+      "reference_retrained": false
     }
   ]
 }
