@@ -30,6 +30,25 @@
       "pending_domains": [
         "Science"
       ]
+    },
+    {
+      "id": "bounded_memory_relative_step_seed43_20261201",
+      "configurations": [
+        "BoundedMaxPrefix",
+        "RelativeStepW3"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "matched_control": "Simple Streaming (fixed exponential)",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "structure/bounded_memory_relative_step_seed43_20261201/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",

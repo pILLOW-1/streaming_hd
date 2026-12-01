@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "configurations": [
+    "BoundedMaxPrefix",
+    "RelativeStepW3"
+  ],
+  "results": [
+    {
+      "configuration": "BoundedMaxPrefix",
+      "domain": "Logic",
+      "path": "BoundedMaxPrefix/Logic.json"
+    },
+    {
+      "configuration": "BoundedMaxPrefix",
+      "domain": "Factuality",
+      "path": "BoundedMaxPrefix/Factuality.json"
+    },
+    {
+      "configuration": "RelativeStepW3",
+      "domain": "Logic",
+      "path": "RelativeStepW3/Logic.json"
+    },
+    {
+      "configuration": "RelativeStepW3",
+      "domain": "Factuality",
+      "path": "RelativeStepW3/Factuality.json"
+    }
+  ],
+  "candidates": 256,
+  "TEST_executions": 4,
+  "TEST_model_replayed": false,
+  "reference_retrained": false
+}

@@ -1,0 +1,64 @@
+{
+  "status": "PASS_EXPERIMENT_NUMERIC_AND_PROTOCOL_CHECKS",
+  "source_identity": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact split43; unchanged native feature contracts"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "arms": [
+      {
+        "arm": "BoundedMaxPrefix",
+        "parameters": 10243,
+        "gate": "PASS"
+      },
+      {
+        "arm": "RelativeStepW3",
+        "parameters": 15362,
+        "gate": "PASS"
+      }
+    ],
+    "trajectory_reset": true,
+    "relative_window": 3,
+    "relative_denominator": 3,
+    "zero_padded_history": true,
+    "inclusive_max": true,
+    "max_gradient_detached": false,
+    "worker_SHA256": "6a6a813b7adde6e3d267009a1d544ccf910a4a01382c96c34fb81f36ef71c0ab",
+    "native_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+    "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+  },
+  "return_receipt": {
+    "path": "/workspace/qwen_relation/results/bounded_memory_relative_step_seed43_20261201/returned_complete.tar.gz",
+    "bytes": 81393357,
+    "SHA256": "e4770387c4d7b03d7b9dab7e4c786b38388e03900f4c57ff0906e90121b2a2b2"
+  },
+  "teardown_status": "ALL_OWNED_PODS_TERMINATED_AFTER_FULL_ARTIFACT_RETURN",
+  "owned_cards_terminated": 2,
+  "original_volume_preserved": true,
+  "checked": [
+    "256 independent candidate checkpoint and VAL prediction hashes",
+    "VAL sample ID/label/coverage equality and AUROC/AP reconstruction",
+    "joint VAL rank and F1 threshold selection",
+    "4 frozen TEST saved arrays: ID/label/coverage/hash/AUROC/AP/order bounds",
+    "native source and split hashes; causal trajectory resets; gradients; zero-relative initialization"
+  ],
+  "additional_VAL_TEST_inference": false,
+  "mechanism_claim": false,
+  "motivation_document_updated": false
+}
