@@ -11,8 +11,8 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | DS-L8 Streaming | **85.88** | **87.50** | **90.82** | **87.17** | **84.79** |
 | Gemma-4-31B Global Mean | 72.72 |  | 76.66 | 77.92 | 78.86 |
 | Gemma-4-31B HaMI |  |  | **90.35** |  | **88.11** |
-| Gemma-4-31B SAPLMA |  |  |  | **89.34** | 84.98 |
-| Gemma-4-31B Streaming | **85.51** | **80.95** | 87.35 | 87.51 | 86.60 |
+| Gemma-4-31B SAPLMA | **86.02** |  |  | **89.34** | 84.98 |
+| Gemma-4-31B Streaming | 85.51 | **80.95** | 87.35 | 87.51 | 86.60 |
 
 ## Prefix
 
