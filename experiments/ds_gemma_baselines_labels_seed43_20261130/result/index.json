@@ -173,6 +173,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Factuality",
+      "method": "Global Mean",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Factuality.global_mean.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Factuality",
       "method": "HaMI",
       "level": "step",
       "file": "gemma_4_31b_it.Factuality.hami.step.json"
