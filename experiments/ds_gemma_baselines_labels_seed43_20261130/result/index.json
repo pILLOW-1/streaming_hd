@@ -194,6 +194,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Logic",
+      "method": "HaMI",
+      "level": "step",
+      "file": "gemma_4_31b_it.Logic.hami.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
       "method": "ICR Probe",
       "level": "prefix",
       "file": "gemma_4_31b_it.Logic.icr_probe.prefix.json"
