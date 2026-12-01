@@ -133,6 +133,31 @@
       "matched_control": "fixed_exponential_seed43_20261130/result/index.json",
       "TEST_model_replayed": false,
       "reference_retrained": false
+    },
+    {
+      "id": "prefix_history_poe_seed43_20261201",
+      "configuration": "Simple Streaming (Prefix-only history PoE)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Factuality"
+      ],
+      "pending_domains": [
+        "Logic"
+      ],
+      "unrequested_domains": [
+        "Math",
+        "Science",
+        "Multi-hop"
+      ],
+      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "structure/prefix_history_poe_seed43_20261201/README.md",
+      "source": "structure/prefix_history_poe_seed43_20261201/code",
+      "result_index": "structure/prefix_history_poe_seed43_20261201/result/index.json",
+      "matched_control": "fixed_exponential_seed43_20261130/result/index.json",
+      "TEST_model_replayed": false,
+      "reference_retrained": false
     }
   ],
   "structure_index": "structure/index.json",
