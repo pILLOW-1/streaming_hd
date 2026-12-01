@@ -1,0 +1,121 @@
+{
+  "status": "PASS_EXPERIMENT_NUMERIC_AND_PROTOCOL_CHECKS",
+  "source_identity": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact split43; unchanged native feature contracts"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "fused_exact_exponential": true,
+    "parameters": 10244,
+    "learnable_scalars": 2,
+    "initialization": [
+      3.0,
+      0.003
+    ],
+    "parameterization": "direct unconstrained",
+    "coefficient_gradients_match_reference": true,
+    "negative_and_zero_coefficients_valid": true,
+    "native_pool_max_abs_error": 4.76837158203125e-07,
+    "pool_max_abs_error": 4.76837158203125e-07,
+    "gradient_max_abs_error": 0.0001220703125,
+    "causality": true,
+    "all_original_visible_tokens": true,
+    "worker_SHA256": "e2d8171d83f9a65c1b2c4813630381daa77dc5c22f704c0299ad6bfeb6c9fbb0",
+    "native_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+    "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+  },
+  "runtime_implementation_gates": {
+    "status": "REFERENCE_GRADIENT_AND_CAUSALITY_GATES_PASS_WITH_INITIAL_ADMISSION_FAILURE_DOCUMENTED",
+    "initial_admission": [
+      {
+        "layer": 4,
+        "initial_log_SHA256": "984dab0f1cbaebf3d4d6a0d8c13e948108989a085a6a2494504574b6d925d7fe",
+        "initial_completed_epochs": 0,
+        "CUDA_OOM": true,
+        "bytes": 1751
+      },
+      {
+        "layer": 5,
+        "initial_log_SHA256": "1cee3cae496da253b69fce37981b90bbc747ddfb16453246c89452ede9747425",
+        "initial_completed_epochs": 0,
+        "CUDA_OOM": true,
+        "bytes": 1358
+      },
+      {
+        "layer": 6,
+        "initial_log_SHA256": "71ab56eceb3b3fe9e2fc07b9d3d7da382a785dc65c9c7a7bb8f08f99709fa17b",
+        "initial_completed_epochs": 0,
+        "CUDA_OOM": true,
+        "bytes": 1752
+      }
+    ],
+    "fused_kernel_gate": {
+      "status": "PASS",
+      "max_pool_abs_error": 1.0132789611816406e-06,
+      "max_scalar_gradient_abs_error": 0.000347137451171875,
+      "algebraically_identical": true,
+      "FP32_reduction_order_changes": true,
+      "negative_zero_positive_coefficients": true
+    },
+    "native_model_gate": {
+      "status": "PASS",
+      "fused_exact_exponential": true,
+      "parameters": 10244,
+      "learnable_scalars": 2,
+      "initialization": [
+        3.0,
+        0.003
+      ],
+      "parameterization": "direct unconstrained",
+      "coefficient_gradients_match_reference": true,
+      "negative_and_zero_coefficients_valid": true,
+      "native_pool_max_abs_error": 4.76837158203125e-07,
+      "pool_max_abs_error": 4.76837158203125e-07,
+      "gradient_max_abs_error": 0.0001220703125,
+      "causality": true,
+      "all_original_visible_tokens": true,
+      "worker_SHA256": "e2d8171d83f9a65c1b2c4813630381daa77dc5c22f704c0299ad6bfeb6c9fbb0",
+      "native_worker_SHA256": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+    },
+    "worker_versions": {
+      "worker_v1.py": "65c5381de0e8f19281a833fab0b29c90d15acd7a2e083308d70bedeba4120ac6",
+      "worker.py": "e2d8171d83f9a65c1b2c4813630381daa77dc5c22f704c0299ad6bfeb6c9fbb0",
+      "exponential_pool.py": "fef91000f68bea639b041e0ed2f4ca23a1c270ad8000d336639fd32f949b9679"
+    },
+    "healthy_first_three_Logic_fits_preserved": true,
+    "per_fit_source_identity": "Use immutable resume.pt pins captured at fit entry; RESOURCE_PROFILE runtime_worker_SHA256 historically read live file after deployment and is not sufficient for first-wave runtime identity",
+    "no_accepted_candidate_repeated": true
+  },
+  "return_receipt": {
+    "path": "/workspace/qwen_relation/results/learnable_exponential_seed43_20261201/returned_complete.tar.gz",
+    "bytes": 36221728,
+    "SHA256": "e92af7828805fc7843b074a9669662ec1f94ac0e97925ad8bb529eacafbccbb1"
+  },
+  "teardown_status": "ALL_OWNED_PODS_TERMINATED_AFTER_FULL_ARTIFACT_RETURN",
+  "owned_cards_terminated": 4,
+  "original_volume_preserved": true,
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false,
+  "mechanism_claim": false,
+  "motivation_document_updated": false,
+  "runtime_source_pin_limitation": "SOURCE_IDENTITY_CLARIFICATION.json",
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE"
+}

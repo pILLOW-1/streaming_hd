@@ -1,0 +1,53 @@
+{
+  "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+  "domain": "Factuality",
+  "method": "LearnableExponential",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9019233658264194,
+      "AP": 0.5183564026720409,
+      "positions": 3897,
+      "positive": 404,
+      "negative": 3493
+    },
+    "prefix": {
+      "AUROC": 0.8897053692637562,
+      "AP": 0.8335430894890568,
+      "positions": 3897,
+      "positive": 1833,
+      "negative": 2064
+    }
+  },
+  "selection": {
+    "arm": "LearnableExponential",
+    "domain": "Factuality",
+    "layer": 47,
+    "epoch": 3,
+    "metrics": {
+      "mean_AUROC": 0.8929464272816654,
+      "mean_AP": 0.6727051043849887,
+      "mean_BCE": 0.31475231718874375,
+      "step_AUROC": 0.901004462066752,
+      "prefix_AUROC": 0.8848883924965789
+    },
+    "learned_coefficients": {
+      "step": 2.981884241104126,
+      "prefix": 0.002147497609257698
+    },
+    "trained_epochs": 13,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "714a82763ebc0a62485babfab7cbf29e00ca23d81691c32a4d01f68b74aaba09",
+    "val_prediction_sha256": "ba94c48b38c20c5e13ccb476b95e017165bbad426b4f01d8e8ffad2b2ede6336",
+    "path": "layer_47/best.pt"
+  },
+  "validated_candidates": 64,
+  "thresholds": [
+    0.27591800689697266,
+    0.3009158968925476
+  ],
+  "prediction_SHA256": "4fd004e3c16c6c1c0871c432c9b1c549fbb00b02f58a21f05f34339eaaaf44b8",
+  "completion_SHA256": "41ccf82b23c1f9655e2de6f3e88d786309fce11d8ce9ac89071ad3d445f9eb98",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false
+}

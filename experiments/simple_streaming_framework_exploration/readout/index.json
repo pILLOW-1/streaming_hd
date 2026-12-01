@@ -73,6 +73,24 @@
       "matched_control": "../structure/previous_state_conditioned_seed43_20261130/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "learnable_exponential_seed43_20261201",
+      "configuration": "Simple Streaming (learnable exponential)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "matched_control": "../fixed_exponential_seed43_20261130/result/index.json",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "learnable_exponential_seed43_20261201/README.md",
+      "source": "learnable_exponential_seed43_20261201/code",
+      "result_index": "learnable_exponential_seed43_20261201/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "diagnostics": [

@@ -1,0 +1,18 @@
+{
+  "status": "RUNTIME_SOURCE_PIN_LIMITATION_DISCLOSED",
+  "affected_fit": "Factuality layer7, admitted before the pooling deployment",
+  "reason": "Source pins read the on-disk worker file after token loading. The file could change after a Python process had read its script. They are file fingerprints, not conclusive loaded-module fingerprints for the deployment overlap.",
+  "checkpoint_recorded_live_file_pin_counts": {
+    "65c5381de0e8f19281a833fab0b29c90d15acd7a2e083308d70bedeba4120ac6": 9,
+    "e2d8171d83f9a65c1b2c4813630381daa77dc5c22f704c0299ad6bfeb6c9fbb0": 119
+  },
+  "saved_implementations": [
+    "worker_v1.py",
+    "worker.py + exponential_pool.py"
+  ],
+  "both_implementations_same_exponential_method_and_reference_gated": true,
+  "exact_per_fit_in_memory_version_for_overlap_not_claimed": true,
+  "selected_models": "Logic47 and Factuality47 were admitted after deployment and use the validated fused implementation",
+  "statistical_saved_prediction_acceptance_unchanged": true,
+  "no_extra_replay_or_refit": true
+}
