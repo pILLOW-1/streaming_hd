@@ -390,6 +390,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Science",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "gemma_4_31b_it.Science.global_mean.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Science",
       "method": "LLM-Check",
       "level": "prefix",
       "file": "gemma_4_31b_it.Science.llm_check.prefix.json"
