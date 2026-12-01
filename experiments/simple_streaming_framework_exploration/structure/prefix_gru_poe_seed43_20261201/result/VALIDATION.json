@@ -1,0 +1,90 @@
+{
+  "status": "PASS_EXPERIMENT_NUMERIC_AND_PROTOCOL_CHECKS",
+  "native_sources": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact split43; unchanged native feature contracts"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "proof": [
+      {
+        "width": 8,
+        "parameters": 107,
+        "extra_parameters": 89,
+        "common_main_heads_bitwise_matched": true,
+        "initial_bias_zero_restores_baseline": true,
+        "CE_history_gradients_absent": true,
+        "aux_main_gradients_absent": true,
+        "history_gradients_zero_only_at_initial_readout": true,
+        "GRU_learns_after_readout_nonzero": true,
+        "excluded_original_step_alarms_retained": true,
+        "causal_and_trajectory_reset_verified": true
+      },
+      {
+        "width": 5120,
+        "parameters": 10331,
+        "extra_parameters": 89,
+        "common_main_heads_bitwise_matched": true,
+        "initial_bias_zero_restores_baseline": true,
+        "CE_history_gradients_absent": true,
+        "aux_main_gradients_absent": true,
+        "history_gradients_zero_only_at_initial_readout": true,
+        "GRU_learns_after_readout_nonzero": true,
+        "excluded_original_step_alarms_retained": true,
+        "causal_and_trajectory_reset_verified": true
+      }
+    ],
+    "worker_SHA256": "8877af468efd4941814964a410d00484c3a4c41d0b1a776f1d9aaed4ec1c141a",
+    "reader_SHA256": "26e9ba7a10fb31800a9025ad7705cbed15e593449bc0f19caca076a08fd02eb1",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+    "Prefix_BCE_full_batch_mean": true,
+    "GRU_input_is_detached_predicted_probability": true,
+    "current_Step_alarm_included": true,
+    "no_true_history_labels_in_forward": true
+  },
+  "return_receipt": {
+    "path": "/tmp/prefix_gru_poe_seed43_20261201/transport/returned_complete.tar.gz",
+    "bytes": 36532728,
+    "SHA256": "cbbdb38b051b5627ffb71af4a3ff219d8a77c42db25b2f49d672f726ad4b0ce1",
+    "verified_files": 1063,
+    "complete_per_file_bytes_SHA256_and_coverage": true
+  },
+  "teardown": {
+    "status": "ALL_OWNED_PODS_TERMINATED_AFTER_FULL_ARTIFACT_RETURN",
+    "pods": [
+      "7gmkzzlcztl37x",
+      "x93domyt84n8w2",
+      "thc2745r3bpmdf",
+      "lrm6l0xczhito4"
+    ],
+    "actual_pod_list": [],
+    "original_volume_verified": [
+      {
+        "dataCenterId": "EU-RO-1",
+        "id": "fcsu28qkr3",
+        "name": "qwen-logic-token-bank",
+        "size": 1000
+      }
+    ],
+    "time": 1796124719.2861185
+  },
+  "TEST_model_replayed": false,
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE",
+  "additional_VAL_inference": false,
+  "mechanism_claim": false,
+  "motivation_document_updated": false
+}

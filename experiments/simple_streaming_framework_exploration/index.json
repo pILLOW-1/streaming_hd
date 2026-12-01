@@ -176,6 +176,30 @@
       "result_index": "readout/shared_adapter_dual_query_seed43_20261201/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "prefix_gru_poe_seed43_20261201",
+      "configuration": "Simple Streaming (Prefix GRU PoE)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "pending_domains": [],
+      "unrequested_domains": [
+        "Math",
+        "Science",
+        "Multi-hop"
+      ],
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "structure/prefix_gru_poe_seed43_20261201/README.md",
+      "source": "structure/prefix_gru_poe_seed43_20261201/code",
+      "result_index": "structure/prefix_gru_poe_seed43_20261201/result/index.json",
+      "matched_control": "fixed_exponential_seed43_20261130/result/index.json",
+      "TEST_model_replayed": false,
+      "reference_retrained": false
     }
   ],
   "structure_index": "structure/index.json",
