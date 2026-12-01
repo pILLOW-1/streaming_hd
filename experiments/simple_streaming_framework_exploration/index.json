@@ -200,6 +200,31 @@
       "matched_control": "fixed_exponential_seed43_20261130/result/index.json",
       "TEST_model_replayed": false,
       "reference_retrained": false
+    },
+    {
+      "id": "prefix_adapter_residual_seed43_20261201",
+      "configurations": [
+        "PrefixAdapterOnly",
+        "PrefixAdapterResidual"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "accepted_domains": [
+        "Factuality"
+      ],
+      "pending_domains": [
+        "Logic"
+      ],
+      "matched_control": "Fixed exponential -> Prefix adapter only -> Prefix adapter residual",
+      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "readout/prefix_adapter_residual_seed43_20261201/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",

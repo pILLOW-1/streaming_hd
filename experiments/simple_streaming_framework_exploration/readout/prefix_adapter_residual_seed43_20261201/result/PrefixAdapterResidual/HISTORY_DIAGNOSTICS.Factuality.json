@@ -1,0 +1,25 @@
+{
+  "domain": "Factuality",
+  "configuration": "Prefix adapter residual",
+  "history": "Any earlier retained Prefix=1; excludes current; full positive pool fixed",
+  "prediction_SHA256": "61bf4df6d1e2234c49f42ced311c4af6267d5ee72f0eda294352b7a73b14ef31",
+  "levels": {
+    "step": {
+      "overall": 0.9019091932096158,
+      "A_pre": 0.9316685729944836,
+      "A_post": 0.8748965830498943,
+      "positive_pool": 404,
+      "negative_pre": 1662,
+      "negative_post": 1831
+    },
+    "prefix": {
+      "overall": 0.8825959899685778,
+      "A_pre": 0.9305229229930932,
+      "A_post": 0.6898387629867674,
+      "positive_pool": 1833,
+      "negative_pre": 1653,
+      "negative_post": 411
+    }
+  },
+  "U_R_prefix_post": 0.690323316630315
+}

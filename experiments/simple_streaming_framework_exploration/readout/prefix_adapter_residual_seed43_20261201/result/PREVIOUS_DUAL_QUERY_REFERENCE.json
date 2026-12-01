@@ -1,0 +1,44 @@
+{
+  "Logic": {
+    "source": "experiments/simple_streaming_framework_exploration/readout/shared_adapter_dual_query_seed43_20261201/result/SharedAdapterDualQueries/Logic.json",
+    "source_SHA256": "d4d08c607b91832c60d476d06f8e46983762839e1b33b213c29065da1cfd75be",
+    "metrics": {
+      "step": {
+        "AUROC": 0.8924833958878926,
+        "AP": 0.18053030813137103,
+        "positions": 10228,
+        "positive": 123,
+        "negative": 10105
+      },
+      "prefix": {
+        "AUROC": 0.84614529837398,
+        "AP": 0.39375670610493596,
+        "positions": 10228,
+        "positive": 1355,
+        "negative": 8873
+      }
+    },
+    "retrained": false
+  },
+  "Factuality": {
+    "source": "experiments/simple_streaming_framework_exploration/readout/shared_adapter_dual_query_seed43_20261201/result/SharedAdapterDualQueries/Factuality.json",
+    "source_SHA256": "9e22bae7c1e3e9c897b901a61081bf7738a5c54eb47a88c34509ed7b354549a7",
+    "metrics": {
+      "step": {
+        "AUROC": 0.8897278290669033,
+        "AP": 0.5017852192460125,
+        "positions": 3897,
+        "positive": 404,
+        "negative": 3493
+      },
+      "prefix": {
+        "AUROC": 0.8904930389034793,
+        "AP": 0.8278246193934324,
+        "positions": 3897,
+        "positive": 1833,
+        "negative": 2064
+      }
+    },
+    "retrained": false
+  }
+}
