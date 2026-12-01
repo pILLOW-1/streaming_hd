@@ -2,5 +2,10 @@
   "analysis": "correction_auc_saved.py",
   "SHA256": "4c6b16543cde13938fdb784a439bdc4b5aa16933a72a61dc3b7ff5da205fde67",
   "model_source_unchanged_SHA256": "a194023e3902ae03b685434d4afa4fbeb34c673f7000fc68e490106581b3f8aa",
-  "no_additional_model_inference": true
+  "no_additional_model_inference": true,
+  "TRAIN_evaluation": {
+    "train_correction_eval_runpod.py": "8a5ee291b75e83af80281cc1251373575cac94ed09fe048796eaa19ee225ec80",
+    "accept_train_correction_saved.py": "718a173e71d8ab3216dd7b3137f2aafb946684ff143f9ef59c729bfd4560ed4f"
+  },
+  "TRAIN_forward_only_no_new_training_or_VAL_TEST_replay": true
 }

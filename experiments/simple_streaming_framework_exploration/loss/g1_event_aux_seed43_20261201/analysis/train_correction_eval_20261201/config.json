@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED_POD_TERMINATED",
+  "operation": "TRAIN forward evaluation only; no fit/optimizer/VAL/TEST",
+  "configurations": [
+    "Previous-state conditioned",
+    "g1 event supervision"
+  ],
+  "domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "selection": "Original frozen VAL-selected checkpoint of each configuration",
+  "GPU_cards": 1,
+  "network_volume": "fcsu28qkr3",
+  "close_when_results_returned": true
+}

@@ -1,0 +1,77 @@
+{
+  "status": "INDEPENDENT_CPU_TRAIN_CORRECTION_ACCEPTED",
+  "population": "valid original previous Prefix=1 AND current Step=0",
+  "positive": "current Prefix=0 (correction)",
+  "negative": "current Prefix=1 (continuation)",
+  "score": "1-r, r=(saved Prefix-saved Step)/(1-saved Step)",
+  "new_training": false,
+  "VAL_TEST_replayed": false,
+  "domains": {
+    "Logic": {
+      "configurations": {
+        "control": {
+          "AUROC": 0.6859711678552258,
+          "positions": 3479,
+          "correction": 644,
+          "continuation": 2835,
+          "unknown_previous_labels": 0,
+          "selection": {
+            "layer": 47,
+            "epoch": 3,
+            "checkpoint_sha256": "fae9e0d8458e5cf68afcb0a16daf74652d59fa5838de06336739d4637adc82dc"
+          },
+          "prediction_SHA256": "eef685e11e87e620390fc5ded4e1d8e917ecff308f3c93c32ead9a0280fff06d",
+          "isolated_g1_AUROC": 0.6548659721537569
+        },
+        "aux": {
+          "AUROC": 0.7122624250988641,
+          "positions": 3479,
+          "correction": 644,
+          "continuation": 2835,
+          "unknown_previous_labels": 0,
+          "selection": {
+            "layer": 48,
+            "epoch": 4,
+            "checkpoint_sha256": "75469775ec1a7c56e288312453d223f6dfa8c326beca0ed8a06a0fb44fcacdc5"
+          },
+          "prediction_SHA256": "becdbcfe56fdb8c499625e811f5a8a48724d0f2a2672706b9bbb76ce2722f08b",
+          "isolated_g1_AUROC": 0.9187167942861525
+        }
+      },
+      "delta_percentage_points": 2.6291257243638233
+    },
+    "Factuality": {
+      "configurations": {
+        "control": {
+          "AUROC": 0.8801932527402746,
+          "positions": 5098,
+          "correction": 356,
+          "continuation": 4742,
+          "unknown_previous_labels": 1,
+          "selection": {
+            "layer": 47,
+            "epoch": 4,
+            "checkpoint_sha256": "136aefc31e6983fef8065a95faf9ff152c1bcd188cda4348dc025461bb1f717c"
+          },
+          "prediction_SHA256": "595c541220fde3af28804e1adca00244c121136aca68d2c2f721dc0dddac5708",
+          "isolated_g1_AUROC": 0.8545080656244225
+        },
+        "aux": {
+          "AUROC": 0.910708277453689,
+          "positions": 5098,
+          "correction": 356,
+          "continuation": 4742,
+          "unknown_previous_labels": 1,
+          "selection": {
+            "layer": 47,
+            "epoch": 4,
+            "checkpoint_sha256": "72ae328ff6efc0f2abdd3a18dc9b6941c93f11f3b78a0e39d1d7fa6bac3cb14c"
+          },
+          "prediction_SHA256": "35736765b3eb4fffb59336f3f2c7ab28b26e98b1ec404b8e0792b3064b6239b9",
+          "isolated_g1_AUROC": 0.9361828792667959
+        }
+      },
+      "delta_percentage_points": 3.0515024713414385
+    }
+  }
+}
