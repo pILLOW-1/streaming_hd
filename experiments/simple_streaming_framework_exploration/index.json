@@ -67,6 +67,25 @@
       "result_index": "readout/learnable_exponential_seed43_20261201/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "shared_error_rejudgment_seed43_20261201",
+      "configurations": [
+        "NoRecovery",
+        "Recovery1"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "matched_control": "NoRecovery (identical reader, lambda=0)",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "readout/shared_error_rejudgment_seed43_20261201/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",

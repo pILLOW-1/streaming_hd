@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "configurations": [
+    "NoRecovery",
+    "Recovery1"
+  ],
+  "results": [
+    {
+      "configuration": "NoRecovery",
+      "domain": "Logic",
+      "path": "NoRecovery/Logic.json"
+    },
+    {
+      "configuration": "NoRecovery",
+      "domain": "Factuality",
+      "path": "NoRecovery/Factuality.json"
+    },
+    {
+      "configuration": "Recovery1",
+      "domain": "Logic",
+      "path": "Recovery1/Logic.json"
+    },
+    {
+      "configuration": "Recovery1",
+      "domain": "Factuality",
+      "path": "Recovery1/Factuality.json"
+    }
+  ],
+  "candidates": 256,
+  "TEST_executions": 4,
+  "TEST_model_replayed": false,
+  "reference_retrained": false
+}

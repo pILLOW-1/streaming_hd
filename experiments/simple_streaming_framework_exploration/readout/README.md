@@ -9,6 +9,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | learnable_prefix_step_attention_seed43_20261130 | Legacy MLP Prefix aggregation over Steps | Qwen Factuality, Logic | Complete independently accepted | [Experiment](learnable_prefix_step_attention_seed43_20261130/README.md), [results](learnable_prefix_step_attention_seed43_20261130/result/RESULTS.md) |
 | learnable_step_attention_seed43_20261130 | Legacy MLP Step aggregation | Qwen Factuality, Logic | Complete independently accepted | [Experiment](learnable_step_attention_seed43_20261130/README.md), [results](learnable_step_attention_seed43_20261130/result/RESULTS.md) |
 | learnable_exponential_seed43_20261201 | Learnable exponential coefficients initialized at 3 and 0.003 | Qwen Logic, Fact | Independently CPU accepted | [Results](learnable_exponential_seed43_20261201/result/RESULTS.md) |
+| shared_error_rejudgment_seed43_20261201 | Shared raw-token historical-error rejudgment; matched lambda=0 and lambda=1 recovery supervision | Qwen Logic, Fact | Independently CPU accepted | [Results](shared_error_rejudgment_seed43_20261201/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -23,6 +24,8 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (learnable Step aggregation) |  |  | 90.44 |  | 89.09 |
 | Simple Streaming (learnable Prefix over Steps) |  |  | 91.31 |  | 89.86 |
 | Simple Streaming (learnable exponential) |  |  | 90.75 |  | 90.19 |
+| NoRecovery |  |  | 86.46 |  | 84.28 |
+| Recovery1 |  |  | 84.57 |  | 84.36 |
 
 ## Prefix TEST AUROC (%)
 
@@ -37,6 +40,8 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (learnable Step aggregation) |  |  | 83.52 |  | 89.59 |
 | Simple Streaming (learnable Prefix over Steps) |  |  | 83.49 |  | 88.42 |
 | Simple Streaming (learnable exponential) |  |  | **84.90** |  | 88.97 |
+| NoRecovery |  |  | 80.90 |  | 87.08 |
+| Recovery1 |  |  | 79.92 |  | 87.80 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

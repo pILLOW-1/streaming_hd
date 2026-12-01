@@ -1,0 +1,16 @@
+{
+  "status": "SCOPED_EXPERIMENT_EVIDENCE_REVIEW_COMPLETE",
+  "scope": "This experiment record; not a global ARA Level-2 seal.",
+  "evidence": "256 candidate VAL arrays/checkpoints and four frozen TEST arrays independently accepted; full-state/source gates passed.",
+  "matched_comparison": "NoRecovery versus Recovery1 differs only in lambda_rec=0/1; feature loading is shared, fits remain independent.",
+  "selection": "Each arm uses its own joint VAL winner; these are comparisons of the full selection procedure, not fixed-layer causal effects.",
+  "finding": "Recovery1 raises Fact Prefix AUROC but lowers both Logic metrics; neither arm exceeds the existing fixed-exponential reference on either domain/task.",
+  "limits": [
+    "One Qwen model, one split and training seed, two domains",
+    "No statistical significance claim or mechanism conclusion",
+    "Aggregate detector AUROC does not establish whether individual historical candidates correspond to unresolved errors",
+    "No use of real history labels during inference; recovery labels only enter the training loss",
+    "No motivation-document adoption"
+  ],
+  "extra_model_replay": false
+}

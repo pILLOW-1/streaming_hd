@@ -1,0 +1,95 @@
+{
+  "status": "PASS_EXPERIMENT_NUMERIC_AND_PROTOCOL_CHECKS",
+  "source_identity": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact split43; unchanged native feature contracts"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "shared_reader": true,
+    "rank": 16,
+    "raw_features": true,
+    "causal_current_prefix": true,
+    "all_original_history_candidates": true,
+    "current_candidate_excluded_from_history": true,
+    "first_step_direct_conditional_prefix": true,
+    "lambda_arms": [
+      0,
+      1
+    ],
+    "reference_outputs_and_all_gradients": true,
+    "proof": [
+      {
+        "width": 8,
+        "max_parameter_gradient_error": 4.842877388000488e-08,
+        "parameters": 274
+      },
+      {
+        "width": 5120,
+        "max_parameter_gradient_error": 1.341104507446289e-07,
+        "parameters": 174082
+      }
+    ],
+    "worker_SHA256": "25b9e280b3eabe3367f76c2c98266e59bd2c79c96c6bc80fecb26b16cc184c24",
+    "reader_SHA256": "3aa71ba0843ff90b789325ed0b61e1f9a94763ca1700c5b768f4c8864ec9e35d",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac"
+  },
+  "return_receipt": {
+    "path": "/workspace/qwen_relation/results/shared_error_rejudgment_seed43_20261201/returned_complete.tar.gz",
+    "bytes": 682931594,
+    "SHA256": "0f2121f450a78047750d12281fd50cc670c858bfb13d8472a3c56bc522678d38"
+  },
+  "teardown_status": "ALL_OWNED_PODS_TERMINATED_AFTER_FULL_ARTIFACT_RETURN",
+  "owned_cards_terminated": 4,
+  "original_volume_preserved": true,
+  "checked": [
+    "256 independent candidate checkpoint and VAL prediction hashes",
+    "VAL sample ID/label/coverage equality and AUROC/AP reconstruction",
+    "joint VAL rank and F1 threshold selection",
+    "4 frozen TEST saved arrays: ID/label/coverage/hash/AUROC/AP/order bounds",
+    "native source and split hashes; causal all-token attention; historical candidate masks; reference outputs and all gradients"
+  ],
+  "additional_VAL_TEST_inference": false,
+  "mechanism_claim": false,
+  "motivation_document_updated": false,
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE",
+  "source_and_full_state_acceptance": "SOURCE_AND_STATE_ACCEPTANCE.json",
+  "stress_gate": {
+    "status": "PASS_SYNTHETIC_LONG_PREFIX_MULTI_QUERY_AND_RECOVERY_MASK",
+    "cases": [
+      {
+        "tokens": 257,
+        "queries": 137,
+        "output_max_abs_error": 1.7881393432617188e-07,
+        "query_gradient_max_abs_error": 5.960464477539063e-08,
+        "key_value_gradient_max_abs_error": 1.341104507446289e-07
+      },
+      {
+        "tokens": 12001,
+        "queries": 3,
+        "output_max_abs_error": 5.587935447692871e-09,
+        "query_gradient_max_abs_error": 4.190951585769653e-09,
+        "key_value_gradient_max_abs_error": 6.402842700481415e-10
+      }
+    ],
+    "independent_recovery_mask_and_per_history_normalization": true,
+    "empty_eligible_batch_rule": 0,
+    "no_backbone_or_detector_data_inference": true,
+    "reader_SHA256": "3aa71ba0843ff90b789325ed0b61e1f9a94763ca1700c5b768f4c8864ec9e35d"
+  },
+  "deadline": "Human explicitly kept four cards and allowed completion later."
+}
