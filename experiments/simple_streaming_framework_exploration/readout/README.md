@@ -36,3 +36,8 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (learnable Prefix over Steps) |  |  | 83.49 |  | 88.42 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
+
+
+## Representation diagnostics
+
+[Correction/continuation linear probes](correction_linear_probe_seed43_20261201/result/RESULTS.md) — a separate correction task, not Step/Prefix detector AUROC.

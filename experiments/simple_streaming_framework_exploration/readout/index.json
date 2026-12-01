@@ -74,5 +74,21 @@
       "reference_retrained": false,
       "TEST_model_replayed": false
     }
+  ],
+  "diagnostics": [
+    {
+      "id": "correction_linear_probe_seed43_20261201",
+      "task": "correction_vs_continuation",
+      "inputs": [
+        "e_t",
+        "c_t"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "result_index": "correction_linear_probe_seed43_20261201/result/index.json",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED"
+    }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "status": "INDEPENDENT_CPU_ACCEPTED",
+  "task": "Correction vs continuation on valid previous original Prefix1/currentStep0",
+  "positive": "correction Prefix0",
+  "selection": "VAL AUROC then AP then lower layer; same selected checkpoint on all splits",
+  "domains": {
+    "Logic": {
+      "e": {
+        "layer": 2,
+        "train": {
+          "AUROC": 1.0,
+          "AP": 1.0
+        },
+        "val": {
+          "AUROC": 0.5631149197623186,
+          "AP": 0.2876509813578254
+        },
+        "test": {
+          "AUROC": 0.5078189066400101,
+          "AP": 0.2822244134948286
+        },
+        "iterations": 100,
+        "gradient_max_abs": 0.00016767889610491693,
+        "positions": {
+          "train": 3479,
+          "val": 1151,
+          "test": 1285
+        }
+      },
+      "c": {
+        "layer": 1,
+        "train": {
+          "AUROC": 0.9968368990108121,
+          "AP": 0.9870375356541419
+        },
+        "val": {
+          "AUROC": 0.5890901006507943,
+          "AP": 0.31135558295080934
+        },
+        "test": {
+          "AUROC": 0.5787143173533338,
+          "AP": 0.314501289269021
+        },
+        "iterations": 100,
+        "gradient_max_abs": 0.0009077723952941597,
+        "positions": {
+          "train": 3479,
+          "val": 1151,
+          "test": 1285
+        }
+      }
+    },
+    "Factuality": {
+      "e": {
+        "layer": 36,
+        "train": {
+          "AUROC": 1.0,
+          "AP": 1.0
+        },
+        "val": {
+          "AUROC": 0.6429295158815245,
+          "AP": 0.15419465190743717
+        },
+        "test": {
+          "AUROC": 0.58868251227728,
+          "AP": 0.1454326879216587
+        },
+        "iterations": 100,
+        "gradient_max_abs": 1.2025520845782012e-06,
+        "positions": {
+          "train": 5098,
+          "val": 1672,
+          "test": 1482
+        }
+      },
+      "c": {
+        "layer": 39,
+        "train": {
+          "AUROC": 0.9999200308976917,
+          "AP": 0.9989418938395224
+        },
+        "val": {
+          "AUROC": 0.6979525341069139,
+          "AP": 0.23938060168784292
+        },
+        "test": {
+          "AUROC": 0.5627422492673437,
+          "AP": 0.1360528397989744
+        },
+        "iterations": 100,
+        "gradient_max_abs": 0.00034148566192016006,
+        "positions": {
+          "train": 5098,
+          "val": 1672,
+          "test": 1482
+        }
+      }
+    }
+  },
+  "candidate_probe_fits": 256,
+  "frozen_TEST_calls": 4,
+  "deadline_sydney": "2026-12-01T11:20:41+11:00",
+  "TEST_finished_sydney": [
+    "2026-12-01T11:19:03+11:00",
+    "2026-12-01T11:19:08+11:00",
+    "2026-12-01T11:19:15+11:00",
+    "2026-12-01T11:19:19+11:00"
+  ],
+  "fit_and_TEST_within_ten_minutes": true,
+  "max_iteration_reached_count": 256,
+  "solver_budget": "100 LBFGS iterations; do not imply full convergence",
+  "model_replay": false,
+  "source_worker_SHA256": "901e017485cb781159e64f322cb5afd7d1f5d6a497b8c9869151987afea78637"
+}
