@@ -1,0 +1,22 @@
+{
+  "Math": {
+    "source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Math.json",
+    "source_SHA256": "1da715ce88d34ccab08909aea72c7b6a6ba219c2de1e1bf8e685b74cf473520a",
+    "AUROC": {
+      "step": 0.795323433567563,
+      "prefix": 0.6134010787528409
+    },
+    "reference_only": true,
+    "retrained": false
+  },
+  "Multi-hop": {
+    "source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Multi-hop.json",
+    "source_SHA256": "9568787447e8746e2b5a34248322b2c3e5454184032f2894fc932cf806a3ce3c",
+    "AUROC": {
+      "step": 0.9352210124339058,
+      "prefix": 0.9077597035763026
+    },
+    "reference_only": true,
+    "retrained": false
+  }
+}
