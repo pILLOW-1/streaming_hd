@@ -1,0 +1,14 @@
+{
+  "status": "INITIALIZATION_SCOPE_DISCLOSED",
+  "original_prefix_initial_SHA256": "96fd2ceda0f9cf3a9eeacad01fcf12494fe91d04e0deffa64ebb76473cf6c608",
+  "HaMI_arm_prefix_initial_SHA256": "dab129d432313a517224adfa090282d61835010c9a6e7a7faaedc4d18e14e378",
+  "common_prefix_initial_weights_equal": false,
+  "seed": 42,
+  "initialization_rule": "Same PyTorch default initialization and fixed seed; larger Step module consumes a different number of random draws before initializing Prefix.",
+  "unchanged": [
+    "Prefix input, fixed pooling coefficient, linear head architecture, initialization distribution, objective and optimizer settings"
+  ],
+  "limitation": "Common Prefix parameters are not initialized bitwise identically. This arm compares seeded training procedures after changing Step architecture; small Prefix differences cannot be attributed exclusively to Step scoring.",
+  "model_inference": false,
+  "additional_training": false
+}

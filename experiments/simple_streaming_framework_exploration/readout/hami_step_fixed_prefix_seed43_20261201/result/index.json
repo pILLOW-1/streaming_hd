@@ -1,17 +1,21 @@
 {
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configuration": "Simple Streaming (HaMI Step + fixed Prefix)",
   "results": [
+    {
+      "domain": "Logic",
+      "path": "Logic.json"
+    },
     {
       "domain": "Factuality",
       "path": "Factuality.json"
     }
   ],
-  "accepted_candidates": 64,
-  "TEST_executions": 1,
+  "candidates": 128,
+  "TEST_executions": 2,
   "TEST_model_replayed": false,
-  "pending_domains": [
-    "Logic",
+  "reference_retrained": false,
+  "Cetus_remaining_domains": [
     "Math",
     "Science",
     "Multi-hop"

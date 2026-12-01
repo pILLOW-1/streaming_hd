@@ -1,5 +1,5 @@
 {
-  "status": "PREPARING",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configuration": "HaMIStepFixedPrefix",
   "model": "Qwen",
   "domains": [
@@ -89,5 +89,10 @@
   "split": "Corrected whole-family random622 seed43",
   "created": "2026-12-01T18:59:41.818542+11:00",
   "maximum_authorized_cards": 4,
-  "extra_two_cards": "Direct human approved prioritizing one-hour completion"
+  "extra_two_cards": "Direct human approved prioritizing one-hour completion",
+  "Cetus_remaining_domains": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
 }

@@ -118,15 +118,15 @@
         "Qwen3.8-27B"
       ],
       "domains": [
+        "Logic",
         "Factuality"
       ],
       "pending_domains": [
         "Math",
         "Science",
-        "Logic",
         "Multi-hop"
       ],
-      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
       "specification": "hami_step_fixed_prefix_seed43_20261201/README.md",
       "source": "hami_step_fixed_prefix_seed43_20261201/code",
       "result_index": "hami_step_fixed_prefix_seed43_20261201/result/index.json",

@@ -1,0 +1,153 @@
+{
+  "status": "PASS_EXPERIMENT_NUMERIC_AND_PROTOCOL_CHECKS",
+  "native_sources": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact split43; unchanged native feature contracts"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "worker_SHA256": "149e9744781d0a68064a781716aafccde731ddc65d25617c9aa13d0ca1ccc585",
+    "reader_SHA256": "eb18e9a011d9ee407c7f6902ac1aeaa5851f680cea97de96ebcb50c9fe6abba4",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+    "topk_reference": true,
+    "ordered_states": true,
+    "gradients_finite": true,
+    "BN_and_dropout_training_only": true,
+    "explicit_error_memory": false,
+    "MIL_loss": false
+  },
+  "HaMI_reference_gradient_gate": {
+    "status": "PASS_HAMI_TOPK_PROBABILITY_REFERENCE_ALL_PARAMETER_GRADIENTS",
+    "worker_SHA256": "149e9744781d0a68064a781716aafccde731ddc65d25617c9aa13d0ca1ccc585",
+    "proof": [
+      {
+        "width": 8,
+        "training": false,
+        "max_parameter_gradient_error": 5.960464477539063e-08,
+        "parameters": 3082
+      },
+      {
+        "width": 8,
+        "training": true,
+        "max_parameter_gradient_error": 5.960464477539063e-08,
+        "parameters": 3082
+      },
+      {
+        "width": 5120,
+        "training": false,
+        "max_parameter_gradient_error": 2.9802322387695312e-08,
+        "parameters": 1316866
+      },
+      {
+        "width": 5120,
+        "training": true,
+        "max_parameter_gradient_error": 1.7881393432617188e-07,
+        "parameters": 1316866
+      }
+    ],
+    "real_model_inference": false,
+    "training_BN_single_flat_batch": true,
+    "dropout_random_state_matched": true,
+    "Prefix_input_unchanged": true
+  },
+  "return_receipt": {
+    "status": "TWO_PHASE_DISJOINT_FULL_PRIVATE_ARCHIVES_BYTES_HASH_AND_FILE_COVERAGE_VERIFIED",
+    "parts": [
+      {
+        "slot": 0,
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_0.tar.gz",
+        "bytes": 59693362,
+        "SHA256": "65787dc2c116ccec1d8676f8b128457355018963f58359e53149a4889e574243"
+      },
+      {
+        "slot": 1,
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_1.tar.gz",
+        "bytes": 78511810,
+        "SHA256": "bd655d2140b4b566207e18ffcc200340392a9c3b7ad1a3547b17706da44a6e0a"
+      },
+      {
+        "slot": 2,
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_2.tar.gz",
+        "bytes": 78524845,
+        "SHA256": "6b1087367f226fda6a1c07e172c690d0ad2c8395fd7d113831d5ae536be6fc48"
+      },
+      {
+        "slot": 3,
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_3.tar.gz",
+        "bytes": 78496159,
+        "SHA256": "1ea8091a89011fd1d3564a3a8d60e0d76a9f801d031dd6bb89876e98aa95cfc6"
+      }
+    ],
+    "pre_return_receipt": {
+      "status": "COMPLETED_CANDIDATES_ONLY_PRIVATE_PRE_RETURN_VERIFIED",
+      "parts": [
+        {
+          "slot": 0,
+          "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_0.tar.gz",
+          "bytes": 567444397,
+          "SHA256": "2b455ab7ac8027e795a2043b692a350cb24aaa7d77129bbf542549f58fe86395"
+        },
+        {
+          "slot": 1,
+          "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_1.tar.gz",
+          "bytes": 547799072,
+          "SHA256": "fb87d46d8158a1fdab89caaae08b437bb9a86f67f62dd30a970fb00dc0323282"
+        },
+        {
+          "slot": 2,
+          "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_2.tar.gz",
+          "bytes": 547831528,
+          "SHA256": "284f2805a2febeb501bebcd6a8d84cf23a1b20e7ff1d55ccb13e2a3cb6cd7556"
+        },
+        {
+          "slot": 3,
+          "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_3.tar.gz",
+          "bytes": 547800256,
+          "SHA256": "42569b48467878c21fea07ea4b4aecf537948e06cfb2aada1dd39085c396badf"
+        }
+      ],
+      "files": 791,
+      "total_bytes": 2210875253
+    },
+    "files": 1064,
+    "total_bytes": 2506101429
+  },
+  "teardown": {
+    "status": "ALL_OWNED_PODS_TERMINATED_AFTER_FULL_ARTIFACT_RETURN",
+    "pods": [
+      "4k0d9yp7qnjehh",
+      "mmozclzbdnua3h",
+      "qsu6a82j0tvp6p",
+      "rwmhuykvmxr11i"
+    ],
+    "actual_pod_list": [],
+    "original_volume_verified": [
+      {
+        "dataCenterId": "EU-RO-1",
+        "id": "fcsu28qkr3",
+        "name": "qwen-logic-token-bank",
+        "size": 1000
+      }
+    ],
+    "time": 1796115028.719359
+  },
+  "TEST_model_replayed": false,
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE",
+  "additional_VAL_inference": false,
+  "mechanism_claim": false,
+  "motivation_document_updated": false
+}
