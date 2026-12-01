@@ -17,3 +17,12 @@
 | Best baseline | 67.72 | 73.98 | 83.96 | 91.64 | 89.05 |
 | Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
 | Simple Streaming (history PoE) | 61.34 |  | 84.04 | 90.78 | 89.00 |
+
+## Fixed-positive-pool history diagnostics
+
+History means an earlier retained Prefix label is1, excluding the current position. Keep all task positives; split only negatives by history. AUROC in percent, saved TEST predictions only.
+
+| Domain | Step A_pre | Step A_post | Prefix A_pre | Prefix A_post |
+|---|---:|---:|---:|---:|
+| Logic | 93.98 | 84.97 | 92.37 | 55.05 |
+| Factuality | 92.90 | 86.03 | 93.06 | 69.88 |
