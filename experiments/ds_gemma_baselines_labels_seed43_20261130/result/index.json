@@ -215,6 +215,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Factuality",
+      "method": "SAPLMA",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Factuality.saplma.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Factuality",
       "method": "Streaming",
       "level": "step",
       "file": "gemma_4_31b_it.Factuality.step.json"
