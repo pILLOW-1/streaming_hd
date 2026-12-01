@@ -14,7 +14,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
 | Qwen Global Mean |  | **73.98** |  |  |  |
-| Qwen ICR Probe |  |  |  | 80.59 |  |
+| Qwen ICR Probe |  | 73.23 |  | 80.59 |  |
 | Qwen LLM-Check | 64.85 | 71.23 |  | 73.83 |  |
 | Qwen Streaming | **67.72** |  |  | **91.64** |  |
 

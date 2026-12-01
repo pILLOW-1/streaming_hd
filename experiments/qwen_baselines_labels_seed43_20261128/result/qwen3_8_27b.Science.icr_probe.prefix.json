@@ -1,0 +1,60 @@
+{
+  "model": "qwen3_8_27b",
+  "domain": "Science",
+  "method": "ICR Probe",
+  "level": "prefix",
+  "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+  "split_seed": 43,
+  "training_seed": 42,
+  "metrics": {
+    "AUROC": 0.7323385044521454,
+    "AP": 0.6807261259032257,
+    "ACC": 0.6470696986503975,
+    "F1": 0.7229585913312694,
+    "precision": 0.6005143247478604,
+    "recall": 0.9081242024670353,
+    "FPR": 0.6214915296618115,
+    "TP": 14945,
+    "FP": 9942,
+    "TN": 6055,
+    "FN": 1512,
+    "steps": 32454,
+    "positive": 16457,
+    "negative": 15997,
+    "missing": 0,
+    "threshold": 0.38984501361846924,
+    "TPR_at_1pct_FPR": 0.017074800996536427
+  },
+  "selection": {
+    "layer": 0,
+    "feature_width": 16,
+    "recipe": {
+      "method_key": "icr_probe",
+      "level": "prefix",
+      "layers": [
+        0
+      ],
+      "seed": 42,
+      "select_weights_by_val_auroc": true,
+      "score_sign": 1,
+      "selection_tie_breaker": "VAL_BCE",
+      "icr_singleton_policy": "merge_final_17",
+      "direct_human_exception_SHA256": "2cd5e9fdb4a10fc8055ed28a9477bdd36266f8909a08d0ce4fd58e79f87ae896"
+    }
+  },
+  "threshold": 0.38984501361846924,
+  "source_experiment": "qwen_baselines_labels_seed43_20261128",
+  "source_acceptance_SHA256": "358f6bd675caecec4cc8f4d7243b4207052619de07d9a11206ce739aa673a1c8",
+  "assignment_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "canonical_three_model_manifest_SHA256": "6b3479c29a92e3ac53259e1b691f08a95c60981ac9797bd3be2cc219936dc4fb",
+  "dataset_repo": "pillow-streaming/streaming-hd-v1",
+  "dataset_revision": "30a774ebe1fad3d500e5f1441b8bb1f2717e597d",
+  "prediction_SHA256": "a67cc89f1039694ef32354f5bbc8fbdfda67e016495aa0dc0058d324adca98fe",
+  "TEST_model_replayed": false,
+  "publication_inference_replayed": false,
+  "independent_validation": "Method-specific stored CPU acceptance, current model-specific43 labels, IDs/coverage, frozen VAL selection and threshold; preserve explicitly recorded exception/limitation fields",
+  "source_contract_SHA256": "044f98827d7d36839f04b4a7b902a8ea9d3bdad48c5a0526f1f7f33bfb2a514c",
+  "layer_semantics": "One original probe across all true native full-attention components, not an independent scalar-layer shortcut",
+  "no_model_replay": true,
+  "direct_human_exception_SHA256": "2cd5e9fdb4a10fc8055ed28a9477bdd36266f8909a08d0ce4fd58e79f87ae896"
+}
