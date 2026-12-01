@@ -4,7 +4,7 @@ Ask whether separately supervised historical priors change the main heads' train
 
 | Configuration | Main heads | History branches | Loss | Status |
 |---|---|---|---|---|
-| Simple Streaming (history PoE) | Original fixed-exponential linear Step/conditional Prefix, bitwise matched initialization | Two zero-initialized linear heads on previous ORIGINAL Step Prefix pool; CE gradients stopped | Three-state CE plus two history BCE terms | Fact independently accepted; Logic running |
+| Simple Streaming (history PoE) | Original fixed-exponential linear Step/conditional Prefix, bitwise matched initialization | Two zero-initialized linear heads on previous ORIGINAL Step Prefix pool; CE gradients stopped | Three-state CE plus two history BCE terms | Logic/Fact independently accepted |
 
 History Prefix BCE is masked by Y=0 and averaged over the full position batch. Both priors participate during training and inference. No true history labels enter forward computation. The previous input is zero only at original Step0; gaps in supervised retained positions must not shift the preceding original Step. No MIL, HaMI, explicit A2 memory, recovery loss, prior removal at TEST or new sampling policy.
 
@@ -26,7 +26,7 @@ History Prefix BCE is masked by Y=0 and averaged over the full position batch. B
 | Streaming | 79.75 |  | 89.22 | 92.27 | 88.55 |
 | Best baseline | 79.75 | 86.34 | 90.28 | 92.27 | 88.55 |
 | Simple Streaming (fixed exponential) | 79.53 |  | 90.44 | 93.52 | 90.19 |
-| Simple Streaming (history PoE) |  |  |  |  | 89.30 |
+| Simple Streaming (history PoE) | 79.53 |  | 90.44 | 93.52 | 90.19 |
 
 ## Prefix TEST AUROC (%)
 
@@ -35,4 +35,6 @@ History Prefix BCE is masked by Y=0 and averaged over the full position batch. B
 | Streaming | 67.72 |  | 83.96 | 91.64 | 88.89 |
 | Best baseline | 67.72 | 73.98 | 83.96 | 91.64 | 89.05 |
 | Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
-| Simple Streaming (history PoE) |  |  |  |  | 88.44 |
+| Simple Streaming (history PoE) | 61.34 |  | 84.04 | 90.78 | 89.00 |
+
+Logic/Fact: 128 independent candidates and two frozen TEST evaluations passed saved-prediction CPU acceptance. Other domains were not requested for this run. No new reference training, extra model replay, mechanism claim or motivation-document adoption.

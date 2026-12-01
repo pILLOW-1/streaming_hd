@@ -1,0 +1,81 @@
+{
+  "status": "PASS_EXPERIMENT_NUMERIC_AND_PROTOCOL_CHECKS",
+  "native_sources": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact split43; unchanged native feature contracts"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "worker_SHA256": "17fa66c1e41552218b767116b3847e687600ec5d045ed7b5cdd9e5827a468fde",
+    "reader_SHA256": "737aacb79594c87129ec137ab70823195baf2b1398755ad3bd459c6fb1874138",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+    "proof": [
+      {
+        "width": 8,
+        "parameters": 36,
+        "bitwise_common_initial_heads": true,
+        "zero_bias_initial_predictions_identical": true,
+        "CE_to_history_gradient_stopped": true,
+        "aux_to_main_gradient_absent": true,
+        "train_inference_same_formula": true
+      },
+      {
+        "width": 5120,
+        "parameters": 20484,
+        "bitwise_common_initial_heads": true,
+        "zero_bias_initial_predictions_identical": true,
+        "CE_to_history_gradient_stopped": true,
+        "aux_to_main_gradient_absent": true,
+        "train_inference_same_formula": true
+      }
+    ],
+    "Prefix_BCE_full_batch_mean": true,
+    "true_history_labels_not_forward_inputs": true
+  },
+  "previous_input_gate": {
+    "status": "PASS_SYNTHETIC_PREVIOUS_ORIGINAL_STEP_GAPS_RESETS_AND_CAUSALITY",
+    "worker_SHA256": "17fa66c1e41552218b767116b3847e687600ec5d045ed7b5cdd9e5827a468fde",
+    "synthetic_only": true,
+    "real_detector_inference": false,
+    "missing_supervised_predecessors_recovered": 2,
+    "first_retained_nonzero_original_step_not_reset": true,
+    "current_and_future_token_changes_leave_previous_input_identical": true
+  },
+  "return_receipt": {
+    "path": "/workspace/qwen_relation/results/history_poe_seed43_20261201/returned_complete.tar.gz",
+    "bytes": 55845832,
+    "SHA256": "b805bf3a32bb5345fda8e9e4258e404a5f7f2c7bcc0096ed1afe2b932858e80d",
+    "verified_files": 1053,
+    "complete_per_file_bytes_SHA256_and_coverage": true
+  },
+  "resources": {
+    "status": "ARTIFACT_RETURN_VERIFIED_CARDS_REUSED_FOR_NEW_USER_AUTHORIZED_PREFIX_ONLY_POE",
+    "owned_pods": [
+      "az405w39afcb4x",
+      "xi08tecoeu59l0"
+    ],
+    "next_experiment": "prefix_history_poe_seed43_20261201",
+    "new_cards_created": 0,
+    "original_scientific_work_complete": true,
+    "time": 1796118863.5667658
+  },
+  "TEST_model_replayed": false,
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE",
+  "additional_VAL_inference": false,
+  "mechanism_claim": false,
+  "motivation_document_updated": false
+}

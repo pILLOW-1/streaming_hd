@@ -1,5 +1,5 @@
 {
-  "status": "RUNNING",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configuration": "Simple Streaming (history PoE)",
   "model": "Qwen",
   "domains": [
@@ -91,5 +91,10 @@
   "initial_cards": 2,
   "parameters": 20484,
   "created": "2026-12-01T20:33:18.149791+11:00",
-  "runtime_worker_SHA256": "17fa66c1e41552218b767116b3847e687600ec5d045ed7b5cdd9e5827a468fde"
+  "runtime_worker_SHA256": "17fa66c1e41552218b767116b3847e687600ec5d045ed7b5cdd9e5827a468fde",
+  "unrequested_domains": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
 }
