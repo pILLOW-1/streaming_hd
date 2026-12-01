@@ -278,6 +278,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Math",
+      "method": "SAPLMA",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Math.saplma.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Math",
       "method": "Streaming",
       "level": "step",
       "file": "gemma_4_31b_it.Math.step.json"
