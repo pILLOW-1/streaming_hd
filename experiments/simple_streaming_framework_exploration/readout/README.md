@@ -10,6 +10,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | learnable_step_attention_seed43_20261130 | Legacy MLP Step aggregation | Qwen Factuality, Logic | Complete independently accepted | [Experiment](learnable_step_attention_seed43_20261130/README.md), [results](learnable_step_attention_seed43_20261130/result/RESULTS.md) |
 | learnable_exponential_seed43_20261201 | Learnable exponential coefficients initialized at 3 and 0.003 | Qwen Logic, Fact | Independently CPU accepted | [Results](learnable_exponential_seed43_20261201/result/RESULTS.md) |
 | shared_error_rejudgment_seed43_20261201 | Shared raw-token historical-error rejudgment; matched lambda=0 and lambda=1 recovery supervision | Qwen Logic, Fact | Independently CPU accepted | [Results](shared_error_rejudgment_seed43_20261201/result/RESULTS.md) |
+| hami_step_fixed_prefix_seed43_20261201 | HaMI Step scorer; unchanged fixed-exponential conditional Prefix | Qwen Logic, Fact | Accepted: Factuality | [Results](hami_step_fixed_prefix_seed43_20261201/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -26,6 +27,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (learnable exponential) |  |  | 90.75 |  | 90.19 |
 | NoRecovery |  |  | 86.46 |  | 84.28 |
 | Recovery1 |  |  | 84.57 |  | 84.36 |
+| Simple Streaming (HaMI Step + fixed Prefix) |  |  |  |  | 89.63 |
 
 ## Prefix TEST AUROC (%)
 
@@ -42,6 +44,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (learnable exponential) |  |  | **84.90** |  | 88.97 |
 | NoRecovery |  |  | 80.90 |  | 87.08 |
 | Recovery1 |  |  | 79.92 |  | 87.80 |
+| Simple Streaming (HaMI Step + fixed Prefix) |  |  |  |  | 89.14 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
