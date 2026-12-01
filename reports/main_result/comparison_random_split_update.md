@@ -193,7 +193,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 </tr>
 <tr><td>Global Mean</td>
 <td></td>
-<td></td>
+<td>92.47</td>
 <td></td>
 <td></td>
 <td></td>
