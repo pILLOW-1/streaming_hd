@@ -117,6 +117,13 @@
     {
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Science",
+      "method": "SAPLMA",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Science.saplma.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Science",
       "method": "Streaming",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Science.streaming.prefix.json"
