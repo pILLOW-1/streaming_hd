@@ -11,6 +11,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | learnable_exponential_seed43_20261201 | Learnable exponential coefficients initialized at 3 and 0.003 | Qwen Logic, Fact | Independently CPU accepted | [Results](learnable_exponential_seed43_20261201/result/RESULTS.md) |
 | shared_error_rejudgment_seed43_20261201 | Shared raw-token historical-error rejudgment; matched lambda=0 and lambda=1 recovery supervision | Qwen Logic, Fact | Independently CPU accepted | [Results](shared_error_rejudgment_seed43_20261201/result/RESULTS.md) |
 | hami_step_fixed_prefix_seed43_20261201 | HaMI Step scorer; unchanged fixed-exponential conditional Prefix | Qwen Logic, Fact | Accepted: Logic, Factuality | [Results](hami_step_fixed_prefix_seed43_20261201/result/RESULTS.md) |
+| shared_adapter_dual_query_seed43_20261201 | Shared rank64 token adapter with fixed or learned dual queries | Qwen Logic, Fact | Independently CPU accepted | [Results](shared_adapter_dual_query_seed43_20261201/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -28,6 +29,8 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | NoRecovery |  |  | 86.46 |  | 84.28 |
 | Recovery1 |  |  | 84.57 |  | 84.36 |
 | Simple Streaming (HaMI Step + fixed Prefix) |  |  | 90.63 |  | 89.63 |
+| Simple Streaming (shared adapter, fixed queries) |  |  | 90.68 |  | 89.32 |
+| Simple Streaming (shared adapter, dual queries) |  |  | 89.25 |  | 88.97 |
 
 ## Prefix TEST AUROC (%)
 
@@ -45,6 +48,8 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | NoRecovery |  |  | 80.90 |  | 87.08 |
 | Recovery1 |  |  | 79.92 |  | 87.80 |
 | Simple Streaming (HaMI Step + fixed Prefix) |  |  | 84.15 |  | 89.14 |
+| Simple Streaming (shared adapter, fixed queries) |  |  | 83.52 |  | 88.62 |
+| Simple Streaming (shared adapter, dual queries) |  |  | 84.61 |  | 89.05 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

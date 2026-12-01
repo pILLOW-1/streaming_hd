@@ -1,0 +1,434 @@
+{
+  "status": "PASS_SAVED_PREDICTION_DIAGNOSTICS_AND_SELECTION",
+  "accepted": [
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Logic",
+      "method": "SharedAdapterFixedQueries",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9068472099862018,
+          "AP": 0.15960285439503244,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8352378770040377,
+          "AP": 0.45917882632038304,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "selection": {
+        "arm": "SharedAdapterFixedQueries",
+        "domain": "Logic",
+        "layer": 44,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.8988260571984215,
+          "mean_AP": 0.3157816554460801,
+          "mean_BCE": 0.19314908688067092,
+          "step_AUROC": 0.9451810503248294,
+          "prefix_AUROC": 0.8524710640720135
+        },
+        "runtime_worker_SHA256": "3531dcec5f97aae55242b68ac019fb9cb9594c7fd7738540bd6dea67f687a1d5",
+        "trained_epochs": 13,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "28803b18f5c03d963776e4a81a92e6dd260095b129db19719bbb57dd749d87b4",
+        "val_prediction_sha256": "8a7b50f51c41474410aef91a026a2da63e2cd341a3ce3242f78c2ff51c7f9aff",
+        "path": "layer_44/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.18890321254730225,
+        0.05560295656323433
+      ],
+      "prediction_SHA256": "7150c7fd043e0536369406fdeb6e0f52802c8e20c59d0f92d02d0af5d72d4b9d",
+      "completion_SHA256": "d71d3a7d57e72748b9c30c10151433441223202f291352b6f4cdec2043721a96",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    },
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Factuality",
+      "method": "SharedAdapterFixedQueries",
+      "metrics": {
+        "step": {
+          "AUROC": 0.8932461811884023,
+          "AP": 0.4978257028144343,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8861682568077917,
+          "AP": 0.8262384196690751,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "selection": {
+        "arm": "SharedAdapterFixedQueries",
+        "domain": "Factuality",
+        "layer": 47,
+        "epoch": 1,
+        "metrics": {
+          "mean_AUROC": 0.8910586197369372,
+          "mean_AP": 0.6777058779007329,
+          "mean_BCE": 0.3349094409046516,
+          "step_AUROC": 0.8974612231913861,
+          "prefix_AUROC": 0.8846560162824882
+        },
+        "runtime_worker_SHA256": "3531dcec5f97aae55242b68ac019fb9cb9594c7fd7738540bd6dea67f687a1d5",
+        "trained_epochs": 11,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "50e936e22fb9ad26b0e1dc63bfd171b2bf2c7342eed5fae97bfc5eabb4906f37",
+        "val_prediction_sha256": "e7bb37ccdda6eb20903beaa619d9716e7e3bf99eb8e47d5c6bc096e7412075a7",
+        "path": "layer_47/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.1891958862543106,
+        0.1304832100868225
+      ],
+      "prediction_SHA256": "7ccc62687e4f38635df06ab3e9dd9a5294542ec12e4cb21388e550a1e3f56bbd",
+      "completion_SHA256": "078a82991cbe5a0ac200b76c8ef88c816b01180c84a741b4bfc5c45ad4f2be8d",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    },
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Logic",
+      "method": "SharedAdapterDualQueries",
+      "metrics": {
+        "step": {
+          "AUROC": 0.8924833958878926,
+          "AP": 0.18053030813137103,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.84614529837398,
+          "AP": 0.39375670610493596,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "selection": {
+        "arm": "SharedAdapterDualQueries",
+        "domain": "Logic",
+        "layer": 34,
+        "epoch": 1,
+        "metrics": {
+          "mean_AUROC": 0.8886287242769494,
+          "mean_AP": 0.2987227928587565,
+          "mean_BCE": 0.19264656045283338,
+          "step_AUROC": 0.9275143002579654,
+          "prefix_AUROC": 0.8497431482959333
+        },
+        "runtime_worker_SHA256": "3531dcec5f97aae55242b68ac019fb9cb9594c7fd7738540bd6dea67f687a1d5",
+        "trained_epochs": 11,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "fc1a265b76430aa57d26ca6eeeb95b60f2c7c67298612af7df34dd1db46d2a20",
+        "val_prediction_sha256": "e05873e06a9971cb5781e8e31c552affeda1714d07db03c49740000b3882cf3f",
+        "path": "layer_34/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.11737465858459473,
+        0.04376452416181564
+      ],
+      "prediction_SHA256": "f17ba963600be119188e6a2a38415b78bf607fd18b30fd2c7e909af997b48ed6",
+      "completion_SHA256": "f8b8d54a349fb7b1b65e814f3b57047d718bf0575041a10a256af7e17dc7905c",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    },
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Factuality",
+      "method": "SharedAdapterDualQueries",
+      "metrics": {
+        "step": {
+          "AUROC": 0.8897278290669033,
+          "AP": 0.5017852192460125,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8904930389034793,
+          "AP": 0.8278246193934324,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "selection": {
+        "arm": "SharedAdapterDualQueries",
+        "domain": "Factuality",
+        "layer": 47,
+        "epoch": 1,
+        "metrics": {
+          "mean_AUROC": 0.8879902573829017,
+          "mean_AP": 0.674243317732236,
+          "mean_BCE": 0.3272016120925412,
+          "step_AUROC": 0.8946564549433509,
+          "prefix_AUROC": 0.8813240598224525
+        },
+        "runtime_worker_SHA256": "3531dcec5f97aae55242b68ac019fb9cb9594c7fd7738540bd6dea67f687a1d5",
+        "trained_epochs": 11,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "4054ae53a1033d630ba7b4f443797097305e4fff092b3d2f8654bf79e6e197df",
+        "val_prediction_sha256": "b036e0c36029e5298b7439e035145b0ef1139291f4bf0185956cb04fbb192ddd",
+        "path": "layer_47/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.20319102704524994,
+        0.22025030851364136
+      ],
+      "prediction_SHA256": "6b86d194659255c54d06b50685a729126b618349997dd50c86aa5ff37c59c6b9",
+      "completion_SHA256": "7cfcc485cf4af087cb9f25629cddea5afcfa8cd583971817335fa5694193cab9",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    }
+  ],
+  "native_source_identity": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact split43; unchanged native feature contracts"
+  },
+  "runtime_equivalence": {
+    "status": "PASS_RUNTIME_INTEGER_MASK_ONLY_BITWISE_EQUIVALENCE",
+    "proof": [
+      {
+        "tokens": 17,
+        "outputs_bitwise_equal": true,
+        "all_value_score_gradients_bitwise_equal": true
+      },
+      {
+        "tokens": 251,
+        "outputs_bitwise_equal": true,
+        "all_value_score_gradients_bitwise_equal": true
+      },
+      {
+        "tokens": 4097,
+        "outputs_bitwise_equal": true,
+        "all_value_score_gradients_bitwise_equal": true
+      }
+    ],
+    "new_model_gate": {
+      "status": "PASS",
+      "worker_SHA256": "3531dcec5f97aae55242b68ac019fb9cb9594c7fd7738540bd6dea67f687a1d5",
+      "reader_SHA256": "d4ae077ec124af425980e75fe05c26cc2f9678f27209b48722982b281962371c",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "proof": [
+        {
+          "width": 8,
+          "arm": "SharedAdapterFixedQueries",
+          "initialized_identity": true,
+          "parameters": 1042,
+          "max_logprob_error": 0.0,
+          "max_parameter_gradient_error": 6.705522537231445e-08
+        },
+        {
+          "width": 8,
+          "arm": "SharedAdapterFixedQueries",
+          "initialized_identity": false,
+          "parameters": 1042,
+          "max_logprob_error": 1.1920928955078125e-07,
+          "max_parameter_gradient_error": 5.960464477539063e-08
+        },
+        {
+          "width": 8,
+          "arm": "SharedAdapterDualQueries",
+          "initialized_identity": true,
+          "parameters": 1058,
+          "max_logprob_error": 0.0,
+          "max_parameter_gradient_error": 6.705522537231445e-08
+        },
+        {
+          "width": 8,
+          "arm": "SharedAdapterDualQueries",
+          "initialized_identity": false,
+          "parameters": 1058,
+          "max_logprob_error": 5.960464477539063e-08,
+          "max_parameter_gradient_error": 5.960464477539063e-08
+        },
+        {
+          "width": 5120,
+          "arm": "SharedAdapterFixedQueries",
+          "initialized_identity": true,
+          "parameters": 665602,
+          "max_logprob_error": 1.1920928955078125e-07,
+          "max_parameter_gradient_error": 1.1920928955078125e-07
+        },
+        {
+          "width": 5120,
+          "arm": "SharedAdapterFixedQueries",
+          "initialized_identity": false,
+          "parameters": 665602,
+          "max_logprob_error": 1.1920928955078125e-07,
+          "max_parameter_gradient_error": 1.7881393432617188e-07
+        },
+        {
+          "width": 5120,
+          "arm": "SharedAdapterDualQueries",
+          "initialized_identity": true,
+          "parameters": 675842,
+          "max_logprob_error": 1.1920928955078125e-07,
+          "max_parameter_gradient_error": 1.1920928955078125e-07
+        },
+        {
+          "width": 5120,
+          "arm": "SharedAdapterDualQueries",
+          "initialized_identity": false,
+          "parameters": 675842,
+          "max_logprob_error": 1.1920928955078125e-07,
+          "max_parameter_gradient_error": 2.086162567138672e-07
+        }
+      ],
+      "common_initial_heads_bitwise_matched": true,
+      "original_fixed_pool_initialization_verified": true,
+      "causal_prefix_and_excluded_step_geometry": true,
+      "optimized_reference_all_parameter_gradients_verified": true,
+      "TEST_replayed": false
+    },
+    "scientific_contract_changed": false,
+    "running_workers_interrupted": false
+  },
+  "TEST_model_replayed": false,
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE",
+  "quota_interruption": {
+    "status": "ONLY_VERIFIED_REDUNDANT_TRANSPORT_ARCHIVES_REMOVED",
+    "deleted": [
+      {
+        "path": "/workspace/qwen_relation/results/simple_streaming_learnable_step_attention_seed43_20261130/returned_Logic.tar.gz",
+        "bytes": 1269719439,
+        "SHA256": "e816f7aa3b157cbf87c597c12fff270495efd48bcf6fa1445d7543089015599f",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\learnable_step_attention_seed43_20261130\\runtime\\returned_Logic.tar.gz",
+        "freed_allocated_bytes": 1269719552
+      },
+      {
+        "path": "/workspace/qwen_relation/results/simple_streaming_learnable_step_attention_seed43_20261130/returned_Factuality.tar.gz",
+        "bytes": 1259005200,
+        "SHA256": "3f6a4687eb872ab66443868f9c999af488b2c5727861775eb08a422a71e30230",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\learnable_step_attention_seed43_20261130\\runtime\\returned_Factuality.tar.gz",
+        "freed_allocated_bytes": 1259005440
+      },
+      {
+        "path": "/workspace/qwen_relation/results/simple_streaming_learnable_prefix_step_attention_seed43_20261130/returned_Logic.tar.gz",
+        "bytes": 1270080749,
+        "SHA256": "a9dbd6e2cb04aec79afbefd1e5aa8d899b6de556807380d652f4395e6f5e9f82",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\learnable_prefix_step_attention_seed43_20261130\\runtime\\returned_Logic.tar.gz",
+        "freed_allocated_bytes": 1270081024
+      },
+      {
+        "path": "/workspace/qwen_relation/results/simple_streaming_learnable_prefix_step_attention_seed43_20261130/returned_Factuality.tar.gz",
+        "bytes": 1260947528,
+        "SHA256": "b9690d8810f796b564949e20231f5d242bf4781c12c813fca2e711e1e39550a7",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\learnable_prefix_step_attention_seed43_20261130\\runtime\\returned_Factuality.tar.gz",
+        "freed_allocated_bytes": 1260947968
+      },
+      {
+        "path": "/workspace/qwen_relation/results/simple_streaming_relation_r64_k4_seed43_20261130/returned_Logic.tar.gz",
+        "bytes": 655345443,
+        "SHA256": "1862d842f7bda74dd6dc5096b2ec69d22fb347e3765c43adc3709b72a96eec6f",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\relation_readout_r64_k4_seed43_20261130\\runtime\\returned_Logic.tar.gz",
+        "freed_allocated_bytes": 655345664
+      },
+      {
+        "path": "/workspace/qwen_relation/results/simple_streaming_relation_r64_k4_seed43_20261130/returned_Factuality.tar.gz",
+        "bytes": 649146211,
+        "SHA256": "8a11e9dcb5633f7d2f34932c1980159b549b34b1846dbc3a730977df28cb4d77",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\relation_readout_r64_k4_seed43_20261130\\runtime\\returned_Factuality.tar.gz",
+        "freed_allocated_bytes": 649146368
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_0.tar.gz",
+        "bytes": 567444397,
+        "SHA256": "2b455ab7ac8027e795a2043b692a350cb24aaa7d77129bbf542549f58fe86395",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\pre_return_part_0.tar.gz",
+        "freed_allocated_bytes": 567444480
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_1.tar.gz",
+        "bytes": 547799072,
+        "SHA256": "fb87d46d8158a1fdab89caaae08b437bb9a86f67f62dd30a970fb00dc0323282",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\pre_return_part_1.tar.gz",
+        "freed_allocated_bytes": 547799552
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_2.tar.gz",
+        "bytes": 547831528,
+        "SHA256": "284f2805a2febeb501bebcd6a8d84cf23a1b20e7ff1d55ccb13e2a3cb6cd7556",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\pre_return_part_2.tar.gz",
+        "freed_allocated_bytes": 547831808
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/pre_return_part_3.tar.gz",
+        "bytes": 547800256,
+        "SHA256": "42569b48467878c21fea07ea4b4aecf537948e06cfb2aada1dd39085c396badf",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\pre_return_part_3.tar.gz",
+        "freed_allocated_bytes": 547800576
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_0.tar.gz",
+        "bytes": 59693362,
+        "SHA256": "65787dc2c116ccec1d8676f8b128457355018963f58359e53149a4889e574243",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\return_part_0.tar.gz",
+        "freed_allocated_bytes": 59693568
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_1.tar.gz",
+        "bytes": 78511810,
+        "SHA256": "bd655d2140b4b566207e18ffcc200340392a9c3b7ad1a3547b17706da44a6e0a",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\return_part_1.tar.gz",
+        "freed_allocated_bytes": 78512128
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_2.tar.gz",
+        "bytes": 78524845,
+        "SHA256": "6b1087367f226fda6a1c07e172c690d0ad2c8395fd7d113831d5ae536be6fc48",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\return_part_2.tar.gz",
+        "freed_allocated_bytes": 78524928
+      },
+      {
+        "path": "/workspace/qwen_relation/results/hami_step_fixed_prefix_seed43_20261201/return_part_3.tar.gz",
+        "bytes": 78496159,
+        "SHA256": "1ea8091a89011fd1d3564a3a8d60e0d76a9f801d031dd6bb89876e98aa95cfc6",
+        "local_verified_copy": "D:\\phd\\research\\Uncertainty_Quantinization\\experiments\\simple_streaming_framework_exploration\\readout\\hami_step_fixed_prefix_seed43_20261201\\runtime\\return_part_3.tar.gz",
+        "freed_allocated_bytes": 78496256
+      }
+    ],
+    "logical_bytes": 8870345999,
+    "allocated_bytes": 8870349312,
+    "features_or_weights_or_checkpoints_removed": false,
+    "time": 1796122391.7286973
+  },
+  "resource_scope": "Same4ownedcards continue authorized GRU arm; no close claimed here",
+  "mechanism_claim": false,
+  "motivation_document_updated": false
+}

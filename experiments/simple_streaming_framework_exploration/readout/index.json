@@ -133,6 +133,25 @@
       "matched_control": "../fixed_exponential_seed43_20261130/result/index.json",
       "TEST_model_replayed": false,
       "reference_retrained": false
+    },
+    {
+      "id": "shared_adapter_dual_query_seed43_20261201",
+      "configurations": [
+        "SharedAdapterFixedQueries",
+        "SharedAdapterDualQueries"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "matched_control": "Fixed exponential -> shared adapter fixed queries -> shared adapter dual queries",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "shared_adapter_dual_query_seed43_20261201/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "diagnostics": [

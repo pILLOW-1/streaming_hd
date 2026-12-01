@@ -1,0 +1,14 @@
+{
+  "reason": "Token count was a Triton compile-time specialization. Make only the integer mask bound runtime-valued to avoid a new kernel compilation for every shuffled batch. Equations, precision, batch, RNG, optimizer and scientific protocol unchanged.",
+  "old_sources": {
+    "worker.py": "ac679d525932ca65f571af8c10399865ff97d5e63e6c097ccc29687ebd0648d7",
+    "reader.py": "e7a3a20e018b9be878f6e26e5e624ee86c8de4324842e2fbd32a95798730b13a",
+    "controller.py": "ed24cd464fbc33db4279fd8d977e9c4ec00567b9e27d75a87c90ddda0f1fcf69"
+  },
+  "new_sources": {
+    "worker_v2.py": "3531dcec5f97aae55242b68ac019fb9cb9594c7fd7738540bd6dea67f687a1d5",
+    "reader_v2.py": "d4ae077ec124af425980e75fe05c26cc2f9678f27209b48722982b281962371c",
+    "controller_v2.py": "b1dfb9a304886e6c053355191ca8163f5dddb40c5f7daf92535b0d1d688a83dd"
+  },
+  "existing_workers": "Leave healthy original workers running; adopt their exact PIDs into replacement controller; new untouched pairs use v2."
+}
