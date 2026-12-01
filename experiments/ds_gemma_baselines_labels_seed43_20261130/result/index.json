@@ -229,6 +229,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Math",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "gemma_4_31b_it.Math.global_mean.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Math",
       "method": "LLM-Check",
       "level": "prefix",
       "file": "gemma_4_31b_it.Math.llm_check.prefix.json"
