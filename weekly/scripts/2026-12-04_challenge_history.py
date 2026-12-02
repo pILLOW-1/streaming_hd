@@ -92,7 +92,7 @@ def main():
             ax.axvline(-0.6, color=GRID, lw=1)
             ax.set_xticks([-1.2] + list(range(len(bins)))); ax.set_xticklabels(['pre'] + list(labs)); ax.axhline(0.5, color=AX, lw=1)
             if i == 0: ax.set_title(title, fontsize=9, color=INK if key != 'run' else PAL[7])
-        axes[i][0].set_ylabel(f'{lv.capitalize()} A_post')
+        axes[i][0].set_ylabel(f'{lv.capitalize()} AUROC')
     axes[0][-1].legend(handles=[plt.Line2D([], [], marker='o', lw=2, color=COLM[m], label=m) for m in METHODS if any(r['method'] == m for lv in LEVELS for r in rows[lv])], loc='center left', bbox_to_anchor=(1.02, 0.0), fontsize=7.5); fig.tight_layout(); save(fig, 'F2_analysis_history_dims')
     if __import__('os').environ.get('ONLY_F12'): return
     # F3 motivation: correction hazard vs run
