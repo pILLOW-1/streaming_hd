@@ -15,7 +15,7 @@ INK, MUTED, LIGHT = '#191919', '#666666', '#ececec'
 ERR, ERR_FADE, DOT_FADE = '#ec4647', '#f7c6c6', '#c8c8c8'
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9})
 ROWS = [('Earlier new errors', '4'), ('Steps since latest new error', '2'), ('Earlier steps with Prefix = 1', '6'),
-        ('Earlier resolutions', '1'), ('Current error run (new)', '3')]
+        ('Earlier resolutions', '1'), ('Current error run', '3')]
 fig, ax = plt.subplots(figsize=(7.6, 3.9)); ax.axis('off')
 w, h, gap = 0.82, 0.42, 1.05
 X0 = 0.0                                     # strip starts at x = 1
