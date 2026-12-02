@@ -1,0 +1,129 @@
+{
+  "status": "ALL_CONTROLLERS_REPLACED_EXISTING_FITS_ADOPTED_WITHOUT_SIGNALLING",
+  "reason": "slot1 append-open EEXIST on shared dispatch lock; exclusive-create/existing-open retry fixes control path only",
+  "old_controller_SHA256": "26cc61d33735eefca1a382d0b61a22b5249f55b73f8b2448a1e066e9f59efde0",
+  "new_controller_SHA256": "30fec6ab5a2cf10a08c67f3212298827b9ae0b864e6725eaedb05ec0bd84a749",
+  "scientific_worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+  "scientific_reader_SHA256": "3927211e444df0fc84ddbad89346e71241d3808ab262873bc0a3999e69dad5b8",
+  "original_source_freeze_preserved": true,
+  "captures": [
+    {
+      "slot": 0,
+      "old_controller_PID": 325,
+      "old_alive": true,
+      "preserved_workers": [
+        {
+          "domain": "Logic",
+          "layer": 3,
+          "pid": 601
+        },
+        {
+          "domain": "Logic",
+          "layer": 4,
+          "pid": 610
+        },
+        {
+          "domain": "Logic",
+          "layer": 5,
+          "pid": 613
+        }
+      ],
+      "time": 1796175964.036544,
+      "worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+      "reader_SHA256": "3927211e444df0fc84ddbad89346e71241d3808ab262873bc0a3999e69dad5b8"
+    },
+    {
+      "slot": 1,
+      "old_controller_PID": 249,
+      "old_alive": false,
+      "preserved_workers": [],
+      "time": 1796175964.0155745,
+      "worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+      "reader_SHA256": "3927211e444df0fc84ddbad89346e71241d3808ab262873bc0a3999e69dad5b8"
+    },
+    {
+      "slot": 2,
+      "old_controller_PID": 249,
+      "old_alive": true,
+      "preserved_workers": [
+        {
+          "domain": "Logic",
+          "layer": 7,
+          "pid": 666
+        }
+      ],
+      "time": 1796175964.0406315,
+      "worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+      "reader_SHA256": "3927211e444df0fc84ddbad89346e71241d3808ab262873bc0a3999e69dad5b8"
+    },
+    {
+      "slot": 3,
+      "old_controller_PID": 249,
+      "old_alive": true,
+      "preserved_workers": [
+        {
+          "domain": "Logic",
+          "layer": 6,
+          "pid": 690
+        },
+        {
+          "domain": "Logic",
+          "layer": 8,
+          "pid": 721
+        }
+      ],
+      "time": 1796175964.0363028,
+      "worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+      "reader_SHA256": "3927211e444df0fc84ddbad89346e71241d3808ab262873bc0a3999e69dad5b8"
+    }
+  ],
+  "recovery_ready": [
+    {
+      "active": [
+        {
+          "domain": "Logic",
+          "layer": 3,
+          "pid": 601
+        },
+        {
+          "domain": "Logic",
+          "layer": 4,
+          "pid": 610
+        },
+        {
+          "domain": "Logic",
+          "layer": 5,
+          "pid": 613
+        }
+      ],
+      "controller_PID": 1166,
+      "time": 1796175968.3256543
+    },
+    {
+      "active": [],
+      "controller_PID": 448,
+      "time": 1796175972.3704658
+    },
+    {
+      "active": [
+        {
+          "domain": "Logic",
+          "layer": 7,
+          "pid": 666
+        }
+      ],
+      "controller_PID": 1190,
+      "time": 1796175976.541837
+    },
+    {
+      "active": [],
+      "controller_PID": 1139,
+      "time": 1796175980.5834486
+    }
+  ],
+  "new_scientific_fits_or_replays": 0,
+  "global_admission_hold_released": true,
+  "counts_scope": "No existing fit restarted, duplicated or independently replayed by controller replacement; new eligible layers continue normally",
+  "original_SOURCE_FREEZE_SHA256": "fa362af08100df1253f674cea3c26b1d5d0f24c360e7e9dc5e6e1c61bc7777dc",
+  "replacement_is_control_only": true
+}

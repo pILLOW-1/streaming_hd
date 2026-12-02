@@ -1,0 +1,25 @@
+{
+  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "configurations": [
+    "Sg1PoE"
+  ],
+  "display_names": {
+    "Sg1PoE": "Simple Streaming (S + g1-PoE)"
+  },
+  "results": [
+    {
+      "configuration": "Sg1PoE",
+      "domain": "Factuality",
+      "path": "Sg1PoE/Factuality.json"
+    }
+  ],
+  "accepted_candidates": 64,
+  "TEST_executions": 1,
+  "TEST_model_replayed": false,
+  "reference_retrained": false,
+  "unrequested_domains": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
+}

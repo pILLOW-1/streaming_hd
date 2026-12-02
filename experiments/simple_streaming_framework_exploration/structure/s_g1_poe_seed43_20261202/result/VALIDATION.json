@@ -1,0 +1,155 @@
+{
+  "status": "PASS_SAVED_PREDICTION_SELECTION_AND_SOURCE_STATE_ACCEPTANCE",
+  "accepted": [
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Factuality",
+      "method": "Sg1PoE",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9019091932096158,
+          "AP": 0.5184457423663572,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8981058131076686,
+          "AP": 0.8424965549283011,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "selection": {
+        "arm": "Sg1PoE",
+        "domain": "Factuality",
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.8946156001462924,
+          "mean_AP": 0.6749711657045021,
+          "mean_BCE": 0.31691668916182647,
+          "step_AUROC": 0.900983160029425,
+          "prefix_AUROC": 0.8882480402631598
+        },
+        "runtime_worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+        "trained_epochs": 13,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "a1f7e4d4b08e09ea8c31cfc61ab44516ff6975f15272410e896955573ef518bf",
+        "val_prediction_sha256": "8778408ceea060d816032db835f90aff70739e6e1f8e0055c951f3f4ac7dbcd5",
+        "path": "layer_47/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.27580487728118896,
+        0.34428805112838745
+      ],
+      "prediction_SHA256": "15e89d485368a02096842ca1bebda9d1fe19743799cfc86938c425d221902ea3",
+      "completion_SHA256": "67489d78db3dd096d0f279deb6aac4a57fc6ad6bc2a9f3e01bab781c27b3e5fc",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    }
+  ],
+  "native_source_identity": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact seed43, unchanged native features and original Step geometry"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "proof": [
+      {
+        "width": 8,
+        "initial": true,
+        "parameters": 128,
+        "max_logprob_error": 0.0,
+        "max_all_parameter_gradient_error": 7.264316082000732e-08,
+        "CE_bias_gradients_absent": true,
+        "aux_main_gradients_absent": true,
+        "both_GRU_inputs_detached": true,
+        "full_GRU_BPTT_reference_verified": true
+      },
+      {
+        "width": 8,
+        "initial": false,
+        "parameters": 128,
+        "max_logprob_error": 1.1920928955078125e-07,
+        "max_all_parameter_gradient_error": 7.636845111846924e-08,
+        "CE_bias_gradients_absent": true,
+        "aux_main_gradients_absent": true,
+        "both_GRU_inputs_detached": true,
+        "full_GRU_BPTT_reference_verified": true
+      },
+      {
+        "width": 5120,
+        "initial": true,
+        "parameters": 15464,
+        "max_logprob_error": 0.0,
+        "max_all_parameter_gradient_error": 6.146728992462158e-08,
+        "CE_bias_gradients_absent": true,
+        "aux_main_gradients_absent": true,
+        "both_GRU_inputs_detached": true,
+        "full_GRU_BPTT_reference_verified": true
+      },
+      {
+        "width": 5120,
+        "initial": false,
+        "parameters": 15464,
+        "max_logprob_error": 2.384185791015625e-07,
+        "max_all_parameter_gradient_error": 5.681067705154419e-08,
+        "CE_bias_gradients_absent": true,
+        "aux_main_gradients_absent": true,
+        "both_GRU_inputs_detached": true,
+        "full_GRU_BPTT_reference_verified": true
+      }
+    ],
+    "worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+    "reader_SHA256": "3927211e444df0fc84ddbad89346e71241d3808ab262873bc0a3999e69dad5b8",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+    "Prefix_BCE_full_batch_mean": true,
+    "GRU_inputs_are_explicitly_detached": true,
+    "current_Step_alarm_included": true,
+    "previous_Prefix_is_own_predicted": true,
+    "first_gate_zero": true,
+    "all_original_steps_including_unsupervised_gaps": true,
+    "no_true_history_labels_in_forward": true,
+    "initial_S_equivalence": true,
+    "TEST_model_replayed": false
+  },
+  "source_state_acceptance": "SOURCE_AND_STATE_ACCEPTANCE.json",
+  "TEST_model_replayed": false,
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE",
+  "storage_preflight": {
+    "status": "PASS_ONE_GIB_ACTUAL_VOLUME_WRITE_CAPACITY_PROBE",
+    "probe_bytes": 1073741824,
+    "allocated_probe_bytes": 1073741824,
+    "method": "posix_fallocate",
+    "seconds": 14.81514024734497,
+    "probe_removed": true,
+    "planned_full_fit_state_budget_bytes": 536870912,
+    "transport_archives_location": "Owned pod /tmp only",
+    "features_or_existing_checkpoints_deleted": false,
+    "tmp_free_bytes": 21196144640,
+    "NAS_statvfs_not_used_as_private_quota": true
+  },
+  "teardown": {
+    "status": "RUNNING_OTHER_AUTHORIZED_DOMAIN"
+  },
+  "mechanism_claim": false,
+  "motivation_document_updated": false
+}
