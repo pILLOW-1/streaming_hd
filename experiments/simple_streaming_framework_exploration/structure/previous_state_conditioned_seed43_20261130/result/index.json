@@ -1,8 +1,8 @@
 {
   "experiment": "simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130",
-  "status": "PARTIAL_CURRENT_FIVE_DOMAIN_SCOPE",
-  "outputs": 8,
-  "domains": 4,
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "outputs": 10,
+  "domains": 5,
   "entries": [
     {
       "file": "Logic.json",
@@ -19,6 +19,10 @@
     {
       "file": "Math.json",
       "SHA256": "cf5d5dac5efaba38bcdb8bc30bfe3657da2b96edb2c0254c4f986c5cb574d125"
+    },
+    {
+      "file": "Science.json",
+      "SHA256": "acc73c5b08564573fa22d779061144c0e553ab8df0bdd9e0d9d0e323b4146461"
     }
   ],
   "auxiliary_reports": [
@@ -31,13 +35,12 @@
   "TEST_model_replayed": false,
   "completed_domains": [
     "Math",
+    "Science",
     "Logic",
     "Multi-hop",
     "Factuality"
   ],
-  "pending_domains": [
-    "Science"
-  ],
+  "pending_domains": [],
   "requested_domains": [
     "Math",
     "Science",
