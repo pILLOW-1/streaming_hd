@@ -1,0 +1,60 @@
+{
+  "experiment": "simple_streaming_framework_exploration/loss/g1_pairwise_rank_seed43_20261202",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "results": [
+    {
+      "domain": "Logic",
+      "arm": "G1PairRank",
+      "file": "G1PairRank/Logic.json",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9065990031498534,
+          "AP": 0.16746082517254932,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.840647546788778,
+          "AP": 0.442767061405383,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      }
+    },
+    {
+      "domain": "Factuality",
+      "arm": "G1PairRank",
+      "file": "G1PairRank/Factuality.json",
+      "metrics": {
+        "step": {
+          "AUROC": 0.903205279016307,
+          "AP": 0.5137379939244934,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8930188681240141,
+          "AP": 0.8366599860630028,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      }
+    }
+  ],
+  "entries": [
+    {
+      "file": "G1PairRank/Logic.json",
+      "SHA256": "b00da60f7c18152199ebcdf89254b1ecbc65244740a4941e6d5e6cd69fb8a3ea"
+    },
+    {
+      "file": "G1PairRank/Factuality.json",
+      "SHA256": "cca35e9b64d6e81b8dfcf09297c3f8bec074b036c9cd0e9f1afe458549d8e75f"
+    }
+  ],
+  "pending_domains": [],
+  "TEST_model_replayed": false
+}

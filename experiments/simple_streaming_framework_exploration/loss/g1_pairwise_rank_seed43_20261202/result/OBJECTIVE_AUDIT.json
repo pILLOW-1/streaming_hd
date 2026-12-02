@@ -1,0 +1,47 @@
+{
+  "status": "PASS_INDEPENDENT_CPU_DIRECT_PAIR_ENUMERATION_GRADIENT_EMPTY_AND_EXTREME_LOGIT_AUDIT",
+  "worker_SHA256": "cb8ea23a8c3adbdb427c3e26d8108090f2c9d063dd03d12843ce78ffdb097556",
+  "proof": [
+    {
+      "size": 1,
+      "pairs": 0,
+      "max_gradient_error": 0.0
+    },
+    {
+      "size": 2,
+      "pairs": 0,
+      "max_gradient_error": 0.0
+    },
+    {
+      "size": 7,
+      "pairs": 6,
+      "max_gradient_error": 0.0
+    },
+    {
+      "size": 256,
+      "pairs": 7310,
+      "max_gradient_error": 4.336808689942018e-18
+    }
+  ],
+  "train_masks": {
+    "Logic": {
+      "positions": 28956,
+      "eligible_U": 2835,
+      "eligible_R": 644,
+      "unknown_previous_labels": 0,
+      "epoch1_batches": 114,
+      "epoch1_nonempty_pair_batches": 114,
+      "epoch1_pairs": 16017
+    },
+    "Factuality": {
+      "positions": 12132,
+      "eligible_U": 4742,
+      "eligible_R": 356,
+      "unknown_previous_labels": 1,
+      "epoch1_batches": 48,
+      "epoch1_nonempty_pair_batches": 48,
+      "epoch1_pairs": 35441
+    }
+  },
+  "no_detector_inference": true
+}

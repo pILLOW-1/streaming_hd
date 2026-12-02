@@ -299,6 +299,29 @@
       "result_index": "structure/hami_step_previous_state_seed43_20261202/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "g1_pairwise_rank_seed43_20261202",
+      "configurations": [
+        "G1PairRank"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "accepted_domains": [
+        "Factuality",
+        "Logic"
+      ],
+      "pending_domains": [],
+      "matched_control": "Previous-state conditioned; saved g1 pointwise BCE reference; ranking loss only",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "loss/g1_pairwise_rank_seed43_20261202/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",

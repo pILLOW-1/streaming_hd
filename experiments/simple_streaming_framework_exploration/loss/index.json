@@ -11,6 +11,29 @@
       "specification": "g1_event_aux_seed43_20261201/README.md",
       "result_index": "g1_event_aux_seed43_20261201/result/index.json",
       "TEST_model_replayed": false
+    },
+    {
+      "id": "g1_pairwise_rank_seed43_20261202",
+      "configurations": [
+        "G1PairRank"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "accepted_domains": [
+        "Factuality",
+        "Logic"
+      ],
+      "pending_domains": [],
+      "matched_control": "Previous-state conditioned; saved g1 pointwise BCE reference; ranking loss only",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "g1_pairwise_rank_seed43_20261202/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ]
 }
