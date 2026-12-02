@@ -208,13 +208,12 @@
         "Factuality"
       ],
       "accepted_domains": [
-        "Factuality"
-      ],
-      "pending_domains": [
+        "Factuality",
         "Logic"
       ],
+      "pending_domains": [],
       "matched_control": "Fixed exponential; previous-state conditioned; Prefix GRU PoE -> S plus g1-only recurrent PoE",
-      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
       "result_index": "s_g1_poe_seed43_20261202/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false

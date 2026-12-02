@@ -87,5 +87,48 @@
       "retrained": false
     }
   },
-  "Simple Streaming (Prefix GRU PoE)": {}
+  "Simple Streaming (Prefix GRU PoE)": {
+    "Logic": {
+      "source": "experiments/simple_streaming_framework_exploration/structure/prefix_gru_poe_seed43_20261201/result/Logic.json",
+      "source_SHA256": "aa364ac0e0e66371e70921abf027279f389dbc2f6daf56dea84cdc86f2678f66",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9043747963456874,
+          "AP": 0.1893659568632628,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.840494173002138,
+          "AP": 0.46478567828933653,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "retrained": false
+    },
+    "Factuality": {
+      "source": "experiments/simple_streaming_framework_exploration/structure/prefix_gru_poe_seed43_20261201/result/Factuality.json",
+      "source_SHA256": "d00583f4f0bd6a3837e852ccdc8a4d2e21753cf4ec5b13b9bbaab5b92287e2db",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9041626392813916,
+          "AP": 0.5163780459946254,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8886565527770377,
+          "AP": 0.8267008203656222,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "retrained": false
+    }
+  }
 }

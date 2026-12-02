@@ -1,0 +1,73 @@
+{
+  "status": "PASS_ALL_FOUR_CARDS_TERMINATED_BEFORE_ONE_HOUR_TARGET",
+  "terminated_sydney": "2026-12-02T13:00:14.512056+11:00",
+  "target_sydney": "2026-12-02T13:25:24+11:00",
+  "actual_remaining_owned_pods": [],
+  "original_source_volume_retained": "fcsu28qkr3",
+  "full_private_return": {
+    "status": "TWO_PHASE_DISJOINT_FULL_PRIVATE_ARCHIVES_BYTES_HASH_AND_FILE_COVERAGE_VERIFIED",
+    "parts": [
+      {
+        "slot": 0,
+        "path": "/tmp/s_g1_poe_seed43_20261202/transport/return_part_0.tar.gz",
+        "bytes": 6048351,
+        "SHA256": "9eb08dc9030c303060f14dff7c933b0d0c050cacc2d152b40fd65dbdbd39f8ed"
+      },
+      {
+        "slot": 1,
+        "path": "/tmp/s_g1_poe_seed43_20261202/transport/return_part_1.tar.gz",
+        "bytes": 4761311,
+        "SHA256": "76b781c7f19da64774c60a6b7759e5129ef8a438f53fe561ddd9636929f410d3"
+      },
+      {
+        "slot": 2,
+        "path": "/tmp/s_g1_poe_seed43_20261202/transport/return_part_2.tar.gz",
+        "bytes": 4762373,
+        "SHA256": "3fc761fab5065bcf5b58534e8a494312ad19e1850b09b35024e982846e7e77d7"
+      },
+      {
+        "slot": 3,
+        "path": "/tmp/s_g1_poe_seed43_20261202/transport/return_part_3.tar.gz",
+        "bytes": 4761527,
+        "SHA256": "04f264e9ca7eee15b81285738ad30ca1093de2bd5ad3cdc59d769367e68a8707"
+      }
+    ],
+    "pre_return_receipt": {
+      "status": "COMPLETED_CANDIDATES_ONLY_PRIVATE_PRE_RETURN_VERIFIED",
+      "parts": [
+        {
+          "slot": 0,
+          "path": "/tmp/s_g1_poe_seed43_20261202/transport/pre_return_part_0.tar.gz",
+          "bytes": 6236722,
+          "SHA256": "0c9911d9c26189e66860aff5df71d558050aaaf674486ff9b48700e087b26b35"
+        },
+        {
+          "slot": 1,
+          "path": "/tmp/s_g1_poe_seed43_20261202/transport/pre_return_part_1.tar.gz",
+          "bytes": 6632694,
+          "SHA256": "1d986f8db2efbc98bd4061a2bac2dc902f4c1729bf61fe1d2594f7172b52e6ee"
+        },
+        {
+          "slot": 2,
+          "path": "/tmp/s_g1_poe_seed43_20261202/transport/pre_return_part_2.tar.gz",
+          "bytes": 6635826,
+          "SHA256": "94729731a9494b930b9c99b80f3ca2526d92258cc81f141d709295e558dbdc81"
+        },
+        {
+          "slot": 3,
+          "path": "/tmp/s_g1_poe_seed43_20261202/transport/pre_return_part_3.tar.gz",
+          "bytes": 6633394,
+          "SHA256": "62b871c974bd023b0506757c80f72dd78de7a9d49b5b16554460f2e0a97cad7b"
+        }
+      ],
+      "files": 553,
+      "total_bytes": 26138636
+    },
+    "files": 1235,
+    "total_bytes": 46472198
+  },
+  "control_continuation": "CONTROL_CONTINUATION.json",
+  "scientific_worker_and_reader_unchanged": true,
+  "healthy_fit_processes_signalled": 0,
+  "extra_model_replay": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_NOT_PASS"
+}

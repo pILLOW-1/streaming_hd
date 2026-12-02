@@ -1,5 +1,5 @@
 {
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configurations": [
     "Sg1PoE"
   ],
@@ -9,12 +9,17 @@
   "results": [
     {
       "configuration": "Sg1PoE",
+      "domain": "Logic",
+      "path": "Sg1PoE/Logic.json"
+    },
+    {
+      "configuration": "Sg1PoE",
       "domain": "Factuality",
       "path": "Sg1PoE/Factuality.json"
     }
   ],
-  "accepted_candidates": 64,
-  "TEST_executions": 1,
+  "accepted_candidates": 128,
+  "TEST_executions": 2,
   "TEST_model_replayed": false,
   "reference_retrained": false,
   "unrequested_domains": [

@@ -1,9 +1,522 @@
 {
   "status": "PASS_FULL_STATES_SOURCE_ADAM_RNG_VAL_BCE_AND_EXPLICIT_SG_GATE",
   "verified_domains": [
+    "Logic",
     "Factuality"
   ],
   "candidates": [
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 1,
+      "trained_epochs": 60,
+      "best_epoch": 50,
+      "resume_SHA256": "c81042f4728808141db59a4be760bcef2f871dcaaa50b5e22296a3baad1e6509"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 2,
+      "trained_epochs": 61,
+      "best_epoch": 51,
+      "resume_SHA256": "3b836ca86c73b32c5c815abb441a475624347757df2f5e1b8ffc32d6c310baf7"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 3,
+      "trained_epochs": 48,
+      "best_epoch": 38,
+      "resume_SHA256": "20ee8cd938d07201a4cf342e9b64d2b04aaad9d3058492d012ae0da3d69d0a3f"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 4,
+      "trained_epochs": 60,
+      "best_epoch": 50,
+      "resume_SHA256": "d7caf5333027dc0ea3451aa55dbc05344207138e2811fde9dea6c6fb850304dd"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 5,
+      "trained_epochs": 48,
+      "best_epoch": 38,
+      "resume_SHA256": "cb906c50b01a01a2c9194d3e8256e06920c3505dc04c917c41aa860f32c162fc"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 6,
+      "trained_epochs": 48,
+      "best_epoch": 38,
+      "resume_SHA256": "21ec62902e406f65a2b417edfe61566f05c2d97e59cee577dba4a43d910f3440"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 7,
+      "trained_epochs": 48,
+      "best_epoch": 38,
+      "resume_SHA256": "e62f6aa830a9ae1212b58df7ae7ad59c5700374340e4bc0c48348499e3ad2e79"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 8,
+      "trained_epochs": 47,
+      "best_epoch": 37,
+      "resume_SHA256": "f32b02d9c09b6c1bc01c11ef654a64f4cbc3446ec9a13fef77e236ffa904f530"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 9,
+      "trained_epochs": 47,
+      "best_epoch": 37,
+      "resume_SHA256": "7797c471b285de35c7fdc0c0a564b3169d16a4573ed26dfb2ddcda239d40327e"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 10,
+      "trained_epochs": 48,
+      "best_epoch": 38,
+      "resume_SHA256": "8997cac84c7e97bbf6458f9de3bde5a9c45314bbb21a7ba2d74a2d504df078e5"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 11,
+      "trained_epochs": 23,
+      "best_epoch": 13,
+      "resume_SHA256": "afe7b7d59cf31d36ddd2b5e7a323fe56dc0799d62e3e6fca710406bb50061342"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 12,
+      "trained_epochs": 23,
+      "best_epoch": 13,
+      "resume_SHA256": "1d28240412ff844743ac0afe992702de289f181faf8df7f42acccfbcb0677942"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 13,
+      "trained_epochs": 23,
+      "best_epoch": 13,
+      "resume_SHA256": "0cb80bf89e458d834399f77706d4720bf1daf824f8323dcb97c76b919ba79fb1"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 14,
+      "trained_epochs": 21,
+      "best_epoch": 11,
+      "resume_SHA256": "b114c169b7c6a64031bfa463fed23de043defb1d5b975e9370fb88cf225605a7"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 15,
+      "trained_epochs": 21,
+      "best_epoch": 11,
+      "resume_SHA256": "a9f1b2cb0e0ef725d5cac4516f999df641f7887ba5d6484bac3c262aadf9e697"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 16,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "55a13abaadeb591226d18b77f7412ce5e3f46c9ddca7eec7961490dec56e7f4e"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 17,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "fd7108d5fb2c9a7ea876fea408800b5bb026aba2741a65b8c7ea3e64bfd9d5b3"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 18,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "0e30e81f51747aef91f6b7b3eef025ee64d6c5bb971c0e16685d9dfce16d0831"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 19,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "68d47e6e91d76e3727c53a4188fe8fc5b1441e47eb7731af96b888f792b25094"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 20,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "38673c67d26c01f477b16ca51136b29588808130b5b31f2ca280fda84599047f"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 21,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "d8ecd2f9100f998e551937baf219cd47e6f0fdfabeed95d5e3a82469efb9fc51"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 22,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "a67d3ba5bfdb1d53210c29d7eb51e61d06aca3ac9e25e2e8d8b2e63bf8af1207"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 23,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "8782a0a257c5d64cc222dc30ec50667b654a6d0df192c80620d13e0ba6da54d8"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 24,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "88eff2122af72c79ddf840638e0e355929ce5df3796edd830753e57b8ff655a9"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 25,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "830085087d3c03cd14741799e1bd0a73ede46dff67a7ec615a831a8e221f419c"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 26,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "b78fa34a3a0f62fb265d04c09dc1cff0fb18cefbfbaebffe1fb832a0429d7e50"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 27,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "9ab278feb5e1d33d46ab1817fce7c14e88be10c336097859d3933b367a83447d"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 28,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "ade92264efd1b547688d1d6fb3396fa7b515086af42aad92d8d25fdae2478a5f"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 29,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "2316dfe8a6c27912d689ff7cf796494b24d6e3e289f54e6a39b299edee5f109e"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 30,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "ebb867d713261bd675f8c8db3ddfa85359b4cee6f2a98a7d10307a1eb41feca6"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 31,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "80b40e7e34911d03554e31ac82d95b0e64eeb9150483e723eaf84c9b6487a757"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 32,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "86fdaeb2d21a1814bf42227bdb708cf5c3c19dd712fb5f8745496798faeb45ba"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 33,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "f8b1763d46dd05b89cd3d087ca7006e82f5925144380caddb6dd7e8c047d8f49"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 34,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "ae9a860b6192c0d74563238cc5b30266b16ec0ccd446dea3ca3eeee4a518f299"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 35,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "ab669b9b1adc79af048fa16b416ff1571b6a4643a606787349d6d8f1de68b22c"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 36,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "f4659212d0eb5a44a71a8e224095c32eb19e4687bc50b17ca78e5c57af406214"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 37,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "13aed07ecc3bb8b7c843d6c6a1ff33e4519012c08963d9ecd144ef995215215a"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 38,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "2aed89490a0dba04adc617106024faadeb70a53a9b800acb8cad3326710fa389"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 39,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "c1603272e28c47e8e33bc8036f938c2ff7c7ec25e88e8c3d4642f11a906cab5b"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 40,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "3423bf51f1afb95510377d0b50692f7e926efc17d3474998ee892beabe7e25fb"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 41,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "eebfe06f39837e4621506b062f099e2ff73e02dee2a72f17b38db8cf774e0a8e"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 42,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "ef21338a697cd8604ddfa2f7459936ed3de4d017278c1e5b64b1161a2e716bd3"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 43,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "4c89ad91a9d0d8286dc9bef7be94b4ff94426bf5e05744e42738816fa4c9bb75"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 44,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "8a63dd659d258fe6098b02749427260013fdc67a8c30cbadbd5ff198e9eee90f"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 45,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "cc8453adb5244daa5ef9b2382d8429c1e98c705b96786aeed5bd7b1957c1a565"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 46,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "f6789c0fd4c789cd4a9f0a3ebb1aae85b8385f130bb5c0c215ad497f93cf2026"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 47,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "17dcc34cd3e630dd33f4904db14a277fc142ae6f28eb09fa3f4543cd751e7039"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 48,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "90fa192400e4ea97f6143e86b38c8a04613551f46cb5d7875b89cb8b8c165325"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 49,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "3ad7604266051cdbe3121a9323aca298fc8f27ff9fcfe1c0c1d8a95300810914"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 50,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "c4efe3a0e8f726d606abd454562100978582c862a2bbcd3572d664d5de1a3bcc"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 51,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "79acb45f4b1b3c86a8087a64a3471630bcf8bad79164afa835c857e34b9e5162"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 52,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "4e7c11db257502512b7883bd10e8568c560a73042f246bd1041dfc5b87570ec3"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 53,
+      "trained_epochs": 14,
+      "best_epoch": 4,
+      "resume_SHA256": "f8139160e3ab8fc792bc77a60c5369cd26d6cacab3276647ebcee3b66ff744b7"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 54,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "ae5d459ef2efd94bd1d5a179a82fdf63ec69d2f35c045af3feebc5afcef18c66"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 55,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "ecbb08197a860485b3d78fa826479edeb1ab013badb73f87da79a7242031f924"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 56,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "df0e97e6edce567b4c36c4199655005ad64722985e67242ff3495bca902f0dbd"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 57,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "9b76d23c300063dd70a59151ec562f2cf20f42cce34de5172aacccf1e5b7c082"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 58,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "fb90e69b634c40c363d2f1c375150779d203fad15a38b68cc62349ab4c651a01"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 59,
+      "trained_epochs": 11,
+      "best_epoch": 1,
+      "resume_SHA256": "f00024879aaef40784a042e7a1b2b9678b10cf552acea30c1f1ce21e12ea2c0d"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 60,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "95ea17fa49a2758b79e3e6b80cacf943630dfb32998fc80fd9e8e7f9facd40df"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 61,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "2fb5348d9f85ac1fede0edff26da4222513d97633ee57de18d23276e33c7bff7"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 62,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "1937e1fb61b069e9addc85d6bd3bc6671f92bd28462fb8b0cd86caf803a1772b"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 63,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "56513d9512a5722459b35bf89003e0ca079ffbb90d4006750e031cdccdb5eb84"
+    },
+    {
+      "domain": "Logic",
+      "arm": "Sg1PoE",
+      "layer": 64,
+      "trained_epochs": 14,
+      "best_epoch": 4,
+      "resume_SHA256": "e5f0b3d881ccc02908761b1a68af46e864b11d3e79f70d4875fff7c0120c140e"
+    },
     {
       "domain": "Factuality",
       "arm": "Sg1PoE",

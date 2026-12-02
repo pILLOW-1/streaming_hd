@@ -1,6 +1,6 @@
 {
   "id": "s_g1_poe_seed43_20261202",
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "model": "Qwen3.8-27B",
   "domains": [
     "Logic",
@@ -92,8 +92,8 @@
   "patience": 10,
   "selection": "Joint VAL meanAUROC/AP/lower marginalBCE; independent64layers",
   "TEST": "Selected frozen once/domain; extra independent replay waived by direct human",
-  "actual_training_fits": 64,
-  "actual_TEST_executions": 1,
+  "actual_training_fits": 128,
+  "actual_TEST_executions": 2,
   "authorized_cards": 4,
   "hourly_budget_USD": 3.56,
   "target_sydney": "2026-12-02T13:25:24+11:00",

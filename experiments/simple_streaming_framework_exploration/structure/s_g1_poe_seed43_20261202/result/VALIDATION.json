@@ -3,6 +3,56 @@
   "accepted": [
     {
       "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Logic",
+      "method": "Sg1PoE",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9118644476895041,
+          "AP": 0.1982670994154327,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8487823460450316,
+          "AP": 0.46349807403057297,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "selection": {
+        "arm": "Sg1PoE",
+        "domain": "Logic",
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.8973289662483492,
+          "mean_AP": 0.34550479794749706,
+          "mean_BCE": 0.1514975215932132,
+          "step_AUROC": 0.9402184509995083,
+          "prefix_AUROC": 0.8544394814971902
+        },
+        "runtime_worker_SHA256": "2077d8f0656ee4178fd2f31b6260c143a2eef00db806c9978dc5ca01773fde22",
+        "trained_epochs": 13,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "cba23bb980cdfea6cf19d36d22546b9688773a7a4972b52dba586119b7fa128b",
+        "val_prediction_sha256": "e4d8834d38ae9c4ca9954963ca0ee62152ea206ef5f5309bbabbf1e0b65976bc",
+        "path": "layer_47/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.13776564598083496,
+        0.24718481302261353
+      ],
+      "prediction_SHA256": "755f47fa0bcd168ae0b70b3b09a1859fab7ef566f732284f0c6f9119897bde70",
+      "completion_SHA256": "b3af149f93a864024ab00489263eded6f0c0d515e8b318c49781160cf6cf53fa",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    },
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
       "domain": "Factuality",
       "method": "Sg1PoE",
       "metrics": {
@@ -148,8 +198,26 @@
     "NAS_statvfs_not_used_as_private_quota": true
   },
   "teardown": {
-    "status": "RUNNING_OTHER_AUTHORIZED_DOMAIN"
+    "status": "ALL_OWNED_PODS_TERMINATED_AFTER_FULL_ARTIFACT_RETURN",
+    "pods": [
+      "jw0rrwnleron9y",
+      "nzltjub1x6g6rp",
+      "njpcmo74w7f52i",
+      "ulkm7hvh9ytchk"
+    ],
+    "actual_pod_list": [],
+    "original_volume_verified": [
+      {
+        "dataCenterId": "EU-RO-1",
+        "id": "fcsu28qkr3",
+        "name": "qwen-logic-token-bank",
+        "size": 1000
+      }
+    ],
+    "time": 1796176814.512056
   },
   "mechanism_claim": false,
-  "motivation_document_updated": false
+  "motivation_document_updated": false,
+  "resource_and_deadline_closeout": "RESOURCE_AND_DEADLINE_CLOSEOUT.json",
+  "control_continuation": "CONTROL_CONTINUATION.json"
 }
