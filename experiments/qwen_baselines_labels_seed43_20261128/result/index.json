@@ -104,6 +104,13 @@
       "model": "qwen3_8_27b",
       "domain": "Science",
       "method": "SAPLMA",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Science.saplma.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Science",
+      "method": "SAPLMA",
       "level": "step",
       "file": "qwen3_8_27b.Science.saplma.step.json"
     }
