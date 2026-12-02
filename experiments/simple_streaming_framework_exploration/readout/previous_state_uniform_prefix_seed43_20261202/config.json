@@ -1,0 +1,196 @@
+{
+  "experiment_id": "simple_streaming_framework_exploration/readout/previous_state_uniform_prefix_seed43_20261202",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "authorization": "Direct human: after storage copy, replace c_t with uniform mean on previous-state conditioned; Qwen Logic/Fact RunPod one hour",
+  "change": "Two separate one-change arms: c_t mean over causal tokens, or c_t mean over all e_i through current original Step; accepted previous-state model otherwise unchanged",
+  "control": "structure/previous_state_conditioned_seed43_20261130",
+  "domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+  ],
+  "split_seed": 43,
+  "training_seed": 42,
+  "batch_supervised_positions": 256,
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  },
+  "max_epochs": 100,
+  "patience": 10,
+  "parameters": 15363,
+  "loss": "unchanged three-state CE only",
+  "previous_gate": {
+    "source": "own previous Prefix prediction",
+    "stop_gradient": true,
+    "first": 0,
+    "original_step_continuity": true
+  },
+  "pooling": {
+    "step": "native fixed local exponential coefficient3",
+    "prefix": "native global_mean",
+    "accumulator": "float64, emitted float32",
+    "scope": "all reasoning tokens from original reasoning_start through current endpoint, includes inter-Step separators; excludes prompt and future answer",
+    "source_pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "step_mean": "Float64 cumulative arithmetic mean of original FP32 e_i, output FP32; include every original Step i<=t, including unsupervised intermediate Steps; equal Step weight, no length weighting"
+  },
+  "selection": "joint VAL mean AUROC, then mean AP, then lower marginal BCE; global selection across64 independent layers",
+  "TEST": "once frozen selected model per domain; no additional independent replay",
+  "migration_required": {
+    "receipt": "experiments/runpod_volume_restore_1tb_20261202/runtime/FINAL_CLOSEOUT.json",
+    "volume": "okw90e3tfg",
+    "GB": 1000
+  },
+  "initial_compute": {
+    "cards": 4,
+    "type": "NVIDIA GeForce RTX4090",
+    "expected_total_USD_hour": 3.56,
+    "authorization": "Direct human permits four cards, prioritizes one hour; immediately close after completion",
+    "maximum_safe_independent_layer_concurrency": true,
+    "automatic_slot_refill": true
+  },
+  "target_minutes_after_storage_ready": 60,
+  "reference_results_retrained": false,
+  "completed_domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "worker_SHA256": "ae2f84c998ff305dea3640881e17930f9e383400c48ea62900aacb18d2ecf18f",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "arms": [
+    "UniformTokens",
+    "UniformSteps"
+  ],
+  "candidate_fits": 256,
+  "shared_preparation": "Read frozen source layer once per domain/layer per owning card; derive common e and both alternative c arrays in temporary container cache, with hashes; train each arm independently",
+  "prepared_at": "2026-12-02T21:22:05.797302+11:00",
+  "pooling_gate_status": "PASS",
+  "storage_ready_utc": "2026-12-02T10:14:33.222753+00:00",
+  "requested_deadline_utc": "2026-12-02T11:14:33.222753+00:00",
+  "deadline_sydney": "2026-12-02T22:14:33.222753+11:00",
+  "actual_compute": [
+    {
+      "slot": 0,
+      "id": "g75gc0l8oqtjff",
+      "type": "NVIDIA GeForce RTX4090",
+      "USD_hour": 0.89
+    },
+    {
+      "slot": 1,
+      "id": "0k0jdkklknxmy6",
+      "type": "NVIDIA GeForce RTX4090",
+      "USD_hour": 0.89
+    },
+    {
+      "slot": 2,
+      "id": "jp4maynk4g3poe",
+      "type": "NVIDIA RTX PRO 4500 Blackwell",
+      "USD_hour": 0.72
+    },
+    {
+      "slot": 3,
+      "id": "oz1li1gzj0c854",
+      "type": "NVIDIA RTX PRO 4500 Blackwell",
+      "USD_hour": 0.72
+    }
+  ],
+  "actual_compute_USD_hour": 3.2199999999999998,
+  "launches": [
+    {
+      "slot": 0,
+      "PID": 323,
+      "time": 1796207015.8195894,
+      "worker_SHA256": "ae2f84c998ff305dea3640881e17930f9e383400c48ea62900aacb18d2ecf18f"
+    },
+    {
+      "slot": 1,
+      "PID": 240,
+      "time": 1796207015.8712213,
+      "worker_SHA256": "ae2f84c998ff305dea3640881e17930f9e383400c48ea62900aacb18d2ecf18f"
+    },
+    {
+      "slot": 2,
+      "PID": 254,
+      "time": 1796207283.6589894,
+      "worker_SHA256": "ae2f84c998ff305dea3640881e17930f9e383400c48ea62900aacb18d2ecf18f"
+    },
+    {
+      "slot": 3,
+      "PID": 255,
+      "time": 1796207283.599468,
+      "worker_SHA256": "ae2f84c998ff305dea3640881e17930f9e383400c48ea62900aacb18d2ecf18f"
+    }
+  ],
+  "setup_repair": "Before any fit: restored original pinned dependency entry; no loss/model/pooling change",
+  "cards_closed": true,
+  "completed_candidate_fits": 256,
+  "frozen_TEST_calls": 4,
+  "last_TEST_UTC": "2026-12-02T10:37:44+00:00",
+  "within_original_one_hour_target": true
+}

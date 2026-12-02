@@ -322,6 +322,30 @@
       "result_index": "loss/g1_pairwise_rank_seed43_20261202/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "previous_state_uniform_prefix_seed43_20261202",
+      "configurations": [
+        "UniformTokens",
+        "UniformSteps"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "accepted_domains": [
+        "Factuality",
+        "Logic"
+      ],
+      "pending_domains": [],
+      "matched_control": "Previous-state conditioned; change only causal Prefix pooling",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "readout/previous_state_uniform_prefix_seed43_20261202/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",

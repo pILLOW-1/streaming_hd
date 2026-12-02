@@ -1,0 +1,69 @@
+{
+  "status": "PASS_SAVED_PREDICTIONS_SOURCE_AND_FULL_STATE",
+  "states": [
+    {
+      "domain": "Logic",
+      "status": "PASS_SOURCE_FULL_ADAM_RNG_AND_MEAN_IDENTITIES",
+      "candidates": 128,
+      "receipt_SHA256": "5d90d540d91d00692ab836570c7dcda3ecb7acaf8c759648dca556cc5ec37a0e"
+    },
+    {
+      "domain": "Factuality",
+      "status": "PASS_SOURCE_FULL_ADAM_RNG_AND_MEAN_IDENTITIES",
+      "candidates": 128,
+      "receipt_SHA256": "193121f0e5d6ba00f6fbfd46b2f4738467eac8c053523e11a04d558d80d448ff"
+    }
+  ],
+  "worker_SHA256": "ae2f84c998ff305dea3640881e17930f9e383400c48ea62900aacb18d2ecf18f",
+  "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+  "TEST_model_replayed": false,
+  "independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+  "teardown": {
+    "status": "ALL_FOUR_CARDS_DELETED_ARTIFACTS_ACCEPTED",
+    "pods": [
+      "g75gc0l8oqtjff",
+      "0k0jdkklknxmy6",
+      "jp4maynk4g3poe",
+      "oz1li1gzj0c854"
+    ],
+    "actual_pods": [],
+    "actual_volumes": [
+      {
+        "dataCenterId": "EU-RO-1",
+        "id": "okw90e3tfg",
+        "name": "qwen-logic-token-bank",
+        "size": 1000
+      }
+    ],
+    "completed_candidates": 256,
+    "frozen_TEST_calls": 4,
+    "TEST_completion_times": {
+      "Logic.UniformTokens": 1796207752.0,
+      "Logic.UniformSteps": 1796207835.0,
+      "Factuality.UniformTokens": 1796207858.0,
+      "Factuality.UniformSteps": 1796207864.0
+    }
+  },
+  "source_freeze_note": "Initial 18 Python files pinned before fits. Supplemental device_gate.py added only for replacement-device synthetic checks; scientific worker unchanged.",
+  "final_source_hashes": {
+    "device_gate.py": "3695750ce457544686a35c5294e8adf8cb8ae152bd7042e674ba35676ea87866",
+    "worker.py": "ae2f84c998ff305dea3640881e17930f9e383400c48ea62900aacb18d2ecf18f",
+    "runpod_control.py": "98919ba0cb3be3e4ecb4e11e609c3fa1355daf44fb91fac8ecdc498856f2dc7b",
+    "pooling_audit.py": "6140e37a2145eb3f92810c2156349ba5e4473242f55f7c621089a36fb11d2b90",
+    "operate.py": "56d4e26d2e8d6515a9c68639b7fb93e2472df9d42c111825bc44049e6b8772f0",
+    "controller.py": "aec3c4caadc1bb98ba34533a3ce61ee026b3730f779c8d2815ddbc0206b23d7f",
+    "accept_states.py": "ee5e6f74358c44c08ee81460f8537eebba3694b17043557fd3d98426ab78986a",
+    "accept_saved.py": "a732b315d111e19f5a59fd901e5a06a610c9ab6e77b408f717124981db6b0c6b",
+    "native_reference/worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+    "native_reference/streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b",
+    "native_reference/streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+    "native_reference/streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+    "native_reference/streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+    "native_reference/a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+    "native_reference/a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+    "native_reference/a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "native_reference/a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+    "native_reference/a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+    "native_reference/a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "experiment": "simple_streaming_framework_exploration/readout/previous_state_uniform_prefix_seed43_20261202",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
+  "results": [
+    {
+      "domain": "Logic",
+      "arm": "UniformTokens",
+      "file": "UniformTokens/Logic.json",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9063821741631568,
+          "AP": 0.20093555823574324,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8304293925391637,
+          "AP": 0.39560244746755957,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      }
+    },
+    {
+      "domain": "Logic",
+      "arm": "UniformSteps",
+      "file": "UniformSteps/Logic.json",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9116633076276335,
+          "AP": 0.2056126529339115,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8381720240058256,
+          "AP": 0.3964228569197697,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      }
+    },
+    {
+      "domain": "Factuality",
+      "arm": "UniformTokens",
+      "file": "UniformTokens/Factuality.json",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9035801447307628,
+          "AP": 0.5201996076180591,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8970029434527208,
+          "AP": 0.840101101348771,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      }
+    },
+    {
+      "domain": "Factuality",
+      "arm": "UniformSteps",
+      "file": "UniformSteps/Factuality.json",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9035801447307628,
+          "AP": 0.5201996076180591,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8938411635096445,
+          "AP": 0.8386261499097457,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      }
+    }
+  ],
+  "entries": [
+    {
+      "file": "UniformTokens/Logic.json",
+      "SHA256": "0d74199ac8ba68fabf2ed09e0e93a50602f9ccf94c54f684e6f3e02d290f6b21"
+    },
+    {
+      "file": "UniformSteps/Logic.json",
+      "SHA256": "a3160530b9e9369091d57df5b8266710f18116dbc43e487d2b26185c62b7d58c"
+    },
+    {
+      "file": "UniformTokens/Factuality.json",
+      "SHA256": "f39d2039463598e7f90857e1940a732f2e87cc944e5473e823abb411a3070a68"
+    },
+    {
+      "file": "UniformSteps/Factuality.json",
+      "SHA256": "42efa31738aa6224c6e25099c5fbf1697032eb2484225845dea28ab3b4041ac3"
+    }
+  ],
+  "pending_domains": [],
+  "TEST_model_replayed": false
+}
