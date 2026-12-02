@@ -1,3 +1,5 @@
+> Direct human amendment: fill missing features promptly; verified source-ready training and missing-source completion proceed concurrently. [Authorization](FEATURE_COMPLETION_AUTHORIZATION.json) supersedes the initial handoff restriction on new extraction. The initial manifest remains a historical immutable source freeze.
+
 # Qwen remaining three domains: HaMI Step + previous-state conditioned
 
 Direct human reauthorization supersedes the earlier cancelled single-domain request only through this new run. Run Math, Science and Multi-hop on Cetus, prioritizing completion within one hour of this request. Preserve the cancelled old run and its marker. Existing baseline/HaMI-fixed/previous-state jobs continue. No new RunPod, extra model/seed, new backbone extraction or paid storage is authorized.

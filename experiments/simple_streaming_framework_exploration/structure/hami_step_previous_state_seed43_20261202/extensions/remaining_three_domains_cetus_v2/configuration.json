@@ -97,7 +97,7 @@
   "source_commit": "e34e7bb8e1020ede7ca2de13147415f5d7fed3f2",
   "source_URL": "https://github.com/pILLOW-1/streaming_hd/tree/e34e7bb8e1020ede7ca2de13147415f5d7fed3f2/experiments/simple_streaming_framework_exploration/structure/hami_step_previous_state_seed43_20261202/code",
   "source_policy": "Audit/recover indexed raw token sources first; reuse existing HaMI fixed arm source chain; no duplicate extraction or synthetic pooled-token substitution",
-  "new_backbone_extraction": "Not automatically started; report concrete missing-source and minimal plan if no verified raw source can be recovered",
+  "new_backbone_extraction": "Direct human authorized filling missing features: recover verified existing sources first, extract only missing required same-model seed43 trajectory/token/layer coverage",
   "original_features": "Retain producing-node originals; cross-node COPY ONLY; destination bytes/SHA/coverage before admission",
   "public_result_parent": "experiments/simple_streaming_framework_exploration/structure/hami_step_previous_state_seed43_20261202",
   "durable_run": "/shared/homes/u26487468/agent_uncertainty_quantification/experiments/streaming_hd/runs/hami_step_previous_state_seed43_20261202_cetus_remaining_v2",
@@ -105,10 +105,12 @@
   "original_tasks_continue": true,
   "permission": "DIRECT_USER_REAUTHORIZED_THREE_DOMAINS",
   "new_fits_allowed": true,
-  "new_extraction_allowed": false,
+  "new_extraction_allowed": true,
   "deadline_target": "2026-12-02T17:36:26.581529+11:00",
   "deadline_policy": "Prioritize one-hour completion; disclose source, scheduler and throughput risk without reducing scientific settings",
   "human_request": "Simple Streaming (HaMI Step + previous-state conditioned) \u8ba9\u8fdc\u7a0b\u8dd1qwen\u5176\u4ed6\u4e09\u57df\u8fd9\u4e2a\u65b9\u6848\uff0c1\u5c0f\u65f6\u5185\u5b8c\u6210",
   "supersedes_execution_scope": "Earlier single Multi-hop extension remains cancelled as historical record; this is a new three-domain authorization",
-  "publication_owner": "Parent publishes frozen contract; existing Cetus owner versions executable Cetus entry and publishes independently accepted results"
+  "publication_owner": "Parent publishes frozen contract; existing Cetus owner versions executable Cetus entry and publishes independently accepted results",
+  "feature_completion_authorized": "2026-12-02T16:39:58.680509+11:00",
+  "feature_completion_user_quote": "\u6709\u7f3a\u5931\u7684\u7279\u5f81\u5c3d\u5feb\u8865\u9f50"
 }

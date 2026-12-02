@@ -1,0 +1,21 @@
+{
+  "status": "DIRECT_USER_AUTHORIZED_MISSING_FEATURE_COMPLETION",
+  "timestamp": "2026-12-02T16:39:58.680509+11:00",
+  "user_quote": "\u6709\u7f3a\u5931\u7684\u7279\u5f81\u5c3d\u5feb\u8865\u9f50",
+  "scope": "Only missing raw token features required for Qwen Math/Science/Multi-hop HaMIStepPreviousState64-layer candidates, same frozen revision/tokenizer/corrected seed43 and original trajectory/token coverage",
+  "supersedes": "Initial1da08c06 contract new_extraction_allowed=false and instructions to await separate new-extraction authorization",
+  "preserves": [
+    "All original producer-node features and original/copy indexes",
+    "Old cancelled single-domain run remains cancelled",
+    "Original existing tasks and healthy unrelated jobs",
+    "Full original scientific training/VAL selection/one frozen TEST protocol"
+  ],
+  "rules": [
+    "Verify/reuse existing raw sources before extraction; no duplicate extraction",
+    "Start source-ready training concurrently with missing-source recovery/extraction",
+    "Use legal Cetus allocations and existing validated extraction/control/wrapper paths",
+    "COPY ONLY; exact bytes/SHA/coverage and source controls before consumption",
+    "No RunPod or paid storage expansion authorization"
+  ],
+  "initial_handoff_manifest_sha256": "5a84acf55a054b4f7b7018988f4e1554dd90b525bcbab591312e81b954c7edf4"
+}
