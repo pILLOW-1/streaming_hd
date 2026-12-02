@@ -171,6 +171,30 @@
       "matched_control": "../fixed_exponential_seed43_20261130/result/index.json",
       "TEST_model_replayed": false,
       "reference_retrained": false
+    },
+    {
+      "id": "prefix_adapter_state_seed43_20261202",
+      "configurations": [
+        "PrefixAdapterState"
+      ],
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "accepted_domains": [
+        "Factuality"
+      ],
+      "pending_domains": [
+        "Logic"
+      ],
+      "matched_control": "Fixed exponential; previous-state conditioned; Prefix adapter only -> combination",
+      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "prefix_adapter_state_seed43_20261202/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "configurations": [
+    "PrefixAdapterState"
+  ],
+  "display_names": {
+    "PrefixAdapterState": "Simple Streaming (Prefix adapter + previous-state conditioned)"
+  },
+  "results": [
+    {
+      "configuration": "PrefixAdapterState",
+      "domain": "Factuality",
+      "path": "PrefixAdapterState/Factuality.json"
+    }
+  ],
+  "accepted_candidates": 64,
+  "TEST_executions": 1,
+  "TEST_model_replayed": false,
+  "reference_retrained": false,
+  "unrequested_domains": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
+}
