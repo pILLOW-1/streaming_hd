@@ -1,0 +1,82 @@
+{
+  "status": "PASS_VECTORIZED_TOPK_SAME_FORWARD_AND_ALL_PARAMETER_GRADIENTS",
+  "proof": [
+    {
+      "width": 8,
+      "training": false,
+      "max_output_error": 2.384185791015625e-07,
+      "gradient_max_errors": {
+        "scorer.0.weight": 1.862645149230957e-09,
+        "scorer.0.bias": 1.862645149230957e-09,
+        "scorer.1.weight": 1.862645149230957e-09,
+        "scorer.1.bias": 1.862645149230957e-09,
+        "scorer.4.weight": 2.9802322387695312e-08,
+        "scorer.4.bias": 2.9802322387695312e-08,
+        "conditional_prefix.weight": 0.0,
+        "conditional_prefix.bias": 0.0,
+        "continuation.weight": 0.0,
+        "continuation.bias": 0.0
+      },
+      "BN_state_exact": true
+    },
+    {
+      "width": 8,
+      "training": true,
+      "max_output_error": 2.384185791015625e-07,
+      "gradient_max_errors": {
+        "scorer.0.weight": 1.30385160446167e-08,
+        "scorer.0.bias": 4.6566128730773926e-09,
+        "scorer.1.weight": 5.587935447692871e-09,
+        "scorer.1.bias": 3.725290298461914e-09,
+        "scorer.4.weight": 1.1920928955078125e-07,
+        "scorer.4.bias": 0.0,
+        "conditional_prefix.weight": 0.0,
+        "conditional_prefix.bias": 0.0,
+        "continuation.weight": 0.0,
+        "continuation.bias": 0.0
+      },
+      "BN_state_exact": true
+    },
+    {
+      "width": 5120,
+      "training": false,
+      "max_output_error": 2.384185791015625e-07,
+      "gradient_max_errors": {
+        "scorer.0.weight": 2.7939677238464355e-09,
+        "scorer.0.bias": 1.3969838619232178e-09,
+        "scorer.1.weight": 9.313225746154785e-10,
+        "scorer.1.bias": 9.313225746154785e-10,
+        "scorer.4.weight": 1.4901161193847656e-08,
+        "scorer.4.bias": 0.0,
+        "conditional_prefix.weight": 0.0,
+        "conditional_prefix.bias": 0.0,
+        "continuation.weight": 0.0,
+        "continuation.bias": 0.0
+      },
+      "BN_state_exact": true
+    },
+    {
+      "width": 5120,
+      "training": true,
+      "max_output_error": 1.1920928955078125e-07,
+      "gradient_max_errors": {
+        "scorer.0.weight": 0.0,
+        "scorer.0.bias": 0.0,
+        "scorer.1.weight": 0.0,
+        "scorer.1.bias": 0.0,
+        "scorer.4.weight": 0.0,
+        "scorer.4.bias": 0.0,
+        "conditional_prefix.weight": 0.0,
+        "conditional_prefix.bias": 0.0,
+        "continuation.weight": 0.0,
+        "continuation.bias": 0.0
+      },
+      "BN_state_exact": true
+    }
+  ],
+  "old_reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0",
+  "new_reader_SHA256": "12dbb1b9bb302f6dcf1e2b63516bac483402ca93545bb060accbbacc006faf77",
+  "new_worker_SHA256": "03f9ec883717106d4b74bceac68f7715d5344b266041455d8e2648a87a7a4014",
+  "scientific_setting_changed": false,
+  "existing_fits_restarted": false
+}

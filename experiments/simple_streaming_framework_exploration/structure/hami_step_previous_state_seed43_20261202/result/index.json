@@ -1,0 +1,25 @@
+{
+  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "configurations": [
+    "HaMIStepPreviousState"
+  ],
+  "display_names": {
+    "HaMIStepPreviousState": "Simple Streaming (HaMI Step + previous-state conditioned)"
+  },
+  "results": [
+    {
+      "configuration": "HaMIStepPreviousState",
+      "domain": "Factuality",
+      "path": "HaMIStepPreviousState/Factuality.json"
+    }
+  ],
+  "accepted_candidates": 64,
+  "TEST_executions": 1,
+  "TEST_model_replayed": false,
+  "reference_retrained": false,
+  "unrequested_domains": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
+}

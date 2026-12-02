@@ -1,0 +1,108 @@
+{
+  "status": "PASS_SAVED_PREDICTION_SELECTION_AND_SOURCE_STATE_ACCEPTANCE",
+  "accepted": [
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Factuality",
+      "method": "HaMIStepPreviousState",
+      "metrics": {
+        "step": {
+          "AUROC": 0.896047398899638,
+          "AP": 0.4933586517290135,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.9007651232570827,
+          "AP": 0.8542657082850058,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "selection": {
+        "arm": "HaMIStepPreviousState",
+        "domain": "Factuality",
+        "layer": 47,
+        "epoch": 2,
+        "metrics": {
+          "mean_AUROC": 0.8983971433846387,
+          "mean_AP": 0.6748014803372024,
+          "mean_BCE": 0.31258871162324803,
+          "step_AUROC": 0.906212100125256,
+          "prefix_AUROC": 0.8905821866440213
+        },
+        "runtime_worker_SHA256": "03f9ec883717106d4b74bceac68f7715d5344b266041455d8e2648a87a7a4014",
+        "trained_epochs": 12,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "b4e0b3fd649ec7673b3eb1f8cf40e9a74054f9d77ceea468232d09486ffa7647",
+        "val_prediction_sha256": "11fe253e999e8a74aba57117b8acc040b59efb51ab27abe1978c9fec100af098",
+        "path": "layer_47/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.2511870265007019,
+        0.4068879783153534
+      ],
+      "prediction_SHA256": "f7744a92b963e60be708ee87d5ea350fca58a7400b43445d482df19f641bd6c4",
+      "completion_SHA256": "86392fbc6a8165d52e85ebea840be11ca451bd08a94be1b0cf7b49f52c802a93",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    }
+  ],
+  "native_source_identity": {
+    "status": "PASS_NATIVE_SOURCE_AND_SPLIT_HASHES",
+    "source_files": {
+      "worker.py": "e0b2da4341f0ae3975525b79e6ca153807bc297d23221c9cf22712742d844b13",
+      "a2_original/history.py": "08ab6224a9ebd9f9bf67865f3296a275c411ccdfb0de227153ccd98775701f44",
+      "a2_original/memory_model.py": "407dd3e92fd7c1f99669eed2b5abb09f8181064569f3dc79b2f88fabdf96e5a5",
+      "a2_original/model.py": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+      "a2_original/pooling.py": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+      "a2_original/run.py": "74047011615ce15799fa2efe662bc4438690962018f0c6e229e9340fe8acbd80",
+      "a2_original/train_memory.py": "b5d798414a45598f375889c36b95a9c4b937c206b0c69d3160c3d668ed39c999",
+      "streaming_original/kernel.py": "92e2aa5601fc771b2c5d97163c6e97615c038d9db55f59ddd5ad431d54c3fd25",
+      "streaming_original/observed_lbfgs.py": "5fac66f066759c70559f8053e854b3896303c80abce09a42374f88f6c3a794b2",
+      "streaming_original/run.py": "9b355e2d87ee64135994fb6401275ed4fd785c0f5950f34e85e19147eaea2707",
+      "streaming_original/stream_metrics.py": "8643958074769cc7973baedbbb6c96c0abc87a9df584e7fbb8e61d431788cd0b"
+    },
+    "raw_source_regenerated": false,
+    "scope": "Corrected Qwen Logic/Fact seed43, unchanged native features and original Step geometry"
+  },
+  "model_gate": {
+    "status": "PASS",
+    "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+    "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0",
+    "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+    "topk_reference": true,
+    "ordered_states": true,
+    "finite_gradients": true,
+    "causal_recurrence_reference": true,
+    "trajectory_reset": true,
+    "history_detached": true,
+    "history_eval_BN_dropout": true,
+    "TEST_model_replayed": false
+  },
+  "source_state_acceptance": "SOURCE_AND_STATE_ACCEPTANCE.json",
+  "TEST_model_replayed": false,
+  "native_TEST_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_TEST_ONCE",
+  "storage_preflight": {
+    "status": "PASS_ONE_GIB_ACTUAL_VOLUME_WRITE_CAPACITY_PROBE",
+    "probe_bytes": 1073741824,
+    "allocated_probe_bytes": 1073741824,
+    "method": "posix_fallocate",
+    "seconds": 16.247393369674683,
+    "probe_removed": true,
+    "planned_full_fit_state_budget_bytes": 536870912,
+    "transport_archives_location": "Owned pod /tmp only",
+    "features_or_existing_checkpoints_deleted": false,
+    "tmp_free_bytes": 21196419072,
+    "NAS_statvfs_not_used_as_private_quota": true
+  },
+  "teardown": {
+    "status": "RUNNING_OTHER_AUTHORIZED_DOMAIN"
+  },
+  "mechanism_claim": false,
+  "motivation_document_updated": false
+}

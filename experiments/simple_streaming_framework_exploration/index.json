@@ -270,6 +270,30 @@
       "result_index": "structure/s_g1_poe_seed43_20261202/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "hami_step_previous_state_seed43_20261202",
+      "configurations": [
+        "HaMIStepPreviousState"
+      ],
+      "models": [
+        "Qwen"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "accepted_domains": [
+        "Factuality"
+      ],
+      "pending_domains": [
+        "Logic"
+      ],
+      "matched_control": "Previous-state conditioned and HaMI Step with fixed Prefix",
+      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "result_index": "structure/hami_step_previous_state_seed43_20261202/result/index.json",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",

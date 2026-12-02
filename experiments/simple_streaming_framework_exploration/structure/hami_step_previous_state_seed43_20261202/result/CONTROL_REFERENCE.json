@@ -1,0 +1,91 @@
+{
+  "Simple Streaming (fixed exponential)": {
+    "Logic": {
+      "source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Logic.json",
+      "source_SHA256": "77455d9e778d43f36d620a34dbadd0cbb0e0e5493b9d74f9a992c40251093e76",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9043747963456874,
+          "AP": 0.1893659568632628,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8404362003723722,
+          "AP": 0.46611933707542463,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "retrained": false
+    },
+    "Factuality": {
+      "source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Factuality.json",
+      "source_SHA256": "b1b55012e28054c8f0033454704e3da640adb71314ec7d754ed2d685c0380558",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9019091932096158,
+          "AP": 0.5184457423663572,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8900011418566589,
+          "AP": 0.8330898082596973,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "retrained": false
+    }
+  },
+  "Simple Streaming (previous-state conditioned)": {
+    "Logic": {
+      "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Logic.json",
+      "source_SHA256": "3931074daaae0f3cec69c40272a5ed5571def18f43555fb480588156d280eb60",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9118644476895041,
+          "AP": 0.1982670994154327,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8488295891636928,
+          "AP": 0.46424045354208476,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "retrained": false
+    },
+    "Factuality": {
+      "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Factuality.json",
+      "source_SHA256": "87833ebc0a03b2aee84e21d61e62eaab1ee8869179ba8406a3cce57112f1bfca",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9035801447307628,
+          "AP": 0.5201996076180591,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8977040487276756,
+          "AP": 0.8416948571583666,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "retrained": false
+    }
+  },
+  "Simple Streaming (HaMI Step + fixed Prefix)": {}
+}

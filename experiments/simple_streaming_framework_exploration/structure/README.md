@@ -16,6 +16,7 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | prefix_gru_poe_seed43_20261201 | Prefix PoE bias GRU on detached Step alarm sequences | Qwen Logic, Fact | Accepted: Logic, Factuality | [Results](prefix_gru_poe_seed43_20261201/result/RESULTS.md) |
 | prefix_adapter_state_seed43_20261202 | Prefix-only adapter with detached previous-state conditioning; original Step pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](prefix_adapter_state_seed43_20261202/result/RESULTS.md) |
 | s_g1_poe_seed43_20261202 | Previous-state conditioning with g1-only recurrent PoE, detached q and previous Prefix | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](s_g1_poe_seed43_20261202/result/RESULTS.md) |
+| hami_step_previous_state_seed43_20261202 | HaMI token Step with detached previous-state-conditioned Prefix | Qwen Logic, Fact | Accepted: Factuality | [Results](hami_step_previous_state_seed43_20261202/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -35,6 +36,7 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | Simple Streaming (Prefix GRU PoE) |  |  | 90.44 |  | **90.42** |
 | Simple Streaming (Prefix adapter + previous-state conditioned) |  |  | 91.00 |  | 89.84 |
 | Simple Streaming (S + g1-PoE) |  |  | 91.19 |  | 90.19 |
+| Simple Streaming (HaMI Step + previous-state conditioned) |  |  |  |  | 89.60 |
 
 ## Prefix TEST AUROC (%)
 
@@ -46,7 +48,7 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | Simple Streaming (previous-state conditioned) |  |  | **84.88** | 90.49 | 89.77 |
 | Simple Streaming (previous-state + current-Step input) |  |  | 83.64 |  | 89.21 |
 | Simple Streaming (full recurrent gradients) |  |  | 84.59 |  | 89.50 |
-| Simple Streaming (Step + Prefix conditioned) |  |  | 84.83 |  | **89.87** |
+| Simple Streaming (Step + Prefix conditioned) |  |  | 84.83 |  | 89.87 |
 | BoundedMaxPrefix |  |  | 83.26 |  | 87.50 |
 | RelativeStepW3 |  |  | 84.07 |  | 88.83 |
 | Simple Streaming (history PoE) |  |  | 84.38 |  | 88.44 |
@@ -54,6 +56,7 @@ Maintain changes to the detector structure here. Keep fixed-exponential Simple S
 | Simple Streaming (Prefix GRU PoE) |  |  | 84.05 |  | 88.87 |
 | Simple Streaming (Prefix adapter + previous-state conditioned) |  |  | 81.46 |  | 88.55 |
 | Simple Streaming (S + g1-PoE) |  |  | **84.88** |  | 89.81 |
+| Simple Streaming (HaMI Step + previous-state conditioned) |  |  |  |  | **90.08** |
 
 
 Best baseline includes Streaming and excludes this framework and A2. It is the per-domain/task maximum over accepted baseline results, not one model. Blank cells remain unfinished. [Baseline provenance](../references/baselines_seed43.json); [fixed Simple control](../fixed_exponential_seed43_20261130/README.md). No new execution is authorized by this index.

@@ -1,0 +1,268 @@
+{
+  "status": "ALL_CONTROLLERS_REPLACED_EXISTING_FITS_ADOPTED_WITHOUT_SIGNALLING",
+  "reason": "Equivalent vectorized HaMI top-k for only unstarted layers; running fits preserved; separate immutable version chain",
+  "old_controller_SHA256": "b43755933197f22d549e0bb36fc65343b706d746ece69a9c913531105987162c",
+  "new_controller_SHA256": "faf1a57e9dc2d117c458099ef3a5e0ea7e253bfad46f3f7ac802a0a49f316489",
+  "scientific_worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+  "scientific_reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0",
+  "original_source_freeze_preserved": true,
+  "captures": [
+    {
+      "slot": 0,
+      "old_controller_PID": 261,
+      "old_alive": true,
+      "preserved_workers": [
+        {
+          "domain": "Logic",
+          "layer": 2,
+          "pid": 264
+        },
+        {
+          "domain": "Factuality",
+          "layer": 4,
+          "pid": 415
+        },
+        {
+          "domain": "Factuality",
+          "layer": 8,
+          "pid": 422
+        },
+        {
+          "domain": "Factuality",
+          "layer": 16,
+          "pid": 1626
+        }
+      ],
+      "time": 1796181982.5788367,
+      "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+      "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+    },
+    {
+      "slot": 1,
+      "old_controller_PID": 206,
+      "old_alive": true,
+      "preserved_workers": [
+        {
+          "domain": "Logic",
+          "layer": 1,
+          "pid": 209
+        },
+        {
+          "domain": "Factuality",
+          "layer": 6,
+          "pid": 364
+        },
+        {
+          "domain": "Factuality",
+          "layer": 10,
+          "pid": 367
+        },
+        {
+          "domain": "Factuality",
+          "layer": 15,
+          "pid": 1514
+        }
+      ],
+      "time": 1796181982.5920837,
+      "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+      "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+    },
+    {
+      "slot": 2,
+      "old_controller_PID": 206,
+      "old_alive": true,
+      "preserved_workers": [
+        {
+          "domain": "Factuality",
+          "layer": 1,
+          "pid": 209
+        },
+        {
+          "domain": "Factuality",
+          "layer": 5,
+          "pid": 684
+        },
+        {
+          "domain": "Factuality",
+          "layer": 9,
+          "pid": 697
+        },
+        {
+          "domain": "Factuality",
+          "layer": 12,
+          "pid": 702
+        },
+        {
+          "domain": "Factuality",
+          "layer": 14,
+          "pid": 715
+        }
+      ],
+      "time": 1796181982.539709,
+      "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+      "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+    },
+    {
+      "slot": 3,
+      "old_controller_PID": 212,
+      "old_alive": true,
+      "preserved_workers": [
+        {
+          "domain": "Factuality",
+          "layer": 2,
+          "pid": 215
+        },
+        {
+          "domain": "Factuality",
+          "layer": 3,
+          "pid": 246
+        },
+        {
+          "domain": "Factuality",
+          "layer": 7,
+          "pid": 249
+        },
+        {
+          "domain": "Factuality",
+          "layer": 11,
+          "pid": 252
+        },
+        {
+          "domain": "Factuality",
+          "layer": 13,
+          "pid": 257
+        }
+      ],
+      "time": 1796181982.521184,
+      "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+      "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+    }
+  ],
+  "recovery_ready": [
+    {
+      "active": [
+        {
+          "domain": "Logic",
+          "layer": 2,
+          "pid": 264
+        },
+        {
+          "domain": "Factuality",
+          "layer": 4,
+          "pid": 415
+        },
+        {
+          "domain": "Factuality",
+          "layer": 8,
+          "pid": 422
+        },
+        {
+          "domain": "Factuality",
+          "layer": 16,
+          "pid": 1626
+        }
+      ],
+      "controller_PID": 1825,
+      "time": 1796181986.8359323
+    },
+    {
+      "active": [
+        {
+          "domain": "Logic",
+          "layer": 1,
+          "pid": 209
+        },
+        {
+          "domain": "Factuality",
+          "layer": 6,
+          "pid": 364
+        },
+        {
+          "domain": "Factuality",
+          "layer": 10,
+          "pid": 367
+        },
+        {
+          "domain": "Factuality",
+          "layer": 15,
+          "pid": 1514
+        }
+      ],
+      "controller_PID": 1792,
+      "time": 1796181990.948328
+    },
+    {
+      "active": [
+        {
+          "domain": "Factuality",
+          "layer": 1,
+          "pid": 209
+        },
+        {
+          "domain": "Factuality",
+          "layer": 5,
+          "pid": 684
+        },
+        {
+          "domain": "Factuality",
+          "layer": 9,
+          "pid": 697
+        },
+        {
+          "domain": "Factuality",
+          "layer": 12,
+          "pid": 702
+        },
+        {
+          "domain": "Factuality",
+          "layer": 14,
+          "pid": 715
+        }
+      ],
+      "controller_PID": 1394,
+      "time": 1796181995.0994487
+    },
+    {
+      "active": [
+        {
+          "domain": "Factuality",
+          "layer": 2,
+          "pid": 215
+        },
+        {
+          "domain": "Factuality",
+          "layer": 3,
+          "pid": 246
+        },
+        {
+          "domain": "Factuality",
+          "layer": 7,
+          "pid": 249
+        },
+        {
+          "domain": "Factuality",
+          "layer": 11,
+          "pid": 252
+        },
+        {
+          "domain": "Factuality",
+          "layer": 13,
+          "pid": 257
+        }
+      ],
+      "controller_PID": 1234,
+      "time": 1796181999.189451
+    }
+  ],
+  "restarted_or_duplicated_fits_or_replays": 0,
+  "global_admission_hold_released": true,
+  "counts_scope": "No running fit restarted or signalled; only future eligible layers use equivalent vectorized implementation",
+  "original_source_freeze_SHA256": "72d0ff16c28c87a5a5ecaccbd7dd153384f01cf6e093e58817a0b562bea1595f",
+  "vectorized_source_freeze": {
+    "reader_v2.py": "12dbb1b9bb302f6dcf1e2b63516bac483402ca93545bb060accbbacc006faf77",
+    "worker_v2.py": "03f9ec883717106d4b74bceac68f7715d5344b266041455d8e2648a87a7a4014",
+    "vectorization_gate.py": "85862237c83aeb842b069b7ee33c595d6f6caf133946f1684ffbe0818ca2e024"
+  },
+  "vectorization_gate": "VECTORIZATION_GATE.json",
+  "scientific_contract_unchanged": true
+}
