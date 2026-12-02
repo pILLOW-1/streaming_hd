@@ -292,6 +292,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Math",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Math.icr_probe.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Math",
       "method": "LLM-Check",
       "level": "prefix",
       "file": "gemma_4_31b_it.Math.llm_check.prefix.json"

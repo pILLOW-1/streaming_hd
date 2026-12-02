@@ -24,7 +24,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | DS-L8 SAPLMA | 87.70 | 91.28 |  |  |  |
 | DS-L8 Streaming | **89.73** | **92.59** | **94.13** | **86.61** | **76.72** |
 | Gemma-4-31B Global Mean | **88.95** | **78.95** |  | 93.04 | 88.62 |
-| Gemma-4-31B ICR Probe |  |  | 79.10 | 84.56 | 83.85 |
+| Gemma-4-31B ICR Probe | 83.40 |  | 79.10 | 84.56 | 83.85 |
 | Gemma-4-31B LLM-Check | 83.38 | 74.42 | 77.90 | 75.37 | **90.42** |
 | Gemma-4-31B SAPLMA | 86.98 | 77.59 |  | 84.45 | 84.68 |
 | Gemma-4-31B Streaming | 87.71 | 78.90 | **83.56** | **93.47** | 88.77 |
