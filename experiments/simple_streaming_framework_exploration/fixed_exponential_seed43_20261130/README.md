@@ -1,6 +1,6 @@
 # Simple Streaming: fixed exponential readouts
 
-Status: PARTIAL current five-domain scope. Logic, Factuality, Multi-hop and Math are independently CPU accepted after64 candidates and one frozen selected TEST per domain. Science remains unfinished. Original Logic/Factuality results were reused without refitting.
+Status: COMPLETE current five-domain scope. Logic, Factuality, Multi-hop and Math are independently CPU accepted after64 candidates and one frozen selected TEST per domain. Science is independently accepted. Original Logic/Factuality results were reused without refitting.
 
 ## Motivation and configuration
 
@@ -46,17 +46,17 @@ N=(Y=1,C=1), U=(Y=0,C=1), R=(Y=0,C=0). The conditional r_t is not the final Pref
 |---|---:|---:|---:|---:|---:|
 | Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
 | Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
-| Simple Streaming (fixed exponential) | 79.53 |  | **90.44** | **93.52** | **90.19** |
+| Simple Streaming (fixed exponential) | 79.53 | 85.35 | **90.44** | **93.52** | **90.19** |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
-| Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | **89.05** |
-| Simple Streaming (fixed exponential) | 61.34 |  | **84.04** | 90.78 | 89.00 |
+| Best baseline | **67.72** | 73.98 | 83.96 | **91.64** | **89.05** |
+| Simple Streaming (fixed exponential) | 61.34 | **76.35** | **84.04** | 90.78 | 89.00 |
 
-Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; verified fixed-exponential results cover Logic, Factuality, Multi-hop and Math; Science remains unfinished. Bold uses exact values before rounding.
+Best baseline is the per-column maximum over independently accepted baseline TEST results, including Streaming. It is a descriptive comparison row, not one trained model. Missing cells remain blank; verified fixed-exponential results cover all five domains. Bold uses exact values before rounding.
 
 | Best baseline method | Math | Science | Logic | Multi-hop | Fact |
 |---|---|---|---|---|---|
@@ -81,4 +81,8 @@ Multi-hop completed all64 independent candidates and one frozen selected TEST on
 
 ## Math Cetus completion
 
-Math independently validated all64 candidates and one frozen selected TEST, selecting layer33 epoch1. Step/Prefix AUROC are79.5323433567563%/61.34010787528409%. The original six completed candidates and full-state continuation were reused. Independent saved-prediction CPU acceptance checked all VAL metrics including BCE, joint selection, thresholds, IDs/labels, coverage, checkpoint and prediction hashes, and TEST metrics. Science remains unfinished. The historical private arm string is provenance of the no-memory implementation, not a resumption of cancelled original A2. [Exact numeric record](result/Math.json).
+Math independently validated all64 candidates and one frozen selected TEST, selecting layer33 epoch1. Step/Prefix AUROC are79.5323433567563%/61.34010787528409%. The original six completed candidates and full-state continuation were reused. Independent saved-prediction CPU acceptance checked all VAL metrics including BCE, joint selection, thresholds, IDs/labels, coverage, checkpoint and prediction hashes, and TEST metrics. Science is independently accepted. The historical private arm string is provenance of the no-memory implementation, not a resumption of cancelled original A2. [Exact numeric record](result/Math.json).
+
+## Science completion and validation limit
+
+All64 candidates and one frozen TEST are independently CPU accepted; joint VAL selected layer34 epoch2. Step/Prefix TEST AUROC are85.35473354345989%/76.35279540568594%. Missing inputs were recovered under the directly approved substitute-control procedure: the same frozen generator passes the original Math full-input64-layer BF16 control plus Science hidden-state/API and causal checks. Complete Science bytes, shapes, current seed43 identities and coverage passed an independent CPU gate. Historical Science BF16 bitwise equality is not established. Actual source index/plan/control-amendment and acceptance hashes are recorded in[result/Science.json](result/Science.json); no additional detector inference was used for acceptance.

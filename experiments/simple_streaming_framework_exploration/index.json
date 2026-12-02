@@ -10,12 +10,13 @@
         "Qwen3.8-27B"
       ],
       "domains": [
+        "Math",
+        "Science",
         "Logic",
-        "Factuality",
         "Multi-hop",
-        "Math"
+        "Factuality"
       ],
-      "status": "PARTIAL_CURRENT_FIVE_DOMAIN_SCOPE",
+      "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
       "result_index": "fixed_exponential_seed43_20261130/result/index.json",
       "source": "fixed_exponential_seed43_20261130/code",
       "reference_retrained": false,
@@ -27,8 +28,13 @@
         "Multi-hop",
         "Factuality"
       ],
-      "pending_domains": [
-        "Science"
+      "pending_domains": [],
+      "accepted_domains": [
+        "Math",
+        "Science",
+        "Logic",
+        "Multi-hop",
+        "Factuality"
       ]
     },
     {
