@@ -87,7 +87,10 @@ def main():
                 if not rr: continue
                 y = [np.nanmean([r['bins'][key][j] for r in rr if r['bins'][key][j] is not None]) if any(r['bins'][key][j] is not None for r in rr) else np.nan for j in range(len(bins))]
                 ax.plot(range(len(bins)), y, marker='o', ms=4, lw=2, color=COLM[m], label=m)
-            ax.set_xticks(range(len(bins))); ax.set_xticklabels(labs); ax.axhline(0.5, color=AX, lw=1)
+                pre = np.nanmean([r['A_pre'] for r in rr if r['A_pre'] is not None])
+                ax.plot([-1.2, 0], [pre, y[0]], ls=':', lw=1.2, color=COLM[m]); ax.plot(-1.2, pre, marker='o', ms=4, mfc='white', mec=COLM[m], mew=1.5, ls='')
+            ax.axvline(-0.6, color=GRID, lw=1)
+            ax.set_xticks([-1.2] + list(range(len(bins)))); ax.set_xticklabels(['pre'] + list(labs)); ax.axhline(0.5, color=AX, lw=1)
             if i == 0: ax.set_title(title, fontsize=9, color=INK if key != 'run' else PAL[7])
         axes[i][0].set_ylabel(f'{lv.capitalize()} A_post')
     axes[0][-1].legend(handles=[plt.Line2D([], [], marker='o', lw=2, color=COLM[m], label=m) for m in METHODS if any(r['method'] == m for lv in LEVELS for r in rows[lv])], loc='center left', bbox_to_anchor=(1.02, 0.0), fontsize=7.5); fig.tight_layout(); save(fig, 'F2_analysis_history_dims')
