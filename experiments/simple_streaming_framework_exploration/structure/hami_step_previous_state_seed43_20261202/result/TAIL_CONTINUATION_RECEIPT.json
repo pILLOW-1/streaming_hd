@@ -1,0 +1,52 @@
+{
+  "status": "FULL_STATE_CONTINUATION_COMPLETED_AND_INDEPENDENTLY_ACCEPTED",
+  "migration": {
+    "status": "FULL_STATE_AND_SAVED_VAL_VERIFIED_BEFORE_CONTINUATION",
+    "domain": "Logic",
+    "layer": 2,
+    "epoch": 19,
+    "best_epoch": 18,
+    "original_resume_SHA256": "0939af2bcccf7bc0bc6fea88bc090d5d3e5893579b5f347e4f3d34ac06d796a3",
+    "backups": {
+      "resume.before_vectorization.pt": "0939af2bcccf7bc0bc6fea88bc090d5d3e5893579b5f347e4f3d34ac06d796a3",
+      "best.before_vectorization.pt": "80f7dab2994ca1196f65a1ccb7097668fe929c55dae93f0136986444e0dd6630",
+      "val.before_vectorization.npz": "fa0870af09bf0bcf824f51e8077277a51cce53e8203c42fdf38ae6bb1a9948a7"
+    },
+    "old_worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+    "old_reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0",
+    "new_worker_SHA256": "53362fc5812783fde92099ef81afbfc8d6fb65119a9a68f524add6b4435d8d57",
+    "new_reader_SHA256": "12dbb1b9bb302f6dcf1e2b63516bac483402ca93545bb060accbbacc006faf77",
+    "all_optimizer_BN_RNG_preserved": true,
+    "extra_model_inference": false,
+    "scientific_contract_unchanged": true,
+    "old_PID": 264,
+    "old_controller_PID": 5572
+  },
+  "completed_candidate": {
+    "arm": "HaMIStepPreviousState",
+    "domain": "Logic",
+    "layer": 2,
+    "epoch": 18,
+    "metrics": {
+      "mean_AUROC": 0.8415467343916471,
+      "mean_AP": 0.2445488876586069,
+      "mean_BCE": 0.16369953281035246,
+      "step_AUROC": 0.8464570733432839,
+      "prefix_AUROC": 0.8366363954400102
+    },
+    "runtime_worker_SHA256": "53362fc5812783fde92099ef81afbfc8d6fb65119a9a68f524add6b4435d8d57",
+    "trained_epochs": 28,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "80f7dab2994ca1196f65a1ccb7097668fe929c55dae93f0136986444e0dd6630",
+    "val_prediction_sha256": "fa0870af09bf0bcf824f51e8077277a51cce53e8203c42fdf38ae6bb1a9948a7"
+  },
+  "backup_validation": {
+    "status": "PASS_MIGRATION_BACKUPS_BEST_EPOCH_BN_COUNTERS_ADAM_STEPS_AND_HASHES",
+    "epoch": 19,
+    "best_epoch": 18,
+    "batches_per_epoch": 114,
+    "optimizer_steps": 2166,
+    "model_inference": false
+  },
+  "extra_model_inference": false
+}

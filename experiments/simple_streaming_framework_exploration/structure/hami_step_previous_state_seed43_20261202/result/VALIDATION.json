@@ -3,6 +3,56 @@
   "accepted": [
     {
       "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Logic",
+      "method": "HaMIStepPreviousState",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9157311642389061,
+          "AP": 0.2102769211440378,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8507499637151223,
+          "AP": 0.46815824177058335,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "selection": {
+        "arm": "HaMIStepPreviousState",
+        "domain": "Logic",
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.8990603287647976,
+          "mean_AP": 0.34136127865180876,
+          "mean_BCE": 0.15186367128917316,
+          "step_AUROC": 0.9461818526922446,
+          "prefix_AUROC": 0.8519388048373504
+        },
+        "runtime_worker_SHA256": "03f9ec883717106d4b74bceac68f7715d5344b266041455d8e2648a87a7a4014",
+        "trained_epochs": 13,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "931a2c10c41974489caeaa0c858b4cf73ce02afc113e5bf50ab64509f8f26482",
+        "val_prediction_sha256": "ba12fa2b3b9e5c683566aa858345c6bbbe90966a7adc5d0e7269fce927a365fa",
+        "path": "layer_47/best.pt"
+      },
+      "validated_candidates": 64,
+      "thresholds": [
+        0.10685712844133377,
+        0.26178425550460815
+      ],
+      "prediction_SHA256": "67587e05bcdbe703fe9323e411bded9b65146148dcead69a7de7f4823fd76ddc",
+      "completion_SHA256": "8eaceeb05a75d4e9e63a2aadac0da96f80d4a82baa98a27236af13275790de73",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    },
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
       "domain": "Factuality",
       "method": "HaMIStepPreviousState",
       "metrics": {
@@ -101,8 +151,60 @@
     "NAS_statvfs_not_used_as_private_quota": true
   },
   "teardown": {
-    "status": "RUNNING_OTHER_AUTHORIZED_DOMAIN"
+    "status": "ALL_OWNED_PODS_TERMINATED_AFTER_REQUIRED_ARTIFACT_RETURN",
+    "pods": [
+      "43bhk102diapw9",
+      "cum0r683ezu4un",
+      "54fotqmive7y5a",
+      "tt2w5j67ucs2cw"
+    ],
+    "early_closed_idle_cards": [
+      {
+        "slot": 1,
+        "pod": "cum0r683ezu4un",
+        "time": 1796185001.526352,
+        "status": "IDLE_CARD_TERMINATED_AFTER_OWN_CANDIDATES_FULLY_BACKED_UP",
+        "new_archive_bytes": 19707492,
+        "network_volume_retained": "fcsu28qkr3"
+      },
+      {
+        "slot": 3,
+        "pod": "tt2w5j67ucs2cw",
+        "time": 1796185037.3338258,
+        "status": "IDLE_CARD_TERMINATED_AFTER_OWN_CANDIDATES_FULLY_BACKED_UP",
+        "new_archive_bytes": 59120758,
+        "network_volume_retained": "fcsu28qkr3"
+      },
+      {
+        "slot": 2,
+        "pod": "54fotqmive7y5a",
+        "time": 1796185401.1182616,
+        "status": "IDLE_CARD_TERMINATED_AFTER_OWN_CANDIDATES_FULLY_BACKED_UP",
+        "new_archive_bytes": 59103747,
+        "network_volume_retained": "fcsu28qkr3"
+      }
+    ],
+    "actual_pod_list": [],
+    "original_volume_verified": [
+      {
+        "dataCenterId": "EU-RO-1",
+        "id": "fcsu28qkr3",
+        "name": "qwen-logic-token-bank",
+        "size": 1000
+      }
+    ],
+    "time": 1796185581.7352617
   },
   "mechanism_claim": false,
-  "motivation_document_updated": false
+  "motivation_document_updated": false,
+  "resource_closeout": "RESOURCE_AND_DEADLINE_CLOSEOUT.json",
+  "ownership_incident_and_recovery": "OWNERSHIP_REPAIR_RECEIPT.json",
+  "tail_full_state_continuation": "TAIL_CONTINUATION_RECEIPT.json",
+  "host_feature_placement_gate": "HOST_BANK_GATE.json",
+  "scope_limits": [
+    "Qwen Logic/Fact only; one training seed; no statistical significance or mechanism claim",
+    "Reference configurations can choose different layers/epochs under the same joint VAL protocol",
+    "Vectorized top-k was numerically equivalent within checked tolerance; pinned-host placement passed bitwise checks"
+  ],
+  "unified_motivation_updated": false
 }

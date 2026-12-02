@@ -1,0 +1,210 @@
+{
+  "status": "ALL_ACTUAL_FITS_REATTACHED_GLOBAL_UNIQUE_LAYER_OWNERSHIP_RESTORED",
+  "cause": "Prior adoption scan included only direct children and missed reparented workers; entry-based resource fallback also admitted existing GPU-resident entries against host budget",
+  "failed_layer": "Logic43 first-epoch backward CUDA allocation failed; same candidate completed from valid full state or original seed without changing configuration",
+  "duplicate_fit_execution": false,
+  "protection": "Whole-fit locks prevented duplicate optimization; waiting launchers retired",
+  "retired_waiter": {
+    "retired_waiter": false,
+    "PID": 4980,
+    "original_L42_PID": 5107,
+    "original_state_preserved": true
+  },
+  "captures": [
+    {
+      "slot": 0,
+      "old": {
+        "slot": 0,
+        "PID": 5190,
+        "entry": "controller_v3.py",
+        "previous_controller_PID": 1825,
+        "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+        "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+      },
+      "active": [
+        {
+          "domain": "Logic",
+          "layer": 2,
+          "pid": 264,
+          "entry": "worker.py"
+        },
+        {
+          "domain": "Logic",
+          "layer": 46,
+          "pid": 5372,
+          "entry": "worker_host.py"
+        }
+      ],
+      "time": 1796184257.8405776
+    },
+    {
+      "slot": 1,
+      "old": {
+        "slot": 1,
+        "PID": 5084,
+        "entry": "controller_v3.py",
+        "previous_controller_PID": 1792,
+        "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+        "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+      },
+      "active": [],
+      "time": 1796184257.8435018
+    },
+    {
+      "slot": 2,
+      "old": {
+        "slot": 2,
+        "PID": 5048,
+        "entry": "controller_v3.py",
+        "previous_controller_PID": 1394,
+        "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+        "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+      },
+      "active": [],
+      "time": 1796184257.773632
+    },
+    {
+      "slot": 3,
+      "old": {
+        "slot": 3,
+        "PID": 4831,
+        "entry": "controller_v3.py",
+        "previous_controller_PID": 1234,
+        "worker_SHA256": "4bce085b0b492c74d22e8645ed34e4a9f1f5bce366c1397081a9d15323b48949",
+        "reader_SHA256": "a774ac16e3c1a68a92be3cc0940493aba920480cb780b3b02dba32ee13b8a1e0"
+      },
+      "active": [],
+      "time": 1796184257.834258
+    }
+  ],
+  "ready": [
+    {
+      "active": [
+        {
+          "domain": "Logic",
+          "layer": 2,
+          "pid": 264
+        },
+        {
+          "domain": "Logic",
+          "layer": 46,
+          "pid": 5372
+        }
+      ],
+      "controller_PID": 5572,
+      "time": 1796184262.1364155
+    },
+    {
+      "active": [],
+      "controller_PID": 5341,
+      "time": 1796184266.2255855
+    },
+    {
+      "active": [],
+      "controller_PID": 5424,
+      "time": 1796184270.3702958
+    },
+    {
+      "active": [],
+      "controller_PID": 5203,
+      "time": 1796184274.5606377
+    }
+  ],
+  "new_controller_SHA256": "b918fdb86f2d91200e5c7f0ea21f07a7b85f8f79b26951755798a01bb5e99934",
+  "host_source_freeze": {
+    "reader_host.py": "abd31fb585ba3a77824af0e6a25960ded289dbd1c7aaa888e1a1d55da1c7616c",
+    "worker_host.py": "8741b0b5232f8868cb46d211a8ac369f24f9b7a802c5e9cdade54fe749cf1503",
+    "host_bank_gate.py": "d846057fe177a220df7ec7ba6fc7c9e56efd409f794a3698d9927fa427d5c6df"
+  },
+  "healthy_original_fits_preserved": true,
+  "actual_failed_layer_evidence": {
+    "failure_log": "INPUT Logic train 43 supervised 28956 all_steps 28956 raw_tokens 428624\nINPUT Logic val 43 supervised 10647 all_steps 10647 raw_tokens 162859\nTraceback (most recent call last):\n  File \"/workspace/qwen_relation/results/hami_step_previous_state_seed43_20261202/code/worker_v2.py\", line 155, in <module>\n    elif action=='fit':fit(sys.argv[2],int(sys.argv[3]))\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/qwen_relation/results/hami_step_previous_state_seed43_20261202/code/worker_v2.py\", line 88, in fit\n    ix=ix.cuda();opt.zero_grad(set_to_none=True);loss=objective(net.forward_positions(tx,ix),y[ix],c[ix],'ce');loss.backward();assert all(p.grad is not None and torch.isfinite(p.grad).all()for p in net.parameters());opt.step()\n                                                                                                               ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/torch/_tensor.py\", line 647, in backward\n    torch.autograd.backward(\n  File \"/usr/local/lib/python3.12/dist-packages/torch/autograd/__init__.py\", line 354, in backward\n    _engine_run_backward(\n  File \"/usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py\", line 829, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`\n",
+    "current_done": {
+      "arm": "HaMIStepPreviousState",
+      "domain": "Logic",
+      "layer": 43,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.8979777113856615,
+        "mean_AP": 0.33057682862095733,
+        "mean_BCE": 0.1525195024627476,
+        "step_AUROC": 0.9466477434494898,
+        "prefix_AUROC": 0.8493076793218333
+      },
+      "runtime_worker_SHA256": "03f9ec883717106d4b74bceac68f7715d5344b266041455d8e2648a87a7a4014",
+      "trained_epochs": 13,
+      "checkpoint": "best.pt",
+      "checkpoint_sha256": "1036fd8332b9b64709a69b4d38d1c243e790d7efe6751d35ed876bb8a9156cae",
+      "val_prediction_sha256": "a1c73dba8a0a890d1c8120a442a0f85034cac9c018df5bac4ac177b92610bbee"
+    }
+  },
+  "host_bank_gate": {
+    "status": "PASS_PINNED_CPU_BANK_SAME_TOKEN_BITS_FORWARD_GATES_AND_ALL_GRADIENTS",
+    "proof": [
+      {
+        "width": 8,
+        "training": false,
+        "output_exact": true,
+        "history_gate_exact": true,
+        "all_parameter_gradients_exact": true,
+        "BN_state_exact": true
+      },
+      {
+        "width": 8,
+        "training": true,
+        "output_exact": true,
+        "history_gate_exact": true,
+        "all_parameter_gradients_exact": true,
+        "BN_state_exact": true
+      },
+      {
+        "width": 5120,
+        "training": false,
+        "output_exact": true,
+        "history_gate_exact": true,
+        "all_parameter_gradients_exact": true,
+        "BN_state_exact": true
+      },
+      {
+        "width": 5120,
+        "training": true,
+        "output_exact": true,
+        "history_gate_exact": true,
+        "all_parameter_gradients_exact": true,
+        "BN_state_exact": true
+      }
+    ],
+    "reader_SHA256": "abd31fb585ba3a77824af0e6a25960ded289dbd1c7aaa888e1a1d55da1c7616c",
+    "worker_SHA256": "8741b0b5232f8868cb46d211a8ac369f24f9b7a802c5e9cdade54fe749cf1503",
+    "changed_only": "Ephemeral raw token feature bank placement from GPU to pinned host RAM",
+    "scientific_contract_unchanged": true,
+    "original_source_preserved": true
+  },
+  "no_repeated_TEST": true,
+  "retained_originals": "Producing-node and original RunPod source features retained; host buffers ephemeral",
+  "temporary_worker_pause": {
+    "PID": 5107,
+    "domain": "Logic",
+    "layer": 42,
+    "signals": [
+      "SIGSTOP",
+      "SIGCONT"
+    ],
+    "reason": "Prevent another allocation while restoring correct ownership accounting",
+    "optimizer_and_RNG_state_preserved_in_process": true
+  },
+  "whole_fit_lock_waiters_retired_without_optimization": [
+    {
+      "slot": 0,
+      "layer": 1
+    },
+    {
+      "slot": 0,
+      "layer": 2
+    },
+    {
+      "slot": 3,
+      "layer": 42
+    }
+  ]
+}

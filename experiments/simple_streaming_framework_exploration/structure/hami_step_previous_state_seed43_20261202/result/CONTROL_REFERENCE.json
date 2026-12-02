@@ -87,5 +87,48 @@
       "retrained": false
     }
   },
-  "Simple Streaming (HaMI Step + fixed Prefix)": {}
+  "Simple Streaming (HaMI Step + fixed Prefix)": {
+    "Logic": {
+      "source": "experiments/simple_streaming_framework_exploration/readout/hami_step_fixed_prefix_seed43_20261201/result/Logic.json",
+      "source_SHA256": "2c9ab45c25bd7c7bda3b1eb7776f0a8d3c7961f4c1a0d8160fa0a673d54cba0e",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9062630992465294,
+          "AP": 0.26723442984822454,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8415030797439722,
+          "AP": 0.4666174641673404,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "retrained": false
+    },
+    "Factuality": {
+      "source": "experiments/simple_streaming_framework_exploration/readout/hami_step_fixed_prefix_seed43_20261201/result/Factuality.json",
+      "source_SHA256": "b5ff89f99693e54858b3fc67c8dcb6b4cc300e6cea17abedfab3ca22e01fcb48",
+      "metrics": {
+        "step": {
+          "AUROC": 0.8962805384460576,
+          "AP": 0.49227378715077036,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8914145859500882,
+          "AP": 0.8377352733927969,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "retrained": false
+    }
+  }
 }

@@ -1,5 +1,62 @@
 [
   {
+    "domain": "Logic",
+    "configuration": "Fixed exponential",
+    "source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Logic.json",
+    "source_SHA256": "77455d9e778d43f36d620a34dbadd0cbb0e0e5493b9d74f9a992c40251093e76",
+    "prediction_SHA256": "6fe1dcdb7976c6bd3d54cad4af2ad2d73fe51a2d493672e16e029f6f85b7dac7",
+    "levels": {
+      "step": {
+        "overall": 0.9043747963456874,
+        "A_pre": 0.9334455848139117,
+        "A_post": 0.8393820825816327
+      },
+      "prefix": {
+        "overall": 0.8404362003723722,
+        "A_pre": 0.9288465406168691,
+        "A_post": 0.516187440675038
+      }
+    }
+  },
+  {
+    "domain": "Logic",
+    "configuration": "Previous-state conditioned",
+    "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Logic.json",
+    "source_SHA256": "3931074daaae0f3cec69c40272a5ed5571def18f43555fb480588156d280eb60",
+    "prediction_SHA256": "ee6a3620e4f52273621e203735e4f621a5dd947ffcfe8d87f950af139ab568d7",
+    "levels": {
+      "step": {
+        "overall": 0.9118644476895041,
+        "A_pre": 0.9362111166227675,
+        "A_post": 0.8574333101640335
+      },
+      "prefix": {
+        "overall": 0.8488295891636928,
+        "A_pre": 0.927570376392232,
+        "A_post": 0.5600443347936899
+      }
+    }
+  },
+  {
+    "domain": "Logic",
+    "configuration": "HaMI Step + fixed Prefix",
+    "source": "experiments/simple_streaming_framework_exploration/readout/hami_step_fixed_prefix_seed43_20261201/result/Logic.json",
+    "source_SHA256": "2c9ab45c25bd7c7bda3b1eb7776f0a8d3c7961f4c1a0d8160fa0a673d54cba0e",
+    "prediction_SHA256": "c2e48b56a516b04d2a8587d57f3241f5df2d66e206fa5a9ee2c4dac387a5039f",
+    "levels": {
+      "step": {
+        "overall": 0.9062630992465294,
+        "A_pre": 0.9299860500753389,
+        "A_post": 0.8532263900929115
+      },
+      "prefix": {
+        "overall": 0.8415030797439722,
+        "A_pre": 0.9298834769759057,
+        "A_post": 0.5173641373446874
+      }
+    }
+  },
+  {
     "domain": "Factuality",
     "configuration": "Fixed exponential",
     "source": "experiments/simple_streaming_framework_exploration/fixed_exponential_seed43_20261130/result/Factuality.json",
@@ -39,20 +96,20 @@
   },
   {
     "domain": "Factuality",
-    "configuration": "Prefix GRU PoE",
-    "source": "experiments/simple_streaming_framework_exploration/structure/prefix_gru_poe_seed43_20261201/result/Factuality.json",
-    "source_SHA256": "d00583f4f0bd6a3837e852ccdc8a4d2e21753cf4ec5b13b9bbaab5b92287e2db",
-    "prediction_SHA256": "18198d19a823f7eced97f70641e87e3167da46f98e15991ba89d1fc53e8a4661",
+    "configuration": "HaMI Step + fixed Prefix",
+    "source": "experiments/simple_streaming_framework_exploration/readout/hami_step_fixed_prefix_seed43_20261201/result/Factuality.json",
+    "source_SHA256": "b5ff89f99693e54858b3fc67c8dcb6b4cc300e6cea17abedfab3ca22e01fcb48",
+    "prediction_SHA256": "64350d6688b4cf9d40ddd86d48d41c9101fdf22434ba40f8d0191fd97b152075",
     "levels": {
       "step": {
-        "overall": 0.9041626392813916,
-        "A_pre": 0.9332606545853142,
-        "A_post": 0.8777503501305892
+        "overall": 0.8962805384460576,
+        "A_pre": 0.9317326136945825,
+        "A_post": 0.8641006645721918
       },
       "prefix": {
-        "overall": 0.8886565527770377,
-        "A_pre": 0.9368550427746474,
-        "A_post": 0.69480715139979
+        "overall": 0.8914145859500882,
+        "A_pre": 0.9391339590204324,
+        "A_post": 0.6994921438934485
       }
     }
   }

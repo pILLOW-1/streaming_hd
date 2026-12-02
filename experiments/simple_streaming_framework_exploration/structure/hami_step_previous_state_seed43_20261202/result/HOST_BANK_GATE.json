@@ -1,0 +1,42 @@
+{
+  "status": "PASS_PINNED_CPU_BANK_SAME_TOKEN_BITS_FORWARD_GATES_AND_ALL_GRADIENTS",
+  "proof": [
+    {
+      "width": 8,
+      "training": false,
+      "output_exact": true,
+      "history_gate_exact": true,
+      "all_parameter_gradients_exact": true,
+      "BN_state_exact": true
+    },
+    {
+      "width": 8,
+      "training": true,
+      "output_exact": true,
+      "history_gate_exact": true,
+      "all_parameter_gradients_exact": true,
+      "BN_state_exact": true
+    },
+    {
+      "width": 5120,
+      "training": false,
+      "output_exact": true,
+      "history_gate_exact": true,
+      "all_parameter_gradients_exact": true,
+      "BN_state_exact": true
+    },
+    {
+      "width": 5120,
+      "training": true,
+      "output_exact": true,
+      "history_gate_exact": true,
+      "all_parameter_gradients_exact": true,
+      "BN_state_exact": true
+    }
+  ],
+  "reader_SHA256": "abd31fb585ba3a77824af0e6a25960ded289dbd1c7aaa888e1a1d55da1c7616c",
+  "worker_SHA256": "8741b0b5232f8868cb46d211a8ac369f24f9b7a802c5e9cdade54fe749cf1503",
+  "changed_only": "Ephemeral raw token feature bank placement from GPU to pinned host RAM",
+  "scientific_contract_unchanged": true,
+  "original_source_preserved": true
+}

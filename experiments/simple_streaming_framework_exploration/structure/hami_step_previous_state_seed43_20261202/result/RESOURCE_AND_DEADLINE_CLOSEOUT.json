@@ -1,0 +1,198 @@
+{
+  "status": "ALL_FOUR_CARDS_CLOSED_UNDER_APPROVED_DELAY",
+  "teardown_sydney": "2026-12-02T15:26:21.735262+11:00",
+  "original_target_sydney": "2026-12-02T15:12:43.977184+11:00",
+  "original_target_met": false,
+  "delay_explicitly_approved": true,
+  "actual_remaining_pods": [],
+  "original_network_volume_size_GB": 1000,
+  "original_network_volume_retained": "fcsu28qkr3",
+  "no_new_storage_provisioned": true,
+  "early_closed_idle_cards": [
+    {
+      "slot": 1,
+      "pod": "cum0r683ezu4un",
+      "time": 1796185001.526352,
+      "status": "IDLE_CARD_TERMINATED_AFTER_OWN_CANDIDATES_FULLY_BACKED_UP",
+      "new_archive_bytes": 19707492,
+      "network_volume_retained": "fcsu28qkr3"
+    },
+    {
+      "slot": 3,
+      "pod": "tt2w5j67ucs2cw",
+      "time": 1796185037.3338258,
+      "status": "IDLE_CARD_TERMINATED_AFTER_OWN_CANDIDATES_FULLY_BACKED_UP",
+      "new_archive_bytes": 59120758,
+      "network_volume_retained": "fcsu28qkr3"
+    },
+    {
+      "slot": 2,
+      "pod": "54fotqmive7y5a",
+      "time": 1796185401.1182616,
+      "status": "IDLE_CARD_TERMINATED_AFTER_OWN_CANDIDATES_FULLY_BACKED_UP",
+      "new_archive_bytes": 59103747,
+      "network_volume_retained": "fcsu28qkr3"
+    }
+  ],
+  "full_private_return": {
+    "status": "TWO_PHASE_DISJOINT_FULL_PRIVATE_ARCHIVES_BYTES_HASH_AND_FILE_COVERAGE_VERIFIED",
+    "parts": [
+      {
+        "slot": 0,
+        "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/return_part_0.tar.gz",
+        "bytes": 876434,
+        "SHA256": "514044e5d6beb2ce7ca42b8a0a30d847ad640af2c752d3a61e5b74c7388022c3"
+      },
+      {
+        "slot": 1,
+        "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/return_part_1.tar.gz",
+        "bytes": 59116002,
+        "SHA256": "421964c826d6e7667bf2c8ebe8bfacb4c3f88522a8c4ce3a878c0f261ad55a4b"
+      },
+      {
+        "slot": 2,
+        "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/return_part_2.tar.gz",
+        "bytes": 98,
+        "SHA256": "4e7a816904f22176c43d4349c79ec44f86a3f1692c2d4860a8bf9e1e51b93933"
+      },
+      {
+        "slot": 3,
+        "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/return_part_3.tar.gz",
+        "bytes": 19684547,
+        "SHA256": "5b724fafa61929265f62da1134ad603636b697ec19e3c0beef94c9899ec1c230"
+      }
+    ],
+    "pre_return_receipt": {
+      "status": "ALL_PRIOR_IMMUTABLE_RETURN_RECEIPTS",
+      "receipts": [
+        {
+          "status": "COMPLETED_CANDIDATES_ONLY_PRIVATE_PRE_RETURN_VERIFIED",
+          "parts": [
+            {
+              "slot": 0,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/pre_return_part_0.tar.gz",
+              "bytes": 117484362,
+              "SHA256": "2007946c7792292cf0ee4dc6437241215353af9e0c139a4f79f37a9bf0ed540f"
+            },
+            {
+              "slot": 1,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/pre_return_part_1.tar.gz",
+              "bytes": 117507184,
+              "SHA256": "e780a6ab895463258df9bc9a6dc0f857328a75f09a25bd3f3096663391720820"
+            },
+            {
+              "slot": 2,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/pre_return_part_2.tar.gz",
+              "bytes": 117497774,
+              "SHA256": "025024a336106251dd80524744eaf93c893b9a4dd96aa6a876359c895ec1c4ad"
+            },
+            {
+              "slot": 3,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/pre_return_part_3.tar.gz",
+              "bytes": 117497511,
+              "SHA256": "161b63feff1329d7a7ed0a40c421ebaba04e7d044b73be36baaa46b276836694"
+            }
+          ],
+          "files": 177,
+          "total_bytes": 469986831
+        },
+        {
+          "status": "COMPLETED_CANDIDATES_ONLY_PRIVATE_PRE_RETURN_VERIFIED",
+          "parts": [
+            {
+              "slot": 0,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/fact_candidate_return_part_0.tar.gz",
+              "bytes": 313472903,
+              "SHA256": "25e52c63d5542daf903addd517395ce8517b64629d880ae0e173c258e0fd996f"
+            },
+            {
+              "slot": 1,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/fact_candidate_return_part_1.tar.gz",
+              "bytes": 313468719,
+              "SHA256": "29d4c4151618098273008a1da99f53e8d2a2e7ef5d75367cb9b4088b6454657f"
+            },
+            {
+              "slot": 2,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/fact_candidate_return_part_2.tar.gz",
+              "bytes": 313492545,
+              "SHA256": "c3f10a314d8126a236df342f112a8919349a97003f5a8dc7ac80ae380d022cd8"
+            },
+            {
+              "slot": 3,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/fact_candidate_return_part_3.tar.gz",
+              "bytes": 313465597,
+              "SHA256": "37a12f25d75385d426d71f7783e7e6ddadd3c07ba4b3e910518d0ef421f797c7"
+            }
+          ],
+          "files": 496,
+          "total_bytes": 1253899764
+        },
+        {
+          "status": "COMPLETED_CANDIDATES_ONLY_PRIVATE_PRE_RETURN_VERIFIED",
+          "parts": [
+            {
+              "slot": 0,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/late_pre_return_part_0.tar.gz",
+              "bytes": 295639736,
+              "SHA256": "f5fbf4fc11285cb1266e0c2b7b6fa3022fe80fbebfd1dcc1784044ba6555639e"
+            },
+            {
+              "slot": 1,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/late_pre_return_part_1.tar.gz",
+              "bytes": 236521297,
+              "SHA256": "a2d91687b32a877fccc95707ef155d36f2d9e5017c0395149fb6a5c61fc38f32"
+            },
+            {
+              "slot": 2,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/late_pre_return_part_2.tar.gz",
+              "bytes": 256216217,
+              "SHA256": "36908e8fecbe77a7d90e7389116e1215e317968d676493a2774f10ec2883f5be"
+            },
+            {
+              "slot": 3,
+              "path": "/tmp/hami_step_previous_state_seed43_20261202/transport/late_pre_return_part_3.tar.gz",
+              "bytes": 275894869,
+              "SHA256": "9e2ef662cb7ebb365a798ca12920b22c41184cedfa9c39159ccae06147204f6e"
+            }
+          ],
+          "files": 432,
+          "total_bytes": 1064272119
+        },
+        {
+          "status": "PRECLOSED_IDLE_CARD_DELTAS",
+          "parts": [
+            {
+              "slot": 1,
+              "archive": "/tmp/hami_step_previous_state_seed43_20261202/transport/preclose_1.tar.gz",
+              "bytes": 19707492,
+              "SHA256": "af84307c4dcb464123f6de7e50753c5eec3eabaf726f898eaf64408a8330e507",
+              "active_fit_PIDs": []
+            },
+            {
+              "slot": 2,
+              "archive": "/tmp/hami_step_previous_state_seed43_20261202/transport/preclose_2.tar.gz",
+              "bytes": 59103747,
+              "SHA256": "e22ab2b9fb6e4a8b02e6890e592080261a38ce6a7b369b1d153f101c0b15143f",
+              "active_fit_PIDs": []
+            },
+            {
+              "slot": 3,
+              "archive": "/tmp/hami_step_previous_state_seed43_20261202/transport/preclose_3.tar.gz",
+              "bytes": 59120758,
+              "SHA256": "96eda5e981171e2789dee461084278bc11b92065178e0a80fde3bb1d20649c6a",
+              "active_fit_PIDs": []
+            }
+          ],
+          "total_bytes": 137931997
+        }
+      ],
+      "total_bytes": 2926090711
+    },
+    "files": 1292,
+    "total_bytes": 3005767792
+  },
+  "maximum_observed_independent_layers_per_card": 3,
+  "resource_incident": "OWNERSHIP_REPAIR_RECEIPT.json",
+  "TEST_executions": 2,
+  "extra_TEST_replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_NOT_PASS"
+}

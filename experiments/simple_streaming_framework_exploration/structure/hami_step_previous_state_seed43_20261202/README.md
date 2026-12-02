@@ -4,7 +4,7 @@ Motivation: test token-level evidence selection for new errors together with sta
 
 | Configuration | Step | Prefix | Status |
 |---|---|---|---|
-| HaMI Step + previous-state conditioned | HaMI token scorer; mean top floor(0.1*n)+1 probabilities | Fixed exponential 0.003; two cloned linear branches mixed by detached previous prediction | Partial accepted |
+| HaMI Step + previous-state conditioned | HaMI token scorer; mean top floor(0.1*n)+1 probabilities | Fixed exponential 0.003; two cloned linear branches mixed by detached previous prediction | Logic/Fact accepted |
 
 | Batch | Optimizer | LR | Weight decay | Seed | Max epochs | Patience |
 |---:|---|---:|---:|---:|---:|---:|
@@ -22,8 +22,8 @@ Implementation: the original loop and a separately frozen vectorized top-k imple
 | Best baseline | 79.75 | 86.34 | 90.28 | 92.27 | 88.55 |
 | Simple Streaming (fixed exponential) | 79.53 |  | 90.44 | 93.52 | 90.19 |
 | Simple Streaming (previous-state conditioned) |  |  | 91.19 |  | 90.36 |
-| Simple Streaming (HaMI Step + fixed Prefix) |  |  |  |  |  |
-| Simple Streaming (HaMI Step + previous-state conditioned) |  |  |  |  | 89.60 |
+| Simple Streaming (HaMI Step + fixed Prefix) |  |  | 90.63 |  | 89.63 |
+| Simple Streaming (HaMI Step + previous-state conditioned) |  |  | 91.57 |  | 89.60 |
 
 ## Prefix TEST AUROC (%)
 
@@ -33,5 +33,5 @@ Implementation: the original loop and a separately frozen vectorized top-k imple
 | Best baseline | 67.72 | 73.98 | 83.96 | 91.64 | 89.05 |
 | Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
 | Simple Streaming (previous-state conditioned) |  |  | 84.88 |  | 89.77 |
-| Simple Streaming (HaMI Step + fixed Prefix) |  |  |  |  |  |
-| Simple Streaming (HaMI Step + previous-state conditioned) |  |  |  |  | 90.08 |
+| Simple Streaming (HaMI Step + fixed Prefix) |  |  | 84.15 |  | 89.14 |
+| Simple Streaming (HaMI Step + previous-state conditioned) |  |  | 85.07 |  | 90.08 |

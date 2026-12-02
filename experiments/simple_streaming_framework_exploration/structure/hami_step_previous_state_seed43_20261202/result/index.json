@@ -1,5 +1,5 @@
 {
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configurations": [
     "HaMIStepPreviousState"
   ],
@@ -9,12 +9,17 @@
   "results": [
     {
       "configuration": "HaMIStepPreviousState",
+      "domain": "Logic",
+      "path": "HaMIStepPreviousState/Logic.json"
+    },
+    {
+      "configuration": "HaMIStepPreviousState",
       "domain": "Factuality",
       "path": "HaMIStepPreviousState/Factuality.json"
     }
   ],
-  "accepted_candidates": 64,
-  "TEST_executions": 1,
+  "accepted_candidates": 128,
+  "TEST_executions": 2,
   "TEST_model_replayed": false,
   "reference_retrained": false,
   "unrequested_domains": [

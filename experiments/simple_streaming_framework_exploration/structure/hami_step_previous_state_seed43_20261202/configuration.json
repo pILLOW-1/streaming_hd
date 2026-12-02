@@ -1,6 +1,6 @@
 {
   "id": "hami_step_previous_state_seed43_20261202",
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "domains": [
     "Logic",
     "Factuality"
@@ -93,10 +93,24 @@
     "Original loop top-k",
     "Vectorized numerically validated top-k for unstarted layers"
   ],
-  "completed_candidates": 0,
+  "completed_candidates": 128,
   "deadline_amendment": "Direct human: keep four cards; delayed completion allowed; close immediately after completion",
   "maximum_cards": 4,
-  "actual_training_fits": 64,
-  "actual_TEST_executions": 1,
-  "GPU_runtime_gate": "PASS"
+  "actual_training_fits": 128,
+  "actual_TEST_executions": 2,
+  "GPU_runtime_gate": "PASS",
+  "accepted_candidates": 128,
+  "current_running_fits": 0,
+  "parameters": 1321987,
+  "closed_cards": 4,
+  "final_teardown_sydney": "2026-12-02T15:26:21.735262+11:00",
+  "maximum_observed_independent_layers_per_card": 3,
+  "resource_control": "Version-aware per-process ownership and separate pinned-host bank peaks",
+  "source_state_continuation": "Logic layer2 full Adam/BN/RNG state from epoch19; original best18 retained; original patience unchanged",
+  "interrupted_candidate_attempts": 1,
+  "unrequested_domains": [
+    "Math",
+    "Science",
+    "Multi-hop"
+  ]
 }
