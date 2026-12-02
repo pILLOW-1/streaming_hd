@@ -9,9 +9,10 @@
         "Qwen3.8-27B"
       ],
       "domains": [
+        "Math",
         "Logic",
-        "Factuality",
-        "Multi-hop"
+        "Multi-hop",
+        "Factuality"
       ],
       "status": "PARTIAL_CURRENT_FIVE_DOMAIN_SCOPE",
       "specification": "previous_state_conditioned_seed43_20261130/README.md",
@@ -25,6 +26,15 @@
         "Logic",
         "Multi-hop",
         "Factuality"
+      ],
+      "accepted_domains": [
+        "Math",
+        "Logic",
+        "Multi-hop",
+        "Factuality"
+      ],
+      "pending_domains": [
+        "Science"
       ]
     },
     {

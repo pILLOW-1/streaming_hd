@@ -1,6 +1,6 @@
 # Simple Streaming: previous-state-conditioned Prefix head
 
-Status: PARTIAL current five-domain scope. Logic, Factuality and Multi-hop each completed64 candidates, one frozen selected TEST and independent saved-prediction CPU acceptance. Math and Science remain unfinished. Original RunPod Logic/Factuality results and provenance are retained without refitting.
+Status: PARTIAL current five-domain scope. Logic, Factuality, Multi-hop and Math each completed64 candidates, one frozen selected TEST and independent saved-prediction CPU acceptance. Science remains unfinished. Original RunPod Logic/Factuality results and provenance are retained without refitting.
 
 ## Motivation
 
@@ -70,7 +70,7 @@ Preserve the original shuffled batches of 256 supervised positions and loss weig
 | Initialization | Seed42; identical initialized Step head; copy the control's initialized Prefix weight/bias into BOTH proposed branches; fresh Adam state per candidate |
 | Optimizer | Adam, learning rate0.001, weight decay0.0001, no scheduler |
 | Batch / budget | Original shuffled256 supervised positions; max100 epochs, patience10; identical loss masks and reduction |
-| Candidates | Same native layers1-64, independent states per domain; authorized five-domain extension; Math and Science pending source gates |
+| Candidates | Same native layers1-64, independent states per domain; authorized five-domain extension; Math complete; Science pending completion |
 | Candidate selection | Joint mean Step/Prefix VAL AUROC; tie-break mean AP, then lower mean marginal BCE |
 | Thresholds | Each output's own VAL F1 threshold |
 | TEST | Selected frozen joint model once per authorized domain; further diagnostics from saved predictions |
@@ -89,10 +89,10 @@ Before an authorized run: check zero initial gate and trajectory resets; own-pre
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
-| Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
-| Simple Streaming (fixed exponential) |  |  | 90.44 | **93.52** | 90.19 |
-| Simple Streaming (previous-state conditioned) |  |  | **91.19** | **93.52** | **90.36** |
+| Streaming | 79.75 |  | 89.22 | 92.27 | 88.55 |
+| Best baseline | 79.75 | **86.34** | 90.28 | 92.27 | 88.55 |
+| Simple Streaming (fixed exponential) | 79.53 |  | 90.44 | **93.52** | 90.19 |
+| Simple Streaming (previous-state conditioned) | **79.85** |  | **91.19** | **93.52** | **90.36** |
 
 ## Prefix TEST AUROC (%)
 
@@ -100,11 +100,11 @@ Before an authorized run: check zero initial gate and trajectory resets; own-pre
 |---|---:|---:|---:|---:|---:|
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
 | Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | 89.05 |
-| Simple Streaming (fixed exponential) |  |  | 84.04 | 90.78 | 89.00 |
-| Simple Streaming (previous-state conditioned) |  |  | **84.88** | 90.49 | **89.77** |
+| Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
+| Simple Streaming (previous-state conditioned) | 61.61 |  | **84.88** | 90.49 | **89.77** |
 
 
-Control/reference numbers are copied from the existing [fixed-exponential record](../../fixed_exponential_seed43_20261130/README.md) and [baseline snapshot](../../references/baselines_seed43.json). Best baseline is a per-domain/task descriptive maximum, including Streaming. Empty cells mean no independently accepted result here. Logic, Factuality and Multi-hop are independently accepted; exact metrics and provenance are in [result/](result/RESULTS.md). No unified motivation document is changed.
+Control/reference numbers are copied from the existing [fixed-exponential record](../../fixed_exponential_seed43_20261130/README.md) and [baseline snapshot](../../references/baselines_seed43.json). Best baseline is a per-domain/task descriptive maximum, including Streaming. Empty cells mean no independently accepted result here. Logic, Factuality, Multi-hop and Math are independently accepted; exact metrics and provenance are in [result/](result/RESULTS.md). No unified motivation document is changed.
 
 ## Observed results and limits
 
@@ -114,4 +114,8 @@ All128 candidate checkpoints and saved VAL predictions, selection/thresholds and
 
 ## Cetus continuation
 
-Multi-hop selected layer47 epoch2 after64 independent candidates and one frozen TEST. Step/Prefix AUROC are93.52210124339058%/90.48988987483162%. Saved-prediction CPU checks verified every candidate VAL AUROC/AP/BCE, joint selection, thresholds, checkpoint and prediction hashes, IDs/labels/coverage and all TEST metrics. The initial missing report-directory failure occurred before any fit; the repaired owner ran unchanged model/data/optimizer semantics. Math and Science remain gated, with latest direct priority on those domains. [Numeric provenance](result/Multi-hop.json).
+Multi-hop selected layer47 epoch2 after64 independent candidates and one frozen TEST. Step/Prefix AUROC are93.52210124339058%/90.48988987483162%. Saved-prediction CPU checks verified every candidate VAL AUROC/AP/BCE, joint selection, thresholds, checkpoint and prediction hashes, IDs/labels/coverage and all TEST metrics. The initial missing report-directory failure occurred before any fit; the repaired owner ran unchanged model/data/optimizer semantics. Math is independently accepted; Science remains unfinished. [Numeric provenance](result/Multi-hop.json).
+
+## Math completion
+
+All64 independent candidates and the single frozen TEST are independently CPU accepted. Own joint VAL selected layer33 epoch2. Step/Prefix TEST AUROC are79.85430098538792%/61.61288153963295%. The54 previously completed candidates were retained; only10 missing-layer inputs were recovered with exact native controls. Selected TEST used verified source copies. Full metrics, thresholds, checkpoint/prediction hashes and actual source identities are in[result/Math.json](result/Math.json). No additional VAL/TEST inference or original A2 run was performed.
