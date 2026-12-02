@@ -1,6 +1,6 @@
 {
   "id": "prefix_adapter_state_seed43_20261202",
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "model": "Qwen3.8-27B",
   "domains": [
     "Logic",
@@ -90,8 +90,8 @@
   "initialization": "Original main heads bitwise matched; continuation cloned Prefix; U0,query0,Vrandom",
   "selection": "Joint VAL meanAUROC, AP, lower marginalBCE;64layers independent",
   "TEST": "Frozen selected once/domain; extra model replay WAIVED_BY_DIRECT_HUMAN",
-  "actual_training_fits": 64,
-  "actual_TEST_executions": 1,
+  "actual_training_fits": 128,
+  "actual_TEST_executions": 2,
   "authorized_cards": 4,
   "hourly_budget_USD": 3.56,
   "requested": "2026-12-02T11:08:12.342391+11:00",

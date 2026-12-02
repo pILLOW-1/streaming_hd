@@ -6,7 +6,7 @@ Motivation: combine the Prefix-only adapter representation with separate continu
 
 | Configuration | Step | Prefix | Previous-state gate | Status |
 |---|---|---|---|---|
-| Prefix adapter + previous-state conditioned | Original fixed pool | Rank64 adapter, learned Prefix query, two conditional heads | Detached own prediction; all original steps; first0 | Partial accepted |
+| Prefix adapter + previous-state conditioned | Original fixed pool | Rank64 adapter, learned Prefix query, two conditional heads | Detached own prediction; all original steps; first0 | Logic/Fact accepted |
 
 The adapter is shared by both Prefix branches: $\tilde h_j=h_j+U\,\mathrm{GELU}(Vh_j)$, with rank64. Prefix pooling uses scores $0.003j+u_P^\top\tilde h_j$. Step reads the unchanged exponent3 pool of original $h_j$.
 
@@ -31,7 +31,7 @@ Selection: independent layer fits; joint VAL mean AUROC, AP, lower marginal BCE.
 | Simple Streaming (fixed exponential) | 79.53 |  | 90.44 | 93.52 | 90.19 |
 | Simple Streaming (previous-state conditioned) |  |  | 91.19 |  | 90.36 |
 | Simple Streaming (Prefix adapter only) |  |  | 90.98 |  | 90.07 |
-| Simple Streaming (Prefix adapter + previous-state conditioned) |  |  |  |  | 89.84 |
+| Simple Streaming (Prefix adapter + previous-state conditioned) |  |  | 91.00 |  | 89.84 |
 
 ## Prefix TEST AUROC (%)
 
@@ -42,4 +42,4 @@ Selection: independent layer fits; joint VAL mean AUROC, AP, lower marginal BCE.
 | Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
 | Simple Streaming (previous-state conditioned) |  |  | 84.88 |  | 89.77 |
 | Simple Streaming (Prefix adapter only) |  |  | 84.99 |  | 87.83 |
-| Simple Streaming (Prefix adapter + previous-state conditioned) |  |  |  |  | 88.55 |
+| Simple Streaming (Prefix adapter + previous-state conditioned) |  |  | 81.46 |  | 88.55 |

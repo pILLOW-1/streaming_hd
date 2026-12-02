@@ -1,9 +1,522 @@
 {
   "status": "PASS_COMPLETED_DOMAINS_FULL_STATES_SOURCE_OPTIMIZER_GROUPS_RNG_AND_VAL_BCE",
   "verified_domains": [
+    "Logic",
     "Factuality"
   ],
   "candidates": [
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 1,
+      "trained_epochs": 62,
+      "best_epoch": 52,
+      "resume_SHA256": "d96dac29f7ab18338af193d615f6b40e3a69e4bb3bd2cc2c721c9dc702ff0b1e"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 2,
+      "trained_epochs": 36,
+      "best_epoch": 26,
+      "resume_SHA256": "7fae02fc48b61b3ece40706f8024e372060f9f2174097af191910f532ff4c03c"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 3,
+      "trained_epochs": 41,
+      "best_epoch": 31,
+      "resume_SHA256": "3d0ee8a742304a1fb38a87b2cc8e00e277ec68bdda30c1dec1318611df1266b4"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 4,
+      "trained_epochs": 51,
+      "best_epoch": 41,
+      "resume_SHA256": "5d25a3039058540615a97c5a13c700390cf4a7d6bed66fae0a4a82a5a43dca36"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 5,
+      "trained_epochs": 42,
+      "best_epoch": 32,
+      "resume_SHA256": "10fbd868fadb149c0f098e4a054f10b6131ecedf62ca0f34fdc498cf9304e473"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 6,
+      "trained_epochs": 41,
+      "best_epoch": 31,
+      "resume_SHA256": "210f294e649b40be8a134d837cf5a4e96e636e752ce566dad3a088b39c292551"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 7,
+      "trained_epochs": 56,
+      "best_epoch": 46,
+      "resume_SHA256": "2515edc0c572542cf50f92ac325420f0e0b7c8a67580c852446130029174ecaf"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 8,
+      "trained_epochs": 43,
+      "best_epoch": 33,
+      "resume_SHA256": "5cd7a4a0a0cb84b720b32ec90cf294f409e5e08cadacfdef96e5056daec02536"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 9,
+      "trained_epochs": 42,
+      "best_epoch": 32,
+      "resume_SHA256": "57aa6563e730f2b7205e7d57c35047eea5d63924f0dbbe20c4e89368072c2ace"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 10,
+      "trained_epochs": 28,
+      "best_epoch": 18,
+      "resume_SHA256": "d827d665d50392e0a7f6755219a155151dabefdee8dd521edc2e985ab2bf7f0a"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 11,
+      "trained_epochs": 21,
+      "best_epoch": 11,
+      "resume_SHA256": "e2e057cb0c7af0e6acc81515143afc29c86b608d913d4fe7e4376c680d2b1a96"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 12,
+      "trained_epochs": 26,
+      "best_epoch": 16,
+      "resume_SHA256": "29a66a8ea90fb66c39ddce126fa7e2ff561ada97e6984ceed24f1530bf2a5acb"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 13,
+      "trained_epochs": 36,
+      "best_epoch": 26,
+      "resume_SHA256": "2cda863de216db85d5c863eaa9f58807c6620b1676426a6f49b98adb7ba8982b"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 14,
+      "trained_epochs": 24,
+      "best_epoch": 14,
+      "resume_SHA256": "abf3545a65e12237ca4ab1ee563e95677cec9ba69117c201eaa1e88292412f80"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 15,
+      "trained_epochs": 22,
+      "best_epoch": 12,
+      "resume_SHA256": "793f30604d37c00abb66248c9fc77380c0fec1650c181fc293fa6b3828ab68f8"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 16,
+      "trained_epochs": 21,
+      "best_epoch": 11,
+      "resume_SHA256": "89e7eaf6a372310f347ca3368ec9efd1af9170de064117fa9283714ea9e2345d"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 17,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "3c20858edd02ca4d83fc603a3c95d1420f51c2fa45b34d8bcca07cbb4aa155ff"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 18,
+      "trained_epochs": 19,
+      "best_epoch": 9,
+      "resume_SHA256": "ae095344d1f5cad92a6e0f7fe1a71bc84e0a6231f37b640bcc176850eba5cec0"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 19,
+      "trained_epochs": 23,
+      "best_epoch": 13,
+      "resume_SHA256": "b1dcdebf938488dc6b72213f0d2bdfa34a5e326ec21884ffb57793bbd948f0e3"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 20,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "758984136554a2858e193709003a0bf7fa9509ac131cf6a8e81868c94e3a6ce3"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 21,
+      "trained_epochs": 14,
+      "best_epoch": 4,
+      "resume_SHA256": "214379e4853dde14e75c0154e667350686327052ffdcfc3080a67e0681d6cae0"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 22,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "d9db226b7d87f1386c44561dc398cd4225476e16c65da7290ef154a911fffe0e"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 23,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "ee1ad382acf9d5c50b17cf6c2d5b8871076442f35c3a25ec05412e51973bac65"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 24,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "818e02acd89f8fd020ade3b6dd0b20cade3e63bf8b5c450b0b8ea0b06a5033a5"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 25,
+      "trained_epochs": 18,
+      "best_epoch": 8,
+      "resume_SHA256": "da52caa828b54c5a6a9ddfd70b90c172d196b2fa926cae8e08e4d63b841523c2"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 26,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "221b81a744eaccf82a60fa9abefea5e41f0fd782061377eb640e876a68dbe38b"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 27,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "51455f79a95d832015167793b17191cc341acceb64e906b2191f9949886eec06"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 28,
+      "trained_epochs": 23,
+      "best_epoch": 13,
+      "resume_SHA256": "2d4c397006df20653c7e430a44e5b231bc744b2adee63eb0b0fb90cb106675bf"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 29,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "5accc2b2d34545075545f9b9fb640748eff941d1f92636f081c8563b63c5d7fa"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 30,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "74030e446f4813092fd093b79fd961049005b437d316b1939ef46348fbc1d289"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 31,
+      "trained_epochs": 24,
+      "best_epoch": 14,
+      "resume_SHA256": "fc94a1397b27aeb082acf549b636cc70be8164207aba07822def838909cd341a"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 32,
+      "trained_epochs": 20,
+      "best_epoch": 10,
+      "resume_SHA256": "9be083fd72384de4d924b1f014fff4971e39211b68aa10841edbf56d3187baf6"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 33,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "c0b9e113b869f3a824eded46e3f4b902a2a894decb0a864134b32a5102ad31e8"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 34,
+      "trained_epochs": 18,
+      "best_epoch": 8,
+      "resume_SHA256": "5573f8c624d8894a1a01f4324b136ba1966ee637661820376888ca5bc89cbaab"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 35,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "cfeafa717f807463eea134f1615b500a8c5a553f89f9771319f9e5c27fe15bdf"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 36,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "70062c23f788ea0e05ff68a73a07c0f686ed46f22f9c2a16b78e175bdb5c8588"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 37,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "98d3e6a2298c6894ebb4bc7afe8e50155ec0e8fd9de16b181385d568d393f8f2"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 38,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "e37316584d375f246f5012d8ea06855baf866d73b7fdca1e8024a0b4440ada31"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 39,
+      "trained_epochs": 11,
+      "best_epoch": 1,
+      "resume_SHA256": "8c36bf5fb740fba2e3a214c9d55c990965b58246fff91871c7e2b90b645e27a6"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 40,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "588a94bf826b729db5e74f01151b3f0f428d6a767df44e6624ffa5968c628bc3"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 41,
+      "trained_epochs": 23,
+      "best_epoch": 13,
+      "resume_SHA256": "bc06b883c1ed833f40177107620e2c6da93a3ec949b7874baf295aef7332d218"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 42,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "3bcbe3964aa612dee7c5d951dd336c09d56fc242ed71b23dd7e90b2d532411a9"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 43,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "3efc201f25659c9a8fc5176e304eeb0abe5ca53345038cacd9f23b54fe890c5d"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 44,
+      "trained_epochs": 25,
+      "best_epoch": 15,
+      "resume_SHA256": "b73bbb61e64410ac00fee0a3566dcd69deb2b33abc986300ab9e19bb208a8173"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 45,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "09ec7b681317fbc4285786fc8bd97de72666722d275e857837ea43e653174e69"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 46,
+      "trained_epochs": 17,
+      "best_epoch": 7,
+      "resume_SHA256": "261642865283536b5e92e26843ac2eb7575e76b10c17ad547dea3e90a647eac6"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 47,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "eb411caa1b85e0e5618fc484ecfd8630b757bd6efc4fd6b494cd6f3df717674a"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 48,
+      "trained_epochs": 17,
+      "best_epoch": 7,
+      "resume_SHA256": "ecbf920d3580aa6e2900c8ce9125d79dde8596a699959e30c23a13a5b671867c"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 49,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "601ecd833a43801545af81f67c746f57d4b2b5afd97ad481c84fc8f450b4c4ea"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 50,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "4903a4cf9d3388706de7cd855bd2f1fd5f9e9fd27eefdb838cebe1e7338d57e6"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 51,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "48d9042a4417f0d7de295c2bef40038de7e41090a9cffe2e245586d0d1dba2f0"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 52,
+      "trained_epochs": 11,
+      "best_epoch": 1,
+      "resume_SHA256": "851232a065eece40323763102c961a244d010c0a953e60ee0f7732f2b2c2bd33"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 53,
+      "trained_epochs": 16,
+      "best_epoch": 6,
+      "resume_SHA256": "9bb6592c751f24d92d31e0e2f9eef9f6966157cca91506a6998d4057c740c7f3"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 54,
+      "trained_epochs": 15,
+      "best_epoch": 5,
+      "resume_SHA256": "2b6f44153ebe87eab51157e9b922510a58821c3d96aaa3067266419c22bd7da7"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 55,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "69db504d0f02e12fd1b2621ef337ee815c718af91e1a06e52aeccfbe0f3c5e31"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 56,
+      "trained_epochs": 11,
+      "best_epoch": 1,
+      "resume_SHA256": "6bf0dd706916a357b023142f0f3ce59cb044f80d33c5d1228b714d26755b1cd8"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 57,
+      "trained_epochs": 11,
+      "best_epoch": 1,
+      "resume_SHA256": "47fc50cee9931826f51c9b8724527c54e0db88d4d7543ffa2f88bc93934d1793"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 58,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "aa78fab50c820c3df9bfb232127d6c165673bb8954b437e2c647aadf40aa186b"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 59,
+      "trained_epochs": 12,
+      "best_epoch": 2,
+      "resume_SHA256": "bdab16528e9bde5d7ee04caf82d8cf3e2fb3a9be63dab33e31dd345268f9b37d"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 60,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "f14894f42c05293f5cf029368e4f89a23b4141d0cfa32e84faa8cb4c29dc37b7"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 61,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "6e607a430a803bbac97694b920d1824ff9e53323523b94a12bdc7db4aa655541"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 62,
+      "trained_epochs": 11,
+      "best_epoch": 1,
+      "resume_SHA256": "7f6c5672ffa3fb7cf2dca099c82f88f2e61a0763aafb7542b09eac501eb5be8a"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 63,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "4191741781fdb45c70a3eff7994bcd3366461c364f0664d6b790db308f8a54a2"
+    },
+    {
+      "domain": "Logic",
+      "arm": "PrefixAdapterState",
+      "layer": 64,
+      "trained_epochs": 13,
+      "best_epoch": 3,
+      "resume_SHA256": "0e787b8507b689fa5c23f951eb27fdf00cb7c13468fdb7e4d047fab16478abe1"
+    },
     {
       "domain": "Factuality",
       "arm": "PrefixAdapterState",

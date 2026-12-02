@@ -1,5 +1,5 @@
 {
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "configurations": [
     "PrefixAdapterState"
   ],
@@ -9,12 +9,17 @@
   "results": [
     {
       "configuration": "PrefixAdapterState",
+      "domain": "Logic",
+      "path": "PrefixAdapterState/Logic.json"
+    },
+    {
+      "configuration": "PrefixAdapterState",
       "domain": "Factuality",
       "path": "PrefixAdapterState/Factuality.json"
     }
   ],
-  "accepted_candidates": 64,
-  "TEST_executions": 1,
+  "accepted_candidates": 128,
+  "TEST_executions": 2,
   "TEST_model_replayed": false,
   "reference_retrained": false,
   "unrequested_domains": [

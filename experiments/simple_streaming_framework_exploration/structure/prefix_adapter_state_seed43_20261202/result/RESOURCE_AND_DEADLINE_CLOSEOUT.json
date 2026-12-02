@@ -1,0 +1,121 @@
+{
+  "status": "PASS_ALL_FOUR_CARDS_TERMINATED_BEFORE_RECORDED_ONE_HOUR_TARGET",
+  "terminated_sydney": "2026-12-02T11:41:57.228642+11:00",
+  "target_sydney": "2026-12-02T12:06:06+11:00",
+  "actual_remaining_owned_pods": [],
+  "original_source_volume_retained": "fcsu28qkr3",
+  "full_private_return": {
+    "status": "TWO_PHASE_DISJOINT_FULL_PRIVATE_ARCHIVES_BYTES_HASH_AND_FILE_COVERAGE_VERIFIED",
+    "parts": [
+      {
+        "slot": 0,
+        "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/return_part_0.tar.gz",
+        "bytes": 165479628,
+        "SHA256": "7b0c46dbcaa00da604b00d5792ed22da8c89275e83a06eba20b99c0321ec3e57"
+      },
+      {
+        "slot": 1,
+        "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/return_part_1.tar.gz",
+        "bytes": 154391764,
+        "SHA256": "0647cdafe81b25f57977c1b95735c02f22d6629f69d4100b4b548c932412d48b"
+      },
+      {
+        "slot": 2,
+        "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/return_part_2.tar.gz",
+        "bytes": 164564640,
+        "SHA256": "4a50b89e24bfd242e4ddd144f211a5a2c1b2408324976efaaec8f8c496235e7a"
+      },
+      {
+        "slot": 3,
+        "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/return_part_3.tar.gz",
+        "bytes": 164685345,
+        "SHA256": "de3aaf2ffaacd01929beddb737f25f65dc91e047b766acd198eef2f4a272aefb"
+      }
+    ],
+    "pre_return_receipt": {
+      "status": "COMPLETED_CANDIDATES_ONLY_PRIVATE_PRE_RETURN_VERIFIED",
+      "parts": [
+        {
+          "slot": 0,
+          "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/pre_return_part_0.tar.gz",
+          "bytes": 162444224,
+          "SHA256": "8a2f2b911a5a8720b9f06ff364243504a10b91a5f75715e2e1a4a220506b4f3e"
+        },
+        {
+          "slot": 1,
+          "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/pre_return_part_1.tar.gz",
+          "bytes": 172663339,
+          "SHA256": "9ea0dcce7bc2c91d022e97c9946cb155f73b3056d6027624ecd11bbe2cb2d80f"
+        },
+        {
+          "slot": 2,
+          "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/pre_return_part_2.tar.gz",
+          "bytes": 162456790,
+          "SHA256": "d33972cd74374144242d57b80a4f448bd767e3011894c5d886d5543f89967f69"
+        },
+        {
+          "slot": 3,
+          "path": "/tmp/prefix_adapter_state_seed43_20261202/transport/pre_return_part_3.tar.gz",
+          "bytes": 162416609,
+          "SHA256": "e83f3010bb7ae3704e195a0ffb834c9f59628f7bc8416d84dbf787c24e150b30"
+        }
+      ],
+      "files": 455,
+      "total_bytes": 659980962
+    },
+    "files": 1208,
+    "total_bytes": 1309102339
+  },
+  "Fact_priority_evaluation": {
+    "status": "FACT_TEST_COMPLETE",
+    "controller_PID": 206,
+    "slot": 3,
+    "active": [
+      {
+        "domain": "Logic",
+        "layer": 38,
+        "pid": 3275
+      },
+      {
+        "domain": "Logic",
+        "layer": 43,
+        "pid": 3427
+      },
+      {
+        "domain": "Logic",
+        "layer": 46,
+        "pid": 3470
+      }
+    ],
+    "started": 1796171526.3808107,
+    "TEST_started": true,
+    "unfinished": [
+      {
+        "domain": "Logic",
+        "layer": 43,
+        "pid": 3427
+      },
+      {
+        "domain": "Logic",
+        "layer": 46,
+        "pid": 3470
+      }
+    ],
+    "GPU_free_MiB": 10655.0,
+    "measured_training_upper_bound_MiB": 3654.0,
+    "host_used": 14503448576,
+    "host_upper_bound": 5871136768,
+    "host_limit": 60999999488,
+    "completed": 1796171596.3199186,
+    "controller_resumed": true,
+    "resumed": 1796171596.350592
+  },
+  "earlier_resource_guards": {
+    "status": "RESOURCE_GUARD_REJECTED_BEFORE_ANY_TEST_START",
+    "attempts": 2,
+    "TEST_started": 0,
+    "reason": "Observed free3942/3940MiB below3504+900MiB safety guard during three Logic fits; no healthy fit stopped, no added card, normal controller onceTEST remains",
+    "automatic_retries": false
+  },
+  "extra_model_replay": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_NOT_PASS"
+}
