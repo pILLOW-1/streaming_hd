@@ -1,3 +1,7 @@
+> Cancelled by direct human instruction. The frozen handoff is historical context; no new preparation, source extraction, submission or fitting is authorized for this extension. Other original Cetus tasks continue.
+
+> Cancelled by direct human instruction. The frozen handoff is historical context; no new preparation, source extraction, submission or fitting is authorized for this extension. Other original Cetus tasks continue.
+
 # Qwen Multi-hop: HaMI Step with previous-state-conditioned Prefix
 
 Direct human authorization in the parent chat: "run this scheme on Multi-hop too". This extends only the accepted HaMI Step + previous-state conditioned configuration to Qwen Multi-hop on Cetus. Parent RunPod Logic/Fact is complete and all cards are deleted. No new RunPod, Math/Science method extension, extra models/seeds or TEST replay is authorized.
@@ -8,7 +12,7 @@ Test whether token-level HaMI evidence selection combined with state-conditioned
 
 | Configuration | Step | Prefix | Objective | Status |
 |---|---|---|---|---|
-| HaMIStepPreviousState | Trainable token HaMI scorer, stable top floor(0.1*n)+1 probability mean | Fixed exponential 0.003; cloned g0/g1 linear heads mixed by detached previous own predicted Prefix | Original N/U/R CE only | Authorized; raw source audit pending |
+| HaMIStepPreviousState | Trainable token HaMI scorer, stable top floor(0.1*n)+1 probability mean | Fixed exponential 0.003; cloned g0/g1 linear heads mixed by detached previous own predicted Prefix | Original N/U/R CE only | Cancelled by direct user |
 
 | Parameter | Value |
 |---|---|

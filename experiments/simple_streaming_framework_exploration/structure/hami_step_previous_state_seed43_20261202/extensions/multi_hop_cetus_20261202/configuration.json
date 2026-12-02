@@ -2,7 +2,7 @@
   "id": "hami_step_previous_state_seed43_20261202_cetus_multihop",
   "configuration": "HaMIStepPreviousState",
   "parent": "experiments/simple_streaming_framework_exploration/structure/hami_step_previous_state_seed43_20261202",
-  "status": "AUTHORIZED_SOURCE_AUDIT_PENDING",
+  "status": "CANCELLED_BY_DIRECT_USER",
   "model": "Qwen",
   "domains": [
     "Multi-hop"
@@ -99,5 +99,10 @@
   "original_features": "Retain producing-node originals; cross-node COPY ONLY; destination bytes/SHA/coverage before admission",
   "public_result_parent": "experiments/simple_streaming_framework_exploration/structure/hami_step_previous_state_seed43_20261202",
   "durable_run": "/shared/homes/u26487468/agent_uncertainty_quantification/experiments/streaming_hd/runs/hami_step_previous_state_seed43_20261202_cetus_multihop",
-  "requested": "2026-12-02T15:46:35.596493+11:00"
+  "requested": "2026-12-02T15:46:35.596493+11:00",
+  "permission": "REVOKED",
+  "cancelled_sydney": "2026-12-02T15:53:39.816201+11:00",
+  "new_fits_allowed": false,
+  "new_extraction_allowed": false,
+  "original_tasks_continue": true
 }
