@@ -14,6 +14,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | shared_adapter_dual_query_seed43_20261201 | Shared rank64 token adapter with fixed or learned dual queries | Qwen Logic, Fact | Independently CPU accepted | [Results](shared_adapter_dual_query_seed43_20261201/result/RESULTS.md) |
 | prefix_adapter_residual_seed43_20261201 | Prefix-only rank64 token adapter and residual readout; original Step pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](prefix_adapter_residual_seed43_20261201/result/RESULTS.md) |
 | previous_state_uniform_prefix_seed43_20261202 | Previous-state conditioned with token-mean or Step-mean Prefix pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](previous_state_uniform_prefix_seed43_20261202/result/RESULTS.md) |
+| history_current_query_seed43_20261203 | Historical query over current-Step tokens; g1 residual only | Qwen Logic, Fact | PARTIAL_INDEPENDENT_CPU_ACCEPTED | [Results](history_current_query_seed43_20261203/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -37,6 +38,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (Prefix adapter residual) |  |  | 91.22 |  | 90.19 |
 | Simple Streaming (previous-state conditioned + token-mean Prefix) |  |  | 90.64 |  | **90.36** |
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 91.17 |  | **90.36** |
+| Simple Streaming (history-conditioned current-Step query) |  |  |  |  | 90.19 |
 
 ## Prefix TEST AUROC (%)
 
@@ -60,6 +62,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (Prefix adapter residual) |  |  | 81.82 |  | 88.26 |
 | Simple Streaming (previous-state conditioned + token-mean Prefix) |  |  | 83.04 |  | 89.70 |
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 83.82 |  | 89.38 |
+| Simple Streaming (history-conditioned current-Step query) |  |  |  |  | 90.06 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

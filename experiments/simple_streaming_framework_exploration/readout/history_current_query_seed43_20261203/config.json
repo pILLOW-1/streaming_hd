@@ -1,6 +1,6 @@
 {
   "id": "history_current_query_seed43_20261203",
-  "status": "RUNNING_FOUR_APPROVED_4090",
+  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
   "created_UTC": "2026-12-03T10:34:42.395487+00:00",
   "domains": [
     "Logic",
@@ -107,5 +107,9 @@
     "nsfk1duwjfze6u",
     "g7yspoxf58wbq1"
   ],
-  "source_layout": "source separate from remote run artifacts"
+  "source_layout": "source separate from remote run artifacts",
+  "completed_domains": [
+    "Factuality"
+  ],
+  "frozen_TEST_calls": 1
 }

@@ -346,6 +346,22 @@
       "result_index": "readout/previous_state_uniform_prefix_seed43_20261202/result/index.json",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "history_current_query_seed43_20261203",
+      "configuration": "Simple Streaming (history-conditioned current-Step query)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Factuality"
+      ],
+      "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+      "specification": "readout/history_current_query_seed43_20261203/README.md",
+      "result_index": "readout/history_current_query_seed43_20261203/result/index.json",
+      "source": "readout/history_current_query_seed43_20261203/code",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",

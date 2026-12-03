@@ -27,12 +27,12 @@ Executable source is versioned under workspaces/streaming_hd/ours/history_curren
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Previous-state conditioned | | |91.19| |90.36|
-| History-conditioned current-Step query | | | | | |
+| History-conditioned current-Step query | | || |90.19|
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Previous-state conditioned | | |84.88| |89.77|
-| History-conditioned current-Step query | | | | | |
+| History-conditioned current-Step query | | || |90.06|
 

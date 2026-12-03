@@ -1,4 +1,66 @@
 {
-  "status": "PENDING",
-  "entries": []
+  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "completed_domains": [
+    "Factuality"
+  ],
+  "pending_domains": [
+    "Logic"
+  ],
+  "results": [
+    {
+      "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+      "domain": "Factuality",
+      "arm": "HistoryCurrentQuery",
+      "method": "SimpleStreaming_HistoryCurrentQuery",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9019091932096158,
+          "AP": 0.5184457423663572,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.9006293956194995,
+          "AP": 0.8451901102440297,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "selection": {
+        "arm": "HistoryCurrentQuery",
+        "domain": "Factuality",
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.8938882418277085,
+          "mean_AP": 0.6724620826933774,
+          "mean_BCE": 0.3228096127039295,
+          "step_AUROC": 0.900983160029425,
+          "prefix_AUROC": 0.8867933236259921
+        },
+        "runtime_worker_SHA256": "b4823a2a126026ec97df7e0e2fa6a702526c2880cce8c58b9e11f142a184f53c",
+        "trained_epochs": 13,
+        "checkpoint": "best.pt",
+        "checkpoint_sha256": "7f9c0529d3959028590625a1ff0bb204ea9094c8edf05080011a0ef9d2431f16",
+        "val_prediction_sha256": "3316e1ab5a0b8455b7cb24bdd6c73f8e6638df3a3aba7cc2f59a62158d79a682",
+        "path": "layer_47/best.pt"
+      },
+      "validated_candidates": 64,
+      "all_candidate_BCE_recomputed": true,
+      "validator_SHA256": "b7395e6e1975f093d101c2067abc8658e6e0508ae0d566ab8b4c9d0bf073e9e2",
+      "independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_2026_10_21",
+      "thresholds": [
+        0.27580493688583374,
+        0.37964296340942383
+      ],
+      "prediction_SHA256": "51a5341b87a370570d1430d376006457536aabf7a9c758b1972a0e3529b9d27f",
+      "completion_SHA256": "21804ee8ee09fccd9a1d221e17ef91df579f48700b2bcc1561404fecf286a2f4",
+      "split_SHA256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "TEST_model_replayed": false,
+      "additional_VAL_inference": false
+    }
+  ],
+  "TEST_replay": "WAIVED_BY_DIRECT_HUMAN"
 }

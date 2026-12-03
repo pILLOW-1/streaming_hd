@@ -15,6 +15,10 @@ for d in domains:
     for layer in range(1,65):
         p=ROOT/d/'HistoryCurrentQuery'/f'layer_{layer:02d}';done=json.loads((p/'DONE.json').read_text());pins=json.loads((p/'INPUT_PINS.json').read_text())
         assert pins['all_original_steps'] and pins['split_SHA256']==sha(SOURCE/'SPLIT.json')
+        assert pins['source_pooling_SHA256']==sha(SOURCE/'a2_original/pooling.py')
+        raw=[x for x in pins['sources'] if 'old_split' in x]
+        assert {x['old_split'] for x in raw}=={'train','val','test'}
+        assert all(x['bytes']>0 and isinstance(x['pins'],dict) and x['pins'] for x in raw)
         state=torch.load(p/'resume.pt',map_location='cpu',weights_only=False);best=torch.load(p/'best.pt',map_location='cpu',weights_only=True)
         assert set(best)==set(expected) and sum(v.numel() for v in best.values())==184323
         for k,v in best.items():assert tuple(v.shape)==expected[k] and torch.isfinite(v).all()
