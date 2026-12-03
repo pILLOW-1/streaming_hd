@@ -1,5 +1,29 @@
 [
   {
+    "domain": "Logic",
+    "levels": {
+      "step": {
+        "A_pre": 0.9349605140279418,
+        "A_pre_negative_count": 6982,
+        "A_post": 0.8595784228735659,
+        "A_post_negative_count": 3123
+      },
+      "prefix": {
+        "A_pre": 0.9274703452714389,
+        "A_pre_negative_count": 6972,
+        "A_post": 0.5659454821797034,
+        "A_post_negative_count": 1901
+      }
+    },
+    "U_R_prefix_post_AUROC": 0.5683499768835595,
+    "correction_effective_r_AUROC": 0.48414669914942265,
+    "correction_positions": 1285,
+    "corrections": 362,
+    "history": "Any earlier retained Prefix1, current excluded; same fixed full-positive-pool convention as accepted control",
+    "correction_scope": "Immediately previous ORIGINAL label1 and current Step0; missing previous labels excluded",
+    "TEST_model_replayed": false
+  },
+  {
     "domain": "Factuality",
     "levels": {
       "step": {

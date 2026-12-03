@@ -1,0 +1,36 @@
+{
+  "status": "PASS_SAVED_PREDICTIONS_GLOBAL_VAL_SELECTION_FULL_ADAM_RNG_AND_SOURCE",
+  "worker_SHA256": "b4823a2a126026ec97df7e0e2fa6a702526c2880cce8c58b9e11f142a184f53c",
+  "reader_SHA256": "cca5d9925bedbb2b0b9fd73e4ff129ab30ad58b1ffc258a8aea1dbcdc9845dfb",
+  "domains": {
+    "Logic": {
+      "metric_acceptance_SHA256": "a07a6e320f8d977d8f2b6da3f481343db2c33bf352eeb645a19636b6437270bd",
+      "state_acceptance_SHA256": "0da8adc093cc246e815ade2bf3617c0943bfcdbba16a70f611cabfb1815c0260",
+      "return_receipt_SHA256": "f7bb507116abe8c9f751d4903c46466f4c434b759fbf790cee546a4ce42dda94"
+    },
+    "Factuality": {
+      "metric_acceptance_SHA256": "2eb47b713ecfc216a8df0800e629cfadd775f700070f3c68b8a752bf59c3a75f",
+      "state_acceptance_SHA256": "6dbb2f81b8ee61b55104b448cf0e943e454f7715b706615595edebe3882aaf4d",
+      "return_receipt_SHA256": "f968cb5a5577d368bc096eca6459f27c0feb337ea3c292373da85c14c1a71d4f"
+    }
+  },
+  "resources": {
+    "status": "COMPLETE_ACCEPTED_FOUR_CARDS_DELETED",
+    "time": 1796296795.3663769,
+    "cards": [
+      "zjbz65oz5441d8",
+      "msgft25qps6p6c",
+      "nsfk1duwjfze6u",
+      "g7yspoxf58wbq1"
+    ],
+    "accepted_domains": [
+      "Factuality",
+      "Logic"
+    ],
+    "network_volume_retained": true,
+    "unrelated_pods_preserved": true
+  },
+  "additional_model_replay": "WAIVED_BY_DIRECT_HUMAN",
+  "once_TEST_calls": 2,
+  "science_transfer_and_other_pods_preserved": true
+}

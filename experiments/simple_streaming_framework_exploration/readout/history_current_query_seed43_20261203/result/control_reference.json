@@ -1,0 +1,170 @@
+{
+  "commit": "dc638311f845b102d6a38d1aed9ab597b0bb4206",
+  "rows": [
+    {
+      "domain": "Math",
+      "metrics": {
+        "step": {
+          "AUROC": 0.7985430098538792,
+          "AP": 0.16838048102462322,
+          "TPR_at_1pct_FPR": 0.10155651952028578,
+          "ACC": 0.911712979247274,
+          "F1": 0.23722258034809834,
+          "precision": 0.18559077809798272,
+          "recall": 0.32865526920132687,
+          "FPR": 0.0628698553948832,
+          "TP": 1288,
+          "FP": 5652,
+          "TN": 84248,
+          "FN": 2631,
+          "positions": 93819,
+          "positive": 3919,
+          "threshold": 0.12233337759971619
+        },
+        "prefix": {
+          "AUROC": 0.6161288153963295,
+          "AP": 0.7074680701796474,
+          "TPR_at_1pct_FPR": 0.025501252065482174,
+          "ACC": 0.6678817723488846,
+          "F1": 0.7847198712146859,
+          "precision": 0.6600762489248436,
+          "recall": 0.9673951927499447,
+          "FPR": 0.8328112541291719,
+          "TP": 56789,
+          "FP": 29245,
+          "TN": 5871,
+          "FN": 1914,
+          "positions": 93819,
+          "positive": 58703,
+          "threshold": 0.217947855591774
+        }
+      },
+      "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Math.json",
+      "SHA256": "cf5d5dac5efaba38bcdb8bc30bfe3657da2b96edb2c0254c4f986c5cb574d125"
+    },
+    {
+      "domain": "Science",
+      "metrics": {
+        "step": {
+          "AUROC": 0.8535473354345989,
+          "AP": 0.20213761055075402,
+          "TPR_at_1pct_FPR": 0.13530465949820789,
+          "ACC": 0.9187773463979787,
+          "F1": 0.27859879584017516,
+          "precision": 0.20055161544523248,
+          "recall": 0.4560931899641577,
+          "FPR": 0.0647456761758887,
+          "TP": 509,
+          "FP": 2029,
+          "TN": 29309,
+          "FN": 607,
+          "positions": 32454,
+          "positive": 1116,
+          "threshold": 0.09042428433895111
+        },
+        "prefix": {
+          "AUROC": 0.7581587605432596,
+          "AP": 0.7052745493085535,
+          "TPR_at_1pct_FPR": 0.03026067934617488,
+          "ACC": 0.6919640105996179,
+          "F1": 0.7485221241164189,
+          "precision": 0.6386504120879121,
+          "recall": 0.904052986571064,
+          "FPR": 0.5262236669375507,
+          "TP": 14878,
+          "FP": 8418,
+          "TN": 7579,
+          "FN": 1579,
+          "positions": 32454,
+          "positive": 16457,
+          "threshold": 0.2940024435520172
+        }
+      },
+      "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Science.json",
+      "SHA256": "acc73c5b08564573fa22d779061144c0e553ab8df0bdd9e0d9d0e323b4146461"
+    },
+    {
+      "domain": "Logic",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9118644476895041,
+          "AP": 0.1982670994154327,
+          "positions": 10228,
+          "positive": 123,
+          "negative": 10105
+        },
+        "prefix": {
+          "AUROC": 0.8488295891636928,
+          "AP": 0.46424045354208476,
+          "positions": 10228,
+          "positive": 1355,
+          "negative": 8873
+        }
+      },
+      "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Logic.json",
+      "SHA256": "3931074daaae0f3cec69c40272a5ed5571def18f43555fb480588156d280eb60"
+    },
+    {
+      "domain": "Multi-hop",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9352210124339058,
+          "AP": 0.6439604385995592,
+          "TPR_at_1pct_FPR": 0.421875,
+          "ACC": 0.9424233461500542,
+          "F1": 0.5910364145658263,
+          "precision": 0.5828729281767956,
+          "recall": 0.5994318181818182,
+          "FPR": 0.0319949147155419,
+          "TP": 422,
+          "FP": 302,
+          "TN": 9137,
+          "FN": 282,
+          "positions": 10143,
+          "positive": 704,
+          "threshold": 0.26166531443595886
+        },
+        "prefix": {
+          "AUROC": 0.9048988987483162,
+          "AP": 0.9150785381420953,
+          "TPR_at_1pct_FPR": 0.18289429809936644,
+          "ACC": 0.8503401360544217,
+          "F1": 0.879236276849642,
+          "precision": 0.8408399269628728,
+          "recall": 0.9213071023674558,
+          "FPR": 0.25235223160434256,
+          "TP": 5526,
+          "FP": 1046,
+          "TN": 3099,
+          "FN": 472,
+          "positions": 10143,
+          "positive": 5998,
+          "threshold": 0.41668006777763367
+        }
+      },
+      "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Multi-hop.json",
+      "SHA256": "d505fe883e497c9c4efdaee85e325d7f826468e781bd4816a3bc088370691204"
+    },
+    {
+      "domain": "Factuality",
+      "metrics": {
+        "step": {
+          "AUROC": 0.9035801447307628,
+          "AP": 0.5201996076180591,
+          "positions": 3897,
+          "positive": 404,
+          "negative": 3493
+        },
+        "prefix": {
+          "AUROC": 0.8977040487276756,
+          "AP": 0.8416948571583666,
+          "positions": 3897,
+          "positive": 1833,
+          "negative": 2064
+        }
+      },
+      "source": "experiments/simple_streaming_framework_exploration/structure/previous_state_conditioned_seed43_20261130/result/Factuality.json",
+      "SHA256": "87833ebc0a03b2aee84e21d61e62eaab1ee8869179ba8406a3cce57112f1bfca"
+    }
+  ]
+}

@@ -38,7 +38,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (Prefix adapter residual) |  |  | 91.22 |  | 90.19 |
 | Simple Streaming (previous-state conditioned + token-mean Prefix) |  |  | 90.64 |  | **90.36** |
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 91.17 |  | **90.36** |
-| Simple Streaming (history-conditioned current-Step query) |  |  |  |  | 90.19 |
+| Simple Streaming (history-conditioned current-Step query) |  |  | 91.17 |  | 90.19 |
 
 ## Prefix TEST AUROC (%)
 
@@ -62,7 +62,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (Prefix adapter residual) |  |  | 81.82 |  | 88.26 |
 | Simple Streaming (previous-state conditioned + token-mean Prefix) |  |  | 83.04 |  | 89.70 |
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 83.82 |  | 89.38 |
-| Simple Streaming (history-conditioned current-Step query) |  |  |  |  | 90.06 |
+| Simple Streaming (history-conditioned current-Step query) |  |  | 85.00 |  | 90.06 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

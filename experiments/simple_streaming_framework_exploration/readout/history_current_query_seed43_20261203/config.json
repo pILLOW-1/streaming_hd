@@ -1,6 +1,6 @@
 {
   "id": "history_current_query_seed43_20261203",
-  "status": "PARTIAL_INDEPENDENT_CPU_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENT_CPU_ACCEPTED",
   "created_UTC": "2026-12-03T10:34:42.395487+00:00",
   "domains": [
     "Logic",
@@ -109,7 +109,15 @@
   ],
   "source_layout": "source separate from remote run artifacts",
   "completed_domains": [
+    "Logic",
     "Factuality"
   ],
-  "frozen_TEST_calls": 1
+  "frozen_TEST_calls": 2,
+  "cards_closed": true,
+  "completed_candidate_fits": 128,
+  "last_TEST_UTC": "2026-12-03T11:16:46+00:00",
+  "minutes_first_card_to_last_TEST": 41.812014718850456,
+  "minutes_prepared_to_last_TEST": 42.06007521549861,
+  "within_one_hour_of_preparation": true,
+  "teardown_UTC": "2026-12-03T11:19:55.366377+00:00"
 }
