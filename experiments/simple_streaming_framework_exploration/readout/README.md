@@ -14,7 +14,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | shared_adapter_dual_query_seed43_20261201 | Shared rank64 token adapter with fixed or learned dual queries | Qwen Logic, Fact | Independently CPU accepted | [Results](shared_adapter_dual_query_seed43_20261201/result/RESULTS.md) |
 | prefix_adapter_residual_seed43_20261201 | Prefix-only rank64 token adapter and residual readout; original Step pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](prefix_adapter_residual_seed43_20261201/result/RESULTS.md) |
 | previous_state_uniform_prefix_seed43_20261202 | Previous-state conditioned with token-mean or Step-mean Prefix pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](previous_state_uniform_prefix_seed43_20261202/result/RESULTS.md) |
-| history_current_query_seed43_20261203 | Historical query over current-Step tokens; g1 residual only | Qwen Logic, Fact | PARTIAL_INDEPENDENT_CPU_ACCEPTED | [Results](history_current_query_seed43_20261203/result/RESULTS.md) |
+| history_current_query_seed43_20261203 | Historical query over current-Step tokens; g1 residual only | Qwen Logic, Fact | COMPLETE_INDEPENDENT_CPU_ACCEPTED | [Results](history_current_query_seed43_20261203/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
