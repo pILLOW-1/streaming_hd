@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_FIRST_PASS",
+  "model": "Qwen",
+  "split_seed": 43,
+  "splits": [
+    "train",
+    "val"
+  ],
+  "domains": [
+    "Science",
+    "Factuality",
+    "Logic",
+    "Math",
+    "Multi-hop"
+  ],
+  "metrics": [
+    "adjacent_cosine_distance",
+    "relative_L2",
+    "log_norm_ratio"
+  ],
+  "files_SHA256": {
+    "aggregates.json": "9e4c0e122c31c310994218b4ee09192c8caf1e640df1c881d833759758981029",
+    "boundary_summary.json": "beb8a2976ffd5200e3bc1d52150d76b6402d1ffbe8b798179ea1032d6c90fa1d",
+    "cosine_distance_train.pdf": "895baadbf28a9a5d1a6d240deb6b58d7af9dfb93851f5a1f2eef3877850bb4fc",
+    "cosine_distance_train.png": "1d6db6dc8b8dfac710d6ec67a516dc2eb6cbd2d7ae962df2b1149807ad74cdd6",
+    "cosine_distance_val.pdf": "377327d65c9e9993e7c0c75616222c632b364584f5709111073ce674104bdf67",
+    "cosine_distance_val.png": "46cc505f8f28ccfed0a63edd5706c79c5bce3933e1ce8b50a35e8372405397ee",
+    "log_norm_ratio_train.pdf": "0ac70eae7ade8054fdeb85946b9a46af78ecaebe15973c4341ed55a448f31954",
+    "log_norm_ratio_train.png": "e721904913d1c065b79a4bdb92b7066d35e024ba860a283b6539beb15d80c7aa",
+    "log_norm_ratio_val.pdf": "2076034a880b4754fce6d25221af2d26a27a2bc6513a5dd8c50d3c5430ec31fc",
+    "log_norm_ratio_val.png": "fbe2d92ade4ee3a35f87338896b4556465939e4725ef75cc864ab38e825cdfb6",
+    "peak_summary.json": "7bd16528919226e44bef0d14310e5e6ffc124a03469b03efc9ce2250f9d14679",
+    "relative_l2_train.pdf": "5bc5433e837c1477cc9d79648b811dfdcd89206ed698498ed36365465311bb5c",
+    "relative_l2_train.png": "d9996356b41a3a83e2de644ca9d06275db5356dbb022bd003de7bd600eae19cf",
+    "relative_l2_val.pdf": "4496dd021c7941ea1fc817d9f1fc7b40421f3199df33f1d53b4e4b958dd4a64f",
+    "relative_l2_val.png": "25106a4be2915944ab4ac25774569694d349374177a9171fbf31e27e92532aa0",
+    "RESULTS.md": "776dee1cffa72b1fbcde4e1764f8146cb7f9c98266bff0f748a7dc8fad1640f5"
+  },
+  "no_model_inference": true,
+  "no_TEST_statistics": true,
+  "matched_controls": false,
+  "family_cluster_CI": false
+}
