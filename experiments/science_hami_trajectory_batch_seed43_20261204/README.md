@@ -17,7 +17,9 @@ Motivation: global position shuffling repeatedly evaluates long histories from h
 | Selection / evaluation | Joint VAL ranking, selected frozen model TEST once; no additional replay |
 | Compute | Existing four 4090s; existing approved time and cost cap; close immediately on completion |
 
-Status: preparing; no completed result.
+Status: four-card independent layer queue running; no completed configuration or TEST result yet. Actual observed full epochs are approximately 5–10 seconds, versus the earlier 130–195 seconds. Sampling coverage is complete with no duplicates; per-epoch historical Step work fell from 22,212,869 to 304,236. This work reduction is not an end-to-end runtime claim.
+
+Next-layer CPU input preparation overlaps GPU training on the same existing cards. Disposable container packs preserve every packed token bit, original gaps, lookup order and full Prefix pooling. A pure-CPU synthetic channel gate checks original-to-written values, retained-step pooling, gaps and lookup identities; previously validated GPU copying is reused. Each production pack records file hashes and signatures. Consumers wait for an in-progress owned producer rather than reread and recompute its input; original network and Cetus feature trees remain intact.
 
 Step AUROC
 

@@ -72,6 +72,10 @@ class ScienceInputs(Inputs):
 
 
 def build(data,layer,pools,here):
+    if data.part in ['train','val']:
+        from packed_reader import load
+        packed=load(data,layer,here,ScienceInputs)
+        if packed is not None:return packed
     accept=json.loads((here/'COPY_ACCEPTANCE.json').read_text());close=json.loads((here/'COPY_CLOSEOUT.json').read_text())
     assert accept['all_recorded_SHA_match_expected'] and accept['all_verified_file_signatures_unchanged']
     assert close['status']=='COMPLETE_SCIENCE_COPY_ACCEPTED_CPU_DELETED_PORT_CLOSED'
