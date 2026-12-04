@@ -1,5 +1,5 @@
 """Render baseline-specific 3-model x 5-domain AUROC decomposition grids."""
-import argparse,csv,json
+import argparse,csv,json,re
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
@@ -61,7 +61,8 @@ def main(data_path,out):
   for item in [x for x in manifest if x['level']==level]:
    stem=item['stem'];parts.extend(['<details class="appendix" markdown="1">',f'<summary>{item["method"]} — {item["completed"]}/15 completed</summary>','',f'![{level.title()} {item["method"]}: rows Qwen3.8-27B, DS-L8, Gemma-4-31B-it; columns Math, Science, Logic, Multi-hop, Fact. Each filled panel compares A_pre and A_post with r. Unfinished panels are blank.](assets/2026-12-04-theory/{stem}.png)','',f'[Full-size PNG](assets/2026-12-04-theory/{stem}.png) · [PDF](assets/2026-12-04-theory/{stem}.pdf)','','</details>',''])
  parts.extend(['<!-- baseline-decomposition-appendix:end -->',''])
- (out/'appendix.md').write_text('\n'.join(parts),encoding='utf-8')
+ appendix=re.sub(r'(?<!!)\[([^\]]+)\]\(assets/([^)]+)\)',r'[\1](https://pillow-1.github.io/streaming_hd/weekly/assets/\2)','\n'.join(parts))
+ (out/'appendix.md').write_text(appendix,encoding='utf-8')
  print(json.dumps({'figures':manifest,'filled_cells':len(rows),'blank_cells':len(cells)-len(rows),'max_reconstruction_error':data['validation']['max_reconstruction_error']}))
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('data',type=Path);p.add_argument('out',type=Path);a=p.parse_args();main(a.data,a.out)
