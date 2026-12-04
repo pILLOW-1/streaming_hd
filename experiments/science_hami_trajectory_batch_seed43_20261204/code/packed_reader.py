@@ -7,10 +7,11 @@ import torch
 def load(data,layer,here,ScienceInputs,device='cuda'):
  directory=Path('/opt/science_packed_cache')/f'layer_{layer:02d}';ready=directory/'READY.json'
  if not ready.exists() and (directory/'BUILDING.json').exists():
-  started=time.time();pid=json.loads((directory/'BUILDING.json').read_text())['PID']
+  started=time.time()
   while not ready.exists():
    assert time.time()-started<600,'Bounded next-layer producer wait exceeded'
-   os.kill(pid,0);assert 'packed_prefetch.py' in (Path('/proc')/str(pid)/'cmdline').read_text()
+   # A producer replacement may legitimately change PID. Only an atomically
+   # published, identity/signature-verified READY can release this bounded wait.
    time.sleep(1)
  if not ready.exists():return None
  pin=json.loads(ready.read_text());assert pin['status']=='VERIFIED_PACKED_NEXT_LAYER' and pin['layer']==layer

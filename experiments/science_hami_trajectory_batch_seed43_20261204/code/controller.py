@@ -42,6 +42,7 @@ with (CTL/f'controller_{SLOT}.lock').open('a') as owner:
    q,p=cg.read_text().split();quota=os.cpu_count() if q=='max' else max(1,int(q)//int(p))
   if pending is None and len(active)<=1 and used+2*2**30<.9*limit:
    cached=[int(d.name.split('_')[1]) for d in cache.glob('layer_*') if (d/'READY.json').exists()]
+   cached += [int(d.name.split('_')[1]) for d in Path('/opt/science_packed_cache').glob('layer_*') if (d/'READY.json').exists() or (d/'BUILDING.json').exists()]
    for layer in sorted(range(1,65),key=lambda l:(l not in cached,l)):
     if done(layer) or layer in active:continue
     leaf=ARM/f'layer_{layer:02d}';leaf.mkdir(parents=True,exist_ok=True);lock=(leaf/'.dispatch.lock').open('a')
