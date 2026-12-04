@@ -5,7 +5,7 @@ Evaluate the unchanged Logic/Fact configuration on Science using the accepted na
 
 | Configuration | Model | Domains | Status |
 |---|---|---|---|
-| HaMIStepPreviousState | Qwen | Science | Four cards; full-state I/O continuation; TEST not run |
+| HaMIStepPreviousState | Qwen | Science | Retired at original time cap; 8/64 candidates; no TEST |
 
 | Training parameter | Value |
 |---|---|
@@ -35,7 +35,7 @@ All original intermediate steps are preserved. Gates are freshly recomputed befo
 | Best baseline | | | | | |
 | HaMIStepPreviousState | | | | | |
 
-Existing control results and completed Logic/Fact results remain in the parent structure tables and are not retrained. Empty cells are unfinished or not duplicated in this execution-specific record. No Science metrics are accepted yet.
+Existing control results and completed Logic/Fact results remain in the parent structure tables and are not retrained. Empty cells are unfinished or not duplicated in this execution-specific record. No Science metrics are accepted for this original position-shuffle configuration. The user subsequently changed batch sampling; the independently evaluated [trajectory-batch arm](../../../../../science_hami_trajectory_batch_seed43_20261204/README.md) is recorded separately.
 
 ## Verified I/O acceleration
 

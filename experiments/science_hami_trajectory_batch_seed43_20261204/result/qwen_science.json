@@ -1,0 +1,55 @@
+{
+  "configuration": "Simple Streaming (HaMI Step + previous-state conditioned; trajectory batches)",
+  "model": "Qwen",
+  "split": "corrected question-family seed43",
+  "evaluation": "TEST once after joint VAL selection",
+  "additional_independent_model_replay": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION_2026-10-21",
+  "status": "INDEPENDENT_CPU_SAVED_PREDICTION_ACCEPTED",
+  "domain": "Science",
+  "method": "HaMIStepPreviousStateTrajectoryBatch",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8659450685793536,
+      "AP": 0.2146768657900248,
+      "positions": 32454,
+      "positive": 1116,
+      "negative": 31338
+    },
+    "prefix": {
+      "AUROC": 0.7374065462211882,
+      "AP": 0.673542883117688,
+      "positions": 32454,
+      "positive": 16457,
+      "negative": 15997
+    }
+  },
+  "selection": {
+    "arm": "HaMIStepPreviousStateTrajectoryBatch",
+    "domain": "Science",
+    "layer": 45,
+    "epoch": 6,
+    "metrics": {
+      "mean_AUROC": 0.7932037664395175,
+      "mean_AP": 0.4730433072001966,
+      "mean_BCE": 0.41385447809436327,
+      "step_AUROC": 0.8364630843878619,
+      "prefix_AUROC": 0.749944448491173
+    },
+    "runtime_worker_SHA256": "d596e247152d95648187e340da6b977fc01889645610f5ec6ba3184167344d3f",
+    "trained_epochs": 16,
+    "checkpoint": "best.pt",
+    "checkpoint_sha256": "cdc3cb50103e5f0535ff18b8833b89be6eaadc4713564674717863e2825a47e4",
+    "val_prediction_sha256": "c508c46dd8dc732f6024b55645af510f7ddf2d5e2016516482a942c56034be59",
+    "path": "layer_45/best.pt"
+  },
+  "validated_candidates": 64,
+  "thresholds": [
+    0.11894198507070541,
+    0.16752967238426208
+  ],
+  "prediction_SHA256": "2efd6a77ec705a58e7be91608de5941f743d920b3ea53e27be68d425db060735",
+  "completion_SHA256": "d4ba7d44772e7a47e092a300582365c1ce8b28fac69324912b8e5826cfb60a74",
+  "split_SHA256": "ad33fb0a1a159148df3d0a81b8a4fad2e5ce3eb7d0bf919f5a4f5f8d303bf665",
+  "TEST_model_replayed": false,
+  "additional_VAL_inference": false
+}
