@@ -1,0 +1,57 @@
+{
+  "model": "gemma_4_31b_it",
+  "domain": "Science",
+  "method": "ICR Probe",
+  "level": "prefix",
+  "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+  "split_seed": 43,
+  "training_seed": 42,
+  "metrics": {
+    "AUROC": 0.7558984026340999,
+    "AP": 0.5574168123111517,
+    "ACC": 0.6969530304696953,
+    "F1": 0.5964552512084371,
+    "precision": 0.5248775457592163,
+    "recall": 0.6906377204884667,
+    "FPR": 0.30001627869119324,
+    "TP": 2036,
+    "FP": 1843,
+    "TN": 4300,
+    "FN": 912,
+    "steps": 9091,
+    "positive": 2948,
+    "negative": 6143,
+    "missing": 0,
+    "threshold": 0.4199333190917969,
+    "TPR_at_1pct_FPR": 0.013568521031207599
+  },
+  "selection": {
+    "layer": 0,
+    "feature_width": 60,
+    "recipe": {
+      "method_key": "icr_probe",
+      "level": "prefix",
+      "layers": [
+        0
+      ],
+      "seed": 42,
+      "select_weights_by_val_auroc": true,
+      "score_sign": 1,
+      "selection_tie_breaker": "VAL_BCE"
+    }
+  },
+  "threshold": 0.4199333190917969,
+  "source_experiment": "ds_gemma_baselines_labels_seed43_20261130",
+  "source_acceptance_SHA256": "5484f7c1a6b0731f5e601faacd4c0b3b181a548f622c327429498956fe81365f",
+  "assignment_SHA256": "af34bf543c0cfa642f4126f2566d03a4aef4a5f6b777c7079e3d8333ff724686",
+  "canonical_three_model_manifest_SHA256": "6b3479c29a92e3ac53259e1b691f08a95c60981ac9797bd3be2cc219936dc4fb",
+  "dataset_repo": "pillow-streaming/streaming-hd-v1",
+  "dataset_revision": "30a774ebe1fad3d500e5f1441b8bb1f2717e597d",
+  "prediction_SHA256": "b61af8c929b90532ee2353fb66642c126d8de2252bee9f808e69ac0813275c3b",
+  "TEST_model_replayed": false,
+  "publication_inference_replayed": false,
+  "independent_validation": "Existing independent CPU saved-prediction acceptance; immutable prediction SHA, aligned IDs/labels and full coverage, own VAL selection and threshold. Publication performs no detector or backbone inference.",
+  "source_contract_SHA256": "2f71f4f054a3e085364c2bf6c10663a6920cd2f2ff312af48af3b127162b0f58",
+  "layer_semantics": "One original probe across all true native full-attention components, not an independent scalar-layer shortcut",
+  "no_model_replay": true
+}

@@ -23,3 +23,7 @@ patterns when `token_dtype: bfloat16_bits` is declared; these bits are reinterpr
 as BF16 before conversion to the detector's FP32 inputs. This avoids a full token
 bank copy in RAM and preserves every token value. Other float feature banks remain
 supported.
+
+## Separately authorized Prefix extension
+
+The Prefix configuration extends the ori token bag from the current Step to the original reasoning start through the current Step end, using its own Prefix labels. All scorer, MIL loss and original training settings remain unchanged. Independent seed43 results and validation scope are in [the Prefix experiment](../../../experiments/hami_prefix_baselines_seed43_20261203/README.md). Own VAL uses AUROC, AP and lower BCE, followed by a frozen own-VAL F1max threshold and selected TEST once.

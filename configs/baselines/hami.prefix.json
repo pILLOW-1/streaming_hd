@@ -1,0 +1,12 @@
+{
+  "method_key": "hami",
+  "level": "prefix",
+  "layers": "all",
+  "seed": 42,
+  "select_weights_by_val_auroc": true,
+  "score_sign": 1,
+  "hami_mode": "ori",
+  "parameter_origin": "Official ori MIL branch; direct human Prefix-bag extension. All original Step HaMI training settings retained.",
+  "bag_scope": "reasoning_start_through_current_step_end",
+  "label_scope": "own independent Prefix labels"
+}

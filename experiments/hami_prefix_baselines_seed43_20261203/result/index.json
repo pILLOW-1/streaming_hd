@@ -1,0 +1,20 @@
+{
+  "experiment_id": "hami_prefix_baselines_seed43_20261203",
+  "split_seed": 43,
+  "results": [
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Logic",
+      "method": "HaMI",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Logic.hami.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "HaMI",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.hami.prefix.json"
+    }
+  ]
+}

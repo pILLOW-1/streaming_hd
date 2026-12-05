@@ -6,8 +6,22 @@
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Factuality",
       "method": "Global Mean",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Factuality.global_mean.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Factuality",
+      "method": "Global Mean",
       "level": "step",
       "file": "deepseek_r1_distill_llama_8b.Factuality.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Factuality",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Factuality.icr_probe.prefix.json"
     },
     {
       "model": "deepseek_r1_distill_llama_8b",
@@ -26,6 +40,20 @@
     {
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Factuality",
+      "method": "SAPLMA",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Factuality.saplma.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Factuality",
+      "method": "SAPLMA",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Factuality.saplma.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Factuality",
       "method": "Streaming",
       "level": "step",
       "file": "deepseek_r1_distill_llama_8b.Factuality.step.json"
@@ -34,8 +62,22 @@
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Logic",
       "method": "Global Mean",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Logic.global_mean.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Logic",
+      "method": "Global Mean",
       "level": "step",
       "file": "deepseek_r1_distill_llama_8b.Logic.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Logic",
+      "method": "HaMI",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Logic.hami.step.json"
     },
     {
       "model": "deepseek_r1_distill_llama_8b",
@@ -61,6 +103,20 @@
     {
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Logic",
+      "method": "SAPLMA",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Logic.saplma.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Logic",
+      "method": "SAPLMA",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Logic.saplma.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Logic",
       "method": "Streaming",
       "level": "step",
       "file": "deepseek_r1_distill_llama_8b.Logic.step.json"
@@ -71,6 +127,20 @@
       "method": "Global Mean",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Math.global_mean.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Math",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Math.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Math",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Math.llm_check.prefix.json"
     },
     {
       "model": "deepseek_r1_distill_llama_8b",
@@ -104,8 +174,22 @@
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Multi-hop",
       "method": "Global Mean",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.global_mean.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "Global Mean",
       "level": "step",
       "file": "deepseek_r1_distill_llama_8b.Multi-hop.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "HaMI",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.hami.step.json"
     },
     {
       "model": "deepseek_r1_distill_llama_8b",
@@ -120,6 +204,20 @@
       "method": "LLM-Check",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Multi-hop.llm_check.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "SAPLMA",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.saplma.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Multi-hop",
+      "method": "SAPLMA",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Multi-hop.saplma.step.json"
     },
     {
       "model": "deepseek_r1_distill_llama_8b",
@@ -141,6 +239,27 @@
       "method": "Global Mean",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Science.global_mean.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Science",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "deepseek_r1_distill_llama_8b.Science.global_mean.step.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Science",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Science.icr_probe.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Science",
+      "method": "LLM-Check",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Science.llm_check.prefix.json"
     },
     {
       "model": "deepseek_r1_distill_llama_8b",
@@ -237,6 +356,13 @@
       "model": "gemma_4_31b_it",
       "domain": "Logic",
       "method": "Global Mean",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Logic.global_mean.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
+      "method": "Global Mean",
       "level": "step",
       "file": "gemma_4_31b_it.Logic.global_mean.step.json"
     },
@@ -267,6 +393,20 @@
       "method": "Streaming",
       "level": "prefix",
       "file": "gemma_4_31b_it.Logic.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
+      "method": "SAPLMA",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Logic.saplma.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Logic",
+      "method": "SAPLMA",
+      "level": "step",
+      "file": "gemma_4_31b_it.Logic.saplma.step.json"
     },
     {
       "model": "gemma_4_31b_it",
@@ -348,6 +488,13 @@
     {
       "model": "gemma_4_31b_it",
       "domain": "Multi-hop",
+      "method": "HaMI",
+      "level": "step",
+      "file": "gemma_4_31b_it.Multi-hop.hami.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Multi-hop",
       "method": "ICR Probe",
       "level": "prefix",
       "file": "gemma_4_31b_it.Multi-hop.icr_probe.prefix.json"
@@ -400,6 +547,13 @@
       "method": "Global Mean",
       "level": "step",
       "file": "gemma_4_31b_it.Science.global_mean.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Science",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Science.icr_probe.prefix.json"
     },
     {
       "model": "gemma_4_31b_it",

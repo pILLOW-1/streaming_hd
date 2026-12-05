@@ -1,0 +1,46 @@
+{
+  "experiment_id": "hami_prefix_baselines_seed43_20261203",
+  "scope": "Independent HaMI Prefix extension: 15 model/domain cells, separate from original135",
+  "models": [
+    "deepseek_r1_distill_llama_8b",
+    "gemma_4_31b_it",
+    "qwen3_8_27b"
+  ],
+  "domains": [
+    "Math",
+    "Science",
+    "Logic",
+    "Multi-hop",
+    "Factuality"
+  ],
+  "layers": {
+    "deepseek_r1_distill_llama_8b": 32,
+    "gemma_4_31b_it": 60,
+    "qwen3_8_27b": 64
+  },
+  "hami_mode": "ori",
+  "only_change_from_Step": "Bag spans original reasoning start through current Step end; own Prefix labels",
+  "batch": {
+    "normal": 128,
+    "abnormal": 128,
+    "updates": 100,
+    "drop_last": true
+  },
+  "seed": 42,
+  "split_seed": 43,
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0005
+  },
+  "scheduler": {
+    "name": "ReduceLROnPlateau",
+    "factor": 0.1,
+    "patience": 20,
+    "min_lr": 1e-06
+  },
+  "network": "native width -> 256 -> scalar, BN/ReLU/dropout0.3, sigmoid; official HaMI ori MIL",
+  "selection": "complete own VAL AUROC, then AP, then lower BCE; strict unique winner",
+  "threshold": "own VAL F1max, precision then largest threshold, strict score>threshold",
+  "TEST": "selected frozen checkpoint once; independent saved-score CPU acceptance; no model replay"
+}

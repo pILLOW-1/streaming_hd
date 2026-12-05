@@ -31,13 +31,13 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>SAPLMA</td>
 <td>85.29</td>
 <td>87.10</td>
-<td></td>
-<td></td>
-<td></td>
+<td>90.96</td>
+<td>84.26</td>
+<td>83.27</td>
 <td><strong>86.02</strong></td>
 <td><strong>83.29</strong></td>
-<td></td>
-<td><strong>89.34</strong></td>
+<td>88.81</td>
+<td>89.34</td>
 <td>84.98</td>
 <td></td>
 <td><strong>86.34</strong></td>
@@ -48,13 +48,13 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>HaMI</td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
+<td><strong>91.37</strong></td>
+<td>86.39</td>
 <td></td>
 <td></td>
 <td></td>
 <td><strong>90.35</strong></td>
-<td></td>
+<td><strong>90.45</strong></td>
 <td><strong>88.11</strong></td>
 <td></td>
 <td></td>
@@ -63,8 +63,8 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td>87.91</td>
 </tr>
 <tr><td>Global Mean</td>
-<td></td>
-<td></td>
+<td>65.85</td>
+<td>62.05</td>
 <td>81.07</td>
 <td>72.62</td>
 <td>77.52</td>
@@ -82,7 +82,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>Streaming</td>
 <td><strong>85.88</strong></td>
 <td><strong>87.50</strong></td>
-<td><strong>90.82</strong></td>
+<td>90.82</td>
 <td><strong>87.17</strong></td>
 <td><strong>84.79</strong></td>
 <td>85.51</td>
@@ -139,16 +139,33 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <th>Multi-hop</th>
 <th>Fact</th>
 </tr></thead>
-<tbody>
+<tbody><tr><td>HaMI</td>
+<td></td>
+<td></td>
+<td>93.30</td>
+<td><strong>88.22</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
 <tr><td>SAPLMA</td>
 <td>87.70</td>
 <td>91.28</td>
-<td></td>
-<td></td>
-<td></td>
+<td>93.26</td>
+<td>86.40</td>
+<td>75.68</td>
 <td>86.98</td>
 <td>77.59</td>
-<td></td>
+<td>81.71</td>
 <td>84.45</td>
 <td>84.68</td>
 <td></td>
@@ -159,12 +176,12 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 </tr>
 <tr><td>ICR Probe</td>
 <td></td>
-<td></td>
+<td>91.01</td>
 <td>90.29</td>
 <td>84.14</td>
-<td></td>
+<td>57.57</td>
 <td>83.40</td>
-<td></td>
+<td>75.59</td>
 <td>79.10</td>
 <td>84.56</td>
 <td>83.85</td>
@@ -175,8 +192,8 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td>80.44</td>
 </tr>
 <tr><td>LLM-Check</td>
-<td></td>
-<td></td>
+<td>84.25</td>
+<td>90.25</td>
 <td>87.37</td>
 <td>71.24</td>
 <td>67.74</td>
@@ -194,12 +211,12 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>Global Mean</td>
 <td>89.09</td>
 <td>92.47</td>
-<td></td>
-<td></td>
-<td></td>
+<td>93.98</td>
+<td>86.63</td>
+<td>70.78</td>
 <td><strong>88.95</strong></td>
 <td><strong>78.95</strong></td>
-<td></td>
+<td><strong>84.31</strong></td>
 <td>93.04</td>
 <td>88.62</td>
 <td></td>
@@ -212,11 +229,11 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td><strong>89.73</strong></td>
 <td><strong>92.59</strong></td>
 <td><strong>94.13</strong></td>
-<td><strong>86.61</strong></td>
+<td>86.61</td>
 <td><strong>76.72</strong></td>
 <td>87.71</td>
 <td>78.90</td>
-<td><strong>83.56</strong></td>
+<td>83.56</td>
 <td><strong>93.47</strong></td>
 <td>88.77</td>
 <td><strong>67.72</strong></td>
@@ -391,3 +408,5 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 </tbody></table>
 
 [Result provenance](result/comparison_random_split_update.json).
+
+[HaMI Prefix](../../experiments/hami_prefix_baselines_seed43_20261203/README.md) is the separately authorized extension from current-Step token bags to cumulative reasoning-prefix bags. Its 15 model/domain cells are tracked separately from the original 135 baseline cells; only independently accepted results are populated.
