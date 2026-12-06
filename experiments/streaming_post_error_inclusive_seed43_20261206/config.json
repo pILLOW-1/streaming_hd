@@ -84,7 +84,10 @@
   "budget": {
     "max_cards": 4,
     "max_hourly_USD": 3.56,
-    "hard_seconds": 3600
+    "hard_seconds": 5400,
+    "original_hard_seconds": 3600,
+    "extension_seconds": 1800,
+    "extension_max_USD": 1.7
   },
   "normalization": "Original Streaming per-row L2 normalization retained; no TRAIN-statistics standardization",
   "train": "Original Streaming Step observed LBFGS100 strong_wolfe L2=1e-4; Prefix LBFGS100 then20 AdamW epochs lr.001 wd.01,64 trajectories, final weight30 and sync120",
@@ -93,5 +96,6 @@
     "Factuality.step",
     "Logic.prefix",
     "Logic.step"
-  ]
+  ],
+  "storage_policy": "No expansion. Preserve original token banks, all c, current-best teacher e, all models and predictions; direct human permits own completed strictly VAL-dominated duplicate e caches to be retired, same rule for subsequent layers."
 }

@@ -4,8 +4,8 @@ Test the original Streaming detector under supervision restricted to the first c
 
 | Configuration | Training positions | VAL/TEST positions | Status |
 |---|---|---|---|
-| Original Streaming reference | All valid, historical accepted fit | Same masked cohort, saved predictions only | Pending availability check |
-| Streaming post-error inclusive | First Step1 inclusive and later valid positions | Identical first-error-inclusive mask | Prepared |
+| Original Streaming reference | All valid, historical accepted fit | Original A_post, saved predictions only | Logic/Fact matched; Science unavailable |
+| Streaming post-error inclusive | First Step1 inclusive and later valid positions | Identical first-error-inclusive mask | PARTIAL_INDEPENDENTLY_ACCEPTED |
 
 | Training parameter | Value |
 |---|---|
@@ -20,8 +20,8 @@ Test the original Streaming detector under supervision restricted to the first c
 | TEST | Frozen selected model once per arm/domain, saved-only metric/coverage checks |
 | Resources | At most4 GPUs, total<=3.56USD/hour, hard1hour, immediate teardown |
 
-Original source/feature banks remain. No backbone extraction or new private data recipient. Candidate/accepted status is distinct; unfinished cells are empty. Only source/configuration and numeric reports are published.
+Original token banks and all c pools remain. The human explicitly authorized retiring own completed strictly VAL-dominated e caches while preserving all current-best teacher e banks and model/prediction/result records. No backbone extraction or new private data recipient. Candidate/accepted status is distinct; unfinished cells are empty. Only source/configuration and numeric reports are published.
 
 ## Accepted results
 
-[Results and same-cohort reference](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
+[Results and original A_post reference](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
