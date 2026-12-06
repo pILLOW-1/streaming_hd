@@ -1,0 +1,73 @@
+{
+  "status": "SAVED_ACCEPTED_RECORD_COMPARISON",
+  "rows": [
+    {
+      "domain": "Factuality",
+      "level": "step",
+      "trajectory_batch": {
+        "AUROC": 0.9010623793555995,
+        "A_pre": 0.9314198567871229,
+        "A_post": 0.8735068755373626,
+        "r": 0.5241912396221013
+      },
+      "position_batch": {
+        "AUROC": 0.9019091932096158,
+        "A_pre": 0.9316685729944836,
+        "A_post": 0.8748965830498943
+      },
+      "causal_encoder_trajectory_batch": {
+        "AUROC": 0.8573306443155051,
+        "A_pre": 0.8883711024532056,
+        "A_post": 0.8291551984253587,
+        "r": 0.5241912396221013
+      },
+      "delta_trajectory_minus_position": {
+        "AUROC": -0.0008468138540163039,
+        "A_pre": -0.00024871620736066635,
+        "A_post": -0.001389707512531646
+      },
+      "delta_causal_minus_matched_linear": {
+        "AUROC": -0.04373173504009442,
+        "A_pre": -0.043048754333917305,
+        "A_post": -0.04435167711200394
+      }
+    },
+    {
+      "domain": "Factuality",
+      "level": "prefix",
+      "trajectory_batch": {
+        "AUROC": 0.8914244979002525,
+        "A_pre": 0.9397207675772761,
+        "A_post": 0.6971818366444861,
+        "r": 0.19912790697674418
+      },
+      "position_batch": {
+        "AUROC": 0.8900011418566589,
+        "A_pre": 0.93734481999532,
+        "A_post": 0.6995897064230656
+      },
+      "causal_encoder_trajectory_batch": {
+        "AUROC": 0.8558571167273542,
+        "A_pre": 0.8995917092993974,
+        "A_post": 0.6799610546310344,
+        "r": 0.19912790697674418
+      },
+      "delta_trajectory_minus_position": {
+        "AUROC": 0.00142335604359356,
+        "A_pre": 0.0023759475819560283,
+        "A_post": -0.002407869778579541
+      },
+      "delta_causal_minus_matched_linear": {
+        "AUROC": -0.03556738117289826,
+        "A_pre": -0.040129058277878715,
+        "A_post": -0.017220782013451674
+      }
+    }
+  ],
+  "limits": [
+    "single seed",
+    "batch policy changes both grouping and update count",
+    "Science position-batch reference unavailable",
+    "no new model inference"
+  ]
+}
