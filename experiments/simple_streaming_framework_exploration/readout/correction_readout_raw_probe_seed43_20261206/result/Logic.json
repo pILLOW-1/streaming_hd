@@ -1,0 +1,90 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "domain": "Logic",
+  "summary": {
+    "last": {
+      "layer": 1,
+      "train": {
+        "AUROC": 0.7805508999090779,
+        "AP": 0.4787354574347997
+      },
+      "val": {
+        "AUROC": 0.5802417235943248,
+        "AP": 0.30411234225333234
+      },
+      "test": {
+        "AUROC": 0.5273220282169002,
+        "AP": 0.30955419513670945
+      },
+      "positions": {
+        "train": 3479,
+        "val": 1151,
+        "test": 1285
+      },
+      "correction": 362,
+      "continuation": 923,
+      "iterations": 97,
+      "gradient_max_abs": 6.734292401233688e-05
+    },
+    "e": {
+      "layer": 51,
+      "train": {
+        "AUROC": 1.0,
+        "AP": 1.0
+      },
+      "val": {
+        "AUROC": 0.5526173248716602,
+        "AP": 0.27803708126738486
+      },
+      "test": {
+        "AUROC": 0.5484592638705159,
+        "AP": 0.31517887909690356
+      },
+      "positions": {
+        "train": 3479,
+        "val": 1151,
+        "test": 1285
+      },
+      "correction": 362,
+      "continuation": 923,
+      "iterations": 100,
+      "gradient_max_abs": 0.004880297929048538
+    },
+    "c": {
+      "layer": 1,
+      "train": {
+        "AUROC": 0.8751591135649106,
+        "AP": 0.5527294396255984
+      },
+      "val": {
+        "AUROC": 0.5924208739237641,
+        "AP": 0.33257449948234985
+      },
+      "test": {
+        "AUROC": 0.6503744096538431,
+        "AP": 0.4745059333274516
+      },
+      "positions": {
+        "train": 3479,
+        "val": 1151,
+        "test": 1285
+      },
+      "correction": 362,
+      "continuation": 923,
+      "iterations": 50,
+      "gradient_max_abs": 2.551769284764305e-07
+    }
+  },
+  "candidate_fits": 192,
+  "TEST_calls": 3,
+  "normalization": "NONE",
+  "source_SHA256": "d934a56263e343223bfb967d59b25cb5f9d7f755f38774ec154d74d94b70f85a",
+  "split_SHA256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "iteration_cap_count": 181,
+  "limits": [
+    "No claim all solvers converged",
+    "Conditional adjacent recovery task, not all U/R",
+    "No prior matching or representation impossibility claim"
+  ],
+  "time": 1796540198.977749
+}
