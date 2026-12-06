@@ -21,5 +21,5 @@ def install(out,deadline):
   # The hook runs after the optimizer has persisted its complete state.
   state=dict(model=model.state_dict(),optimizer=optimizer.state_dict(),torch_rng=torch.get_rng_state(),cuda_rng=torch.cuda.get_rng_state_all(),python_rng=random.getstate(),numpy_rng=np.random.get_state(),native_function=native.f_code.co_name,layer=v.get('layer'),epoch=v.get('epoch'),trajectory_order=v.get('order'),next_batch_begin=(v['begin']+64 if 'begin'in v else None),candidates=v.get('candidates',[]),stage='STEP_LBFGS_COMPLETE'if native.f_code.co_name=='fit_step'else'PREFIX_LBFGS_COMPLETE'if isinstance(optimizer,torch.optim.LBFGS)else'PREFIX_ADAMW_BATCH_COMPLETE',time=time.time())
   p=TARGET[0]/'full_state.pt';q=p.with_suffix('.pending');torch.save(state,q);q.replace(p)
-  if time.time()>TARGET[1]-70:raise BudgetBoundary('Full optimizer/RNG state retained at native update boundary')
+  if time.time()>TARGET[1]-25:raise BudgetBoundary('Full optimizer/RNG state retained at native update boundary')
  return register_optimizer_step_post_hook(hook)

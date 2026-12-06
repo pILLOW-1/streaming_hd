@@ -24,7 +24,7 @@ def sha(p):
  return h.hexdigest()
 def save(p,v):
  p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);q=p.with_name(p.name+'.'+str(os.getpid())+'.pending');q.write_text(json.dumps(v,indent=2,allow_nan=False));q.replace(p)
-def stopped():return time.time()>=rd(ROOT/'BUDGET.json')['deadline']-70 or (ROOT/'STOP').exists()
+def stopped():return time.time()>=rd(ROOT/'BUDGET.json')['deadline']-30 or (ROOT/'STOP').exists()
 
 def cohort(row):
  ids=row['retained_original_step_ids'];ys=row['step_hallucination'];cs=row['prefix_hallucination']
@@ -88,6 +88,7 @@ def fit(domain,level,layer):
  with(out/'.lock').open('a')as lock:
   fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
   if(out/'DONE.json').exists()or stopped():return
+  if level=='prefix'and(out/'full_state.pt').exists():return resume_prefix(domain,layer,out)
   from state_snapshots import install
   install(out,rd(ROOT/'BUDGET.json')['deadline'])
   m.setup();prepare(domain,layer,['train','val'])
@@ -110,6 +111,45 @@ def fit(domain,level,layer):
   else:
    frozen=rd(ROOT/domain/'step/FROZEN.json');teacher=dict(frozen,path=str(ROOT/domain/'step'/frozen['path']));selected=stream.fit_prefix(rr,config,args,out,teacher)
   save(out/'DONE.json',dict(selected,domain=domain,level=level,position_count=dict(train=len(keys(rr['train'])),val=len(keys(rr['val']))),split_SHA256=sha(HERE/'SPLIT.json'),native_source_SHA256=sha(Path(stream.__file__)),val_prediction_SHA256=sha(out/'selected_val.npz')))
+
+def resume_prefix(domain,layer,out):
+ """Continue the original Prefix loop from a persisted optimizer boundary."""
+ m.setup();path=out/'full_state.pt';origin_sha=sha(path);state=torch.load(path,map_location='cpu',weights_only=False)
+ assert state['native_function']=='fit_prefix'and state['layer']==layer
+ stage=state['stage'];assert stage in['PREFIX_LBFGS_COMPLETE','PREFIX_ADAMW_BATCH_COMPLETE','PREFIX_EPOCH_VALIDATED']
+ archive=out/'continuation_inputs';archive.mkdir(exist_ok=True);copy=archive/(origin_sha+'.pt')
+ if not copy.exists():
+  import shutil
+  shutil.copyfile(path,copy);assert sha(copy)==origin_sha
+ rr={p:rows(domain,p)for p in ['train','val']};tr=rr['train'];va=rr['val'];lengths=[len(r['retained_original_step_ids'])for r in tr];offsets=np.r_[0,np.cumsum(lengths)];y=torch.as_tensor(labels(tr,'prefix'),dtype=torch.float32,device='cuda');vy=labels(va,'prefix')
+ x=tensor(domain,'train',layer,'c');vx=tensor(domain,'val',layer,'c');frozen=rd(ROOT/domain/'step/FROZEN.json');teacher_path=ROOT/domain/'step'/frozen['path'];assert sha(teacher_path)==frozen['checkpoint_sha256']
+ teacher=torch.nn.Linear(5120,1,device='cuda');teacher.load_state_dict(torch.load(teacher_path,map_location='cuda',weights_only=True));teacher.requires_grad_(False);local=tensor(domain,'train',frozen['layer'],'e')
+ net=torch.nn.Linear(5120,1).cuda();net.load_state_dict(state['model']);opt=torch.optim.AdamW(net.parameters(),lr=.001,weight_decay=.01)
+ if stage!='PREFIX_LBFGS_COMPLETE':
+  opt.load_state_dict(state['optimizer']);g=opt.param_groups[0];assert g['lr']==.001 and g['weight_decay']==.01 and g['betas']==(.9,.999)and g['eps']==1e-8
+ torch.set_rng_state(state['torch_rng']);torch.cuda.set_rng_state_all(state['cuda_rng']);random.setstate(state['python_rng']);np.random.set_state(state['numpy_rng'])
+ candidates=state['candidates'];best=max([(v['AUROC'],v['AP'])for v in candidates],default=None)
+ if stage=='PREFIX_LBFGS_COMPLETE':first=1;resume_order=None;resume_begin=0
+ elif stage=='PREFIX_EPOCH_VALIDATED':first=state['epoch']+1;resume_order=None;resume_begin=0
+ else:first=state['epoch'];resume_order=state['trajectory_order'];resume_begin=state['next_batch_begin'];assert sorted(resume_order)==list(range(len(tr)))and resume_begin%64==0
+ def persist(epoch,order,next_begin,validated=False):
+  snapshot=dict(model=net.state_dict(),optimizer=opt.state_dict(),torch_rng=torch.get_rng_state(),cuda_rng=torch.cuda.get_rng_state_all(),python_rng=random.getstate(),numpy_rng=np.random.get_state(),native_function='fit_prefix',layer=layer,epoch=epoch,trajectory_order=order,next_batch_begin=next_begin,candidates=candidates,stage='PREFIX_EPOCH_VALIDATED'if validated else'PREFIX_ADAMW_BATCH_COMPLETE',time=time.time(),source_continuation_SHA256=origin_sha,teacher_checkpoint_SHA256=frozen['checkpoint_sha256'])
+  q=path.with_suffix('.continuing');torch.save(snapshot,q);q.replace(path)
+ for epoch in range(first,21):
+  if epoch==first and resume_order is not None:order=resume_order;begin0=resume_begin
+  else:order=list(range(len(tr)));random.shuffle(order);begin0=0
+  net.train()
+  for begin in range(begin0,len(order),64):
+   batch=order[begin:begin+64];indices=np.concatenate([np.arange(offsets[k],offsets[k+1])for k in batch]);ix=torch.as_tensor(indices,device='cuda')
+   with torch.no_grad():alarm=torch.sigmoid(teacher(local[ix])).flatten()
+   opt.zero_grad();loss=stream.objectives(net(x[ix]).flatten(),y[ix],alarm,[lengths[k]for k in batch]);loss.backward();opt.step();persist(epoch,order,begin+64)
+   if stopped():return
+  scores=stream.probabilities(net,vx);metrics=stream.metrics(vy,scores,.5);rank=(metrics['AUROC'],metrics['AP']);name=f'prefix_layer_{layer}_epoch_{epoch}.pt';torch.save({k:v.detach().cpu().clone()for k,v in net.state_dict().items()},out/name)
+  if best is None or rank>best:best=rank;np.savez_compressed(out/'selected_val.npz',position_id=keys(va),y=vy,scores=scores)
+  candidates.append(dict(layer=layer,weight=epoch,AUROC=metrics['AUROC'],AP=metrics['AP'],path=name));persist(epoch,order,len(order),validated=True);save(out/'PROGRESS.json',dict(epoch=epoch,best_VAL=best,time=time.time(),full_state_continuation=True))
+ assert len(candidates)==20 and[c['weight']for c in candidates]==list(range(1,21))
+ save(out/'observed_candidates.json',candidates);save(out/'prefix_candidates.json',candidates);rank=max((v['AUROC'],v['AP'])for v in candidates);ties=[dict(v,checkpoint_sha256=sha(out/v['path']))for v in candidates if(v['AUROC'],v['AP'])==rank]
+ save(out/'DONE.json',dict(ties[0],tied_candidates=ties,domain=domain,level='prefix',position_count=dict(train=len(keys(tr)),val=len(keys(va))),split_SHA256=sha(HERE/'SPLIT.json'),native_source_SHA256=sha(Path(stream.__file__)),val_prediction_SHA256=sha(out/'selected_val.npz'),full_state_continuation_input_SHA256=origin_sha,original_20_epoch_protocol_preserved=True))
 
 def freeze(domain,level):
  base=ROOT/domain/level

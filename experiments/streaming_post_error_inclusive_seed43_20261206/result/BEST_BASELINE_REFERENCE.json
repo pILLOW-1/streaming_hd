@@ -1,0 +1,97 @@
+{
+  "selection": "Highest overall TEST AUROC among completed baseline entries in the public comparison decomposition; report its original A_post, not the highest A_post.",
+  "source": "https://github.com/pILLOW-1/streaming_hd/blob/main/weekly/assets/2026-12-04-theory/decomposition.csv",
+  "source_blob_sha": "71d2d20562552cbd9c757ae0ecb6303e7796d54c",
+  "rows": [
+    {
+      "domain": "Math",
+      "level": "step",
+      "method": "Streaming",
+      "overall_AUROC": 0.7975440986426755,
+      "A_post": 0.7882200801821428,
+      "A_pre": 0.9036309654364294,
+      "r": 0.919210233592881
+    },
+    {
+      "domain": "Math",
+      "level": "prefix",
+      "method": "Streaming",
+      "overall_AUROC": 0.677177100236512,
+      "A_post": 0.6090879565100433,
+      "A_pre": 0.9393847338409829,
+      "r": 0.7938546531495615
+    },
+    {
+      "domain": "Science",
+      "level": "step",
+      "method": "SAPLMA",
+      "overall_AUROC": 0.8633841939807181,
+      "A_post": 0.8505070708719986,
+      "A_pre": 0.9095046270095789,
+      "r": 0.7817346352670879
+    },
+    {
+      "domain": "Science",
+      "level": "prefix",
+      "method": "Global Mean",
+      "overall_AUROC": 0.7397638690298121,
+      "A_post": 0.5894619544030406,
+      "A_pre": 0.9426317147268454,
+      "r": 0.5744202037882102
+    },
+    {
+      "domain": "Multi-hop",
+      "level": "step",
+      "method": "Streaming",
+      "overall_AUROC": 0.9227102074083349,
+      "A_post": 0.9053164987293236,
+      "A_pre": 0.9547382977122215,
+      "r": 0.648055938129039
+    },
+    {
+      "domain": "Multi-hop",
+      "level": "prefix",
+      "method": "Streaming",
+      "overall_AUROC": 0.9164427949646263,
+      "A_post": 0.7263991611661719,
+      "A_pre": 0.9640253639096391,
+      "r": 0.20024125452352232
+    },
+    {
+      "domain": "Logic",
+      "level": "step",
+      "method": "HaMI",
+      "overall_AUROC": 0.9027745260134442,
+      "A_post": 0.8470617943451288,
+      "A_pre": 0.9276944430859376,
+      "r": 0.3090549233052944
+    },
+    {
+      "domain": "Logic",
+      "level": "prefix",
+      "method": "Streaming",
+      "overall_AUROC": 0.8396285759318768,
+      "A_post": 0.49374518363805414,
+      "A_pre": 0.9339378600326451,
+      "r": 0.2142454637664826
+    },
+    {
+      "domain": "Factuality",
+      "level": "step",
+      "method": "Streaming",
+      "overall_AUROC": 0.8855369862780724,
+      "A_post": 0.8568303853869822,
+      "A_pre": 0.9171626097627813,
+      "r": 0.5241912396221013
+    },
+    {
+      "domain": "Factuality",
+      "level": "prefix",
+      "method": "Global Mean",
+      "overall_AUROC": 0.8905435237696494,
+      "A_post": 0.6992299860757696,
+      "A_pre": 0.9381114995664943,
+      "r": 0.19912790697674418
+    }
+  ]
+}

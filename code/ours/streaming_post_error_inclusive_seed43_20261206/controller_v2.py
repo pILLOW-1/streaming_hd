@@ -32,7 +32,8 @@ class Adopted:
   return 0 if target.exists()else 255
 for claim in ctl.glob('CLAIM_*.json'):
  if claim.name.count('.')!=1:continue
- v=rd(claim)
+ try:v=rd(claim)
+ except FileNotFoundError:continue
  if v['slot']!=slot:continue
  key=claim.stem[6:]
  if(ctl/('EXIT_'+key+'.json')).exists():continue
