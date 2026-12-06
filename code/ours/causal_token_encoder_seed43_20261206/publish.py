@@ -82,7 +82,10 @@ for name,text in bundle['files'].items():
  if name.startswith('code/ours/'+ident+'/'):
   p=code_root/Path(name).name
   if p.exists() and p.read_text()!=text:
-   originals=[git('show',revision+':'+name) for revision in ['7f3d3091fc55e3ceddd254b81137d8c0f3ca33c0','10facb57a6edd7654f737d1bd682df001d709a28']]
+   originals=[]
+   for revision in ['7f3d3091fc55e3ceddd254b81137d8c0f3ca33c0','10facb57a6edd7654f737d1bd682df001d709a28',head]:
+    try:originals.append(git('show',revision+':'+name))
+    except subprocess.CalledProcessError:pass # File may not exist in an earlier publication.
    assert any(p.read_text().strip()==original.strip() for original in originals),'Do not overwrite distinct private source'
    history=code_root/'.history';history.mkdir(exist_ok=True);backup=history/(p.name+'.'+hashlib.sha256(p.read_bytes()).hexdigest());backup.write_bytes(p.read_bytes());p.write_text(text)
   elif not p.exists():p.write_text(text)
