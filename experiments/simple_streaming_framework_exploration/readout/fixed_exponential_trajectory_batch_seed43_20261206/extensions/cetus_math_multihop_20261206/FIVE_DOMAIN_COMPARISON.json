@@ -1,0 +1,397 @@
+{
+  "Logic": {
+    "metrics": {
+      "step": {
+        "AUROC": 0.9118073239119329,
+        "AP": 0.21735167638970385,
+        "ACC": 0.9866053969495503,
+        "F1": 0.28272251308900526,
+        "precision": 0.39705882352941174,
+        "recall": 0.21951219512195122,
+        "FPR": 0.004057397328055418,
+        "TP": 27,
+        "FP": 41,
+        "TN": 10064,
+        "FN": 96,
+        "steps": 10228,
+        "positive": 123,
+        "negative": 10105,
+        "missing": 0,
+        "threshold": 0.1743471473455429,
+        "TPR_at_1pct_FPR": 0.36585365853658536
+      },
+      "prefix": {
+        "AUROC": 0.8502548674759823,
+        "AP": 0.4526294276661792,
+        "ACC": 0.8059249120062574,
+        "F1": 0.4326950557302086,
+        "precision": 0.3530783582089552,
+        "recall": 0.5586715867158671,
+        "FPR": 0.15631691648822268,
+        "TP": 757,
+        "FP": 1387,
+        "TN": 7486,
+        "FN": 598,
+        "steps": 10228,
+        "positive": 1355,
+        "negative": 8873,
+        "missing": 0,
+        "threshold": 0.28682535886764526,
+        "TPR_at_1pct_FPR": 0.13357933579335793
+      }
+    },
+    "selection": {
+      "domain": "Logic",
+      "arm": "FixedExponentialTrajectoryBatch",
+      "layer": 47,
+      "epoch": 4,
+      "metrics": {
+        "mean_AUROC": 0.8994213881309241,
+        "mean_AP": 0.34982317819032216,
+        "mean_BCE": 0.15550677546695107,
+        "step_AUROC": 0.9413995703451905,
+        "prefix_AUROC": 0.8574432059166578
+      },
+      "trained_epochs": 14,
+      "checkpoint_sha256": "7df014e39261837bf852f93bf531eb249469c6c54eb6e532a9e6bf1736383539",
+      "val_prediction_sha256": "33485021013d7038e9a4a78f85fb808bd76ee4ca9309035a0916e29cf59e20dc"
+    },
+    "decomposition": {
+      "step": {
+        "A_pre": 0.9326141786195862,
+        "A_post": 0.8652900457919086,
+        "r": 0.3090549233052944,
+        "n_positive": 123,
+        "n_negative_pre": 6982,
+        "n_negative_post": 3123,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      },
+      "prefix": {
+        "A_pre": 0.9369041797130535,
+        "A_post": 0.5324647544213474,
+        "r": 0.2142454637664826,
+        "n_positive": 1355,
+        "n_negative_pre": 6972,
+        "n_negative_post": 1901,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      }
+    },
+    "provenance": "../../result/Logic.json"
+  },
+  "Factuality": {
+    "metrics": {
+      "step": {
+        "AUROC": 0.9010623793555995,
+        "AP": 0.518711636837705,
+        "ACC": 0.8924813959455992,
+        "F1": 0.48714810281517745,
+        "precision": 0.48184019370460046,
+        "recall": 0.49257425742574257,
+        "FPR": 0.061265387918694535,
+        "TP": 199,
+        "FP": 214,
+        "TN": 3279,
+        "FN": 205,
+        "steps": 3897,
+        "positive": 404,
+        "negative": 3493,
+        "missing": 0,
+        "threshold": 0.29894256591796875,
+        "TPR_at_1pct_FPR": 0.19306930693069307
+      },
+      "prefix": {
+        "AUROC": 0.8914244979002525,
+        "AP": 0.8328504225785671,
+        "ACC": 0.8139594559917885,
+        "F1": 0.8179763996987196,
+        "precision": 0.7576744186046511,
+        "recall": 0.8887070376432079,
+        "FPR": 0.25242248062015504,
+        "TP": 1629,
+        "FP": 521,
+        "TN": 1543,
+        "FN": 204,
+        "steps": 3897,
+        "positive": 1833,
+        "negative": 2064,
+        "missing": 0,
+        "threshold": 0.358995646238327,
+        "TPR_at_1pct_FPR": 0.038188761593016915
+      }
+    },
+    "selection": {
+      "domain": "Factuality",
+      "arm": "FixedExponentialTrajectoryBatch",
+      "layer": 47,
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.892854139315874,
+        "mean_AP": 0.6693317110046525,
+        "mean_BCE": 0.3188769293620766,
+        "step_AUROC": 0.9005819716597694,
+        "prefix_AUROC": 0.8851263069719787
+      },
+      "trained_epochs": 18,
+      "checkpoint_sha256": "825ecb1697b95ddda585559bcc4b6f103cd7de70425b136666dae9210966ea41",
+      "val_prediction_sha256": "56a3e0a40ef0f150f9351141be4b73415f6d7cfc0808422d5f5f4c0179976e08"
+    },
+    "decomposition": {
+      "step": {
+        "A_pre": 0.9314198567871229,
+        "A_post": 0.8735068755373626,
+        "r": 0.5241912396221013,
+        "n_positive": 404,
+        "n_negative_pre": 1662,
+        "n_negative_post": 1831,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      },
+      "prefix": {
+        "A_pre": 0.9397207675772761,
+        "A_post": 0.6971818366444861,
+        "r": 0.19912790697674418,
+        "n_positive": 1833,
+        "n_negative_pre": 1653,
+        "n_negative_post": 411,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      }
+    },
+    "provenance": "../../result/Factuality.json"
+  },
+  "Science": {
+    "metrics": {
+      "step": {
+        "AUROC": 0.8583618923377004,
+        "AP": 0.21493236549979045,
+        "ACC": 0.9270043754236766,
+        "F1": 0.29515025290092234,
+        "precision": 0.22093541202672606,
+        "recall": 0.4444444444444444,
+        "FPR": 0.05581083668389814,
+        "TP": 496,
+        "FP": 1749,
+        "TN": 29589,
+        "FN": 620,
+        "steps": 32454,
+        "positive": 1116,
+        "negative": 31338,
+        "missing": 0,
+        "threshold": 0.1262093186378479,
+        "TPR_at_1pct_FPR": 0.1496415770609319
+      },
+      "prefix": {
+        "AUROC": 0.7766507205244084,
+        "AP": 0.745226262853255,
+        "ACC": 0.6831515375608553,
+        "F1": 0.7335803300774671,
+        "precision": 0.6394308943089431,
+        "recall": 0.860241842377104,
+        "FPR": 0.499031068325311,
+        "TP": 14157,
+        "FP": 7983,
+        "TN": 8014,
+        "FN": 2300,
+        "steps": 32454,
+        "positive": 16457,
+        "negative": 15997,
+        "missing": 0,
+        "threshold": 0.40165698528289795,
+        "TPR_at_1pct_FPR": 0.05031293674424257
+      }
+    },
+    "selection": {
+      "domain": "Science",
+      "arm": "FixedExponentialTrajectoryBatch",
+      "layer": 34,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.7958327705387453,
+        "mean_AP": 0.46289441761038813,
+        "mean_BCE": 0.3660267866783329,
+        "step_AUROC": 0.8341956016162654,
+        "prefix_AUROC": 0.7574699394612252
+      },
+      "trained_epochs": 13,
+      "checkpoint_sha256": "791b49b047dd89f3bee281d823d1f8d61994744b2824461137cfc934e712c595",
+      "val_prediction_sha256": "47c8663075df2f9dd946f0dac04990f5dcbaf561c2266ba249da6c45ba9ecb08"
+    },
+    "decomposition": {
+      "step": {
+        "A_pre": 0.9077081892305434,
+        "A_post": 0.844584087180257,
+        "r": 0.7817346352670879,
+        "n_positive": 1116,
+        "n_negative_pre": 6840,
+        "n_negative_post": 24498,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      },
+      "prefix": {
+        "A_pre": 0.9326358700561168,
+        "A_post": 0.6610835317104056,
+        "r": 0.5744202037882102,
+        "n_positive": 16457,
+        "n_negative_pre": 6808,
+        "n_negative_post": 9189,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      }
+    },
+    "provenance": "../../result/Science.json"
+  },
+  "Math": {
+    "metrics": {
+      "step": {
+        "AUROC": 0.8056813076024195,
+        "AP": 0.17502709852191428,
+        "ACC": 0.9090482738038137,
+        "F1": 0.24586831639416704,
+        "precision": 0.1880746349378042,
+        "recall": 0.3549374840520541,
+        "FPR": 0.0667964404894327,
+        "TP": 1391,
+        "FP": 6005,
+        "TN": 83895,
+        "FN": 2528,
+        "steps": 93819,
+        "positive": 3919,
+        "negative": 89900,
+        "missing": 0,
+        "threshold": 0.16059213876724243,
+        "TPR_at_1pct_FPR": 0.10844603215105894
+      },
+      "prefix": {
+        "AUROC": 0.6534395235091743,
+        "AP": 0.7383486325969003,
+        "ACC": 0.677645253093723,
+        "F1": 0.7869746212201255,
+        "precision": 0.6708980856532077,
+        "recall": 0.9516208711650171,
+        "FPR": 0.7803565326346964,
+        "TP": 55863,
+        "FP": 27403,
+        "TN": 7713,
+        "FN": 2840,
+        "steps": 93819,
+        "positive": 58703,
+        "negative": 35116,
+        "missing": 0,
+        "threshold": 0.2704405188560486,
+        "TPR_at_1pct_FPR": 0.04224656320801322
+      }
+    },
+    "selection": {
+      "domain": "Math",
+      "arm": "FixedExponentialTrajectoryBatch",
+      "layer": 35,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.7521626760219124,
+        "mean_AP": 0.47954107657460654,
+        "mean_BCE": 0.3800892308354378,
+        "step_AUROC": 0.8040796799386334,
+        "prefix_AUROC": 0.7002456721051916
+      },
+      "trained_epochs": 13,
+      "checkpoint_sha256": "d2a47d0c8173ce2d03e1b45e83a1237cac784555a806f9985d5382908e39d5d1",
+      "val_prediction_sha256": "ce3af7b5cc62e9e6c61ea43adecc2b3ff336e60ec4e55a07cf04190fc3a972b5"
+    },
+    "decomposition": {
+      "step": {
+        "A_pre": 0.9177419749795679,
+        "A_post": 0.7958322493457036,
+        "r": 0.919210233592881,
+        "n_positive": 3919,
+        "n_negative_pre": 7263,
+        "n_negative_post": 82637,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      },
+      "prefix": {
+        "A_pre": 0.9541168906062413,
+        "A_post": 0.5753606965042718,
+        "r": 0.7938546531495615,
+        "n_positive": 58703,
+        "n_negative_pre": 7239,
+        "n_negative_post": 27877,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      }
+    },
+    "provenance": "result/Math.json"
+  },
+  "Multi-hop": {
+    "metrics": {
+      "step": {
+        "AUROC": 0.9376957846555394,
+        "AP": 0.6523387082821257,
+        "ACC": 0.9455782312925171,
+        "F1": 0.6101694915254238,
+        "precision": 0.6067415730337079,
+        "recall": 0.6136363636363636,
+        "FPR": 0.02966415933891302,
+        "TP": 432,
+        "FP": 280,
+        "TN": 9159,
+        "FN": 272,
+        "steps": 10143,
+        "positive": 704,
+        "negative": 9439,
+        "missing": 0,
+        "threshold": 0.2454509735107422,
+        "TPR_at_1pct_FPR": 0.43607954545454547
+      },
+      "prefix": {
+        "AUROC": 0.9101974482044879,
+        "AP": 0.9205407993754985,
+        "ACC": 0.8483683328403825,
+        "F1": 0.8784766118836915,
+        "precision": 0.8349354160408531,
+        "recall": 0.926808936312104,
+        "FPR": 0.26513872135102534,
+        "TP": 5559,
+        "FP": 1099,
+        "TN": 3046,
+        "FN": 439,
+        "steps": 10143,
+        "positive": 5998,
+        "negative": 4145,
+        "missing": 0,
+        "threshold": 0.16412599384784698,
+        "TPR_at_1pct_FPR": 0.16272090696898966
+      }
+    },
+    "selection": {
+      "domain": "Multi-hop",
+      "arm": "FixedExponentialTrajectoryBatch",
+      "layer": 47,
+      "epoch": 6,
+      "metrics": {
+        "mean_AUROC": 0.9222419567253775,
+        "mean_AP": 0.7681759778265063,
+        "mean_BCE": 0.3010323494672775,
+        "step_AUROC": 0.9343336086668985,
+        "prefix_AUROC": 0.9101503047838564
+      },
+      "trained_epochs": 16,
+      "checkpoint_sha256": "5827c10714eca41e816403e1c111e6b78be6fe806c65c0fd736f72c50e5f97c4",
+      "val_prediction_sha256": "1a15e3b4fd129f273ad1c14d22a26db9857ea46b6f8b528ec12b9138543ccfa5"
+    },
+    "decomposition": {
+      "step": {
+        "A_pre": 0.9631207754091183,
+        "A_post": 0.9238880653023616,
+        "r": 0.648055938129039,
+        "n_positive": 704,
+        "n_negative_pre": 3322,
+        "n_negative_post": 6117,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      },
+      "prefix": {
+        "A_pre": 0.9592562025451421,
+        "A_post": 0.7142579655065745,
+        "r": 0.20024125452352232,
+        "n_positive": 5998,
+        "n_negative_pre": 3315,
+        "n_negative_post": 830,
+        "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+      }
+    },
+    "provenance": "result/Multi-hop.json"
+  }
+}

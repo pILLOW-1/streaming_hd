@@ -1,0 +1,105 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Math",
+  "configuration": "FixedExponentialTrajectoryBatch",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8056813076024195,
+      "AP": 0.17502709852191428,
+      "ACC": 0.9090482738038137,
+      "F1": 0.24586831639416704,
+      "precision": 0.1880746349378042,
+      "recall": 0.3549374840520541,
+      "FPR": 0.0667964404894327,
+      "TP": 1391,
+      "FP": 6005,
+      "TN": 83895,
+      "FN": 2528,
+      "steps": 93819,
+      "positive": 3919,
+      "negative": 89900,
+      "missing": 0,
+      "threshold": 0.16059213876724243,
+      "TPR_at_1pct_FPR": 0.10844603215105894
+    },
+    "prefix": {
+      "AUROC": 0.6534395235091743,
+      "AP": 0.7383486325969003,
+      "ACC": 0.677645253093723,
+      "F1": 0.7869746212201255,
+      "precision": 0.6708980856532077,
+      "recall": 0.9516208711650171,
+      "FPR": 0.7803565326346964,
+      "TP": 55863,
+      "FP": 27403,
+      "TN": 7713,
+      "FN": 2840,
+      "steps": 93819,
+      "positive": 58703,
+      "negative": 35116,
+      "missing": 0,
+      "threshold": 0.2704405188560486,
+      "TPR_at_1pct_FPR": 0.04224656320801322
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.9177419749795679,
+      "A_post": 0.7958322493457036,
+      "r": 0.919210233592881,
+      "n_positive": 3919,
+      "n_negative_pre": 7263,
+      "n_negative_post": 82637,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9541168906062413,
+      "A_post": 0.5753606965042718,
+      "r": 0.7938546531495615,
+      "n_positive": 58703,
+      "n_negative_pre": 7239,
+      "n_negative_post": 27877,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Math",
+    "arm": "FixedExponentialTrajectoryBatch",
+    "layer": 35,
+    "epoch": 3,
+    "metrics": {
+      "mean_AUROC": 0.7521626760219124,
+      "mean_AP": 0.47954107657460654,
+      "mean_BCE": 0.3800892308354378,
+      "step_AUROC": 0.8040796799386334,
+      "prefix_AUROC": 0.7002456721051916
+    },
+    "trained_epochs": 13,
+    "checkpoint_sha256": "d2a47d0c8173ce2d03e1b45e83a1237cac784555a806f9985d5382908e39d5d1",
+    "val_prediction_sha256": "ce3af7b5cc62e9e6c61ea43adecc2b3ff336e60ec4e55a07cf04190fc3a972b5"
+  },
+  "positions": 93819,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "prediction_sha256": "258eacb4e4ec2a87394bfa87445183a0ef286c6af01f1a67ce4205458a98dfc3",
+  "source_sha256": {
+    "source_sender.py": "35fd3f7ce0625052b1d7dd66ede5c8e444334a7e713ef40efecc60b78da2654b",
+    "worker.py": "ff0c7daed17dba9ec18e91d4c163fb07d2829d5abe217802abc2714dde8bd8cc",
+    "deployment.py": "b146cd58a598d55a0ee7babc416dc7a3d3ae1d7148560666434100502aa3859b",
+    "entry.py": "9664a97e4dbdaa1f8a314f1eabe4dcb04e2350571d5c3958191f2f27aa532924",
+    "transport.py": "38dc9f6a27be005e70d874139be9f1dde8c6ab1dd5cceb8469e544d874a4cfec",
+    "resource_budget.py": "3656527ca8105fd57c418e4d34de7f22c32c212c424d88176d8eadc9f9d3f0a5"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "global_VAL_selection": true,
+    "all64_saved_VAL_independently_recomputed": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN"
+  }
+}

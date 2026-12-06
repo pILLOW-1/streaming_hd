@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
+  "configuration": "FixedExponentialTrajectoryBatch",
+  "completed_domains": [
+    "Math",
+    "Multi-hop"
+  ],
+  "pending_domains": [],
+  "results": [
+    {
+      "domain": "Math",
+      "path": "Math.json",
+      "SHA256": "a6844ac570d3cfc22ecd46d92cf2aefc38d39c6e86b640bab20a9b1bef5544b0",
+      "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "domain": "Multi-hop",
+      "path": "Multi-hop.json",
+      "SHA256": "69820729b69a2c89a9d9a8717513e6d07c639393d25d0e5d4b517788c1926198",
+      "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+    }
+  ],
+  "candidate_fits": 128,
+  "frozen_TEST_calls": 2,
+  "additional_model_forward_replays": 0
+}
