@@ -1,0 +1,95 @@
+{
+  "status": "SAVED_REFERENCE_COHORT_COMPARISON",
+  "rows": {
+    "Logic.step": {
+      "status": "SAVED_ORIGINAL_PREDICTIONS_RECOMPUTED_SAME_COHORT",
+      "AUROC": 0.8024119433256699,
+      "AP": 0.2225801974293361,
+      "positions": 2945,
+      "positive": 123,
+      "negative": 2822,
+      "selection": {
+        "layer": 51,
+        "weight": 18,
+        "AUROC": 0.9142899048374991,
+        "AP": 0.20718937836784268,
+        "path": "layer_51/step_layer_51_update_18.pt",
+        "checkpoint_sha256": "8adaba5ee26ce0a0c92bb8cfd5e0016df4dd3e535400666ef4f4465df651f707"
+      },
+      "prediction_SHA256": "fe6c6371fd4777c671a359b989d9f898a480bbf9277dd65ec1975f91e3fbaf4b",
+      "new_model_inference": false,
+      "scope": "First Step1 inclusive and all subsequent valid positions; all original TEST labels and IDs matched before masking",
+      "limits": "Original model selected on all-position VAL; masked model selected on masked VAL. Combined training-plus-selection comparison, not isolated training-mask causal attribution."
+    },
+    "Logic.prefix": {
+      "status": "SAVED_ORIGINAL_PREDICTIONS_RECOMPUTED_SAME_COHORT",
+      "AUROC": 0.49420647022305747,
+      "AP": 0.4830283578560982,
+      "positions": 2945,
+      "positive": 1284,
+      "negative": 1661,
+      "selection": {
+        "layer": 37,
+        "weight": 20,
+        "AUROC": 0.853567235572496,
+        "AP": 0.41882259420788637,
+        "path": "layer_37/prefix_layer_37_epoch_20.pt",
+        "checkpoint_sha256": "cab6b57b81db2f9e50606dce473a9c5fe75c43fabc56a690b1be905df0ceced2"
+      },
+      "prediction_SHA256": "9e7f43002a0c24580bf1867d9225d1b7d1d665dd3dc3d4b36e61dfba5aa74eea",
+      "new_model_inference": false,
+      "scope": "First Step1 inclusive and all subsequent valid positions; all original TEST labels and IDs matched before masking",
+      "limits": "Original model selected on all-position VAL; masked model selected on masked VAL. Combined training-plus-selection comparison, not isolated training-mask causal attribution."
+    },
+    "Factuality.step": {
+      "status": "SAVED_ORIGINAL_PREDICTIONS_RECOMPUTED_SAME_COHORT",
+      "AUROC": 0.8553279668225104,
+      "AP": 0.5592738308289725,
+      "positions": 2185,
+      "positive": 404,
+      "negative": 1781,
+      "selection": {
+        "layer": 51,
+        "weight": 24,
+        "AUROC": 0.88919745284439,
+        "AP": 0.45493299350884886,
+        "path": "layer_51/step_layer_51_update_24.pt",
+        "checkpoint_sha256": "181f91b52c1481a86c5899a4cbf22bb298124169a8691cb738128b4cfc9de1a2"
+      },
+      "prediction_SHA256": "8824a8ac3eba02f63459a788d50846752b119766f04baeb20d10c833beffdf22",
+      "new_model_inference": false,
+      "scope": "First Step1 inclusive and all subsequent valid positions; all original TEST labels and IDs matched before masking",
+      "limits": "Original model selected on all-position VAL; masked model selected on masked VAL. Combined training-plus-selection comparison, not isolated training-mask causal attribution."
+    },
+    "Factuality.prefix": {
+      "status": "SAVED_ORIGINAL_PREDICTIONS_RECOMPUTED_SAME_COHORT",
+      "AUROC": 0.6865170418534776,
+      "AP": 0.8950187889416448,
+      "positions": 2185,
+      "positive": 1808,
+      "negative": 377,
+      "selection": {
+        "layer": 51,
+        "weight": 20,
+        "AUROC": 0.8816485096308057,
+        "AP": 0.8679121500944298,
+        "path": "layer_51/prefix_layer_51_epoch_20.pt",
+        "checkpoint_sha256": "832f731b8ea693377fd51487586dcf0b86a8085b5892d395f9de21336deefedb"
+      },
+      "prediction_SHA256": "c8c785c941368ba7773c6fac432fd695e73d72d125836934716b8e96b795c619",
+      "new_model_inference": false,
+      "scope": "First Step1 inclusive and all subsequent valid positions; all original TEST labels and IDs matched before masking",
+      "limits": "Original model selected on all-position VAL; masked model selected on masked VAL. Combined training-plus-selection comparison, not isolated training-mask causal attribution."
+    },
+    "Science.step": {
+      "status": "REFERENCE_UNAVAILABLE_NO_REPLAY",
+      "identity_rejections": []
+    },
+    "Science.prefix": {
+      "status": "REFERENCE_UNAVAILABLE_NO_REPLAY",
+      "identity_rejections": []
+    }
+  },
+  "new_model_inference": false,
+  "new_TEST_calls": 0
+}
