@@ -484,6 +484,30 @@
       "normalization": "TRAIN PCA mean; no scaling or whitening",
       "TEST_model_replayed": false,
       "TEST_evaluations": 0
+    },
+    {
+      "id": "correction_step_learnable_adam_seed43_20261206",
+      "kind": "diagnostic",
+      "configuration": "Learnable Step pooling versus fixed pooling under Simple Adam training",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality",
+        "Science"
+      ],
+      "requested_domains": [
+        "Logic",
+        "Factuality",
+        "Science"
+      ],
+      "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+      "result_index": "readout/correction_step_learnable_adam_seed43_20261206/result/index.json",
+      "source": "code/ours/correction_step_learnable_adam_seed43_20261206",
+      "normalization": "NONE",
+      "TEST_model_replayed": false,
+      "TEST_evaluations": 0
     }
   ],
   "structure_index": "structure/index.json",

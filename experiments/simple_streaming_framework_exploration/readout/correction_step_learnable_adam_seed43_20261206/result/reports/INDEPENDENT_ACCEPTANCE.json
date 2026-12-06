@@ -1,0 +1,296 @@
+{
+  "status": "INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "tasks": [
+    {
+      "task": {
+        "domain": "Logic",
+        "layer": 51,
+        "arm": "FixedExpAdam"
+      },
+      "epochs": 14,
+      "optimizer_updates": 196,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 14,
+        "epoch": 14,
+        "optimizer_updates": 196,
+        "TRAIN_BCE": 0.26683813129409434,
+        "TRAIN_objective": 0.2669255543726124,
+        "TRAIN_AUROC": 0.9475577026301664,
+        "VAL_AUROC": 0.5587816807469987,
+        "VAL_AP": 0.2948871245603212,
+        "elapsed_seconds": 7.312804460525513
+      },
+      "best_VAL": {
+        "iteration": 4,
+        "epoch": 4,
+        "optimizer_updates": 56,
+        "TRAIN_BCE": 0.3736291389756508,
+        "TRAIN_objective": 0.37365505425569184,
+        "TRAIN_AUROC": 0.84196271101033,
+        "VAL_AUROC": 0.5698290149157201,
+        "VAL_AP": 0.3055450714893113,
+        "elapsed_seconds": 2.4016051292419434
+      },
+      "curve_SHA256": "634145029a8a37b405293a42deccf0d46b0a81f5ee3433815a978073e7eacb20",
+      "batch_curve_SHA256": "521cfa1337ba2ce77154ab1dd08b644312cada02cb04582af99078a2229fbdca",
+      "checkpoint_SHA256": "d9c6d132764a05e76e599c228992e9e9ad37b97e5a000c074ba06460721b1489",
+      "source_SHA256": "a5ce665311f533d119439ebfa72fd515eb6182f10a8859471c39e50042f27b42",
+      "TEST": false,
+      "packed_SOURCE_SHA256": {
+        "train": "bd622b6f7a2fca82283c7a2e5f244a6371b235a81e787ded572f2fb2e0e00596",
+        "val": "a1157e7c25de7ce68b1bbaf9ce4589e64670ca4f342c7691e9af1e90a4de35db"
+      },
+      "curve_path": "Logic/FixedExpAdam/CURVE.json",
+      "TRAIN_positions": 3479,
+      "VAL_positions": 1151
+    },
+    {
+      "task": {
+        "domain": "Logic",
+        "layer": 51,
+        "arm": "LearnableExpAdam"
+      },
+      "epochs": 11,
+      "optimizer_updates": 154,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 11,
+        "epoch": 11,
+        "optimizer_updates": 154,
+        "TRAIN_BCE": 0.1675365150556725,
+        "TRAIN_objective": 0.16768008442042373,
+        "TRAIN_AUROC": 0.9824783375508013,
+        "VAL_AUROC": 0.5104490884837706,
+        "VAL_AP": 0.24729628368410722,
+        "elapsed_seconds": 10.093655109405518
+      },
+      "best_VAL": {
+        "iteration": 1,
+        "epoch": 1,
+        "optimizer_updates": 14,
+        "TRAIN_BCE": 0.48621930019123094,
+        "TRAIN_objective": 0.4862440702034819,
+        "TRAIN_AUROC": 0.615421144303132,
+        "VAL_AUROC": 0.5492137919883584,
+        "VAL_AP": 0.29583952071875497,
+        "elapsed_seconds": 1.1809413433074951
+      },
+      "curve_SHA256": "53abe42314094e5f0960847d17d71792cfaaaa313277db60e63cc030b046ce11",
+      "batch_curve_SHA256": "bcc59110636e86b2c32c4069f3eb834bb87fe268e6f5503134418c9c9451a456",
+      "checkpoint_SHA256": "8060b99cac4371de48a254bf8da4981b3742ddf641270a677fb9429162df7d2e",
+      "source_SHA256": "a5ce665311f533d119439ebfa72fd515eb6182f10a8859471c39e50042f27b42",
+      "TEST": false,
+      "packed_SOURCE_SHA256": {
+        "train": "bd622b6f7a2fca82283c7a2e5f244a6371b235a81e787ded572f2fb2e0e00596",
+        "val": "a1157e7c25de7ce68b1bbaf9ce4589e64670ca4f342c7691e9af1e90a4de35db"
+      },
+      "curve_path": "Logic/LearnableExpAdam/CURVE.json",
+      "TRAIN_positions": 3479,
+      "VAL_positions": 1151
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "layer": 36,
+        "arm": "FixedExpAdam"
+      },
+      "epochs": 63,
+      "optimizer_updates": 1260,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 63,
+        "epoch": 63,
+        "optimizer_updates": 1260,
+        "TRAIN_BCE": 0.03775770357862489,
+        "TRAIN_objective": 0.03927206768171159,
+        "TRAIN_AUROC": 0.9997754941498159,
+        "VAL_AUROC": 0.6497572050198651,
+        "VAL_AP": 0.15399793511554377,
+        "elapsed_seconds": 39.33573532104492
+      },
+      "best_VAL": {
+        "iteration": 53,
+        "epoch": 53,
+        "optimizer_updates": 1060,
+        "TRAIN_BCE": 0.044714682276538256,
+        "TRAIN_objective": 0.04593789257112806,
+        "TRAIN_AUROC": 0.9992974566271284,
+        "VAL_AUROC": 0.6506443000987997,
+        "VAL_AP": 0.15544539292646128,
+        "elapsed_seconds": 33.430694580078125
+      },
+      "curve_SHA256": "af056c3b2a3e270b7aa51555f0256555071b9b2e4bd29aafd9af0aff3ee6f0ab",
+      "batch_curve_SHA256": "c387e7de790e7e81efe7cc75f345ee62f92356f1cf971fe040eb9d0b439b64fc",
+      "checkpoint_SHA256": "4a78ecdc21f3787251149bdc947a760f200caf1efd9be33e402b4f54ec101337",
+      "source_SHA256": "a5ce665311f533d119439ebfa72fd515eb6182f10a8859471c39e50042f27b42",
+      "TEST": false,
+      "packed_SOURCE_SHA256": {
+        "train": "c8fdf257dbcbb9107c38c506d925bc5036fa452f7d89bae7716ea69146e5b59e",
+        "val": "cefe04df308f758ef167ed1a9948790fc5bf14cef6ad3d19f7f216b63f981b15"
+      },
+      "curve_path": "Factuality/FixedExpAdam/CURVE.json",
+      "TRAIN_positions": 5098,
+      "VAL_positions": 1672
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "layer": 36,
+        "arm": "LearnableExpAdam"
+      },
+      "epochs": 13,
+      "optimizer_updates": 260,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 13,
+        "epoch": 13,
+        "optimizer_updates": 260,
+        "TRAIN_BCE": 0.041201709375863836,
+        "TRAIN_objective": 0.04162335517341938,
+        "TRAIN_AUROC": 0.9989450002132509,
+        "VAL_AUROC": 0.5722183683336487,
+        "VAL_AP": 0.12692203034653843,
+        "elapsed_seconds": 15.915687561035156
+      },
+      "best_VAL": {
+        "iteration": 3,
+        "epoch": 3,
+        "optimizer_updates": 60,
+        "TRAIN_BCE": 0.16816395404228665,
+        "TRAIN_objective": 0.1682324148589893,
+        "TRAIN_AUROC": 0.9197809202014986,
+        "VAL_AUROC": 0.6093334174181748,
+        "VAL_AP": 0.13567942504676062,
+        "elapsed_seconds": 3.9627676010131836
+      },
+      "curve_SHA256": "7ef1862a9cc877ef1c00d1a7a49c54ebc7ae917d6f4b1013256a73f367a141b9",
+      "batch_curve_SHA256": "1a71d0f06f1b46ed6bc847b5e084de8979cb82f92c59f3367f1721cd6c1954f0",
+      "checkpoint_SHA256": "f494dcdd9d2074ef79e150d6aaf372b2d183918cb72cc890cb4cbad15494e2e2",
+      "source_SHA256": "a5ce665311f533d119439ebfa72fd515eb6182f10a8859471c39e50042f27b42",
+      "TEST": false,
+      "packed_SOURCE_SHA256": {
+        "train": "c8fdf257dbcbb9107c38c506d925bc5036fa452f7d89bae7716ea69146e5b59e",
+        "val": "cefe04df308f758ef167ed1a9948790fc5bf14cef6ad3d19f7f216b63f981b15"
+      },
+      "curve_path": "Factuality/LearnableExpAdam/CURVE.json",
+      "TRAIN_positions": 5098,
+      "VAL_positions": 1672
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "layer": 28,
+        "arm": "FixedExpAdam"
+      },
+      "epochs": 11,
+      "optimizer_updates": 2695,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 11,
+        "epoch": 11,
+        "optimizer_updates": 2695,
+        "TRAIN_BCE": 0.2986494048167806,
+        "TRAIN_objective": 0.3002439226165694,
+        "TRAIN_AUROC": 0.8506613786777962,
+        "VAL_AUROC": 0.5799199122827846,
+        "VAL_AP": 0.1891134224344356,
+        "elapsed_seconds": 51.627402544021606
+      },
+      "best_VAL": {
+        "iteration": 1,
+        "epoch": 1,
+        "optimizer_updates": 245,
+        "TRAIN_BCE": 0.3551010591307658,
+        "TRAIN_objective": 0.3552100043313879,
+        "TRAIN_AUROC": 0.7518802116986162,
+        "VAL_AUROC": 0.5923678687632278,
+        "VAL_AP": 0.20639363086129198,
+        "elapsed_seconds": 4.6805243492126465
+      },
+      "curve_SHA256": "105fd45861de6b9fa3dfa0b0a971d6380d44ca227f102bd5e252a3729995f36a",
+      "batch_curve_SHA256": "1e8a0411acaa198f5537400d40bf44d29cae316d583b2d34308678df1a8c5dfe",
+      "checkpoint_SHA256": "988ac3bd5847c70ca56d8d502b6f2822f485b208e088715a54a327af952e567b",
+      "source_SHA256": "a5ce665311f533d119439ebfa72fd515eb6182f10a8859471c39e50042f27b42",
+      "TEST": false,
+      "packed_SOURCE_SHA256": {
+        "train": "27b4c57605f877a2db5cc1027b811c3b1ac9f92bb1074b6009aba1b020167868",
+        "val": "d310af982939d43ed4ca141eb624d58786e7e2cc529ba22544fdc52282a5ed6d"
+      },
+      "curve_path": "Science/FixedExpAdam/CURVE.json",
+      "TRAIN_positions": 62558,
+      "VAL_positions": 19048
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "layer": 28,
+        "arm": "LearnableExpAdam"
+      },
+      "epochs": 11,
+      "optimizer_updates": 2695,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 11,
+        "epoch": 11,
+        "optimizer_updates": 2695,
+        "TRAIN_BCE": 0.24058551437093229,
+        "TRAIN_objective": 0.24372092928301625,
+        "TRAIN_AUROC": 0.9127498844216709,
+        "VAL_AUROC": 0.5341202793014417,
+        "VAL_AP": 0.17321098504547272,
+        "elapsed_seconds": 145.3419942855835
+      },
+      "best_VAL": {
+        "iteration": 1,
+        "epoch": 1,
+        "optimizer_updates": 245,
+        "TRAIN_BCE": 0.33606129921380296,
+        "TRAIN_objective": 0.33628103337475646,
+        "TRAIN_AUROC": 0.7938911534408695,
+        "VAL_AUROC": 0.5742471053355258,
+        "VAL_AP": 0.19245408057080327,
+        "elapsed_seconds": 18.4674870967865
+      },
+      "curve_SHA256": "fcffd40469f45930606cb455f4a9fe0d77e12bc6c0de82633e5f993a1873d9df",
+      "batch_curve_SHA256": "a91102051957675a27d3811ba3932e7c49c883d0f913ba6ec6b39b4dd2196e92",
+      "checkpoint_SHA256": "a79bc255ddc869dc615d7f72e52b364d6833d7fb37a8124866c1a175968933f5",
+      "source_SHA256": "a5ce665311f533d119439ebfa72fd515eb6182f10a8859471c39e50042f27b42",
+      "TEST": false,
+      "packed_SOURCE_SHA256": {
+        "train": "27b4c57605f877a2db5cc1027b811c3b1ac9f92bb1074b6009aba1b020167868",
+        "val": "d310af982939d43ed4ca141eb624d58786e7e2cc529ba22544fdc52282a5ed6d"
+      },
+      "curve_path": "Science/LearnableExpAdam/CURVE.json",
+      "TRAIN_positions": 62558,
+      "VAL_positions": 19048
+    }
+  ],
+  "task_count": 6,
+  "max_epochs": 100,
+  "patience": 10,
+  "batch_size": 256,
+  "weight_decay": 0.0001,
+  "optimizer": "Adam",
+  "full_batch": false,
+  "TEST_evaluations": 0,
+  "current_TEST_rows": 0,
+  "gate": {
+    "status": "PASS",
+    "factorized_forward_and_all_parameter_gradients": true,
+    "full_batch_micro_accumulation": true,
+    "zero_query_fixed_exponential_start": true,
+    "query_gradient_after_head_update": true,
+    "no_history_input": true,
+    "TRAIN_VAL_only": true,
+    "TEST": false,
+    "torch_version": "2.8.0+cu128"
+  },
+  "Simple_initialization_gate": {
+    "status": "PASS",
+    "exact_Simple_Step_head_initialization_seed42": true,
+    "reference_SHA256": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+    "scientific_inference": false
+  },
+  "time": 1796551388.8449242
+}

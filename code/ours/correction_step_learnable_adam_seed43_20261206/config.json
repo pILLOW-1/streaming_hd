@@ -1,0 +1,40 @@
+{
+  "identity": "correction_step_learnable_adam_seed43_20261206",
+  "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "domains": {
+    "Logic": 51,
+    "Factuality": 36,
+    "Science": 28
+  },
+  "arms": [
+    "FixedExpAdam",
+    "LearnableExpAdam"
+  ],
+  "seed": 42,
+  "eligibility": "previous original adjacent retained Prefix1, current Step0",
+  "target": "currentPrefix0 correction positive",
+  "normalization": "NONE; no PCA/centering/scaling",
+  "feature_width": 5120,
+  "pooling": "softmax(3*position + u.T*h), u=0 initially; fixed arm u=0 frozen",
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0001
+  },
+  "objective": "Unweighted mean binary BCE; optimizer coupled weight_decay1e-4 applies to every trainable parameter, no extra N-dependent penalty",
+  "batch": "Simple torch.randperm(seed42) positions split256 each epoch; same order for both arms",
+  "metrics": "TRAIN batch BCE every optimizer update; post-epoch TRAIN BCE/AUROC and VAL AUROC/AP",
+  "selection": "Best trained epoch by VAL AUROC/AP; patience10, max100epochs; no TEST",
+  "TEST": "FORBIDDEN; current TEST rows excluded before admission",
+  "resources": "One RTX2000 Ada <=0.28USD/hour; TRAIN BF16 cache plus bounded VAL chunks; hard1hour/immediate teardown",
+  "max_epochs": 100,
+  "patience": 10,
+  "batch_size": 256,
+  "initialization": "Simple first linear Step head nn.Linear default initialization, seed42; query u=0",
+  "superseded_before_execution": "Initial full-batch1000-update proposal replaced by direct human Simple training instruction. No fit or GPU ever started under old contract."
+}

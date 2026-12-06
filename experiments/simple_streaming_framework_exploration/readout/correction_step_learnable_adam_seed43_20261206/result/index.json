@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "tasks": 6,
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "arms": [
+    "FixedExpAdam",
+    "LearnableExpAdam"
+  ],
+  "Simple_training": true,
+  "batch_size": 256,
+  "max_epochs": 100,
+  "patience": 10,
+  "TEST_evaluations": 0,
+  "minutes_until_GPU_deletion": 17.810555998484293,
+  "account_pods_after_close": [],
+  "result": "RESULTS.md",
+  "summary": "SUMMARY.json"
+}

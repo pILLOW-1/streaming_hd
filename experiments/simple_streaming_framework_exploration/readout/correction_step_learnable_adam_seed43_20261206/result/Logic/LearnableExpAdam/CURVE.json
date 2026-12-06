@@ -1,0 +1,142 @@
+{
+  "task": {
+    "domain": "Logic",
+    "layer": 51,
+    "arm": "LearnableExpAdam"
+  },
+  "points": [
+    {
+      "iteration": 0,
+      "epoch": 0,
+      "optimizer_updates": 0,
+      "TRAIN_BCE": 1.0856556203443959,
+      "TRAIN_objective": 1.0856721343709885,
+      "TRAIN_AUROC": 0.5033509700176366,
+      "VAL_AUROC": 0.497311936618295,
+      "VAL_AP": 0.26206755822021344,
+      "elapsed_seconds": 0.3491249084472656
+    },
+    {
+      "iteration": 1,
+      "epoch": 1,
+      "optimizer_updates": 14,
+      "TRAIN_BCE": 0.48621930019123094,
+      "TRAIN_objective": 0.4862440702034819,
+      "TRAIN_AUROC": 0.615421144303132,
+      "VAL_AUROC": 0.5492137919883584,
+      "VAL_AP": 0.29583952071875497,
+      "elapsed_seconds": 1.1809413433074951
+    },
+    {
+      "iteration": 2,
+      "epoch": 2,
+      "optimizer_updates": 28,
+      "TRAIN_BCE": 0.4098641580420487,
+      "TRAIN_objective": 0.40989568429436446,
+      "TRAIN_AUROC": 0.7773680808877497,
+      "VAL_AUROC": 0.5293059541614454,
+      "VAL_AP": 0.26824237714916793,
+      "elapsed_seconds": 2.1369526386260986
+    },
+    {
+      "iteration": 3,
+      "epoch": 3,
+      "optimizer_updates": 42,
+      "TRAIN_BCE": 0.38412203441011655,
+      "TRAIN_objective": 0.3841599438183353,
+      "TRAIN_AUROC": 0.8308291432515035,
+      "VAL_AUROC": 0.5298597356400825,
+      "VAL_AP": 0.26234216517336395,
+      "elapsed_seconds": 3.020813465118408
+    },
+    {
+      "iteration": 4,
+      "epoch": 4,
+      "optimizer_updates": 56,
+      "TRAIN_BCE": 0.3325078420503033,
+      "TRAIN_objective": 0.3325538060701897,
+      "TRAIN_AUROC": 0.893895352021646,
+      "VAL_AUROC": 0.5422147216944905,
+      "VAL_AP": 0.2772020416122428,
+      "elapsed_seconds": 3.869755506515503
+    },
+    {
+      "iteration": 5,
+      "epoch": 5,
+      "optimizer_updates": 70,
+      "TRAIN_BCE": 0.3046444000570201,
+      "TRAIN_objective": 0.3047002663863782,
+      "TRAIN_AUROC": 0.9161917907259522,
+      "VAL_AUROC": 0.5426937224625086,
+      "VAL_AP": 0.2732215160642781,
+      "elapsed_seconds": 4.847351551055908
+    },
+    {
+      "iteration": 6,
+      "epoch": 6,
+      "optimizer_updates": 84,
+      "TRAIN_BCE": 0.27691550566912093,
+      "TRAIN_objective": 0.2769829306604209,
+      "TRAIN_AUROC": 0.9334461642950257,
+      "VAL_AUROC": 0.533865556408909,
+      "VAL_AP": 0.26405942904741875,
+      "elapsed_seconds": 5.697893142700195
+    },
+    {
+      "iteration": 7,
+      "epoch": 7,
+      "optimizer_updates": 98,
+      "TRAIN_BCE": 0.2533995087272493,
+      "TRAIN_objective": 0.25348019074115763,
+      "TRAIN_AUROC": 0.9497442133052899,
+      "VAL_AUROC": 0.5141962084158617,
+      "VAL_AP": 0.25281291437073483,
+      "elapsed_seconds": 6.59745454788208
+    },
+    {
+      "iteration": 8,
+      "epoch": 8,
+      "optimizer_updates": 112,
+      "TRAIN_BCE": 0.22380334440352806,
+      "TRAIN_objective": 0.22389884919541517,
+      "TRAIN_AUROC": 0.9630462168764445,
+      "VAL_AUROC": 0.5141921662152876,
+      "VAL_AP": 0.2480348019048566,
+      "elapsed_seconds": 7.483166694641113
+    },
+    {
+      "iteration": 9,
+      "epoch": 9,
+      "optimizer_updates": 126,
+      "TRAIN_BCE": 0.20160052292965636,
+      "TRAIN_objective": 0.20171103557231623,
+      "TRAIN_AUROC": 0.9731396584398655,
+      "VAL_AUROC": 0.5112575285985691,
+      "VAL_AP": 0.25012074962963116,
+      "elapsed_seconds": 8.422670602798462
+    },
+    {
+      "iteration": 10,
+      "epoch": 10,
+      "optimizer_updates": 140,
+      "TRAIN_BCE": 0.1835776599808046,
+      "TRAIN_objective": 0.18370461975165955,
+      "TRAIN_AUROC": 0.9772749679581979,
+      "VAL_AUROC": 0.5137677351550184,
+      "VAL_AP": 0.2496393480746991,
+      "elapsed_seconds": 9.27900242805481
+    },
+    {
+      "iteration": 11,
+      "epoch": 11,
+      "optimizer_updates": 154,
+      "TRAIN_BCE": 0.1675365150556725,
+      "TRAIN_objective": 0.16768008442042373,
+      "TRAIN_AUROC": 0.9824783375508013,
+      "VAL_AUROC": 0.5104490884837706,
+      "VAL_AP": 0.24729628368410722,
+      "elapsed_seconds": 10.093655109405518
+    }
+  ],
+  "TEST": false
+}

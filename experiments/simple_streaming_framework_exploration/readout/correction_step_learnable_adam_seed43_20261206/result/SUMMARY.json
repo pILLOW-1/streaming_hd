@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "domain": "Logic",
+      "arm": "FixedExpAdam",
+      "layer": 51,
+      "best_epoch": 4,
+      "trained_epochs": 14,
+      "optimizer_updates": 196,
+      "selected_TRAIN_AUROC": 84.196271101033,
+      "selected_VAL_AUROC": 56.982901491572015,
+      "selected_TRAIN_BCE": 0.3736291389756508,
+      "final_TRAIN_AUROC": 94.75577026301664,
+      "final_VAL_AUROC": 55.87816807469987,
+      "stop_reason": "VAL_patience10"
+    },
+    {
+      "domain": "Logic",
+      "arm": "LearnableExpAdam",
+      "layer": 51,
+      "best_epoch": 1,
+      "trained_epochs": 11,
+      "optimizer_updates": 154,
+      "selected_TRAIN_AUROC": 61.5421144303132,
+      "selected_VAL_AUROC": 54.92137919883584,
+      "selected_TRAIN_BCE": 0.48621930019123094,
+      "final_TRAIN_AUROC": 98.24783375508012,
+      "final_VAL_AUROC": 51.044908848377055,
+      "stop_reason": "VAL_patience10"
+    },
+    {
+      "domain": "Factuality",
+      "arm": "FixedExpAdam",
+      "layer": 36,
+      "best_epoch": 53,
+      "trained_epochs": 63,
+      "optimizer_updates": 1260,
+      "selected_TRAIN_AUROC": 99.92974566271285,
+      "selected_VAL_AUROC": 65.06443000987997,
+      "selected_TRAIN_BCE": 0.044714682276538256,
+      "final_TRAIN_AUROC": 99.9775494149816,
+      "final_VAL_AUROC": 64.97572050198652,
+      "stop_reason": "VAL_patience10"
+    },
+    {
+      "domain": "Factuality",
+      "arm": "LearnableExpAdam",
+      "layer": 36,
+      "best_epoch": 3,
+      "trained_epochs": 13,
+      "optimizer_updates": 260,
+      "selected_TRAIN_AUROC": 91.97809202014986,
+      "selected_VAL_AUROC": 60.93334174181748,
+      "selected_TRAIN_BCE": 0.16816395404228665,
+      "final_TRAIN_AUROC": 99.8945000213251,
+      "final_VAL_AUROC": 57.22183683336487,
+      "stop_reason": "VAL_patience10"
+    },
+    {
+      "domain": "Science",
+      "arm": "FixedExpAdam",
+      "layer": 28,
+      "best_epoch": 1,
+      "trained_epochs": 11,
+      "optimizer_updates": 2695,
+      "selected_TRAIN_AUROC": 75.18802116986161,
+      "selected_VAL_AUROC": 59.236786876322775,
+      "selected_TRAIN_BCE": 0.3551010591307658,
+      "final_TRAIN_AUROC": 85.06613786777962,
+      "final_VAL_AUROC": 57.99199122827846,
+      "stop_reason": "VAL_patience10"
+    },
+    {
+      "domain": "Science",
+      "arm": "LearnableExpAdam",
+      "layer": 28,
+      "best_epoch": 1,
+      "trained_epochs": 11,
+      "optimizer_updates": 2695,
+      "selected_TRAIN_AUROC": 79.38911534408695,
+      "selected_VAL_AUROC": 57.424710533552584,
+      "selected_TRAIN_BCE": 0.33606129921380296,
+      "final_TRAIN_AUROC": 91.2749884421671,
+      "final_VAL_AUROC": 53.41202793014417,
+      "stop_reason": "VAL_patience10"
+    }
+  ],
+  "TEST_evaluations": 0
+}
