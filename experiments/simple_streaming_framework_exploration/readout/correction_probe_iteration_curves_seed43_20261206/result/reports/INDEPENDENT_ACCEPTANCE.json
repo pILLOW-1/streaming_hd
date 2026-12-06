@@ -1,0 +1,477 @@
+{
+  "status": "INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "tasks": [
+    {
+      "task": {
+        "domain": "Logic",
+        "kind": "last",
+        "layer": 1
+      },
+      "accepted_updates": 101,
+      "optimizer_iterations": 101,
+      "function_evaluations": 104,
+      "stop_reason": "objective_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931471824645996,
+        "TRAIN_objective": 0.6931471824645996,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.24847958297132927,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.07074189186096191
+      },
+      "last": {
+        "iteration": 101,
+        "TRAIN_BCE": 0.4290964901447296,
+        "TRAIN_objective": 0.4463848676532507,
+        "VAL_AUROC": 0.5804842556287644,
+        "VAL_AP": 0.30424510098348745,
+        "gradient_max_abs": 7.110107253538445e-05,
+        "function_evaluations": 104,
+        "elapsed_seconds": 4.684230804443359
+      },
+      "best_VAL": {
+        "iteration": 27,
+        "TRAIN_BCE": 0.44375452399253845,
+        "TRAIN_objective": 0.45344971027225256,
+        "VAL_AUROC": 0.5953979546465096,
+        "VAL_AP": 0.31205052534084754,
+        "gradient_max_abs": 0.02325623109936714,
+        "function_evaluations": 30,
+        "elapsed_seconds": 1.0708980560302734
+      },
+      "curve_SHA256": "de2aa23bf7b20d1dc69084991a81eb12f98e000896177ac23ca7d26b47950145",
+      "checkpoint_SHA256": "f8107a97ad27382a24348653c93976e1e43fc10337a0986d41e847fff72f4b68",
+      "source_SHA256": "f6ea8544e0e05b5592ee4aac3448641432939d5f2bac0dbfb99f87a6dfe7867f",
+      "TEST": false,
+      "seconds": 4.970551013946533,
+      "VAL_change_80_to_100_pp": -0.19038764703505073,
+      "VAL_tail20_change_pp": -0.13703059945834317,
+      "TRAIN_tail20_change": 3.281235694885254e-05,
+      "curve_path": "Logic/layer_01/last/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Logic",
+        "kind": "e",
+        "layer": 51
+      },
+      "accepted_updates": 224,
+      "optimizer_iterations": 224,
+      "function_evaluations": 236,
+      "stop_reason": "objective_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931471824645996,
+        "TRAIN_objective": 0.6931471824645996,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.24847958297132927,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.06233048439025879
+      },
+      "last": {
+        "iteration": 224,
+        "TRAIN_BCE": 0.008545801974833012,
+        "TRAIN_objective": 0.02448174450546503,
+        "VAL_AUROC": 0.5559400137434819,
+        "VAL_AP": 0.2804100821568119,
+        "gradient_max_abs": 1.391768364555901e-05,
+        "function_evaluations": 236,
+        "elapsed_seconds": 11.311969757080078
+      },
+      "best_VAL": {
+        "iteration": 11,
+        "TRAIN_BCE": 0.42641809582710266,
+        "TRAIN_objective": 0.4264251335685003,
+        "VAL_AUROC": 0.5911920449492704,
+        "VAL_AP": 0.33515313838549815,
+        "gradient_max_abs": 1.2385938167572021,
+        "function_evaluations": 12,
+        "elapsed_seconds": 0.4404411315917969
+      },
+      "curve_SHA256": "efb7453c5241a3a17ffbf3d69c013c5f1498525e988f50d503674b983e1003a8",
+      "checkpoint_SHA256": "f33b669cf1f1771d35d279b64d7cfe0ac6080a9b99dfd706ad20aaa976ed3f8a",
+      "source_SHA256": "f6ea8544e0e05b5592ee4aac3448641432939d5f2bac0dbfb99f87a6dfe7867f",
+      "TEST": false,
+      "seconds": 11.572800159454346,
+      "VAL_change_80_to_100_pp": -0.40866647803063927,
+      "VAL_tail20_change_pp": -0.0016168802296046003,
+      "TRAIN_tail20_change": 6.407499313354492e-07,
+      "curve_path": "Logic/layer_51/e/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Logic",
+        "kind": "c",
+        "layer": 1
+      },
+      "accepted_updates": 63,
+      "optimizer_iterations": 63,
+      "function_evaluations": 76,
+      "stop_reason": "parameter_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931471824645996,
+        "TRAIN_objective": 0.6931471824645996,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.24847958297132927,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.0026395320892333984
+      },
+      "last": {
+        "iteration": 63,
+        "TRAIN_BCE": 0.40555456280708313,
+        "TRAIN_objective": 0.43499618396162987,
+        "VAL_AUROC": 0.5925300133392619,
+        "VAL_AP": 0.3326072902024951,
+        "gradient_max_abs": 1.3996546840644442e-05,
+        "function_evaluations": 76,
+        "elapsed_seconds": 2.658219814300537
+      },
+      "best_VAL": {
+        "iteration": 13,
+        "TRAIN_BCE": 0.4605819880962372,
+        "TRAIN_objective": 0.464028662070632,
+        "VAL_AUROC": 0.6288411010954364,
+        "VAL_AP": 0.3616304329067624,
+        "gradient_max_abs": 0.7148072123527527,
+        "function_evaluations": 15,
+        "elapsed_seconds": 0.4726874828338623
+      },
+      "curve_SHA256": "b6cc7f4c4a9e7fcd91280a22244a5dfd495c937351a34bb5836997e800a367f5",
+      "checkpoint_SHA256": "faa103e5e53d84d87f3a71a001ea396d1a3320d25a6ec3d6449a1b3d2e3b4c4c",
+      "source_SHA256": "f6ea8544e0e05b5592ee4aac3448641432939d5f2bac0dbfb99f87a6dfe7867f",
+      "TEST": false,
+      "seconds": 2.892979860305786,
+      "VAL_change_80_to_100_pp": null,
+      "VAL_tail20_change_pp": -0.33307732729698225,
+      "TRAIN_tail20_change": -1.8477439880371094e-05,
+      "curve_path": "Logic/layer_01/c/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "kind": "last",
+        "layer": 4
+      },
+      "accepted_updates": 107,
+      "optimizer_iterations": 107,
+      "function_evaluations": 112,
+      "stop_reason": "objective_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931471824645996,
+        "TRAIN_objective": 0.6931471824645996,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.09389952153110048,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.07156085968017578
+      },
+      "last": {
+        "iteration": 107,
+        "TRAIN_BCE": 0.17017455399036407,
+        "TRAIN_objective": 0.18860235437750816,
+        "VAL_AUROC": 0.6180067688297493,
+        "VAL_AP": 0.1432911004021017,
+        "gradient_max_abs": 1.8889833881985396e-05,
+        "function_evaluations": 112,
+        "elapsed_seconds": 5.411254167556763
+      },
+      "best_VAL": {
+        "iteration": 26,
+        "TRAIN_BCE": 0.1885022521018982,
+        "TRAIN_objective": 0.1970654921606183,
+        "VAL_AUROC": 0.6276828319774653,
+        "VAL_AP": 0.15404196592057234,
+        "gradient_max_abs": 0.04543321207165718,
+        "function_evaluations": 30,
+        "elapsed_seconds": 1.1876254081726074
+      },
+      "curve_SHA256": "2969956776d71962871f81c7566c1cf7fa98c3bd51eef0a31477c48057587993",
+      "checkpoint_SHA256": "5d98511c3fe40010dd94aca213a62675ae5ab16661c67972a8858eb3e0cd81d3",
+      "source_SHA256": "f6ea8544e0e05b5592ee4aac3448641432939d5f2bac0dbfb99f87a6dfe7867f",
+      "TEST": false,
+      "seconds": 5.738434314727783,
+      "VAL_change_80_to_100_pp": 0.11225326354291632,
+      "VAL_tail20_change_pp": -0.06432490382796141,
+      "TRAIN_tail20_change": 1.8715858459472656e-05,
+      "curve_path": "Factuality/layer_04/last/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "kind": "e",
+        "layer": 36
+      },
+      "accepted_updates": 178,
+      "optimizer_iterations": 178,
+      "function_evaluations": 200,
+      "stop_reason": "parameter_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931471824645996,
+        "TRAIN_objective": 0.6931471824645996,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.09389952153110048,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.052191734313964844
+      },
+      "last": {
+        "iteration": 178,
+        "TRAIN_BCE": 0.006631424650549889,
+        "TRAIN_objective": 0.01745814923197031,
+        "VAL_AUROC": 0.6653129007168234,
+        "VAL_AP": 0.15742457692722464,
+        "gradient_max_abs": 3.8113066693767905e-06,
+        "function_evaluations": 200,
+        "elapsed_seconds": 6.763268232345581
+      },
+      "best_VAL": {
+        "iteration": 66,
+        "TRAIN_BCE": 0.006842472590506077,
+        "TRAIN_objective": 0.01780380867421627,
+        "VAL_AUROC": 0.6678144247545774,
+        "VAL_AP": 0.16027741643052454,
+        "gradient_max_abs": 0.005698624532669783,
+        "function_evaluations": 71,
+        "elapsed_seconds": 2.309767484664917
+      },
+      "curve_SHA256": "4288a24a4d16996fa5801ba13201a0071d1e499440999df08efd59bbc9f5c72b",
+      "checkpoint_SHA256": "79cf167a64960bdf9543b8af471e3cc2a734d66f3bfe5f824fa658599f48400f",
+      "source_SHA256": "f6ea8544e0e05b5592ee4aac3448641432939d5f2bac0dbfb99f87a6dfe7867f",
+      "TEST": false,
+      "seconds": 7.063062906265259,
+      "VAL_change_80_to_100_pp": -0.043724117634680315,
+      "VAL_tail20_change_pp": -0.0008408484160393748,
+      "TRAIN_tail20_change": -5.522742867469788e-07,
+      "curve_path": "Factuality/layer_36/e/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "kind": "c",
+        "layer": 39
+      },
+      "accepted_updates": 227,
+      "optimizer_iterations": 227,
+      "function_evaluations": 249,
+      "stop_reason": "objective_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931471824645996,
+        "TRAIN_objective": 0.6931471824645996,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.09389952153110048,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.0568089485168457
+      },
+      "last": {
+        "iteration": 227,
+        "TRAIN_BCE": 0.05736183375120163,
+        "TRAIN_objective": 0.07344275340437889,
+        "VAL_AUROC": 0.734367576885077,
+        "VAL_AP": 0.23318765551283246,
+        "gradient_max_abs": 2.4100925656966865e-05,
+        "function_evaluations": 249,
+        "elapsed_seconds": 9.063709497451782
+      },
+      "best_VAL": {
+        "iteration": 224,
+        "TRAIN_BCE": 0.0573592334985733,
+        "TRAIN_objective": 0.07344279251992702,
+        "VAL_AUROC": 0.734401210821719,
+        "VAL_AP": 0.23322003949051343,
+        "gradient_max_abs": 0.00019865059584844857,
+        "function_evaluations": 246,
+        "elapsed_seconds": 8.954174757003784
+      },
+      "curve_SHA256": "0107067f6e5f0546833c26b72e65b6e06fca1830756ca0b48494eafecf9f26a7",
+      "checkpoint_SHA256": "dec061f73518f117064bc94b170bf0097618fcbe78024bbb28ff6c049da915da",
+      "source_SHA256": "f6ea8544e0e05b5592ee4aac3448641432939d5f2bac0dbfb99f87a6dfe7867f",
+      "TEST": false,
+      "seconds": 9.39177918434143,
+      "VAL_change_80_to_100_pp": 1.0325618549116067,
+      "VAL_tail20_change_pp": 0.02816842193773539,
+      "TRAIN_tail20_change": -9.704381227493286e-06,
+      "curve_path": "Factuality/layer_39/c/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "kind": "last",
+        "layer": 8
+      },
+      "accepted_updates": 407,
+      "optimizer_iterations": 407,
+      "function_evaluations": 455,
+      "stop_reason": "parameter_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931475400924683,
+        "TRAIN_objective": 0.6931475400924683,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.15208945821083578,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.09835457801818848
+      },
+      "last": {
+        "iteration": 407,
+        "TRAIN_BCE": 0.30974480509757996,
+        "TRAIN_objective": 0.32428220845758915,
+        "VAL_AUROC": 0.5750103864232463,
+        "VAL_AP": 0.18498782409157333,
+        "gradient_max_abs": 0.00016099649656098336,
+        "function_evaluations": 455,
+        "elapsed_seconds": 26.60784935951233
+      },
+      "best_VAL": {
+        "iteration": 89,
+        "TRAIN_BCE": 0.35349616408348083,
+        "TRAIN_objective": 0.3550378051586449,
+        "VAL_AUROC": 0.5949120215077558,
+        "VAL_AP": 0.19687464856482056,
+        "gradient_max_abs": 0.04470622166991234,
+        "function_evaluations": 91,
+        "elapsed_seconds": 5.034294128417969
+      },
+      "curve_SHA256": "924d0507202c9a3fa0903ab6b19c72e559ddcd3f7f7bcc1a478e5e5a58c67ab5",
+      "checkpoint_SHA256": "2722ffbd731cbcd7eebe3e64a8f89868db83540256659f4109b9bd8cc9895313",
+      "source_SHA256": "a926dbe13d94d0a597790a0480d29bdd4a06c076c320f6d115ecb3b434571e64",
+      "TEST": false,
+      "seconds": 27.00230574607849,
+      "VAL_change_80_to_100_pp": 0.4652865420700425,
+      "VAL_tail20_change_pp": -0.014540671959639706,
+      "TRAIN_tail20_change": -3.87728214263916e-05,
+      "curve_path": "Science/layer_08/last/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "kind": "e",
+        "layer": 28
+      },
+      "accepted_updates": 351,
+      "optimizer_iterations": 351,
+      "function_evaluations": 394,
+      "stop_reason": "parameter_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931475400924683,
+        "TRAIN_objective": 0.6931475400924683,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.15208945821083578,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.06328725814819336
+      },
+      "last": {
+        "iteration": 351,
+        "TRAIN_BCE": 0.2687893211841583,
+        "TRAIN_objective": 0.27092517516575754,
+        "VAL_AUROC": 0.5635801487459341,
+        "VAL_AP": 0.18320752025297005,
+        "gradient_max_abs": 0.00015314650954678655,
+        "function_evaluations": 394,
+        "elapsed_seconds": 24.848501443862915
+      },
+      "best_VAL": {
+        "iteration": 36,
+        "TRAIN_BCE": 0.3657015860080719,
+        "TRAIN_objective": 0.365709181400689,
+        "VAL_AUROC": 0.6132105386926244,
+        "VAL_AP": 0.22807088986474783,
+        "gradient_max_abs": 0.641616702079773,
+        "function_evaluations": 38,
+        "elapsed_seconds": 2.010971784591675
+      },
+      "curve_SHA256": "66f963d0def89f602c50fc4de409f41b947203a7f7d432d0246329a2d1381375",
+      "checkpoint_SHA256": "cccb9cb334009a6faa90127a004dd86b809f72a25cf04b999deb55536ddcdb30",
+      "source_SHA256": "a926dbe13d94d0a597790a0480d29bdd4a06c076c320f6d115ecb3b434571e64",
+      "TEST": false,
+      "seconds": 25.325504779815674,
+      "VAL_change_80_to_100_pp": 0.09381068342184662,
+      "VAL_tail20_change_pp": -0.0022109686400040296,
+      "TRAIN_tail20_change": -2.8014183044433594e-06,
+      "curve_path": "Science/layer_28/e/CURVE.json"
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "kind": "c",
+        "layer": 29
+      },
+      "accepted_updates": 940,
+      "optimizer_iterations": 940,
+      "function_evaluations": 1089,
+      "stop_reason": "parameter_change",
+      "first": {
+        "iteration": 0,
+        "TRAIN_BCE": 0.6931475400924683,
+        "TRAIN_objective": 0.6931475400924683,
+        "VAL_AUROC": 0.5,
+        "VAL_AP": 0.15208945821083578,
+        "gradient_max_abs": null,
+        "function_evaluations": 0,
+        "elapsed_seconds": 0.09757828712463379
+      },
+      "last": {
+        "iteration": 940,
+        "TRAIN_BCE": 0.205320343375206,
+        "TRAIN_objective": 0.21815874613821507,
+        "VAL_AUROC": 0.5581171433806431,
+        "VAL_AP": 0.19953843130113352,
+        "gradient_max_abs": 0.0001961751258932054,
+        "function_evaluations": 1089,
+        "elapsed_seconds": 65.33140993118286
+      },
+      "best_VAL": {
+        "iteration": 22,
+        "TRAIN_BCE": 0.36137840151786804,
+        "TRAIN_objective": 0.3613884054993832,
+        "VAL_AUROC": 0.641338077793482,
+        "VAL_AP": 0.27871218929404246,
+        "gradient_max_abs": 0.7812012434005737,
+        "function_evaluations": 24,
+        "elapsed_seconds": 1.4036328792572021
+      },
+      "curve_SHA256": "e6bc8051750dc33b415cfb2d4bb2375b387cf2418e386bab2d8e4aa6c93e5262",
+      "checkpoint_SHA256": "a1299319ce4fb5717359bcbd05d14280233e3389d4dae8cc1c92a168b03a5af8",
+      "source_SHA256": "f6ea8544e0e05b5592ee4aac3448641432939d5f2bac0dbfb99f87a6dfe7867f",
+      "TEST": false,
+      "seconds": 65.90309500694275,
+      "VAL_change_80_to_100_pp": 1.3429224756599578,
+      "VAL_tail20_change_pp": -0.023724366735933256,
+      "TRAIN_tail20_change": -6.5267086029052734e-06,
+      "curve_path": "Science/layer_29/c/CURVE.json"
+    }
+  ],
+  "task_count": 9,
+  "TEST_evaluations": 0,
+  "current_TEST_rows": 0,
+  "normalization": "NONE",
+  "max_iter": 1000,
+  "max_eval": 1250,
+  "time": 1796546885.5660036,
+  "gate": {
+    "status": "PASS",
+    "native_parameter_and_optimizer_state_bitwise": true,
+    "accepted_iterations": 12,
+    "TRAIN_VAL_only": true,
+    "current_TEST_rows": 0,
+    "normalization": "NONE",
+    "torch_version": "2.8.0+cu128",
+    "native_step_AST": "aa078ebc0c9d967b3fe4d7356882e0e26e2b7d020e4a5b5824a0dac39c5387ee",
+    "patch_SHA256": "6c52ba4d0d22aaf938e87a4894a48f03ac44ccc87f0c0a6a0284ade1d48dc8cd",
+    "source_SHA256": {
+      "worker.py": "a926dbe13d94d0a597790a0480d29bdd4a06c076c320f6d115ecb3b434571e64",
+      "monitored_lbfgs.py": "e7bb65f6f93504b3e07c69e84443ca3fb77dab3b969caff274bf86ef56734f1b"
+    }
+  }
+}

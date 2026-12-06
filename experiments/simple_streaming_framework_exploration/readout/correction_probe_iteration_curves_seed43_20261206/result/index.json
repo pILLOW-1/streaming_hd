@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "tasks": 9,
+  "TEST_evaluations": 0,
+  "max_iter": 1000,
+  "figures": [
+    "figures/train_loss.png",
+    "figures/val_auroc.png"
+  ],
+  "summary": "CURVE_SUMMARY.json",
+  "acceptance": "reports/INDEPENDENT_ACCEPTANCE.json",
+  "duration_until_GPU_deletion_minutes": 14.398311535517374,
+  "account_pods_after_close": []
+}

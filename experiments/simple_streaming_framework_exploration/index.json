@@ -436,6 +436,30 @@
       "source": "code/ours/correction_readout_raw_probe_seed43_20261206",
       "normalization": "NONE",
       "TEST_model_replayed": false
+    },
+    {
+      "id": "correction_probe_iteration_curves_seed43_20261206",
+      "kind": "diagnostic",
+      "configuration": "Nine fixed correction probes; per-update TRAIN loss and VAL AUROC; max1000",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality",
+        "Science"
+      ],
+      "requested_domains": [
+        "Logic",
+        "Factuality",
+        "Science"
+      ],
+      "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+      "result_index": "readout/correction_probe_iteration_curves_seed43_20261206/result/index.json",
+      "source": "code/ours/correction_probe_iteration_curves_seed43_20261206",
+      "normalization": "NONE",
+      "TEST_model_replayed": false,
+      "TEST_evaluations": 0
     }
   ],
   "structure_index": "structure/index.json",

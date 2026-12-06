@@ -1,0 +1,71 @@
+{
+  "identity": "correction_probe_iteration_curves_seed43_20261206",
+  "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "tasks": [
+    {
+      "domain": "Logic",
+      "kind": "last",
+      "layer": 1
+    },
+    {
+      "domain": "Logic",
+      "kind": "e",
+      "layer": 51
+    },
+    {
+      "domain": "Logic",
+      "kind": "c",
+      "layer": 1
+    },
+    {
+      "domain": "Factuality",
+      "kind": "last",
+      "layer": 4
+    },
+    {
+      "domain": "Factuality",
+      "kind": "e",
+      "layer": 36
+    },
+    {
+      "domain": "Factuality",
+      "kind": "c",
+      "layer": 39
+    },
+    {
+      "domain": "Science",
+      "kind": "last",
+      "layer": 8
+    },
+    {
+      "domain": "Science",
+      "kind": "e",
+      "layer": 28
+    },
+    {
+      "domain": "Science",
+      "kind": "c",
+      "layer": 29
+    }
+  ],
+  "normalization": "NONE",
+  "split": "Corrected whole-family Random43; TRAIN/VAL only",
+  "target": "currentPrefix0 correction vs currentPrefix1 continuation; previous original adjacent valid Prefix1 and currentStep0",
+  "initialization": "Fresh zero linear5120+bias",
+  "objective": "mean BCE + weight squared/(2N), unpenalized bias",
+  "optimizer": {
+    "name": "LBFGS",
+    "lr": 1,
+    "max_iter": 1000,
+    "max_eval": 1250,
+    "history_size": 100,
+    "line_search_fn": "strong_wolfe",
+    "tolerance_grad": 1e-07,
+    "tolerance_change": 1e-09
+  },
+  "monitor": "At initial point and every accepted optimizer update, not trial closure calls",
+  "TEST": "FORBIDDEN: no current TEST rows/features/predictions/scoring; no TEST selection",
+  "resources": "One RTX2000 Ada .24 USD/hour, existing network volume; 1-hour hard cap; no TEST",
+  "seed": 42,
+  "input_adapter": "Current TEST rows excluded; legacy physical split names only address current TRAIN/VAL slices; row-map retry before optimization, healthy Science fits retained"
+}
