@@ -4,12 +4,13 @@ from pathlib import Path
 import control as c
 E=c.STATE.parent;R=E/'result';R.mkdir(exist_ok=True);deadline=json.loads((c.STATE/'BUDGET.json').read_text())['deadline'];seen=set();errors=[]
 for p in R.glob('*.json'):
- if p.name!='index.json':seen.add(p.stem)
+ if p.stem in {d+'.'+l for d in ['Logic','Factuality','Science']for l in ['step','prefix']}:seen.add(p.stem)
 try:
  while time.time()<deadline-35:
   code="""from pathlib import Path
-import json
-p=Path(RUN);v={f.stem:json.loads(f.read_text())for f in(p/'reports').glob('*.json')if f.stem.split('.')[-1]in['step','prefix']};print(json.dumps(dict(reports=v,done={d+'.'+l:len(list((p/d/l).glob('layer_*/DONE.json')))for d in ['Logic','Factuality','Science']for l in ['step','prefix']})))""".replace('RUN',repr(c.RUN))
+import json,sys
+sys.path.insert(0,SOURCE);import retire_e;retire_e.run()
+p=Path(RUN);v={f.stem:json.loads(f.read_text())for f in(p/'reports').glob('*.json')if f.stem.split('.')[-1]in['step','prefix']};print(json.dumps(dict(reports=v,done={d+'.'+l:len(list((p/d/l).glob('layer_*/DONE.json')))for d in ['Logic','Factuality','Science']for l in ['step','prefix']})))""".replace('SOURCE',repr(c.REMOTE)).replace('RUN',repr(c.RUN))
   slot=next((i for i in range(4)if(c.STATE/f'POD_{i}.json').exists()and not(c.STATE/f'CLOSED_{i}.json').exists()),None)
   if slot is None:break
   try:

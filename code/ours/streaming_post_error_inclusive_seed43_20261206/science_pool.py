@@ -1,13 +1,14 @@
 """Same FP32 e/c equations, per-trajectory writes instead of full-bank duplication."""
 from pathlib import Path
-import json,hashlib,gc,time
+import json,hashlib,gc,time,shutil,os
 import numpy as np
 def build(api,domain,layer,parts,leaf):
  base=Path('/workspace/streaming_hd/ours/hami_step_previous_state_science_seed43_runpod_20261203');manifest=api.rd(base/'SCIENCE_MANIFEST.json');close=api.rd(base/'COPY_CLOSEOUT.json');assert close['status']=='COMPLETE_SCIENCE_COPY_ACCEPTED_CPU_DELETED_PORT_CLOSED'
  pins={r['sample_id']:r for r in manifest['files']};source=Path(close['destination']);verified=Path('/workspace/.science_copy_control_20261203/verified')
  for part in parts:
+  local=Path('/tmp/stream_postinc_pool')/f'layer_{layer:02d}';local.mkdir(parents=True,exist_ok=True)
   rows=api.rows(domain,part);n=sum(len(r['retained_original_step_ids'])for r in rows);files={};arrays={};cursor=0
-  for kind in ['e','c']:arrays[kind]=np.lib.format.open_memmap(leaf/(part+'.'+kind+'.building.npy'),mode='w+',dtype=np.float32,shape=(n,5120))
+  for kind in ['e','c']:arrays[kind]=np.lib.format.open_memmap(local/(part+'.'+kind+'.npy'),mode='w+',dtype=np.float32,shape=(n,5120))
   for ri,row in enumerate(rows):
    pin=pins[row['sample_id']];p=source/pin['relative_path'];before=p.stat();v=api.rd(verified/(row['sample_id']+'.json'))
    assert v['status']=='verified'and v['SHA256']==pin['SHA256']and[before.st_size,before.st_mtime_ns,before.st_ino]==v['signature'][:3]
@@ -20,8 +21,8 @@ def build(api,domain,layer,parts,leaf):
    if ri%20==0:api.save(leaf/(part+'.BUILD_PROGRESS.json'),dict(rows=ri+1,total_rows=len(rows),positions=cursor,total_positions=n,time=time.time(),builder='per_trajectory_same_pooling'))
   assert cursor==n
   for kind,a in arrays.items():
-   a.flush();a._mmap.close();p=leaf/(part+'.'+kind+'.npy');(leaf/(part+'.'+kind+'.building.npy')).replace(p);files[kind]=dict(bytes=p.stat().st_size,SHA256=api.sha(p),shape=[n,5120])
-  api.save(leaf/(part+'.READY.json'),dict(split_SHA256=api.sha(api.HERE/'SPLIT.json'),positions_SHA256=hashlib.sha256(json.dumps(api.keys(rows).tolist()).encode()).hexdigest(),positions=n,files=files,source_pins=[dict(manifest_sha256=api.sha(base/'SCIENCE_MANIFEST.json'),acceptance_sha256=api.sha(base/'COPY_ACCEPTANCE.json'),originals_retained=True)],full_causal_history=True,mask='first confirmed Step1 inclusive and all later valid positions',builder='per_trajectory_bitwise_same_pooling'))
+   a.flush();a._mmap.close();p=leaf/(part+'.'+kind+'.npy');src=local/(part+'.'+kind+'.npy');tmp=p.with_suffix('.copying');expected=api.sha(src);shutil.copyfile(src,tmp);assert tmp.stat().st_size==src.stat().st_size and api.sha(tmp)==expected;tmp.replace(p);files[kind]=dict(bytes=p.stat().st_size,SHA256=expected,shape=[n,5120]);src.unlink()
+  api.save(leaf/(part+'.READY.json'),dict(split_SHA256=api.sha(api.HERE/'SPLIT.json'),positions_SHA256=hashlib.sha256(json.dumps(api.keys(rows).tolist()).encode()).hexdigest(),positions=n,files=files,source_pins=[dict(manifest_sha256=api.sha(base/'SCIENCE_MANIFEST.json'),acceptance_sha256=api.sha(base/'COPY_ACCEPTANCE.json'),originals_retained=True)],full_causal_history=True,mask='first confirmed Step1 inclusive and all later valid positions',builder='container_disk_streamed_bitwise_same_pooling'))
 
 def gate(api):
  # An actual already-accepted source trajectory, compared with the existing bank.

@@ -1,5 +1,5 @@
 """Finite shared queue: independent layer ownership, measured resource admission."""
-import os,sys,time,json,subprocess,fcntl
+import os,sys,time,json,subprocess,fcntl,signal
 from pathlib import Path
 HERE=Path(__file__).resolve().parent;ROOT=Path('/workspace/qwen_relation/results/streaming_post_error_inclusive_seed43_20261206');ctl=ROOT/'control';slot=int(sys.argv[1])
 def rd(p):return json.loads(p.read_text())
@@ -15,6 +15,9 @@ def cpu():
  if(p/'cpu.max').exists():
   q,period=(p/'cpu.max').read_text().split();s=dict(x.split()for x in(p/'cpu.stat').read_text().splitlines());return float(q)/float(period)if q!='max'else os.cpu_count(),int(s['usage_usec'])/1e6
  p=p/'cpu';q=int((p/'cpu.cfs_quota_us').read_text());return q/int((p/'cpu.cfs_period_us').read_text())if q>0 else os.cpu_count(),int(Path('/sys/fs/cgroup/cpuacct/cpuacct.usage').read_text())/1e9
+def signal_exit(sig,frame):
+ save(ctl/f'CONTROLLER_SIGNAL_{slot}.json',dict(time=time.time(),signal=sig,pid=os.getpid()));raise SystemExit(128+sig)
+for sig in [signal.SIGHUP,signal.SIGTERM]:signal.signal(sig,signal_exit)
 active={};previous=time.time();quota,oldcpu=cpu();last_admit=0;history=[]
 class Adopted:
  def __init__(self,pid,task):self.pid=pid;self.task=task
@@ -28,6 +31,7 @@ class Adopted:
   target=base/f'layer_{k:02d}/DONE.json'if a=='fit'else base/('FROZEN.json'if a=='freeze'else'TEST_COMPLETE.json'if a=='finalize'else'INDEPENDENT_ACCEPTANCE.json')
   return 0 if target.exists()else 255
 for claim in ctl.glob('CLAIM_*.json'):
+ if claim.name.count('.')!=1:continue
  v=rd(claim)
  if v['slot']!=slot:continue
  key=claim.stem[6:]
