@@ -16,14 +16,16 @@ AUROC (%) below is measured on this restricted TEST cohort. Unfinished cells are
 | Configuration | Math | Science | Multi-hop | Logic | Fact |
 |---|---:|---:|---:|---:|---:|
 | Original Streaming, saved same-cohort evaluation |  |  |  | 49.42 | 68.65 |
-| Streaming, first-error-inclusive training |  |  |  |  |  |
+| Streaming, first-error-inclusive training |  |  |  | 53.91 | 67.93 |
 
 ## Selected models and cohort sizes
 
 | Domain | Arm | Layer | Native update/epoch | VAL AUROC (%) | TEST AUROC (%) | TEST AP (%) | TRAIN / VAL / TEST positions |
 |---|---|---:|---:|---:|---:|---:|---|
 | Logic | step | 51 | 38 | 90.09 | 88.14 | 34.87 | 5717 / 2215 / 2945 |
+| Logic | prefix | 35 | 1 | 58.15 | 53.91 | 51.91 | 5717 / 2215 / 2945 |
 | Factuality | step | 53 | 23 | 88.69 | 87.82 | 63.44 | 6834 / 2284 / 2185 |
+| Factuality | prefix | 51 | 20 | 68.01 | 67.93 | 89.53 | 6834 / 2284 / 2185 |
 
 ## Protocol and limits
 

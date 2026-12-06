@@ -89,7 +89,9 @@
   "normalization": "Original Streaming per-row L2 normalization retained; no TRAIN-statistics standardization",
   "train": "Original Streaming Step observed LBFGS100 strong_wolfe L2=1e-4; Prefix LBFGS100 then20 AdamW epochs lr.001 wd.01,64 trajectories, final weight30 and sync120",
   "completed": [
+    "Factuality.prefix",
     "Factuality.step",
+    "Logic.prefix",
     "Logic.step"
   ]
 }

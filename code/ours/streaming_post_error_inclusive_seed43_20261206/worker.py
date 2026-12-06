@@ -45,6 +45,10 @@ def prepare(domain,layer,parts):
  with (leaf/'.lock').open('a')as lock:
   fcntl.flock(lock,fcntl.LOCK_EX)
   missing=[p for p in parts if not(leaf/(p+'.READY.json')).exists()]
+  if missing and domain=='Science':
+   import science_pool
+   science_pool.build(sys.modules[__name__],domain,layer,missing,leaf)
+   return leaf
   if missing:
    bank.ALLOWED=set(missing)
    data,proof=raw.inputs(domain,missing,layer)
