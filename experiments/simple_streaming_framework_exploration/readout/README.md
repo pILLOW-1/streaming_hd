@@ -16,7 +16,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | previous_state_uniform_prefix_seed43_20261202 | Previous-state conditioned with token-mean or Step-mean Prefix pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](previous_state_uniform_prefix_seed43_20261202/result/RESULTS.md) |
 | history_current_query_seed43_20261203 | Historical query over current-Step tokens; g1 residual only | Qwen Logic, Fact | COMPLETE_INDEPENDENT_CPU_ACCEPTED | [Results](history_current_query_seed43_20261203/result/RESULTS.md) |
 | causal_token_encoder_seed43_20261206 | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: Logic, Factuality, Science; all requested domains complete | [Results](causal_token_encoder_seed43_20261206/result/RESULTS.md) |
-| fixed_exponential_trajectory_batch_seed43_20261206 | Fixed exponential trajectory batch | Qwen Logic, Fact, Science | Accepted: Logic, Factuality, Science; all requested domains complete | [Results](fixed_exponential_trajectory_batch_seed43_20261206/result/RESULTS.md) |
+| fixed_exponential_trajectory_batch_seed43_20261206 | Fixed exponential trajectory batch | Qwen Math, Science, Logic, Multi-hop, Fact | Accepted: all five requested domains complete | [Results](fixed_exponential_trajectory_batch_seed43_20261206/result/RESULTS.md), [Math / Multi-hop results](fixed_exponential_trajectory_batch_seed43_20261206/extensions/cetus_math_multihop_20261206/README.md) |
 | correction_readout_raw_probe_seed43_20261206 | Raw endpoint/Step/Prefix correction probes; no normalization | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENTLY_ACCEPTED | [Results](correction_readout_raw_probe_seed43_20261206/result/RESULTS.md) |
 | correction_probe_iteration_curves_seed43_20261206 | Nine fixed raw correction probes; TRAIN/VAL iteration curves, no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_probe_iteration_curves_seed43_20261206/result/RESULTS.md) |
 | correction_probe_pca_seed43_20261206 | TRAIN-only PCA32/128/512 correction probes; no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_probe_pca_seed43_20261206/result/RESULTS.md) |
@@ -47,7 +47,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 91.17 |  | **90.36** |
 | Simple Streaming (history-conditioned current-Step query) |  |  | 91.17 |  | 90.19 |
 |Simple Streaming (causal token encoder64L1)||86.62|88.08||85.73|
-|Fixed exponential (trajectory batch)||85.84|91.18||90.11|
+| Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
@@ -73,7 +73,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 83.82 |  | 89.38 |
 | Simple Streaming (history-conditioned current-Step query) |  |  | 85.00 |  | 90.06 |
 |Simple Streaming (causal token encoder64L1)||76.71|83.42||85.59|
-|Fixed exponential (trajectory batch)||77.67|85.03||89.14|
+| Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
