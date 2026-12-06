@@ -1,0 +1,23 @@
+{
+  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "configuration": "CausalTokenEncoder64L1",
+  "completed_domains": [
+    "Factuality",
+    "Logic"
+  ],
+  "pending_domains": [
+    "Science"
+  ],
+  "results": [
+    {
+      "domain": "Factuality",
+      "path": "Factuality.json",
+      "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "domain": "Logic",
+      "path": "Logic.json",
+      "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+    }
+  ]
+}

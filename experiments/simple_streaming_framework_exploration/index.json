@@ -363,6 +363,30 @@
       "source": "readout/history_current_query_seed43_20261203/code",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "causal_token_encoder_seed43_20261206",
+      "configuration": "Simple Streaming (causal token encoder64L1)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality"
+      ],
+      "requested_domains": [
+        "Logic",
+        "Factuality",
+        "Science"
+      ],
+      "pending_domains": [
+        "Science"
+      ],
+      "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+      "result_index": "readout/causal_token_encoder_seed43_20261206/result/index.json",
+      "source": "code/ours/causal_token_encoder_seed43_20261206",
+      "matched_control": "saved fixed exponential; no refit",
+      "TEST_model_replayed": false
     }
   ],
   "structure_index": "structure/index.json",
