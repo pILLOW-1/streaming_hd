@@ -44,7 +44,7 @@ def put_row(text,heading,row,needle):
 for level,title in [('step','Step'),('prefix','Prefix')]:
  values=['' if d not in results else format(results[d]['metrics'][level]['AUROC']*100,'.2f') for d in domains]
  text=put_row(text,'## '+title+' TEST AUROC','|'+method+'|'+'|'.join(values)+'|',method)
-completed=', '.join(results);run_index=json.loads((work/rel/'result/index.json').read_text());tail='; Science stopped at62/64, no TEST' if run_index.get('run_state')=='STOPPED_AT_APPROVED_ONE_HOUR_CAP' else '; other cells pending';entry='| '+ident+' | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: '+completed+tail+' | [Results]('+ident+'/result/RESULTS.md) |'
+completed=', '.join(results);run_index=json.loads((work/rel/'result/index.json').read_text());tail='; Science stopped at62/64, no TEST' if run_index.get('run_state')=='STOPPED_AT_APPROVED_ONE_HOUR_CAP' else ('; all requested domains complete' if len(results)==3 else '; other cells pending');entry='| '+ident+' | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: '+completed+tail+' | [Results]('+ident+'/result/RESULTS.md) |'
 text=put_row(text,'# Simple Streaming: readout exploration',entry,'| '+ident+' |');path.write_text(text)
 entry=dict(id=ident,configuration=method,models=['Qwen3.8-27B'],domains=list(results),requested_domains=['Logic','Factuality','Science'],pending_domains=[d for d in ['Logic','Factuality','Science'] if d not in results],status='COMPLETE_INDEPENDENTLY_ACCEPTED' if len(results)==3 else 'PARTIAL_INDEPENDENTLY_ACCEPTED',result_index=ident+'/result/index.json',source='code/ours/'+ident,matched_control='saved fixed exponential; no refit',TEST_model_replayed=False)
 if run_index.get('run_state'):entry.update(run_state=run_index['run_state'],pending_details=run_index.get('pending_details',{}))
@@ -82,8 +82,8 @@ for name,text in bundle['files'].items():
  if name.startswith('code/ours/'+ident+'/'):
   p=code_root/Path(name).name
   if p.exists() and p.read_text()!=text:
-   original=git('show','7f3d3091fc55e3ceddd254b81137d8c0f3ca33c0:'+name)
-   assert p.read_text().strip()==original.strip(),'Do not overwrite distinct private source'
+   originals=[git('show',revision+':'+name) for revision in ['7f3d3091fc55e3ceddd254b81137d8c0f3ca33c0','10facb57a6edd7654f737d1bd682df001d709a28']]
+   assert any(p.read_text().strip()==original.strip() for original in originals),'Do not overwrite distinct private source'
    history=code_root/'.history';history.mkdir(exist_ok=True);backup=history/(p.name+'.'+hashlib.sha256(p.read_bytes()).hexdigest());backup.write_bytes(p.read_bytes());p.write_text(text)
   elif not p.exists():p.write_text(text)
 receipt=dict(status='PUBLISHED_CANONICAL_REMOTE_AGREE',commit=commit,accepted_domains=list(results),files=files,canonical_unrelated_status=git('status','--porcelain'),worktree=str(work),normal_git=True)

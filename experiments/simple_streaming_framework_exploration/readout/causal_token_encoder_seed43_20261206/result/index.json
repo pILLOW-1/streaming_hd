@@ -1,13 +1,12 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "configuration": "CausalTokenEncoder64L1",
   "completed_domains": [
     "Factuality",
-    "Logic"
-  ],
-  "pending_domains": [
+    "Logic",
     "Science"
   ],
+  "pending_domains": [],
   "results": [
     {
       "domain": "Logic",
@@ -18,20 +17,25 @@
       "domain": "Factuality",
       "path": "Factuality.json",
       "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "domain": "Science",
+      "path": "Science.json",
+      "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
     }
   ],
-  "run_state": "STOPPED_AT_APPROVED_ONE_HOUR_CAP",
-  "pending_details": {
-    "Science": {
-      "completed_candidates": 62,
-      "total_candidates": 64,
-      "incomplete_layers": [
-        62,
-        64
-      ],
-      "TEST_started": false,
-      "resume_requires_new_compute_authorization": true
-    }
-  },
-  "paid_cards": "ALL_FOUR_DELETED_API_ABSENCE_VERIFIED"
+  "run_state": "COMPLETE_INDEPENDENTLY_ACCEPTED",
+  "pending_details": {},
+  "paid_cards": "ALL_PRIOR_AND_CONTINUATION_CARDS_DELETED_API_ABSENCE_VERIFIED",
+  "continuation": {
+    "layers": [
+      62,
+      64
+    ],
+    "all64_candidates": true,
+    "one_frozen_TEST": true,
+    "pod_deleted": true,
+    "compute_seconds": 394.4168119430542,
+    "hourly_USD": 0.89
+  }
 }
