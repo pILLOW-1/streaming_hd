@@ -1,13 +1,12 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "kind": "diagnostic_not_baseline_detection",
   "accepted_domains": [
+    "Science",
     "Logic",
     "Factuality"
   ],
-  "pending_domains": [
-    "Science"
-  ],
+  "pending_domains": [],
   "candidate_fits_per_domain": 192,
   "TEST_calls_per_domain": 3,
   "normalization": "NONE",
@@ -30,7 +29,19 @@
     },
     {
       "file": "RESULTS.md",
-      "SHA256": "6728a3994bfc1bc2fe64b8701627d3ab5fc1f6bb8960da028d8fc37e9de7c470"
+      "SHA256": "c44b80a1015bfe7a12790c49a231f3eae3621b5a549ca6015ac77271f473d832"
+    },
+    {
+      "file": "RUN_CLOSEOUT.json",
+      "SHA256": "e81e36e56bd688984598cfd6ce87f8811320da1dac23d4f193c9f60350c25fee"
+    },
+    {
+      "file": "Science.json",
+      "SHA256": "b41fb6f592a29f6f171415e73addfa01c34028afb2c1c557b2023c5e8fbd3574"
+    },
+    {
+      "file": "Science_all_layers.json",
+      "SHA256": "0b2c49ff816e01c3687a64fe595d5c4577144f302a1b8ce67d0eab3c08ff7b60"
     }
   ]
 }

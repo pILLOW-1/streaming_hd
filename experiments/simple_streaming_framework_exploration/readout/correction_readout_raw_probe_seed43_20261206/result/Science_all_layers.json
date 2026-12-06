@@ -1,0 +1,3266 @@
+[
+  {
+    "layer": 1,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7220380198534031,
+      "AP": 0.3186165121492514
+    },
+    "val": {
+      "AUROC": 0.5466918213416799,
+      "AP": 0.17530450763338498
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0008279894827865064,
+    "objective": 0.3785492777824402,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4a961a7f370219103cf7b68062827b7ff3e473d10e7bf541a40f5cfca94c54e0"
+  },
+  {
+    "layer": 2,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7562711877416749,
+      "AP": 0.3618186405688864
+    },
+    "val": {
+      "AUROC": 0.5469435982006797,
+      "AP": 0.17401334092957624
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0003919998125638813,
+    "objective": 0.36801397800445557,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "3737897e299c2ed0b56a8ab4eb8f90894e6c10328d0e2472bce909eea7ad75af"
+  },
+  {
+    "layer": 3,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7699678256011986,
+      "AP": 0.3851588850564061
+    },
+    "val": {
+      "AUROC": 0.5537108720263354,
+      "AP": 0.17629233072832098
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0008980107377283275,
+    "objective": 0.359712690114975,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4ddcad20572775b7c455beb3814e0ae675cc9745e4e0da3d015cb4805c336efa"
+  },
+  {
+    "layer": 4,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7685121198805396,
+      "AP": 0.37943205661218304
+    },
+    "val": {
+      "AUROC": 0.5616017539168607,
+      "AP": 0.17857520374279895
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.007104895543307066,
+    "objective": 0.35464349389076233,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "451027f9fcfb628a62f93659dc85bda5a4f291d92c24a133bd6dff05d6172a6c"
+  },
+  {
+    "layer": 5,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7948297407703675,
+      "AP": 0.42188209822141465
+    },
+    "val": {
+      "AUROC": 0.5602713257115435,
+      "AP": 0.1778924871763065
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005177811719477177,
+    "objective": 0.34514135122299194,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "1528ed685ac04a5654d830a25622a6323e34c0b056d4a217819628747b9d320d"
+  },
+  {
+    "layer": 6,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8067999746018981,
+      "AP": 0.4509496109837594
+    },
+    "val": {
+      "AUROC": 0.5678502462318052,
+      "AP": 0.18222304081821028
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0017930470639839768,
+    "objective": 0.33962252736091614,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "9a28c2e03c4c2c748e1743f47aa8cef89abd9dd92a9fc188df9a97b7a235ee81"
+  },
+  {
+    "layer": 7,
+    "input": "last",
+    "train": {
+      "AUROC": 0.806743110066124,
+      "AP": 0.4538585288382756
+    },
+    "val": {
+      "AUROC": 0.5626629654332098,
+      "AP": 0.18064187881866894
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.007560533471405506,
+    "objective": 0.33575883507728577,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e6207a88001a168c3fae48c70e04e1278ef18e1bf80cb4bd8b80b1fee16d99d8"
+  },
+  {
+    "layer": 8,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7641330195298176,
+      "AP": 0.3809711178351725
+    },
+    "val": {
+      "AUROC": 0.589445596567961,
+      "AP": 0.19572372577916858
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.027844317257404327,
+    "objective": 0.34859365224838257,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b6faa5a05a5ccfeabf7a2a22013a7caa64a73d522eedb67fda7d12346dae6764"
+  },
+  {
+    "layer": 9,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8100050353659245,
+      "AP": 0.45613611641983
+    },
+    "val": {
+      "AUROC": 0.5845176477507845,
+      "AP": 0.19071439547164415
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.004409007728099823,
+    "objective": 0.3287503123283386,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b6d00100508c34fc7a4cf55ac93cf9cdb4ea27ebac0d417b43e11b702296538c"
+  },
+  {
+    "layer": 10,
+    "input": "last",
+    "train": {
+      "AUROC": 0.805594574800585,
+      "AP": 0.4469751023353454
+    },
+    "val": {
+      "AUROC": 0.5752407054522358,
+      "AP": 0.18793498941208137
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.04072357714176178,
+    "objective": 0.3282388150691986,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "26eaf110db2d7ea5d2f1bd7dd46a442e17d436fdafc785a0b8214daa932848f3"
+  },
+  {
+    "layer": 11,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8272932804312215,
+      "AP": 0.4878863250701756
+    },
+    "val": {
+      "AUROC": 0.5655384856333096,
+      "AP": 0.18461407459760557
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005124187562614679,
+    "objective": 0.3161075711250305,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "00a9e6da42d95b35babed81c305cb013664e8855b6e1566d377d269c1e0a7413"
+  },
+  {
+    "layer": 12,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8305658936412612,
+      "AP": 0.4869533913380373
+    },
+    "val": {
+      "AUROC": 0.5432181961885552,
+      "AP": 0.16956696608960914
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.003856588387861848,
+    "objective": 0.31284084916114807,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f5137b920f8837520ceff92498b80f84e415bd9be04fd31b54cf28e5acb8785a"
+  },
+  {
+    "layer": 13,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8214420721108173,
+      "AP": 0.4694174001026209
+    },
+    "val": {
+      "AUROC": 0.5424693734892827,
+      "AP": 0.1719984578504105
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.018805092200636864,
+    "objective": 0.31725072860717773,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "7c5d8914966a7d4150cb30ae0181faf6dc558299b17f594bedd6083d32465d79"
+  },
+  {
+    "layer": 14,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8267563880225016,
+      "AP": 0.4853167891905452
+    },
+    "val": {
+      "AUROC": 0.5481224003352723,
+      "AP": 0.17286347834789467
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0005447589210234582,
+    "objective": 0.31299665570259094,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "73f7bf2cd8f2f893c0b3cad3960bd2c7735f518926714c39dd65a8ac4e5ccd84"
+  },
+  {
+    "layer": 15,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8224043299366022,
+      "AP": 0.47535335275409235
+    },
+    "val": {
+      "AUROC": 0.5482258424640069,
+      "AP": 0.1718296686826024
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.019845495000481606,
+    "objective": 0.315210223197937,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "450e5a2d789a7b65546c30ae005c1e28873dffbf40409efdad007e2c9be633a0"
+  },
+  {
+    "layer": 16,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8270834197694924,
+      "AP": 0.4830831413103775
+    },
+    "val": {
+      "AUROC": 0.5463026844493375,
+      "AP": 0.1703510761648232
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.002880141604691744,
+    "objective": 0.3118923306465149,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "1dbe4e273f7865d23d9f2316d5abb1fe99e29874bb8e1d32e368f7f2f827d1f8"
+  },
+  {
+    "layer": 17,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7904359080900769,
+      "AP": 0.4121503416580119
+    },
+    "val": {
+      "AUROC": 0.5532247153936228,
+      "AP": 0.1750180337947492
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.14397823810577393,
+    "objective": 0.3335665166378021,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "2e490be773eeae2b61872ec69ff2a1c6c07f12ee230e2a4a06b3af8e8fd6b9a0"
+  },
+  {
+    "layer": 18,
+    "input": "last",
+    "train": {
+      "AUROC": 0.7951209272545687,
+      "AP": 0.4181049677843746
+    },
+    "val": {
+      "AUROC": 0.5544896160025143,
+      "AP": 0.1766621106415895
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.1016806960105896,
+    "objective": 0.33113014698028564,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "6801a3674b997e877ada30e326bcb1c8531e03ffc5b482223292b9ec09dd6ff4"
+  },
+  {
+    "layer": 19,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8290563268983407,
+      "AP": 0.4808588865959893
+    },
+    "val": {
+      "AUROC": 0.5577901893134151,
+      "AP": 0.17730071770603134
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01440009567886591,
+    "objective": 0.31084978580474854,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b8bbd89df860dbe20ee46000e469fdb7dffd6dae967f6dd46b95bae1edf9f912"
+  },
+  {
+    "layer": 20,
+    "input": "last",
+    "train": {
+      "AUROC": 0.835314601766985,
+      "AP": 0.4935183139722087
+    },
+    "val": {
+      "AUROC": 0.5600576236774075,
+      "AP": 0.1752495936731151
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.025207355618476868,
+    "objective": 0.3063147962093353,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "8df925ca41a323e9bc04f1a1158be8662d828efc22da2670ab4775fb19d69950"
+  },
+  {
+    "layer": 21,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8444260782395858,
+      "AP": 0.5130858074721977
+    },
+    "val": {
+      "AUROC": 0.5587589227117815,
+      "AP": 0.1756988140880208
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.008518358692526817,
+    "objective": 0.30001959204673767,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "d8c7528608ee0ad9a13f904f1a4ed9c5e47f6013f7ba55ed56e3e52e27637d66"
+  },
+  {
+    "layer": 22,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8494251593368707,
+      "AP": 0.5250529225287278
+    },
+    "val": {
+      "AUROC": 0.5616925222475914,
+      "AP": 0.17732966891000013
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0007305310573428869,
+    "objective": 0.29633328318595886,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "3e5b91a8cb4e77904aa99dc947c89926ffaaac7b7aac1483a6ba7ef2b27989f5"
+  },
+  {
+    "layer": 23,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8444532790882189,
+      "AP": 0.5204902978048045
+    },
+    "val": {
+      "AUROC": 0.5644813562340243,
+      "AP": 0.17876286204938205
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.006101304665207863,
+    "objective": 0.2990291118621826,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "7e7d8634a6c782cfeded27c7e4de1932d9181cdad6dfc12b25277cba858177bc"
+  },
+  {
+    "layer": 24,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8526250453727972,
+      "AP": 0.539019127534499
+    },
+    "val": {
+      "AUROC": 0.5567081183925939,
+      "AP": 0.1796740614290395
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0014167887857183814,
+    "objective": 0.29302486777305603,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "8e525ee24b084782c11bb8652a384cc79b10c299b477743ba75b21e51c8d4279"
+  },
+  {
+    "layer": 25,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8486079918615725,
+      "AP": 0.5352025747440206
+    },
+    "val": {
+      "AUROC": 0.5645663647189504,
+      "AP": 0.18104802807931766
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.001276816357858479,
+    "objective": 0.295340359210968,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "530d7ad1a223c6f52a7e0ccee71a87c23714e352690e8dbba8f4672e820f7e7e"
+  },
+  {
+    "layer": 26,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8352059846286052,
+      "AP": 0.5021825099429187
+    },
+    "val": {
+      "AUROC": 0.5635136807665198,
+      "AP": 0.179233611855665
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.079951211810112,
+    "objective": 0.3050515055656433,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ceee8007d219581e78887401a5a943fc57bb2a3652f60aa511abef703b396d90"
+  },
+  {
+    "layer": 27,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8430916465611664,
+      "AP": 0.520583497353775
+    },
+    "val": {
+      "AUROC": 0.5662997470348388,
+      "AP": 0.18168775230274928
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0349297970533371,
+    "objective": 0.29938435554504395,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "82b54802dbcc7402417128dea3df8b36617ed490703fb40d312cba2633b09fdf"
+  },
+  {
+    "layer": 28,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8435795983030355,
+      "AP": 0.5151170070828537
+    },
+    "val": {
+      "AUROC": 0.5727025369630891,
+      "AP": 0.18624458607811117
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.014471771195530891,
+    "objective": 0.2996431291103363,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b6437ae374fcf42bb39635a69a371aecff31b2a3238e719ef771ff4de30bf9fe"
+  },
+  {
+    "layer": 29,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8438680303248093,
+      "AP": 0.5154622081033441
+    },
+    "val": {
+      "AUROC": 0.5733628674859098,
+      "AP": 0.1863386224536541
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.018864363431930542,
+    "objective": 0.29939907789230347,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "070fb07e836302c45c3a65189deb066f370cb1799ffd7e1a07133f9889bdab92"
+  },
+  {
+    "layer": 30,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8415718187006784,
+      "AP": 0.513018653335372
+    },
+    "val": {
+      "AUROC": 0.5698062214755392,
+      "AP": 0.18382523913595797
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0018753154436126351,
+    "objective": 0.3009471893310547,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "2a7950b328671949068059ecb4e1d7f7fd6d62b793924f9a1e290507ea47d66e"
+  },
+  {
+    "layer": 31,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8390138533218573,
+      "AP": 0.5087226877004457
+    },
+    "val": {
+      "AUROC": 0.5686633569317459,
+      "AP": 0.18657263682540468
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.008665058761835098,
+    "objective": 0.3026450574398041,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "41529d886c5d18a68be2eb524cbc77941a6c2a7660bd3e217613d731f20142d1"
+  },
+  {
+    "layer": 32,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8367070772487094,
+      "AP": 0.5035272209552315
+    },
+    "val": {
+      "AUROC": 0.5658607912164467,
+      "AP": 0.18432042122105774
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.06286370009183884,
+    "objective": 0.30395129323005676,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e395431bd019a3ea4d8c57400d5c3cc43bb688430f9f5a25efeb08d8d0ca210d"
+  },
+  {
+    "layer": 33,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8402439517534237,
+      "AP": 0.5133227134694714
+    },
+    "val": {
+      "AUROC": 0.5588504177020942,
+      "AP": 0.18111790222993202
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.007825651206076145,
+    "objective": 0.3010028898715973,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4c5f1673315bd3afb7d0c56aedf0474fed8fa4586e50ee2e464eef8bae39ab50"
+  },
+  {
+    "layer": 34,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8393542412315239,
+      "AP": 0.5097096569642947
+    },
+    "val": {
+      "AUROC": 0.5614706666654983,
+      "AP": 0.18323960709183512
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0008442025282420218,
+    "objective": 0.30194172263145447,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "9ced39652b0f6f8b4ed87a9b4ebc6db7ee2dad7d369fb6f30b7a83f8545ecfaa"
+  },
+  {
+    "layer": 35,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8425569902906072,
+      "AP": 0.5178211801547916
+    },
+    "val": {
+      "AUROC": 0.5676422612987925,
+      "AP": 0.18683831491966468
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.016555432230234146,
+    "objective": 0.299587219953537,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "6298cca61bf262f3c86a97d7289bb7ebae998a919eca11126781d4e361eb1e8a"
+  },
+  {
+    "layer": 36,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8542616867067325,
+      "AP": 0.5410398966178462
+    },
+    "val": {
+      "AUROC": 0.5642605372104526,
+      "AP": 0.18962144762493255
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.006218708120286465,
+    "objective": 0.2908323407173157,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "788dd17a926181acb9722b1196b2d7296fd4e289e855925638b1862721254ef0"
+  },
+  {
+    "layer": 37,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8560584742742691,
+      "AP": 0.5439560168260313
+    },
+    "val": {
+      "AUROC": 0.5595294383368112,
+      "AP": 0.1846066341598456
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.006255836691707373,
+    "objective": 0.2897169888019562,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "913dd133449550b8888fde96106972d1b82e511f9a03c95cb94aa269831bce62"
+  },
+  {
+    "layer": 38,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8559750900552227,
+      "AP": 0.5388922863854624
+    },
+    "val": {
+      "AUROC": 0.5617770498548529,
+      "AP": 0.18757326232894422
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0033456517849117517,
+    "objective": 0.2902025580406189,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "3d04fdfec61cb2b209183c34170ff9bae5cf62625063de347a68efa280bae002"
+  },
+  {
+    "layer": 39,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8529328735782187,
+      "AP": 0.5341903658022299
+    },
+    "val": {
+      "AUROC": 0.5606923928808135,
+      "AP": 0.18685264824794906
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005708454176783562,
+    "objective": 0.2922748923301697,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "5876d27bfed5c429beb943249bc561998cfda5262f61739acd23a199f16820af"
+  },
+  {
+    "layer": 40,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8590814265434137,
+      "AP": 0.5421506354788705
+    },
+    "val": {
+      "AUROC": 0.556362687936876,
+      "AP": 0.1874752591113928
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.008728026412427425,
+    "objective": 0.2881339192390442,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "85e161dbe167eba532cff6fb8d01be196dbe8ace46de32e98d44e94cfa22e5b0"
+  },
+  {
+    "layer": 41,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8526012184213416,
+      "AP": 0.5313878031069414
+    },
+    "val": {
+      "AUROC": 0.5626920852473422,
+      "AP": 0.18920995590582496
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.06301967054605484,
+    "objective": 0.2927214503288269,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ed2126e348fbb0ba1641eb5325e69452f498e101727e90dee95107c9a47bdb32"
+  },
+  {
+    "layer": 42,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8525330327044072,
+      "AP": 0.528829359081102
+    },
+    "val": {
+      "AUROC": 0.5659744493240111,
+      "AP": 0.18813482620766686
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.007554905489087105,
+    "objective": 0.2930504083633423,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "43623b1426a380faf7f6e69081207365f4927f1863c8b514ac4559bb70671f1a"
+  },
+  {
+    "layer": 43,
+    "input": "last",
+    "train": {
+      "AUROC": 0.846473029107471,
+      "AP": 0.516762877632539
+    },
+    "val": {
+      "AUROC": 0.5674504872861609,
+      "AP": 0.18994561137539553
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.009148825891315937,
+    "objective": 0.29756930470466614,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "5436df04590eac3f8cced839a20f9247a99057e49ab9907d80427a8d7e997867"
+  },
+  {
+    "layer": 44,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8527332399757891,
+      "AP": 0.5319421782704189
+    },
+    "val": {
+      "AUROC": 0.5535392521309346,
+      "AP": 0.18326778258254275
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.018991589546203613,
+    "objective": 0.2926758825778961,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "d6eb6c8eb3958aa1df9e0b0fc7084e77fb43227064254189fc7dd1200f7cec03"
+  },
+  {
+    "layer": 45,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8468107977234611,
+      "AP": 0.5193450373083869
+    },
+    "val": {
+      "AUROC": 0.564256059705087,
+      "AP": 0.18849211145702066
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.014890538528561592,
+    "objective": 0.29725146293640137,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "05f2081710ef23af44d196e96586b45acbc2aea631d7bfbe6858ac3080ec1175"
+  },
+  {
+    "layer": 46,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8455419729124931,
+      "AP": 0.5167295110285959
+    },
+    "val": {
+      "AUROC": 0.5613874962018679,
+      "AP": 0.18794206022603688
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.00615006685256958,
+    "objective": 0.2982354462146759,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ee1eac808619cf1b4425aa9aea9cb3808ca45edf220c2da644891bc8d6633fa2"
+  },
+  {
+    "layer": 47,
+    "input": "last",
+    "train": {
+      "AUROC": 0.846128579749341,
+      "AP": 0.5204905409399411
+    },
+    "val": {
+      "AUROC": 0.557011049948934,
+      "AP": 0.18635097120412317
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.004601520951837301,
+    "objective": 0.29759639501571655,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "0c4758e234abe7e6c8aca01000b6f162553b363a8d800bb86d9603ce0ad2d4ce"
+  },
+  {
+    "layer": 48,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8459678662327125,
+      "AP": 0.5178807540635386
+    },
+    "val": {
+      "AUROC": 0.5495845890206824,
+      "AP": 0.17631479864750454
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.004016609396785498,
+    "objective": 0.29773253202438354,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "51758dd5c7bff19c8b46ead77d33bdf003f4c1483ea0f137619e84745ad3c710"
+  },
+  {
+    "layer": 49,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8450566628150384,
+      "AP": 0.517977345919801
+    },
+    "val": {
+      "AUROC": 0.5433910556797134,
+      "AP": 0.1718195742039721
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.001882990007288754,
+    "objective": 0.2981392443180084,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "d3c54aaac070514dbdd613b051a776c3ee11bb08274f830af41225bd965b46c2"
+  },
+  {
+    "layer": 50,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8431803800569367,
+      "AP": 0.514052576135617
+    },
+    "val": {
+      "AUROC": 0.5447922370187449,
+      "AP": 0.17386634808220186
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0026667786296457052,
+    "objective": 0.2995398938655853,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "496476fa8d9a040c4a6d76264f71334ca876c7cb2f8f1c66a5ce5b9fd599d8db"
+  },
+  {
+    "layer": 51,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8409607080042978,
+      "AP": 0.5236393852688246
+    },
+    "val": {
+      "AUROC": 0.5564497481665044,
+      "AP": 0.1802715371239203
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005904116202145815,
+    "objective": 0.29954853653907776,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "a83eb962d5db5c5ea64da57815a3ecec8d3694e137516a108514f4dcea6568c5"
+  },
+  {
+    "layer": 52,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8537773515272006,
+      "AP": 0.5426530098379011
+    },
+    "val": {
+      "AUROC": 0.5363822102877173,
+      "AP": 0.16941505009118576
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.001913859392516315,
+    "objective": 0.2908269762992859,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "22b4d0ac29e028d8fb7741de9ea2905b9397c438a9652efa551d66e33d24e0d2"
+  },
+  {
+    "layer": 53,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8558814989989733,
+      "AP": 0.5464335259614004
+    },
+    "val": {
+      "AUROC": 0.5442122558105891,
+      "AP": 0.1712471194867928
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.002172193955630064,
+    "objective": 0.28930339217185974,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "9cd68843fb86a8f341827e3211fbd561c2960fa31f239de6ec959336ef05fdc4"
+  },
+  {
+    "layer": 54,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8589343373983217,
+      "AP": 0.5486217099177296
+    },
+    "val": {
+      "AUROC": 0.5471364408303436,
+      "AP": 0.17359585407573702
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.000531123427208513,
+    "objective": 0.2872926592826843,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "d5e16b775e170c4503b97cb6df02306c5f2ae2cdee590511e93229fcc0dc490e"
+  },
+  {
+    "layer": 55,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8553690423332501,
+      "AP": 0.538966820185309
+    },
+    "val": {
+      "AUROC": 0.5517270272503968,
+      "AP": 0.1765488817121661
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0019305143505334854,
+    "objective": 0.29047730565071106,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "0b524e5601ae70bfc84179159e569c323e3abbb9ae535ce58ec070718a2e59c6"
+  },
+  {
+    "layer": 56,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8639109293954926,
+      "AP": 0.5533922700471168
+    },
+    "val": {
+      "AUROC": 0.5414798982343176,
+      "AP": 0.17178920662597652
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.021885937079787254,
+    "objective": 0.2840340733528137,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ec337b1038797942a2717c2bd9add7d4723d11e34ff185d765bd3bdbd2fce203"
+  },
+  {
+    "layer": 57,
+    "input": "last",
+    "train": {
+      "AUROC": 0.863439925899256,
+      "AP": 0.557595665226681
+    },
+    "val": {
+      "AUROC": 0.542737500188878,
+      "AP": 0.17603655656607134
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0038850007113069296,
+    "objective": 0.283759206533432,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "36c83ad2ae3257cfe65f470d3a02cc5b1b4487d770055e6cec5fed7c3be7257b"
+  },
+  {
+    "layer": 58,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8644112868614949,
+      "AP": 0.559311978896427
+    },
+    "val": {
+      "AUROC": 0.5417519146999109,
+      "AP": 0.17338787049834403
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0005881902179680765,
+    "objective": 0.2829339802265167,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "dc27918c3f6680a45b7658c6385adad5725a286e6fec55972ab944162cae14d6"
+  },
+  {
+    "layer": 59,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8649141156805719,
+      "AP": 0.5573581058479751
+    },
+    "val": {
+      "AUROC": 0.5459835206002756,
+      "AP": 0.17865669983281404
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0014407372800633311,
+    "objective": 0.2828346788883209,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "2266bf4ea1748339d6714d94875798c6c91d41218c96d2683e2a649edaf51a1a"
+  },
+  {
+    "layer": 60,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8717599563391736,
+      "AP": 0.575340701088703
+    },
+    "val": {
+      "AUROC": 0.5458103405240075,
+      "AP": 0.17484879035199963
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0028039244934916496,
+    "objective": 0.27679863572120667,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f7f6a1f31b79306746ef3a5dbf8a88dcd6c8c2acfba0ccdfbb20a37d019554a4"
+  },
+  {
+    "layer": 61,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8727889609200681,
+      "AP": 0.5806853372829109
+    },
+    "val": {
+      "AUROC": 0.5527471504418507,
+      "AP": 0.1774218825519706
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.031047368422150612,
+    "objective": 0.2755012512207031,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "40f3900806d12b08283559582c47066cbe76a05c2048e6e4bf9fb76afe987753"
+  },
+  {
+    "layer": 62,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8749836416542128,
+      "AP": 0.5836021816367368
+    },
+    "val": {
+      "AUROC": 0.5485806446910988,
+      "AP": 0.17178154303105
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0061879889108240604,
+    "objective": 0.2738803029060364,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b07f1629f5d046a10b2da06e07a0641b55d280c815ec0aafc604f42ec34fd367"
+  },
+  {
+    "layer": 63,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8787219814575847,
+      "AP": 0.5913235305958237
+    },
+    "val": {
+      "AUROC": 0.5377007768439751,
+      "AP": 0.1633161547915328
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0006651435396634042,
+    "objective": 0.27079853415489197,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "16442a72e82d6a7e88d4543987ee9475f445849a294dbd6eb96d7e63e89c9ac5"
+  },
+  {
+    "layer": 64,
+    "input": "last",
+    "train": {
+      "AUROC": 0.8823799001112295,
+      "AP": 0.5974539744379914
+    },
+    "val": {
+      "AUROC": 0.5239649551746145,
+      "AP": 0.16075790051873307
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.00254692486487329,
+    "objective": 0.267727792263031,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "97241ae6f109cc7da2d64ab1c0947da8d838dc2e6b20561b09a4a517f17a13f6"
+  },
+  {
+    "layer": 1,
+    "input": "e",
+    "train": {
+      "AUROC": 0.753164728856583,
+      "AP": 0.3426715602890689
+    },
+    "val": {
+      "AUROC": 0.5519876415722544,
+      "AP": 0.17847203857722316
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.00037375057581812143,
+    "objective": 0.37355324625968933,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "24ffe071ec0c0999c7f2670c5e87d84cfcd5dd724edd15a1622f2d04cf3b0ce5"
+  },
+  {
+    "layer": 2,
+    "input": "e",
+    "train": {
+      "AUROC": 0.7813202605439625,
+      "AP": 0.3830253009090502
+    },
+    "val": {
+      "AUROC": 0.5339168466769868,
+      "AP": 0.16960003805409277
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0004325242480263114,
+    "objective": 0.3630100190639496,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "3274c0bd643dffdc739189eb8bc4ebd30a7ebe9b63cd9ed50bc4bb0258014a54"
+  },
+  {
+    "layer": 3,
+    "input": "e",
+    "train": {
+      "AUROC": 0.7993223658430294,
+      "AP": 0.41903807219106415
+    },
+    "val": {
+      "AUROC": 0.5360473163959386,
+      "AP": 0.17061611195571233
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0002598813734948635,
+    "objective": 0.3538977801799774,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e6b54ce59f640c8040ba17b909c80c4474ba407fe7894390a206e390f9e229ae"
+  },
+  {
+    "layer": 4,
+    "input": "e",
+    "train": {
+      "AUROC": 0.7889134566786292,
+      "AP": 0.3968247239349219
+    },
+    "val": {
+      "AUROC": 0.5554238651292458,
+      "AP": 0.17323356732392406
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0040088011883199215,
+    "objective": 0.3476487696170807,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "1bec5bc50f53f8101d3c2679b7eeb9a8c8ae69853d560b290bb626669a74b6fb"
+  },
+  {
+    "layer": 5,
+    "input": "e",
+    "train": {
+      "AUROC": 0.7974045032612569,
+      "AP": 0.4099498005389193
+    },
+    "val": {
+      "AUROC": 0.5627269007902572,
+      "AP": 0.17629513750573256
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.008654751814901829,
+    "objective": 0.3418172001838684,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "9764194475c6f9c20523dc60bfcaf3120ee23e37585ee79f37687c81f2d2c3ec"
+  },
+  {
+    "layer": 6,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8255038845721703,
+      "AP": 0.46488220763908283
+    },
+    "val": {
+      "AUROC": 0.553172449334569,
+      "AP": 0.17638891121338401
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005882706493139267,
+    "objective": 0.3302379846572876,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "420ddc8e6d241933087ae914bd731adebfbec461a99c9540886e900b2f191fd7"
+  },
+  {
+    "layer": 7,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8330953437351669,
+      "AP": 0.4776353562001123
+    },
+    "val": {
+      "AUROC": 0.5434078970841438,
+      "AP": 0.17216783101529548
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.002430510241538286,
+    "objective": 0.3232031762599945,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "0e14072ee84fe309c8f58b08d315e27f187b6f334781f4c293b170348cb01011"
+  },
+  {
+    "layer": 8,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8512310266258025,
+      "AP": 0.5180404248116957
+    },
+    "val": {
+      "AUROC": 0.5432039408373431,
+      "AP": 0.16888184726616096
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005786295048892498,
+    "objective": 0.3108597695827484,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e7efb40a9ddbf7ea4060c55cc4e45d1c8165c7713b9328404bad1f00cc4e4a1a"
+  },
+  {
+    "layer": 9,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8056857274977071,
+      "AP": 0.4253527644024816
+    },
+    "val": {
+      "AUROC": 0.5446344770862541,
+      "AP": 0.1710085765490036
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.04765734076499939,
+    "objective": 0.32962241768836975,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "2b1f9f9eb4d7e18116c424117ac299b2f278ba7adeaa45cfbc0bbf61eca83dc0"
+  },
+  {
+    "layer": 10,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8109291692179237,
+      "AP": 0.43191283861259105
+    },
+    "val": {
+      "AUROC": 0.5372333103231589,
+      "AP": 0.16922657641317862
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.13894298672676086,
+    "objective": 0.3266181945800781,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "01684366a23e64da7bdbcc3de1f2cee05751d12fe12e04a2a8c6ad00a7654137"
+  },
+  {
+    "layer": 11,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8516323202976099,
+      "AP": 0.5185437659383508
+    },
+    "val": {
+      "AUROC": 0.5460370476274277,
+      "AP": 0.17624453678102311
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.009483912028372288,
+    "objective": 0.30324622988700867,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b93e29786a40870b3828d58cbf85ff537d08098ef67d89c7e96dfdfc191e7f8a"
+  },
+  {
+    "layer": 12,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8397771086874919,
+      "AP": 0.49099019046469233
+    },
+    "val": {
+      "AUROC": 0.5352359796002718,
+      "AP": 0.1681790317887639
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.008918245323002338,
+    "objective": 0.3080359697341919,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "602c3e136b28f8a7c61bdea4ba08c0e56ae2732b136de343aba811774a83ecba"
+  },
+  {
+    "layer": 13,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8358288507490639,
+      "AP": 0.4824264205194071
+    },
+    "val": {
+      "AUROC": 0.540736739205317,
+      "AP": 0.17103390167247734
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005756919737905264,
+    "objective": 0.30998164415359497,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "a6bb5dbf91bd77567095ee6046917a8e52e77681effcb007b9ed5bac66094365"
+  },
+  {
+    "layer": 14,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8453058054316666,
+      "AP": 0.5091457396981859
+    },
+    "val": {
+      "AUROC": 0.5385237081344432,
+      "AP": 0.16898394724169297
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005360200069844723,
+    "objective": 0.303040087223053,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "2785a3f17007d852c19db7bf77aa9d7b7010f2575dece97cc03534e0a6570980"
+  },
+  {
+    "layer": 15,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8547968442724243,
+      "AP": 0.5337492945824752
+    },
+    "val": {
+      "AUROC": 0.5369675986980569,
+      "AP": 0.16837826724136132
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0028592566959559917,
+    "objective": 0.29637837409973145,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "9cb558e00e6d7043488bf05e126ae78f500d164e4944812cf73aeee56e2d38f0"
+  },
+  {
+    "layer": 16,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8326454872304196,
+      "AP": 0.4828522858246905
+    },
+    "val": {
+      "AUROC": 0.5358994091124863,
+      "AP": 0.16469662379730532
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.022482402622699738,
+    "objective": 0.30975255370140076,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "89263f9ea4e09e854736684183ddc7e9a183a9b7147e815a17caf21a56eafbf6"
+  },
+  {
+    "layer": 17,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8447663597171644,
+      "AP": 0.5109215982706636
+    },
+    "val": {
+      "AUROC": 0.5373869881385861,
+      "AP": 0.1659188972179002
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.02233564853668213,
+    "objective": 0.30154576897621155,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "c404d9307993880c651667240ba1f92924c4c44af827663aa380cf10a78b2c8c"
+  },
+  {
+    "layer": 18,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8150496779112786,
+      "AP": 0.44639667151827983
+    },
+    "val": {
+      "AUROC": 0.5402922265783565,
+      "AP": 0.16724189544051257
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.09095695614814758,
+    "objective": 0.3207731246948242,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "469da2e66e309f3ae280323db7c2b26825ac4334424bfed3d365e7053dd4770c"
+  },
+  {
+    "layer": 19,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8517142804553243,
+      "AP": 0.5267152118941462
+    },
+    "val": {
+      "AUROC": 0.5451991450123358,
+      "AP": 0.16972191670152226
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.016743360087275505,
+    "objective": 0.2961011826992035,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "75843d31f8b3c9632d2fb47fca07938a91ecd50af573569c1ccce13e80aeb4ad"
+  },
+  {
+    "layer": 20,
+    "input": "e",
+    "train": {
+      "AUROC": 0.85352246051352,
+      "AP": 0.5268795883671342
+    },
+    "val": {
+      "AUROC": 0.5483339865076841,
+      "AP": 0.17142252982314965
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.012526902370154858,
+    "objective": 0.29436400532722473,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "747aadd26196ba7264e6aff0205b774c786a5ad091fec38d1b24ade7c6f9cb18"
+  },
+  {
+    "layer": 21,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8345273321294204,
+      "AP": 0.48137359325058204
+    },
+    "val": {
+      "AUROC": 0.5561750387859894,
+      "AP": 0.17546459740824438
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.09229514747858047,
+    "objective": 0.3082393407821655,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "759af3da2a23b1008ccb754b4bba2e044640fa54a01f3b57ca5bd8a32e6eabca"
+  },
+  {
+    "layer": 22,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8669814919303926,
+      "AP": 0.5553572862617604
+    },
+    "val": {
+      "AUROC": 0.5534541795289865,
+      "AP": 0.1703027850551775
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01628391072154045,
+    "objective": 0.28396129608154297,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b8218de51c52c5de738036b2c91aa35c56866aa69bb1456c61bd3c627dc1c4c9"
+  },
+  {
+    "layer": 23,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8569881021506313,
+      "AP": 0.5298763068811311
+    },
+    "val": {
+      "AUROC": 0.5525846779082472,
+      "AP": 0.17418909036420538
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.003948756959289312,
+    "objective": 0.2918422222137451,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "905f6aed635047a7c79724e1acb2759f9c160336f504ea7af9dd2117094e57e0"
+  },
+  {
+    "layer": 24,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8668273889107262,
+      "AP": 0.5527162682401814
+    },
+    "val": {
+      "AUROC": 0.5486561317982664,
+      "AP": 0.16970467879165557
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.08865083009004593,
+    "objective": 0.2838669419288635,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "d082fa483b69eededdc68f2c44a5cdc0068ae2e9b6f9d95a32891e66bc3da43f"
+  },
+  {
+    "layer": 25,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8742039914898009,
+      "AP": 0.5759452802907101
+    },
+    "val": {
+      "AUROC": 0.5617370194608199,
+      "AP": 0.17391813269083245
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.010808628983795643,
+    "objective": 0.2774697244167328,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "5f108ffe908b92bea3f657a3434c7f32c5347e40ae3460a71daefedb85140227"
+  },
+  {
+    "layer": 26,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8654378232822776,
+      "AP": 0.5534436213109947
+    },
+    "val": {
+      "AUROC": 0.5561768233764336,
+      "AP": 0.1701690662106231
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.022856978699564934,
+    "objective": 0.2844202220439911,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "3852b77fbfb21e7eca109f249c9308900c5329855a1b55f57ed378c3ef2599a3"
+  },
+  {
+    "layer": 27,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8477317822499874,
+      "AP": 0.5104356069758402
+    },
+    "val": {
+      "AUROC": 0.5690853965425152,
+      "AP": 0.17836570550636785
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.03796577826142311,
+    "objective": 0.29860204458236694,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "0fc1124ed0ed31ff0b8a249f8d3e7351006cce473c687f793a6bebc915cf5f1c"
+  },
+  {
+    "layer": 28,
+    "input": "e",
+    "train": {
+      "AUROC": 0.863944887617369,
+      "AP": 0.54757627183309
+    },
+    "val": {
+      "AUROC": 0.5703381362895783,
+      "AP": 0.18439230212866836
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005649228114634752,
+    "objective": 0.28584951162338257,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "cc4079e5c29fd9e3c2a84bd9282281407778b5945bdc4a76c27b4e95a5b327d0"
+  },
+  {
+    "layer": 29,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8600745273238704,
+      "AP": 0.5392734404250796
+    },
+    "val": {
+      "AUROC": 0.5692381767196352,
+      "AP": 0.18441564055861148
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.036999769508838654,
+    "objective": 0.288662314414978,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "eb97115448f37dfe455a4ed8d233a4bbee43269e0bdb69d960b4fcb807bc2844"
+  },
+  {
+    "layer": 30,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8679148459941423,
+      "AP": 0.5674110216292334
+    },
+    "val": {
+      "AUROC": 0.5612399095035254,
+      "AP": 0.18324669802866855
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.011890203692018986,
+    "objective": 0.28123512864112854,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "7736855a409448aebd2769d650293ed2716f9ace282f055b582897f357494278"
+  },
+  {
+    "layer": 31,
+    "input": "e",
+    "train": {
+      "AUROC": 0.865029341187272,
+      "AP": 0.559786332116626
+    },
+    "val": {
+      "AUROC": 0.5659179622276793,
+      "AP": 0.18850142479194332
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.013284766115248203,
+    "objective": 0.28382596373558044,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "8ba3f768ce7a66768ae4983b185f4d21add6f410cd7b2784310bb7c22cd14f12"
+  },
+  {
+    "layer": 32,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8681350912346605,
+      "AP": 0.5652358141803037
+    },
+    "val": {
+      "AUROC": 0.5550978621311767,
+      "AP": 0.17883593993771463
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0013656161027029157,
+    "objective": 0.2811632454395294,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "3b6d4bc21de49db740b9826cd75a38ba50931ea2e39b59c1aa1cb21583666689"
+  },
+  {
+    "layer": 33,
+    "input": "e",
+    "train": {
+      "AUROC": 0.86548432452568,
+      "AP": 0.5604245874821479
+    },
+    "val": {
+      "AUROC": 0.5587590723181661,
+      "AP": 0.18071607934983355
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.021030491217970848,
+    "objective": 0.2831161916255951,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ba4f815a4a9eb82b35e80ef30f4062c6453947175d8eaf5f656570d8cfe96c7e"
+  },
+  {
+    "layer": 34,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8516098961210692,
+      "AP": 0.5266305168747633
+    },
+    "val": {
+      "AUROC": 0.5588451921648059,
+      "AP": 0.17862569738641498
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.009524524211883545,
+    "objective": 0.2943858206272125,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "9af0d735f67f59ce9e59724b7c6ba462c396c340fde379b130406f513b387613"
+  },
+  {
+    "layer": 35,
+    "input": "e",
+    "train": {
+      "AUROC": 0.863422953174243,
+      "AP": 0.555467543798051
+    },
+    "val": {
+      "AUROC": 0.5574958173795044,
+      "AP": 0.1803546059260205
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0063574411906301975,
+    "objective": 0.28485628962516785,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "a11b908e802763bc807c28eeafa782b4714fd16b7a30c6ec4b93180278c48f25"
+  },
+  {
+    "layer": 36,
+    "input": "e",
+    "train": {
+      "AUROC": 0.873840515267367,
+      "AP": 0.5699639282003505
+    },
+    "val": {
+      "AUROC": 0.5562006214777447,
+      "AP": 0.1796883388684715
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.017181670293211937,
+    "objective": 0.27703312039375305,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "9d9eaf7b23e4616160a3d4b68fef5c5c0914d0db7c4458d7677ee6c261d2e1fd"
+  },
+  {
+    "layer": 37,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8740849578430057,
+      "AP": 0.5705096760982786
+    },
+    "val": {
+      "AUROC": 0.5483515652578668,
+      "AP": 0.17725334532754092
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01833486743271351,
+    "objective": 0.27680516242980957,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "11a34fc2de709bdf3bd7ddc75ac15c1f795410826bc4689aca733dd1d48c0b1e"
+  },
+  {
+    "layer": 38,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8776105516107532,
+      "AP": 0.579367262556118
+    },
+    "val": {
+      "AUROC": 0.5558233889791432,
+      "AP": 0.18239206667068242
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.008661334402859211,
+    "objective": 0.27359986305236816,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "dfccdf2b1f792eb958bfd46e95fd90a8c6dbaed6366b288dc2c10bc0095f8676"
+  },
+  {
+    "layer": 39,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8740514413142931,
+      "AP": 0.5722215511647637
+    },
+    "val": {
+      "AUROC": 0.5509517135348918,
+      "AP": 0.18052027143869193
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.003262217389419675,
+    "objective": 0.27652621269226074,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4594f992a477204ff62bebda39b5109ce10ddd39a5d4c22f98ecba3dfe655a2a"
+  },
+  {
+    "layer": 40,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8801566615193342,
+      "AP": 0.5906872913244439
+    },
+    "val": {
+      "AUROC": 0.551936903635557,
+      "AP": 0.18315576058164615
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01258945744484663,
+    "objective": 0.2706936001777649,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4973b4c13efae42277d0cb54a123db067791b865314b52172f14fe90ee84aa6a"
+  },
+  {
+    "layer": 41,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8799099668407213,
+      "AP": 0.5926904428551697
+    },
+    "val": {
+      "AUROC": 0.547854476672913,
+      "AP": 0.1813870065149325
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.000626537948846817,
+    "objective": 0.2706206440925598,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "d5a5758044a00595074a5f2912e22f5afcd20769c10965643d8458e30701afd3"
+  },
+  {
+    "layer": 42,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8682118511205735,
+      "AP": 0.5630543684745744
+    },
+    "val": {
+      "AUROC": 0.5613342256428037,
+      "AP": 0.18841665351726
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.013569140806794167,
+    "objective": 0.2810209095478058,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "432e803c134b9035c58a68322d76fb837a2322200e5a170416b9ebf1e1d76db7"
+  },
+  {
+    "layer": 43,
+    "input": "e",
+    "train": {
+      "AUROC": 0.864096206373623,
+      "AP": 0.5559159326793561
+    },
+    "val": {
+      "AUROC": 0.5605059619533439,
+      "AP": 0.1893053680854769
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.014247995801270008,
+    "objective": 0.28403595089912415,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f85e71cd8bf40994fa28b2dab165c2dd83ccbeb740ede7f273d7f746e8747282"
+  },
+  {
+    "layer": 44,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8615403941159342,
+      "AP": 0.5487003984853099
+    },
+    "val": {
+      "AUROC": 0.5477911076828927,
+      "AP": 0.18077724042434667
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.08211758732795715,
+    "objective": 0.2862476706504822,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4a8dd4264dc914a31ba897e64df44e63e7df40f56d9e7a7968243133af3f7898"
+  },
+  {
+    "layer": 45,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8657734792213285,
+      "AP": 0.5591660958693704
+    },
+    "val": {
+      "AUROC": 0.5578986325698613,
+      "AP": 0.18094876356083467
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.006858073174953461,
+    "objective": 0.28269535303115845,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "367feff6a7788263fdce9dddcf8c113d4a3cab8f0b4ccfe7a96bca53bce1d75c"
+  },
+  {
+    "layer": 46,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8659479299275061,
+      "AP": 0.5609074409980431
+    },
+    "val": {
+      "AUROC": 0.549095664669856,
+      "AP": 0.17616598570384012
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0033333012834191322,
+    "objective": 0.28258582949638367,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ddd6883fb970cb0034280393d8c2f2862613cb8d98cdbc1d9bbf7b488612f760"
+  },
+  {
+    "layer": 47,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8629673056996084,
+      "AP": 0.5565357348655461
+    },
+    "val": {
+      "AUROC": 0.547863453055985,
+      "AP": 0.17792226915673545
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.019231192767620087,
+    "objective": 0.28459927439689636,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "71edcbc6d83b777cdfc3f23b753b02c902587622d7094e715b6d041ddbf0926e"
+  },
+  {
+    "layer": 48,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8650213066289777,
+      "AP": 0.5606903579537138
+    },
+    "val": {
+      "AUROC": 0.5457246694965213,
+      "AP": 0.17502510441567973
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.00958961620926857,
+    "objective": 0.28288015723228455,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "455a0715739c1b48d6e71432bf1c32c5db808d362e4e8832127252b2fba97621"
+  },
+  {
+    "layer": 49,
+    "input": "e",
+    "train": {
+      "AUROC": 0.864913598420626,
+      "AP": 0.5594750657227172
+    },
+    "val": {
+      "AUROC": 0.5427551323699124,
+      "AP": 0.17445306520854365
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.02943715639412403,
+    "objective": 0.28305062651634216,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "88d2e61cef34c0f277284a6905454c20c87970af570e59c62de5057896d64ea2"
+  },
+  {
+    "layer": 50,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8612281010844373,
+      "AP": 0.5506943992040985
+    },
+    "val": {
+      "AUROC": 0.5338599748785233,
+      "AP": 0.1689906587409709
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.004921021405607462,
+    "objective": 0.2860226631164551,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "57d18e6378a9ce676436ac6b5f27b5238f6d6f31f2f7ecc5066c503437fd7ef7"
+  },
+  {
+    "layer": 51,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8618549669227483,
+      "AP": 0.5531257267024958
+    },
+    "val": {
+      "AUROC": 0.5398498511854607,
+      "AP": 0.17645241679812895
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.004483924247324467,
+    "objective": 0.2854427695274353,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "fab6378a6e9e3da858b178c9accf9eeda6cbfbff377095a10153f61f3c6fd45d"
+  },
+  {
+    "layer": 52,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8693090712193868,
+      "AP": 0.5708022931144776
+    },
+    "val": {
+      "AUROC": 0.5440795335751671,
+      "AP": 0.1749278404444093
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.006201077252626419,
+    "objective": 0.27886962890625,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "dbc68b95c0a064656c337db55818b11ec71f48075695231496d241a64d42b3c8"
+  },
+  {
+    "layer": 53,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8714668476914702,
+      "AP": 0.5743979688298455
+    },
+    "val": {
+      "AUROC": 0.5482934645498161,
+      "AP": 0.17806055000979126
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0037481917534023523,
+    "objective": 0.2772052586078644,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "2f487e5f94043d5931d17b8b7164292d0ecef41ad2855e8bb9d1836eb65fc389"
+  },
+  {
+    "layer": 54,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8741212575708098,
+      "AP": 0.5789815768928167
+    },
+    "val": {
+      "AUROC": 0.532063800625812,
+      "AP": 0.16928592926556185
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.001209073350764811,
+    "objective": 0.2751302421092987,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ad73ea9eed9df8d803dbac6c994c142a83f2de5db1bde9abdd821c8dd1d9defb"
+  },
+  {
+    "layer": 55,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8722977023332364,
+      "AP": 0.5772130638773628
+    },
+    "val": {
+      "AUROC": 0.5382280004292421,
+      "AP": 0.17218529041095376
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.00631626695394516,
+    "objective": 0.27634426951408386,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "771a0d97883e101baa850b9b13a0f00ef21c1a0655570c7f31b21e212414d9a4"
+  },
+  {
+    "layer": 56,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8817481713908348,
+      "AP": 0.5947938349460405
+    },
+    "val": {
+      "AUROC": 0.5350020379595425,
+      "AP": 0.17201312408662675
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0023856256157159805,
+    "objective": 0.26856228709220886,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ed151e61eade5b0ceb23655dfc0662b129bbb3d29ff6a9ab7b8535e9f34c903a"
+  },
+  {
+    "layer": 57,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8839156023175858,
+      "AP": 0.6002544161496901
+    },
+    "val": {
+      "AUROC": 0.5323005741016773,
+      "AP": 0.17102471953096748
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.002921224804595113,
+    "objective": 0.2666172981262207,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "312af326321a25c514d7252a353a7373ed7042e26416402a0388a45b853faf89"
+  },
+  {
+    "layer": 58,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8843448503772071,
+      "AP": 0.6029381187060184
+    },
+    "val": {
+      "AUROC": 0.5285062890356451,
+      "AP": 0.16512905581122178
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.011066191829741001,
+    "objective": 0.265954852104187,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "8174d320fa4b93772d40e1ca44bd1ae9b99602f9ab865ef0512de6f876b1ecd6"
+  },
+  {
+    "layer": 59,
+    "input": "e",
+    "train": {
+      "AUROC": 0.882294091369227,
+      "AP": 0.5992941595089571
+    },
+    "val": {
+      "AUROC": 0.5321537461214277,
+      "AP": 0.16818141401058567
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005070240702480078,
+    "objective": 0.2676103413105011,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "78837eee682c8e6b7f137108c461edad64f650de6dc5c2196f9ab7f19ab51fcf"
+  },
+  {
+    "layer": 60,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8898406894072913,
+      "AP": 0.6141190625658091
+    },
+    "val": {
+      "AUROC": 0.5393193896905856,
+      "AP": 0.16922539891418004
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0011310012778267264,
+    "objective": 0.2608979642391205,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "63006ac707e1a791511432abb613fadd7b14ff36131b4e8df52c8a3b400544c9"
+  },
+  {
+    "layer": 61,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8890808760553703,
+      "AP": 0.6108843869584425
+    },
+    "val": {
+      "AUROC": 0.5466526137827618,
+      "AP": 0.17445335974171472
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.009508289396762848,
+    "objective": 0.2617517113685608,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "c0978c0b68465da4a937d131052a3f4886d558ee3849f824a1043676102a93fc"
+  },
+  {
+    "layer": 62,
+    "input": "e",
+    "train": {
+      "AUROC": 0.89094815572318,
+      "AP": 0.6155592789307679
+    },
+    "val": {
+      "AUROC": 0.5398200047117462,
+      "AP": 0.17041671676224426
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.006405365187674761,
+    "objective": 0.2600081264972687,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "87357e208c75f10ee97b075dc068de1b7d0edabf36673b6c5c7edfd487c34fc0"
+  },
+  {
+    "layer": 63,
+    "input": "e",
+    "train": {
+      "AUROC": 0.891285761498076,
+      "AP": 0.6186276653552788
+    },
+    "val": {
+      "AUROC": 0.5364699223737353,
+      "AP": 0.16617018416074017
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.003978758119046688,
+    "objective": 0.25934797525405884,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "7d4fab1809fe517c3eed6cceca90383afa416183f8079a23d50189c8ee7390c0"
+  },
+  {
+    "layer": 64,
+    "input": "e",
+    "train": {
+      "AUROC": 0.8935649535670754,
+      "AP": 0.6219222523525285
+    },
+    "val": {
+      "AUROC": 0.5486833174155702,
+      "AP": 0.173021564664536
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0006961945910006762,
+    "objective": 0.2576156556606293,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f91f3dcbdd23b932e293307028e927b8bebec57aac41c4c8145bad2cc0fa769a"
+  },
+  {
+    "layer": 1,
+    "input": "c",
+    "train": {
+      "AUROC": 0.7997955373608909,
+      "AP": 0.3896787624450173
+    },
+    "val": {
+      "AUROC": 0.5691371603515639,
+      "AP": 0.1868147133460783
+    },
+    "iterations": 93,
+    "gradient_max_abs": 6.572186975972727e-05,
+    "objective": 0.36248350143432617,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "60414c87be7dcb62cb4c981b18ffb951df4668c359912895cf90c611dcf158eb"
+  },
+  {
+    "layer": 2,
+    "input": "c",
+    "train": {
+      "AUROC": 0.827537650633041,
+      "AP": 0.43276107792015955
+    },
+    "val": {
+      "AUROC": 0.5362224092966946,
+      "AP": 0.16884631769649014
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0003774274664465338,
+    "objective": 0.34921154379844666,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "fafea1ff84e792af7736b97ad2f33129a9f73525d522dd18c1030e23df7dec84"
+  },
+  {
+    "layer": 3,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8477619153026347,
+      "AP": 0.4698245693050173
+    },
+    "val": {
+      "AUROC": 0.5080463977272482,
+      "AP": 0.15603744765065664
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0015450349310413003,
+    "objective": 0.3369291424751282,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "fb34d655d34a67bd6797814e9f2dec83b879b60b9f638802e5016369ca8211e0"
+  },
+  {
+    "layer": 4,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8499728482165592,
+      "AP": 0.474539803205133
+    },
+    "val": {
+      "AUROC": 0.5349026565755308,
+      "AP": 0.15738766472479018
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.039999306201934814,
+    "objective": 0.32621079683303833,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "bd047923675f6bb4f2e330c3e3d3a6efc8e2370053083fc5c1beea78f040ce58"
+  },
+  {
+    "layer": 5,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8615718256400505,
+      "AP": 0.49743019570687047
+    },
+    "val": {
+      "AUROC": 0.5708901304176559,
+      "AP": 0.16899493303744684
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0020671123638749123,
+    "objective": 0.3163709342479706,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "1c8b820d72b3e57cebe9c4416745f2f988fa3d284bc165bd6aa4e8222704a765"
+  },
+  {
+    "layer": 6,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8571553229250969,
+      "AP": 0.4944481439455337
+    },
+    "val": {
+      "AUROC": 0.551371135033932,
+      "AP": 0.16094741808179208
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.033566173166036606,
+    "objective": 0.3118932247161865,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "b88d474e2b6d68a5e5465f1e3649e7ac9712b58ac53bfb82a0da1fb0df64f2d7"
+  },
+  {
+    "layer": 7,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8713980978844713,
+      "AP": 0.5233393946303125
+    },
+    "val": {
+      "AUROC": 0.5279382122212302,
+      "AP": 0.15284693023045104
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0031035440042614937,
+    "objective": 0.299592524766922,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "cbdcd2cf2395b004e1dee9d0785402821b36ceab318137e089b1cefda61f2f9b"
+  },
+  {
+    "layer": 8,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8718464143169108,
+      "AP": 0.5271197678844484
+    },
+    "val": {
+      "AUROC": 0.5044144249022648,
+      "AP": 0.14732283989825692
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.010478608310222626,
+    "objective": 0.29457467794418335,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "baf6483886f4a220d1d0a727b5fe33afddbdf8819328477854a9ff28eb42f3b1"
+  },
+  {
+    "layer": 9,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8812585944309873,
+      "AP": 0.5454351483217389
+    },
+    "val": {
+      "AUROC": 0.4914954540924581,
+      "AP": 0.1465603748980345
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.00573657127097249,
+    "objective": 0.2866785228252411,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "73a8b8590c59cd4f809af2ad0a2aeeb6edd46168042ee63cd9c6d74300f0e97e"
+  },
+  {
+    "layer": 10,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8688488067207913,
+      "AP": 0.5216624211536594
+    },
+    "val": {
+      "AUROC": 0.4972689461365082,
+      "AP": 0.1475464799696991
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0010389083763584495,
+    "objective": 0.29157814383506775,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "c5d7fff71d06f4781e65612f0da06749668cc6fee767e3153b74d9f0632a6ac3"
+  },
+  {
+    "layer": 11,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8809961307742725,
+      "AP": 0.5446786017571319
+    },
+    "val": {
+      "AUROC": 0.49609952645946,
+      "AP": 0.14974470896299286
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.011899703182280064,
+    "objective": 0.28305235505104065,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4cfbab5e49131d8cc2e6000b084bf9625f49388ac2cb072d692d11112e7854c0"
+  },
+  {
+    "layer": 12,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8637238122065671,
+      "AP": 0.5134119525466867
+    },
+    "val": {
+      "AUROC": 0.4736078415288815,
+      "AP": 0.1406896894884428
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.09170500189065933,
+    "objective": 0.2925117015838623,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e613e48490596fbf49df1357572e4616fc856e96daa9ab0a0ed8f3384cab6828"
+  },
+  {
+    "layer": 13,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8812697048766142,
+      "AP": 0.5442158935103278
+    },
+    "val": {
+      "AUROC": 0.5198514635148391,
+      "AP": 0.1547615524394288
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.06506544351577759,
+    "objective": 0.2807180881500244,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f5b8489093ef783160b3a4614b1df048f4a7251325951ea8c56c7a4bc026e0d5"
+  },
+  {
+    "layer": 14,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8778146064021025,
+      "AP": 0.5361616570254908
+    },
+    "val": {
+      "AUROC": 0.4997484689229176,
+      "AP": 0.14851418807195077
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0415603406727314,
+    "objective": 0.2826564311981201,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "8b7502bddfa60b5744cb18d84ce4c35092cf217cd520de0de3a159c31093a2fa"
+  },
+  {
+    "layer": 15,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8829602710920635,
+      "AP": 0.5444167543868033
+    },
+    "val": {
+      "AUROC": 0.5089385112843928,
+      "AP": 0.15116054035585433
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.046451590955257416,
+    "objective": 0.27888867259025574,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "724ad720087343f4284f15aab3b1bc3de88e114a469ee1054b10638b6f25fa7b"
+  },
+  {
+    "layer": 16,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8718690886088575,
+      "AP": 0.5250640120371901
+    },
+    "val": {
+      "AUROC": 0.47304795032093455,
+      "AP": 0.14110684401429666
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.00392826646566391,
+    "objective": 0.2857202887535095,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "7c7f327f65b6014872fa488d98ec7ed13b8bf8ce30e87973416f77ccd7286534"
+  },
+  {
+    "layer": 17,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8707950025886093,
+      "AP": 0.5201644238966626
+    },
+    "val": {
+      "AUROC": 0.4757417415085073,
+      "AP": 0.14367288169966652
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.020957838743925095,
+    "objective": 0.2863735258579254,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "89d6b77466d36680b31e2987d7b958bef6b12ffd7fa2c54087f8b2230003bca9"
+  },
+  {
+    "layer": 18,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9019383873712777,
+      "AP": 0.5846024989637754
+    },
+    "val": {
+      "AUROC": 0.5226502142673326,
+      "AP": 0.16043110973877556
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.014157184399664402,
+    "objective": 0.26178139448165894,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "1229e9505ec73ef688e1ced2b8bea0309a83bfebbf15726da7cf5e75d027c544"
+  },
+  {
+    "layer": 19,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8643858048910769,
+      "AP": 0.5064916615900202
+    },
+    "val": {
+      "AUROC": 0.47758810870322965,
+      "AP": 0.14606306245874776
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.012939007952809334,
+    "objective": 0.29033154249191284,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "039ce049ec01c47b86320fdc1fcd893383141684bd95693f1e0c826de323bfde"
+  },
+  {
+    "layer": 20,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8986394492486861,
+      "AP": 0.5789211848243591
+    },
+    "val": {
+      "AUROC": 0.5324270128689489,
+      "AP": 0.16689915011887874
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.002722895937040448,
+    "objective": 0.2618010938167572,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "5cc655ac8690a0894b0adc925e0a0da4e13c4a8e019afd09a7031e7d6b4b137d"
+  },
+  {
+    "layer": 21,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9088746133516495,
+      "AP": 0.6067165082607102
+    },
+    "val": {
+      "AUROC": 0.5331241999932164,
+      "AP": 0.16950740142370774
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.02643020823597908,
+    "objective": 0.2513505220413208,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "051cead08c41b158dc19c6dcf4c67ab422f559ce32bc1af9a199ab195f052cca"
+  },
+  {
+    "layer": 22,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8846903566059673,
+      "AP": 0.5488927200741255
+    },
+    "val": {
+      "AUROC": 0.5346152627108416,
+      "AP": 0.16284639739913703
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.049267955124378204,
+    "objective": 0.27309301495552063,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e1fe922e283421defcbe39b76a5484351ffb7e908a61cde78a7823a3132ef8fc"
+  },
+  {
+    "layer": 23,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9125687700024876,
+      "AP": 0.6189154174857052
+    },
+    "val": {
+      "AUROC": 0.5285340196476355,
+      "AP": 0.1717550489521883
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.008208438754081726,
+    "objective": 0.24659545719623566,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "fadb8801185133c90429b401fca020e82938d1e473da7c15f2e4d4917195d283"
+  },
+  {
+    "layer": 24,
+    "input": "c",
+    "train": {
+      "AUROC": 0.898847332402227,
+      "AP": 0.5811703133039038
+    },
+    "val": {
+      "AUROC": 0.5211558174645663,
+      "AP": 0.16257076035878026
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01214420236647129,
+    "objective": 0.25995516777038574,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "1bb15ffc0b0a1e8c407d18bec55286021293302ae036125d18e29380a2fbadd0"
+  },
+  {
+    "layer": 25,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9108037726352023,
+      "AP": 0.6135934603984677
+    },
+    "val": {
+      "AUROC": 0.5551258705835955,
+      "AP": 0.1854119159365248
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.007901581935584545,
+    "objective": 0.24760912358760834,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "2670c6b65c005a4822b119aad99d74a71afea408779fd9b77d5fbb45d1cefba7"
+  },
+  {
+    "layer": 26,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9017303296691129,
+      "AP": 0.5891697011123304
+    },
+    "val": {
+      "AUROC": 0.5494399303330086,
+      "AP": 0.17132854297767236
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.1482912003993988,
+    "objective": 0.2573426067829132,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "8facc7d8605e63b5eb0ab7df87f213dc224779a085df28ec903be1c5ee7fdbee"
+  },
+  {
+    "layer": 27,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8971717656608862,
+      "AP": 0.5808907046077124
+    },
+    "val": {
+      "AUROC": 0.5873485638759527,
+      "AP": 0.1918471111045561
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.032732993364334106,
+    "objective": 0.2613811194896698,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ba542c9bfea1c06b4ecfc9d746f61edd08d3e3eb4f1d2b490980b3bc7838820f"
+  },
+  {
+    "layer": 28,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9180748446064381,
+      "AP": 0.6366080940051365
+    },
+    "val": {
+      "AUROC": 0.5616145345765681,
+      "AP": 0.18836854029798644
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.049381282180547714,
+    "objective": 0.23917031288146973,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e5ebed3184a22e5ec52617173985fab0838a8dcf1d4988ace31d69b6f088efad"
+  },
+  {
+    "layer": 29,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8962679592733019,
+      "AP": 0.5796665918271193
+    },
+    "val": {
+      "AUROC": 0.6002357967598977,
+      "AP": 0.20788046336732274
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.11009712517261505,
+    "objective": 0.26172664761543274,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "c56f65313ef0bf2f47bfed8d3f73cb2ea914a1b63451cde5f0e83cf3eb0d8391"
+  },
+  {
+    "layer": 30,
+    "input": "c",
+    "train": {
+      "AUROC": 0.90938539051903,
+      "AP": 0.6105567661097814
+    },
+    "val": {
+      "AUROC": 0.5806742276736034,
+      "AP": 0.19494963826490644
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.15088731050491333,
+    "objective": 0.24916084110736847,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "74f1b6b84fe51537f5af789e864a64035bc1c353e07c886bfc178c8694df19bf"
+  },
+  {
+    "layer": 31,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8929194386983712,
+      "AP": 0.5697118389907107
+    },
+    "val": {
+      "AUROC": 0.5914104840777451,
+      "AP": 0.20753862491225084
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.06667007505893707,
+    "objective": 0.2653224468231201,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "256ca9172b2354772f0637636b2fb45627af7eab098e347d29629429539e0efa"
+  },
+  {
+    "layer": 32,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9151917749657327,
+      "AP": 0.6198708547282912
+    },
+    "val": {
+      "AUROC": 0.5550189981941869,
+      "AP": 0.18723593952957857
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.004716043826192617,
+    "objective": 0.2423953413963318,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ee443e209e0b0ff223b16c5da6167ad4c7c10a49d62ec757f863bec010df740a"
+  },
+  {
+    "layer": 33,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8984704670231702,
+      "AP": 0.5780699029434466
+    },
+    "val": {
+      "AUROC": 0.5780701575720697,
+      "AP": 0.2012681006435718
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.04776448383927345,
+    "objective": 0.2605295479297638,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e99f2edfff795dfefa99e660df23495d43cf42ce66e376d9f592d95109632c36"
+  },
+  {
+    "layer": 34,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9013097175090812,
+      "AP": 0.5857398307131683
+    },
+    "val": {
+      "AUROC": 0.575997339742015,
+      "AP": 0.20027117088307142
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.045413997024297714,
+    "objective": 0.25747454166412354,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "a960f391e5f97e3e8d76eff2a33e9f68e3de281889af9bc7a4f5ff92f312da6d"
+  },
+  {
+    "layer": 35,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9171906046938422,
+      "AP": 0.6256691851253705
+    },
+    "val": {
+      "AUROC": 0.5476592937719482,
+      "AP": 0.1822408820614344
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.011823668144643307,
+    "objective": 0.2401883751153946,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f024ce809cd847a0cf999ce0c0e3a494b83d6d636fcd15ba69b8b20944b38d14"
+  },
+  {
+    "layer": 36,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9335995972541686,
+      "AP": 0.6869676583801756
+    },
+    "val": {
+      "AUROC": 0.5591851833598289,
+      "AP": 0.18290935215712703
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.020342504605650902,
+    "objective": 0.21964608132839203,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "82a7e1eb056e241367bf71a08d4fcaa476cc2096f6221c178b08605a5126e70e"
+  },
+  {
+    "layer": 37,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9272288162186632,
+      "AP": 0.6627847053665294
+    },
+    "val": {
+      "AUROC": 0.5424808718085512,
+      "AP": 0.17590431089577657
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.016826780512928963,
+    "objective": 0.22690346837043762,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "87ee8f780710bc534af61645b93f90ad50d078408dfcc9889244517f4959551d"
+  },
+  {
+    "layer": 38,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9198437075871458,
+      "AP": 0.6381870222053976
+    },
+    "val": {
+      "AUROC": 0.5402621129503838,
+      "AP": 0.1810347408258574
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.017664173617959023,
+    "objective": 0.23546767234802246,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "a6280cdb7b249f4afdc806707efc0fea090221a417cf45e172e953905c83e89e"
+  },
+  {
+    "layer": 39,
+    "input": "c",
+    "train": {
+      "AUROC": 0.92270788766094,
+      "AP": 0.6462859131418793
+    },
+    "val": {
+      "AUROC": 0.5458106397367766,
+      "AP": 0.17965836435934696
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.011060470715165138,
+    "objective": 0.23250916600227356,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4a52284c1f977c2aa9684e4275eb9b7a8ec5d6fd1a0aa907c42d97f9a4fd1643"
+  },
+  {
+    "layer": 40,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9217216900656866,
+      "AP": 0.6428971596865413
+    },
+    "val": {
+      "AUROC": 0.5479369525354724,
+      "AP": 0.18256892656467696
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0029881468508392572,
+    "objective": 0.23324459791183472,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ac2f87e690e06dd7a95ccd93e9731be5cfb31561d6aea9453d37acdb9ff006fa"
+  },
+  {
+    "layer": 41,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9169984064370537,
+      "AP": 0.6295430604326964
+    },
+    "val": {
+      "AUROC": 0.5514951373543697,
+      "AP": 0.18911746152719527
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0051661464385688305,
+    "objective": 0.23902708292007446,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "a88002c8a94f276ab9f5f31a04ebadc16439481225d79e8f8d76974b915430ce"
+  },
+  {
+    "layer": 42,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9049061301236107,
+      "AP": 0.5951091151140051
+    },
+    "val": {
+      "AUROC": 0.5687217675387358,
+      "AP": 0.2058911202534115
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.1251719743013382,
+    "objective": 0.2533378601074219,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "7e9486c263008b6b466c1e44d18bcd5f684ddfc7140efc2b8038dd1814d537bf"
+  },
+  {
+    "layer": 43,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9105910638508082,
+      "AP": 0.6077630744610936
+    },
+    "val": {
+      "AUROC": 0.5457821290343525,
+      "AP": 0.18316392912676616
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.04517151042819023,
+    "objective": 0.24669107794761658,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ed9c3fcbccdba5ce8dfd69a9af54f9952c79f6c8b03840b3491e11143f44f733"
+  },
+  {
+    "layer": 44,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9246210384941934,
+      "AP": 0.6560157493722061
+    },
+    "val": {
+      "AUROC": 0.5256765804477236,
+      "AP": 0.17590360693795795
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.025560837239027023,
+    "objective": 0.23009566962718964,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4515736d7d009abca8868c80c6c76236f887ff1f18f7e384e4f1cb5fdc604933"
+  },
+  {
+    "layer": 45,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9293010766369847,
+      "AP": 0.6723428293686158
+    },
+    "val": {
+      "AUROC": 0.5522743408358727,
+      "AP": 0.18819866113287587
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01242896355688572,
+    "objective": 0.22453099489212036,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "8340c7dba5900ec84b11c763725b22195178010e685073397fafc60aed8ead5c"
+  },
+  {
+    "layer": 46,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9186276283901608,
+      "AP": 0.6332156969994598
+    },
+    "val": {
+      "AUROC": 0.5502494932244016,
+      "AP": 0.18498300711981
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0041422112844884396,
+    "objective": 0.23732180893421173,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "79061daab8e1e92ec99577b2915bc51e3db59c571f8b448b27f39eb0262df500"
+  },
+  {
+    "layer": 47,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9161343034754353,
+      "AP": 0.6233037846780957
+    },
+    "val": {
+      "AUROC": 0.5283947681621456,
+      "AP": 0.17705150551035903
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.03880036994814873,
+    "objective": 0.24041084945201874,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "315a8c3b5c5b5a6a090420e2580ac77a5fcb6cfb81d67e4c05aa368a3294e8f9"
+  },
+  {
+    "layer": 48,
+    "input": "c",
+    "train": {
+      "AUROC": 0.8992364417286439,
+      "AP": 0.5777431910588069
+    },
+    "val": {
+      "AUROC": 0.5159471322668121,
+      "AP": 0.16453284356052728
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.08165155351161957,
+    "objective": 0.25948989391326904,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "ed448dc02c2ff71b0d1497def1763b6ec3bd79578723ed9c6716844a53e72817"
+  },
+  {
+    "layer": 49,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9233519082231341,
+      "AP": 0.6475960137009549
+    },
+    "val": {
+      "AUROC": 0.5039161928970863,
+      "AP": 0.1576776783349556
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.02031278796494007,
+    "objective": 0.2316005676984787,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "6372346493d56044057725b81f92bad292a02c27096bb76694abd50048e5fae5"
+  },
+  {
+    "layer": 50,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9230277160842407,
+      "AP": 0.6474241188831406
+    },
+    "val": {
+      "AUROC": 0.507439081295404,
+      "AP": 0.15756021038666462
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.02377229928970337,
+    "objective": 0.23181241750717163,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "c759195fad6379173a041107c67ed53a0a06b1939a8da0196de8888d8181e558"
+  },
+  {
+    "layer": 51,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9374219896700975,
+      "AP": 0.7034542470888684
+    },
+    "val": {
+      "AUROC": 0.5335317705293674,
+      "AP": 0.1704879631964755
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.007093576714396477,
+    "objective": 0.2129564881324768,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "a967355501be4ae0f0ecef402dec443973bec36d266968c06ddc26453c7f5665"
+  },
+  {
+    "layer": 52,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9263462632546556,
+      "AP": 0.6626545995028391
+    },
+    "val": {
+      "AUROC": 0.5792383269671898,
+      "AP": 0.20636992250777247
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.03766477108001709,
+    "objective": 0.22639396786689758,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "4cb06bd8db4b16fabfcaca4cd99e1cb5b01c9b53380a9c40e6cec30d411d1113"
+  },
+  {
+    "layer": 53,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9346295203439794,
+      "AP": 0.694649980982721
+    },
+    "val": {
+      "AUROC": 0.5627700408598546,
+      "AP": 0.18049979049667442
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005974372383207083,
+    "objective": 0.2147510051727295,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "882ab49a1a6dcb8cc616eed7b0dcd9484e76368fdc52689cc5282c50c208847a"
+  },
+  {
+    "layer": 54,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9355534402674823,
+      "AP": 0.6978462303389333
+    },
+    "val": {
+      "AUROC": 0.5807458998179653,
+      "AP": 0.19180723226062635
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01444975659251213,
+    "objective": 0.2134043276309967,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "6dd0f9c2ac9e46aa95edf4f83a2a92aa74476763218ad9410596d001839dd12f"
+  },
+  {
+    "layer": 55,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9367935454439267,
+      "AP": 0.702526374646751
+    },
+    "val": {
+      "AUROC": 0.5684688900041927,
+      "AP": 0.1874862516331459
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0026488432195037603,
+    "objective": 0.21156805753707886,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f5e60804384375a30e714cf915addb89da6fc170f167e2284c13c4d6a7df4776"
+  },
+  {
+    "layer": 56,
+    "input": "c",
+    "train": {
+      "AUROC": 0.931438550124033,
+      "AP": 0.6833302538094631
+    },
+    "val": {
+      "AUROC": 0.5924684256259749,
+      "AP": 0.21128508156665804
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.03804071247577667,
+    "objective": 0.21861237287521362,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "97871844f609d5ae8184036e4b8a134df292658750158d5b72a48ace23e62918"
+  },
+  {
+    "layer": 57,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9353437147745046,
+      "AP": 0.6994190093386936
+    },
+    "val": {
+      "AUROC": 0.58140966060146,
+      "AP": 0.21229134057596283
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.001918742898851633,
+    "objective": 0.2129882425069809,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f2ee844b2f29bf04edab33e8c6c696483713c355be9a509173ed927cf2a072b5"
+  },
+  {
+    "layer": 58,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9364528488812063,
+      "AP": 0.7036417871098517
+    },
+    "val": {
+      "AUROC": 0.5683400147900872,
+      "AP": 0.199516066102914
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.005468309391289949,
+    "objective": 0.21132925152778625,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "f7bf0fb0876f7a72502c7a216cf2d6fc280f487b4f7b13ca37216a266a21f1d6"
+  },
+  {
+    "layer": 59,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9402775423588693,
+      "AP": 0.7184622010961305
+    },
+    "val": {
+      "AUROC": 0.5481509324100369,
+      "AP": 0.19471069032093613
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0045609306544065475,
+    "objective": 0.2057456076145172,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "6b018b01af4a55cbeca8c4954d45cdae88655e06c6cefddcf0b87df9dec9dd81"
+  },
+  {
+    "layer": 60,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9382789063371597,
+      "AP": 0.7113479406492548
+    },
+    "val": {
+      "AUROC": 0.5710849072441484,
+      "AP": 0.20321606259968295
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.01634322851896286,
+    "objective": 0.20822222530841827,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "37e96a473463189ffc3278b9df90e78a7df90640eefef4c4f6323df3457a6808"
+  },
+  {
+    "layer": 61,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9310395617712437,
+      "AP": 0.6822918894685884
+    },
+    "val": {
+      "AUROC": 0.5715693968342904,
+      "AP": 0.20218799808062074
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.012811398133635521,
+    "objective": 0.21879810094833374,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "d7c3ca7c7e64854e408484c1722aec497145ffd6720bb36d21b0781fc32fd76d"
+  },
+  {
+    "layer": 62,
+    "input": "c",
+    "train": {
+      "AUROC": 0.929932885181445,
+      "AP": 0.6783826289908278
+    },
+    "val": {
+      "AUROC": 0.5875237208937305,
+      "AP": 0.20681104955951818
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.08334584534168243,
+    "objective": 0.2203165888786316,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "e220da46420a06cae4fa1e16da010b1d8f0a17acb99b450efc5f1fb9478e72bc"
+  },
+  {
+    "layer": 63,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9314707192225166,
+      "AP": 0.6846542053559367
+    },
+    "val": {
+      "AUROC": 0.5599792192457415,
+      "AP": 0.18860845034973206
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.027322882786393166,
+    "objective": 0.21797513961791992,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "701f4e29014d2872e7c47dac6d5da1568abfc5befcb2afddd02dd5f88bc36020"
+  },
+  {
+    "layer": 64,
+    "input": "c",
+    "train": {
+      "AUROC": 0.9370431361396439,
+      "AP": 0.7066591837339955
+    },
+    "val": {
+      "AUROC": 0.5597551623125617,
+      "AP": 0.1867845970279195
+    },
+    "iterations": 100,
+    "gradient_max_abs": 0.0012400232953950763,
+    "objective": 0.21069838106632233,
+    "normalization": "NONE",
+    "checkpoint_SHA256": "63e1ff56edaff50108a1950c73bbf9f09b35d82a8132c286f09b829e85094f20"
+  }
+]

@@ -1,6 +1,6 @@
 # Raw correction versus continuation probes
 
-PARTIAL_INDEPENDENTLY_ACCEPTED. No centering, standardization, L2 feature normalization or new backbone inference. Same raw-feature logistic objective for all three representations.
+COMPLETE_INDEPENDENTLY_ACCEPTED. No centering, standardization, L2 feature normalization or new backbone inference. Same raw-feature logistic objective for all three representations.
 
 | Configuration | Raw input |
 |---|---|
@@ -12,30 +12,33 @@ PARTIAL_INDEPENDENTLY_ACCEPTED. No centering, standardization, L2 feature normal
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| SAPLMA endpoint |  |  | 78.06 |  | 91.53 |
-| Streaming Step |  |  | 100.00 |  | 100.00 |
-| Streaming Prefix |  |  | 87.52 |  | 99.46 |
+| SAPLMA endpoint |  | 76.41 | 78.06 |  | 91.53 |
+| Streaming Step |  | 86.39 | 100.00 |  | 100.00 |
+| Streaming Prefix |  | 89.63 | 87.52 |  | 99.46 |
 
 ## VAL AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| SAPLMA endpoint |  |  | 58.02 |  | 61.81 |
-| Streaming Step |  |  | 55.26 |  | 66.41 |
-| Streaming Prefix |  |  | 59.24 |  | 73.32 |
+| SAPLMA endpoint |  | 58.94 | 58.02 |  | 61.81 |
+| Streaming Step |  | 57.03 | 55.26 |  | 66.41 |
+| Streaming Prefix |  | 60.02 | 59.24 |  | 73.32 |
 
 ## TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| SAPLMA endpoint |  |  | 52.73 |  | 59.78 |
-| Streaming Step |  |  | 54.85 |  | 59.59 |
-| Streaming Prefix |  |  | 65.04 |  | 64.09 |
+| SAPLMA endpoint |  | 49.07 | 52.73 |  | 59.78 |
+| Streaming Step |  | 51.27 | 54.85 |  | 59.59 |
+| Streaming Prefix |  | 50.74 | 65.04 |  | 64.09 |
 
 ## Selected layers and counts
 
 | Domain | Input | Layer | TRAIN positions | VAL positions | TEST positions | TEST corrections | TEST continuations | Iterations | Max abs gradient |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Science | last | 8 | 62558 | 19048 | 15709 | 2302 | 13407 | 100 | 0.02784 |
+| Science | e | 28 | 62558 | 19048 | 15709 | 2302 | 13407 | 100 | 0.005649 |
+| Science | c | 29 | 62558 | 19048 | 15709 | 2302 | 13407 | 100 | 0.1101 |
 | Logic | last | 1 | 3479 | 1151 | 1285 | 362 | 923 | 97 | 6.734e-05 |
 | Logic | e | 51 | 3479 | 1151 | 1285 | 362 | 923 | 100 | 0.00488 |
 | Logic | c | 1 | 3479 | 1151 | 1285 | 362 | 923 | 50 | 2.552e-07 |

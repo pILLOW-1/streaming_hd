@@ -17,7 +17,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | history_current_query_seed43_20261203 | Historical query over current-Step tokens; g1 residual only | Qwen Logic, Fact | COMPLETE_INDEPENDENT_CPU_ACCEPTED | [Results](history_current_query_seed43_20261203/result/RESULTS.md) |
 | causal_token_encoder_seed43_20261206 | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: Logic, Factuality, Science; all requested domains complete | [Results](causal_token_encoder_seed43_20261206/result/RESULTS.md) |
 | fixed_exponential_trajectory_batch_seed43_20261206 | Fixed exponential trajectory batch | Qwen Logic, Fact, Science | Accepted: Logic, Factuality, Science; all requested domains complete | [Results](fixed_exponential_trajectory_batch_seed43_20261206/result/RESULTS.md) |
-| correction_readout_raw_probe_seed43_20261206 | Raw endpoint/Step/Prefix correction probes; no normalization | Qwen Logic, Fact, Science | PARTIAL_INDEPENDENTLY_ACCEPTED | [Results](correction_readout_raw_probe_seed43_20261206/result/RESULTS.md) |
+| correction_readout_raw_probe_seed43_20261206 | Raw endpoint/Step/Prefix correction probes; no normalization | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENTLY_ACCEPTED | [Results](correction_readout_raw_probe_seed43_20261206/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 

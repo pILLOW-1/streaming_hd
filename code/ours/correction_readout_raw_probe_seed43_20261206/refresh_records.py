@@ -22,7 +22,7 @@ text+='Limits: adjacent correction event diagnosis, not all recovered-state posi
 (EXP/'result/RESULTS.md').write_text(text,encoding='utf-8')
 cfg=json.loads((SOURCE/'config.json').read_text());cfg['status']=status
 for p in [SOURCE/'config.json',EXP/'config.json']:p.write_text(json.dumps(cfg,indent=2)+'\n')
-readme=(EXP/'README.md').read_text(encoding='utf-8');marker='\n## Accepted numerical results\n';readme=readme.split(marker)[0];(EXP/'README.md').write_text(readme+marker+'\n'+text,encoding='utf-8')
+readme=(EXP/'README.md').read_text(encoding='utf-8');marker='\n## Accepted numerical results\n';readme=readme.split(marker)[0];readme=readme.replace('| Running; final metrics pending |','| Independently accepted |') if len(results)==3 else readme;(EXP/'README.md').write_text(readme+marker+'\n'+text,encoding='utf-8')
 files=[p for p in (EXP/'result').iterdir() if p.suffix in ['.json','.md'] and p.name!='index.json']
 (EXP/'result/index.json').write_text(json.dumps(dict(status=status,kind='diagnostic_not_baseline_detection',accepted_domains=list(results),pending_domains=[d for d in domains if d not in results],candidate_fits_per_domain=192,TEST_calls_per_domain=3,normalization='NONE',entries=[dict(file=p.name,SHA256=hashlib.sha256(p.read_bytes()).hexdigest())for p in sorted(files)]),indent=2)+'\n')
 print(json.dumps(dict(status=status,accepted=list(results))))

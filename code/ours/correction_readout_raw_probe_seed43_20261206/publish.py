@@ -5,6 +5,7 @@ SOURCE=Path(__file__).resolve().parent;WS=next(p for p in SOURCE.parents if (p/'
 sys.path.insert(0,str(WS/'tmp/autodl_control'));import readout_cetus as remote
 records={p.stem:json.loads(p.read_text())for p in (EXP/'result').glob('*.json')if p.stem in ['Science','Logic','Factuality']}
 assert records and all(v['status']=='INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED' for v in records.values())
+(SOURCE/'SOURCE_FREEZE.json').write_text(json.dumps({p.name:__import__('hashlib').sha256(p.read_bytes()).hexdigest()for p in SOURCE.glob('*.py')},indent=2)+'\n')
 payload={}
 for p in SOURCE.iterdir():
  if p.suffix in ['.py','.json']:payload['code/ours/'+IDENT+'/'+p.name]=p.read_text(encoding='utf-8')
