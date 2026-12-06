@@ -95,11 +95,13 @@
     "max_seconds": 3600,
     "close_immediately": true
   },
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.FixedExponentialBlocks256",
     "Factuality.FixedExponentialBlocks512",
     "Logic.FixedExponentialBlocks256",
-    "Logic.FixedExponentialBlocks512"
+    "Logic.FixedExponentialBlocks512",
+    "Science.FixedExponentialBlocks256",
+    "Science.FixedExponentialBlocks512"
   ]
 }

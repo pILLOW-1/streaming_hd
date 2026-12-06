@@ -4,8 +4,8 @@ Motivation: isolate fixed position counts while preserving contiguous within-tra
 
 | Configuration | Batch | Status |
 |---|---|---|
-| Fixed exponential blocks256 | Multiple contiguous trajectory blocks,256 positions total | 2/3 domains independently accepted |
-| Fixed exponential blocks512 | Multiple contiguous trajectory blocks,512 positions total | 2/3 domains independently accepted |
+| Fixed exponential blocks256 | Multiple contiguous trajectory blocks,256 positions total | 3/3 domains independently accepted |
+| Fixed exponential blocks512 | Multiple contiguous trajectory blocks,512 positions total | 3/3 domains independently accepted |
 
 | Training parameter | Value |
 |---|---|
@@ -21,6 +21,7 @@ Motivation: isolate fixed position counts while preserving contiguous within-tra
 Every epoch permutes trajectories and consumes their positions in chronological order. Chunks from different trajectories can share a batch; the last batch retains its valid shorter length. No repeats or drops. Fixed Prefix features retain all original visible history. Different update counts are recorded, not held constant. No source/feature deletion or volume expansion.
 
 
+
 ## Verified results
 
-[Results](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
+[Results](result/RESULTS.md). Status: COMPLETE_INDEPENDENTLY_ACCEPTED.
