@@ -16,7 +16,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | previous_state_uniform_prefix_seed43_20261202 | Previous-state conditioned with token-mean or Step-mean Prefix pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](previous_state_uniform_prefix_seed43_20261202/result/RESULTS.md) |
 | history_current_query_seed43_20261203 | Historical query over current-Step tokens; g1 residual only | Qwen Logic, Fact | COMPLETE_INDEPENDENT_CPU_ACCEPTED | [Results](history_current_query_seed43_20261203/result/RESULTS.md) |
 | causal_token_encoder_seed43_20261206 | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: Logic, Factuality, Science; all requested domains complete | [Results](causal_token_encoder_seed43_20261206/result/RESULTS.md) |
-| fixed_exponential_trajectory_batch_seed43_20261206 | Fixed exponential trajectory batch | Qwen Logic, Fact, Science | Accepted: Factuality; other cells pending | [Results](fixed_exponential_trajectory_batch_seed43_20261206/result/RESULTS.md) |
+| fixed_exponential_trajectory_batch_seed43_20261206 | Fixed exponential trajectory batch | Qwen Logic, Fact, Science | Accepted: Logic, Factuality; other cells pending | [Results](fixed_exponential_trajectory_batch_seed43_20261206/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -42,7 +42,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 91.17 |  | **90.36** |
 | Simple Streaming (history-conditioned current-Step query) |  |  | 91.17 |  | 90.19 |
 |Simple Streaming (causal token encoder64L1)||86.62|88.08||85.73|
-|Fixed exponential (trajectory batch)|||||90.11|
+|Fixed exponential (trajectory batch)|||91.18||90.11|
 
 ## Prefix TEST AUROC (%)
 
@@ -68,7 +68,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 83.82 |  | 89.38 |
 | Simple Streaming (history-conditioned current-Step query) |  |  | 85.00 |  | 90.06 |
 |Simple Streaming (causal token encoder64L1)||76.71|83.42||85.59|
-|Fixed exponential (trajectory batch)|||||89.14|
+|Fixed exponential (trajectory batch)|||85.03||89.14|
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

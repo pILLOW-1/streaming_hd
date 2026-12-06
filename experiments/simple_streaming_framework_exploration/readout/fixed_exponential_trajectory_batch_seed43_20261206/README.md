@@ -25,7 +25,7 @@ Motivation: isolate the batch-organization change in the causal token encoder co
 |Streaming|79.75||89.22|92.27|88.55|
 |Best baseline (saved reference)|79.75|86.34|90.28|92.27|88.55|
 |Simple Streaming (fixed exponential)|79.53||90.44|93.52|90.19|
-|Fixed exponential (trajectory batch)|||||90.11|
+|Fixed exponential (trajectory batch)|||91.18||90.11|
 
 ## Prefix TEST AUROC (%)
 
@@ -34,13 +34,13 @@ Motivation: isolate the batch-organization change in the causal token encoder co
 |Streaming|67.72||83.96|91.64|88.89|
 |Best baseline (saved reference)|67.72|73.98|83.96|91.64|89.05|
 |Simple Streaming (fixed exponential)|61.34||84.04|90.78|89.00|
-|Fixed exponential (trajectory batch)|||||89.14|
+|Fixed exponential (trajectory batch)|||85.03||89.14|
 
 ## A_pre / A_post
 
 |Domain|Selected layer|Step A_pre|Step A_post|Prefix A_pre|Prefix A_post|
 |---|---|---|---|---|---|
-|Logic||||||
+|Logic|47|93.26|86.53|93.69|53.25|
 |Factuality|47|93.14|87.35|93.97|69.72|
 |Science||||||
 
@@ -52,7 +52,7 @@ Complete trajectories deliberately allow variable batch size and fewer optimizer
 
 |Domain|TRAIN trajectories|TRAIN positions|Original position-batch updates/epoch|Trajectory-batch updates/epoch|Mean positions/batch|
 |---|---:|---:|---:|---:|---:|
-|Logic|600|28956|114|96-99|292.5-301.6|
+|Logic|47|93.26|86.53|93.69|53.25|
 |Factuality|47|93.14|87.35|93.97|69.72|
 |Science|652|117857|461|201-207|569.4-586.4|
 

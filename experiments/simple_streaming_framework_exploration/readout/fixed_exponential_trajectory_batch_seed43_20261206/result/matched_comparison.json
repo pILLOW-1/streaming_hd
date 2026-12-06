@@ -2,6 +2,68 @@
   "status": "SAVED_ACCEPTED_RECORD_COMPARISON",
   "rows": [
     {
+      "domain": "Logic",
+      "level": "step",
+      "trajectory_batch": {
+        "AUROC": 0.9118073239119329,
+        "A_pre": 0.9326141786195862,
+        "A_post": 0.8652900457919086,
+        "r": 0.3090549233052944
+      },
+      "position_batch": {
+        "AUROC": 0.9043747963456874,
+        "A_pre": 0.9334455848139117,
+        "A_post": 0.8393820825816327
+      },
+      "causal_encoder_trajectory_batch": {
+        "AUROC": 0.8807838830491225,
+        "A_pre": 0.9051835963790748,
+        "A_post": 0.826234155713315,
+        "r": 0.3090549233052944
+      },
+      "delta_trajectory_minus_position": {
+        "AUROC": 0.0074325275662454615,
+        "A_pre": -0.0008314061943255346,
+        "A_post": 0.025907963210275886
+      },
+      "delta_causal_minus_matched_linear": {
+        "AUROC": -0.031023440862810392,
+        "A_pre": -0.027430582240511425,
+        "A_post": -0.03905589007859356
+      }
+    },
+    {
+      "domain": "Logic",
+      "level": "prefix",
+      "trajectory_batch": {
+        "AUROC": 0.8502548674759823,
+        "A_pre": 0.9369041797130535,
+        "A_post": 0.5324647544213474,
+        "r": 0.2142454637664826
+      },
+      "position_batch": {
+        "AUROC": 0.8404362003723722,
+        "A_pre": 0.9288465406168691,
+        "A_post": 0.516187440675038
+      },
+      "causal_encoder_trajectory_batch": {
+        "AUROC": 0.8341791487338969,
+        "A_pre": 0.915333606434171,
+        "A_post": 0.5365416531598246,
+        "r": 0.2142454637664826
+      },
+      "delta_trajectory_minus_position": {
+        "AUROC": 0.009818667103610124,
+        "A_pre": 0.008057639096184399,
+        "A_post": 0.016277313746309474
+      },
+      "delta_causal_minus_matched_linear": {
+        "AUROC": -0.016075718742085465,
+        "A_pre": -0.021570573278882454,
+        "A_post": 0.004076898738477164
+      }
+    },
+    {
       "domain": "Factuality",
       "level": "step",
       "trajectory_batch": {
