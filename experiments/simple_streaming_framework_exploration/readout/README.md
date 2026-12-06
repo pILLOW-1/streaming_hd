@@ -15,7 +15,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | prefix_adapter_residual_seed43_20261201 | Prefix-only rank64 token adapter and residual readout; original Step pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](prefix_adapter_residual_seed43_20261201/result/RESULTS.md) |
 | previous_state_uniform_prefix_seed43_20261202 | Previous-state conditioned with token-mean or Step-mean Prefix pooling | Qwen Logic, Fact | Accepted: Factuality, Logic | [Results](previous_state_uniform_prefix_seed43_20261202/result/RESULTS.md) |
 | history_current_query_seed43_20261203 | Historical query over current-Step tokens; g1 residual only | Qwen Logic, Fact | COMPLETE_INDEPENDENT_CPU_ACCEPTED | [Results](history_current_query_seed43_20261203/result/RESULTS.md) |
-| causal_token_encoder_seed43_20261206 | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: Logic, Factuality; other cells pending | [Results](causal_token_encoder_seed43_20261206/result/RESULTS.md) |
+| causal_token_encoder_seed43_20261206 | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: Logic, Factuality; Science stopped at62/64, no TEST | [Results](causal_token_encoder_seed43_20261206/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 

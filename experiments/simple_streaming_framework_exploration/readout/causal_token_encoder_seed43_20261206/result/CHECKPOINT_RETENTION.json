@@ -1,0 +1,62 @@
+{
+  "status": "CHECKPOINTS_PRESENT_COMPLETE_ZIP_FOOTERS",
+  "volume": "okw90e3tfg",
+  "rows": [
+    {
+      "layer": 62,
+      "files": {
+        "DONE.json": {
+          "exists": false
+        },
+        "mid_epoch.pt": {
+          "bytes": 4358257,
+          "modified": "2026-12-06T01:37:00+00:00",
+          "complete_zip_footer": true
+        },
+        "resume.pt": {
+          "bytes": 4353701,
+          "modified": "2026-12-06T01:36:55+00:00",
+          "complete_zip_footer": true
+        },
+        "best.pt": {
+          "bytes": 1448183,
+          "modified": "2026-12-06T01:36:07+00:00",
+          "complete_zip_footer": true
+        },
+        "PROGRESS.json": {
+          "bytes": 346,
+          "modified": "2026-12-06T01:36:55+00:00",
+          "epoch": 14
+        }
+      }
+    },
+    {
+      "layer": 64,
+      "files": {
+        "DONE.json": {
+          "exists": false
+        },
+        "mid_epoch.pt": {
+          "exists": false
+        },
+        "resume.pt": {
+          "bytes": 4353701,
+          "modified": "2026-12-06T01:37:01+00:00",
+          "complete_zip_footer": true
+        },
+        "best.pt": {
+          "bytes": 1448183,
+          "modified": "2026-12-06T01:36:42+00:00",
+          "complete_zip_footer": true
+        },
+        "PROGRESS.json": {
+          "bytes": 344,
+          "modified": "2026-12-06T01:37:01+00:00",
+          "epoch": 11
+        }
+      }
+    }
+  ],
+  "method": "HEAD and <=4096-byte ZIP tail only; no model replay, no full weights export, no credential export",
+  "full_payload_SHA_recheck": false
+}

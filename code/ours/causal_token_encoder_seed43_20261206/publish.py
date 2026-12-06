@@ -44,9 +44,10 @@ def put_row(text,heading,row,needle):
 for level,title in [('step','Step'),('prefix','Prefix')]:
  values=['' if d not in results else format(results[d]['metrics'][level]['AUROC']*100,'.2f') for d in domains]
  text=put_row(text,'## '+title+' TEST AUROC','|'+method+'|'+'|'.join(values)+'|',method)
-completed=', '.join(results);entry='| '+ident+' | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: '+completed+'; other cells pending | [Results]('+ident+'/result/RESULTS.md) |'
+completed=', '.join(results);run_index=json.loads((work/rel/'result/index.json').read_text());tail='; Science stopped at62/64, no TEST' if run_index.get('run_state')=='STOPPED_AT_APPROVED_ONE_HOUR_CAP' else '; other cells pending';entry='| '+ident+' | Causal token encoder64L1 | Qwen Logic, Fact, Science | Accepted: '+completed+tail+' | [Results]('+ident+'/result/RESULTS.md) |'
 text=put_row(text,'# Simple Streaming: readout exploration',entry,'| '+ident+' |');path.write_text(text)
 entry=dict(id=ident,configuration=method,models=['Qwen3.8-27B'],domains=list(results),requested_domains=['Logic','Factuality','Science'],pending_domains=[d for d in ['Logic','Factuality','Science'] if d not in results],status='COMPLETE_INDEPENDENTLY_ACCEPTED' if len(results)==3 else 'PARTIAL_INDEPENDENTLY_ACCEPTED',result_index=ident+'/result/index.json',source='code/ours/'+ident,matched_control='saved fixed exponential; no refit',TEST_model_replayed=False)
+if run_index.get('run_state'):entry.update(run_state=run_index['run_state'],pending_details=run_index.get('pending_details',{}))
 for filename,prefix in [(readout/'index.json',''),(work/'experiments/simple_streaming_framework_exploration/index.json','readout/')]:
  v=json.loads(filename.read_text());rows=v['entries'];new=dict(entry)
  if prefix:new['result_index']=prefix+new['result_index']
@@ -72,15 +73,19 @@ execute('add','--','code/ours/'+ident,rel,'experiments/simple_streaming_framewor
 files=git('diff','--cached','--name-only',cwd=work).splitlines();assert files
 assert all(f.startswith(('code/ours/'+ident+'/',rel+'/')) or f in ['experiments/simple_streaming_framework_exploration/readout/README.md','experiments/simple_streaming_framework_exploration/readout/index.json','experiments/simple_streaming_framework_exploration/index.json'] for f in files)
 assert not any(any(part in ['runtime','checkpoints','logs'] for part in Path(f).parts) for f in files)
-execute('commit','-m','Publish Qwen '+', '.join(results)+' causal token encoder64L1 results and frozen source',cwd=work);commit=git('rev-parse','HEAD',cwd=work)
+message='Record Qwen causal encoder one-hour stop, Science62/64 checkpoints and safe pod cleanup' if run_index.get('run_state')=='STOPPED_AT_APPROVED_ONE_HOUR_CAP' else 'Publish Qwen '+', '.join(results)+' causal token encoder64L1 results and frozen source'
+execute('commit','-m',message,cwd=work);commit=git('rev-parse','HEAD',cwd=work)
 execute('push','origin','HEAD:main',cwd=work)
 execute('fetch','origin','main');execute('merge','--ff-only','origin/main');assert git('rev-parse','HEAD')==git('rev-parse','origin/main')==git('ls-remote','origin','refs/heads/main').split()[0]==commit
 code_root=private/'workspaces/streaming_hd/ours'/ident;code_root.mkdir(parents=True,exist_ok=True)
 for name,text in bundle['files'].items():
  if name.startswith('code/ours/'+ident+'/'):
   p=code_root/Path(name).name
-  if p.exists():assert p.read_text()==text,'Do not overwrite distinct private source'
-  else:p.write_text(text)
+  if p.exists() and p.read_text()!=text:
+   original=git('show','7f3d3091fc55e3ceddd254b81137d8c0f3ca33c0:'+name)
+   assert p.read_text().strip()==original.strip(),'Do not overwrite distinct private source'
+   history=code_root/'.history';history.mkdir(exist_ok=True);backup=history/(p.name+'.'+hashlib.sha256(p.read_bytes()).hexdigest());backup.write_bytes(p.read_bytes());p.write_text(text)
+  elif not p.exists():p.write_text(text)
 receipt=dict(status='PUBLISHED_CANONICAL_REMOTE_AGREE',commit=commit,accepted_domains=list(results),files=files,canonical_unrelated_status=git('status','--porcelain'),worktree=str(work),normal_git=True)
 report=private/'experiments/streaming_hd/runs'/ident/'reports';report.mkdir(parents=True,exist_ok=True);(report/('PUBLICATION_'+commit+'.json')).write_text(json.dumps(receipt,indent=2));print(json.dumps(receipt))
 '''.replace('__BUNDLE__',repr(bundle))

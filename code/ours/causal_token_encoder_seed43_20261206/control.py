@@ -24,15 +24,16 @@ def close(slot):
     rows=api.safe_pods(api.call(['pod','list','--all']));matches=[r for r in rows if r['id']==ident]
     if matches:
         assert matches[0]['name']==name
-        api.call(['pod','stop',ident]);api.call(['pod','delete',ident])
+        if matches[0].get('desiredStatus') not in ['EXITED','STOPPED']:api.call(['pod','stop',ident])
+        api.call(['pod','delete',ident])
     write(STATE/f'CLOSED_{slot}.json',dict(id=ident,time=time.time(),network_volume_retained=True))
 def guard():
     import msvcrt
     lock=(STATE/'guard.lock').open('a+b');lock.write(b'0');lock.flush();lock.seek(0);msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
     budget=json.loads((STATE/'BUDGET.json').read_text())
-    while time.time()<budget['deadline']-25:
+    while time.time()<budget['deadline']-10:
         if budget['deadline']-time.time()<100:
-            time.sleep(min(2,max(.1,budget['deadline']-25-time.time())));continue
+            time.sleep(min(1,max(.1,budget['deadline']-10-time.time())));continue
         for slot in range(4):
             if (STATE/f'POD_{slot}.json').exists() and not (STATE/f'CLOSED_{slot}.json').exists():
                 try:
@@ -41,11 +42,15 @@ def guard():
                     if progress['complete']:close(slot)
                 except Exception as e:write(STATE/f'GUARD_STATUS_{slot}.json',dict(time=time.time(),error=str(e)[:600]))
         time.sleep(10)
-    for slot in range(4):
-        if (STATE/f'POD_{slot}.json').exists() and 'id' in json.loads((STATE/f'POD_{slot}.json').read_text()):
-            for attempt in range(3):
-                try:close(slot);break
-                except Exception as e:write(STATE/f'CLOSE_ERROR_{slot}.json',dict(time=time.time(),error=str(e)[:600]));time.sleep(3)
+    from concurrent.futures import ThreadPoolExecutor
+    owned=[slot for slot in range(4) if (STATE/f'POD_{slot}.json').exists() and 'id' in json.loads((STATE/f'POD_{slot}.json').read_text()) and not (STATE/f'CLOSED_{slot}.json').exists()]
+    def stop_owned(slot):
+        data=json.loads((STATE/f'POD_{slot}.json').read_text());assert data['name']==f'qwen-causal64-20261206-{slot}'
+        api.call(['pod','stop',data['id']],timeout=15)
+        write(STATE/f'STOPPED_{slot}.json',dict(id=data['id'],time=time.time()))
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results=list(pool.map(stop_owned,owned))
+    with ThreadPoolExecutor(max_workers=4) as pool:list(pool.map(close,owned))
     rows=api.safe_pods(api.call(['pod','list','--all']));ids={json.loads(p.read_text()).get('id') for p in STATE.glob('POD_*.json')}
     write(STATE/'DEADLINE_CLOSEOUT.json',dict(time=time.time(),remaining=[r['id'] for r in rows if r['id'] in ids],partial_state_retained_on_existing_volume=True))
 def create(slot):

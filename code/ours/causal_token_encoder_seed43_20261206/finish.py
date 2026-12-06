@@ -30,5 +30,5 @@ print(json.dumps(out))'''
             c.command(slot,"from pathlib import Path;Path("+repr(c.RUN+'/reports/ALL_ACCEPTED_AND_RETURNED.json')+").write_text('{}')")
             c.write(state/'ALL_ACCEPTED_AND_RETURNED.json',dict(time=time.time(),domains=sorted(returned)));break
     except Exception as e:c.write(state/'FINISH_STATUS.json',dict(time=time.time(),error=str(e)[-2000:]))
-    time.sleep(20)
+    time.sleep(1 if budget['deadline']-time.time()<150 else 20)
 c.write(state/'FINISH_EXIT.json',dict(time=time.time(),returned=sorted(returned),deadline=budget['deadline']))

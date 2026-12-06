@@ -386,7 +386,20 @@
       "result_index": "readout/causal_token_encoder_seed43_20261206/result/index.json",
       "source": "code/ours/causal_token_encoder_seed43_20261206",
       "matched_control": "saved fixed exponential; no refit",
-      "TEST_model_replayed": false
+      "TEST_model_replayed": false,
+      "run_state": "STOPPED_AT_APPROVED_ONE_HOUR_CAP",
+      "pending_details": {
+        "Science": {
+          "completed_candidates": 62,
+          "total_candidates": 64,
+          "incomplete_layers": [
+            62,
+            64
+          ],
+          "TEST_started": false,
+          "resume_requires_new_compute_authorization": true
+        }
+      }
     }
   ],
   "structure_index": "structure/index.json",

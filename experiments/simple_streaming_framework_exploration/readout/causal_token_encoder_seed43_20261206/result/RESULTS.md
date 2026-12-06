@@ -46,4 +46,12 @@ FP32 master weights, BF16 autocast. Full reasoning-token prefixes include origin
 |Factuality|47|88.84|82.92|89.96|68.00|
 |Science||||||
 
-A_pre/A_post use the complete fixed positive pool; strictly earlier retained Prefix=1 defines post for both tasks. Missing/unaccepted cells remain empty. Two-domain/single-seed point estimates do not establish a recovery mechanism or generalization benefit. Additional independent model replay is waived by direct human instruction, not marked PASS.
+A_pre/A_post use the complete fixed positive pool; strictly earlier retained Prefix=1 defines post for both tasks. Missing/unaccepted cells remain empty. Single-seed point estimates do not establish a recovery mechanism or generalization benefit. Additional independent model replay is waived by direct human instruction, not marked PASS.
+
+## Approved time-cap closeout
+
+The four GPUs stopped before the original one-hour deadline and all four instances were deleted; the existing feature volume is retained. Logic and Fact each completed all64 independent candidates, one frozen TEST, and saved-only independent acceptance. Science completed62/64 candidates; layers62 and64 remain incomplete, so no Science TEST was started and all Science result cells remain empty.
+
+After shutdown, the existing task-scoped S3 environment independently confirmed layer62 mid-epoch15/full epoch14 checkpoints and layer64 full epoch11 checkpoint are present with complete ZIP footers. Only metadata and at most4KiB archive tails were read; full payload SHA was not rechecked and no weights were exported. The checkpoint payload is designed to retain model, Adam, epoch/permutation position and CPU/CUDA/order RNG; no new compute is authorized by this record.
+
+Container disk capacity was100GB. The final input implementation loads each candidate layer once into host RAM and reuses it across epochs; Science initial loading measured about48–61seconds and single-fit epochs about6–9seconds. Four-thread loading and cache-aware admission were used. Disk occupancy itself is not a throughput target.
