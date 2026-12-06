@@ -31,7 +31,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
 | Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
 | Simple Streaming (fixed exponential) | 79.53 |  | 90.44 | **93.52** | 90.19 |
-| Simple Streaming (previous-state conditioned) |  |  | 91.19 | **93.52** | **90.36** |
+| Simple Streaming (previous-state conditioned) | **79.85** | 85.35 | 91.19 | **93.52** | **90.36** |
 | Simple Streaming (relation readout r64 k4) |  |  | **91.55** |  | 90.08 |
 | Simple Streaming (c + relation readout r16 k4) |  |  | 89.54 |  | 90.19 |
 | Simple Streaming (learnable Step aggregation) |  |  | 90.44 |  | 89.09 |
@@ -59,7 +59,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
 | Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | 89.05 |
 | Simple Streaming (fixed exponential) | 61.34 |  | 84.04 | 90.78 | 89.00 |
-| Simple Streaming (previous-state conditioned) |  |  | 84.88 | 90.49 | **89.77** |
+| Simple Streaming (previous-state conditioned) | 61.61 | 75.82 | 84.88 | 90.49 | **89.77** |
 | Simple Streaming (relation readout r64 k4) |  |  | 81.98 |  | 89.66 |
 | Simple Streaming (c + relation readout r16 k4) |  |  | 80.89 |  | 88.77 |
 | Simple Streaming (learnable Step aggregation) |  |  | 83.52 |  | 89.59 |
