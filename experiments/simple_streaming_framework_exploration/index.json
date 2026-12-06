@@ -460,6 +460,30 @@
       "normalization": "NONE",
       "TEST_model_replayed": false,
       "TEST_evaluations": 0
+    },
+    {
+      "id": "correction_probe_pca_seed43_20261206",
+      "kind": "diagnostic",
+      "configuration": "TRAIN-only PCA32/128/512 at nine fixed correction-probe layers",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Logic",
+        "Factuality",
+        "Science"
+      ],
+      "requested_domains": [
+        "Logic",
+        "Factuality",
+        "Science"
+      ],
+      "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+      "result_index": "readout/correction_probe_pca_seed43_20261206/result/index.json",
+      "source": "code/ours/correction_probe_pca_seed43_20261206",
+      "normalization": "TRAIN PCA mean; no scaling or whitening",
+      "TEST_model_replayed": false,
+      "TEST_evaluations": 0
     }
   ],
   "structure_index": "structure/index.json",

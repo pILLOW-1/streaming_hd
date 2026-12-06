@@ -19,6 +19,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | fixed_exponential_trajectory_batch_seed43_20261206 | Fixed exponential trajectory batch | Qwen Logic, Fact, Science | Accepted: Logic, Factuality, Science; all requested domains complete | [Results](fixed_exponential_trajectory_batch_seed43_20261206/result/RESULTS.md) |
 | correction_readout_raw_probe_seed43_20261206 | Raw endpoint/Step/Prefix correction probes; no normalization | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENTLY_ACCEPTED | [Results](correction_readout_raw_probe_seed43_20261206/result/RESULTS.md) |
 | correction_probe_iteration_curves_seed43_20261206 | Nine fixed raw correction probes; TRAIN/VAL iteration curves, no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_probe_iteration_curves_seed43_20261206/result/RESULTS.md) |
+| correction_probe_pca_seed43_20261206 | TRAIN-only PCA32/128/512 correction probes; no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_probe_pca_seed43_20261206/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 

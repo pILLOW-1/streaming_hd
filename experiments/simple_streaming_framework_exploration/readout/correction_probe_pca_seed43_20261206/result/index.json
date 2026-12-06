@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "tasks": 27,
+  "fixed_readouts": 9,
+  "PCA_dimensions": [
+    32,
+    128,
+    512
+  ],
+  "TEST_evaluations": 0,
+  "minutes_until_GPU_deletion": 11.510205046335857,
+  "result": "RESULTS.md",
+  "summary": "SUMMARY.json",
+  "figures": [
+    "figures/val_auroc.png",
+    "figures/train_bce.png"
+  ],
+  "account_pods_after_close": []
+}
