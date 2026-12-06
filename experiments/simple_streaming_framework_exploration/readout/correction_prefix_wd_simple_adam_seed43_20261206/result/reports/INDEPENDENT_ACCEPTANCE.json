@@ -1,0 +1,399 @@
+{
+  "status": "INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED",
+  "tasks": [
+    {
+      "task": {
+        "domain": "Logic",
+        "layer": 1,
+        "arm": "WD1e-4"
+      },
+      "weight_decay": 0.0001,
+      "epochs": 33,
+      "optimizer_updates": 462,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 33,
+        "epoch": 33,
+        "optimizer_updates": 462,
+        "TRAIN_BCE": 0.437505251290067,
+        "TRAIN_objective": 0.44206347165384785,
+        "TRAIN_AUROC": 0.8605836537513556,
+        "VAL_AUROC": 0.5969885605723755,
+        "VAL_AP": 0.33063891281315366,
+        "elapsed_seconds": 16.269688606262207
+      },
+      "best_VAL": {
+        "iteration": 23,
+        "epoch": 23,
+        "optimizer_updates": 322,
+        "TRAIN_BCE": 0.45028329185075405,
+        "TRAIN_objective": 0.4526961274933098,
+        "TRAIN_AUROC": 0.8547936727025753,
+        "VAL_AUROC": 0.5993977121144751,
+        "VAL_AP": 0.330618697827322,
+        "elapsed_seconds": 11.589787483215332
+      },
+      "curve_SHA256": "a30c819e07a3969915c399df4e23f0af5ef9eda5733409f63b385af8c6364bde",
+      "batch_curve_SHA256": "b2e38180d0680a38c6d1c25a7a9f060fb08f0447d6fdd53b1533810c608773ee",
+      "checkpoint_SHA256": "4efa5e55ffdda03abb2ba55df86580645e1992b8041486c5d51e82bb7efb6d9c",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Logic/WD1e-4/CURVE.json",
+      "TRAIN_positions": 3479,
+      "VAL_positions": 1151
+    },
+    {
+      "task": {
+        "domain": "Logic",
+        "layer": 1,
+        "arm": "WD1e-3"
+      },
+      "weight_decay": 0.001,
+      "epochs": 74,
+      "optimizer_updates": 1036,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 74,
+        "epoch": 74,
+        "optimizer_updates": 1036,
+        "TRAIN_BCE": 0.4504294382560315,
+        "TRAIN_objective": 0.4630365761768321,
+        "TRAIN_AUROC": 0.8540821803761762,
+        "VAL_AUROC": 0.6195723351792716,
+        "VAL_AP": 0.3613076068671368,
+        "elapsed_seconds": 47.75514578819275
+      },
+      "best_VAL": {
+        "iteration": 64,
+        "epoch": 64,
+        "optimizer_updates": 896,
+        "TRAIN_BCE": 0.4511319064630108,
+        "TRAIN_objective": 0.4633251677739347,
+        "TRAIN_AUROC": 0.8530891583686616,
+        "VAL_AUROC": 0.6210356117870569,
+        "VAL_AP": 0.3605686138589731,
+        "elapsed_seconds": 40.631858348846436
+      },
+      "curve_SHA256": "e7207434b949bd61586d2c5730911666f1c90ed7842e2bf79cf12b9d1627db43",
+      "batch_curve_SHA256": "dd75a256d662654e905ec897404bc8f94fa0236dc350a9d3f238647604e64c7b",
+      "checkpoint_SHA256": "7e4c30e7ba97fed182eec8d7569d01fa2c7dd51d4f636a8269a2ebbf72aae0a4",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Logic/WD1e-3/CURVE.json",
+      "TRAIN_positions": 3479,
+      "VAL_positions": 1151
+    },
+    {
+      "task": {
+        "domain": "Logic",
+        "layer": 1,
+        "arm": "WD1e-2"
+      },
+      "weight_decay": 0.01,
+      "epochs": 33,
+      "optimizer_updates": 462,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 33,
+        "epoch": 33,
+        "optimizer_updates": 462,
+        "TRAIN_BCE": 0.4753127483039934,
+        "TRAIN_objective": 0.47751448330877605,
+        "TRAIN_AUROC": 0.7782359481634844,
+        "VAL_AUROC": 0.6247867739197219,
+        "VAL_AP": 0.3512025930454954,
+        "elapsed_seconds": 22.30648183822632
+      },
+      "best_VAL": {
+        "iteration": 23,
+        "epoch": 23,
+        "optimizer_updates": 322,
+        "TRAIN_BCE": 0.475525272915136,
+        "TRAIN_objective": 0.47823593407217035,
+        "TRAIN_AUROC": 0.7654085466714866,
+        "VAL_AUROC": 0.6331076438012854,
+        "VAL_AP": 0.35553289718691516,
+        "elapsed_seconds": 16.48915147781372
+      },
+      "curve_SHA256": "12d46d8037f492413c058a99748e0c83ca675993a2f23f8668e1a4c2f14561d4",
+      "batch_curve_SHA256": "6f0d18b7ae6487253ba099cfec9ad5e0232a9a177cc0a6fcc9ebf1b39a0e7e8d",
+      "checkpoint_SHA256": "8f126f1fbc3005e3c826202dae3253b8fb574d7e478ad1f50b999778ad71b183",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Logic/WD1e-2/CURVE.json",
+      "TRAIN_positions": 3479,
+      "VAL_positions": 1151
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "layer": 39,
+        "arm": "WD1e-4"
+      },
+      "weight_decay": 0.0001,
+      "epochs": 37,
+      "optimizer_updates": 740,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 37,
+        "epoch": 37,
+        "optimizer_updates": 740,
+        "TRAIN_BCE": 0.10895473464576401,
+        "TRAIN_objective": 0.10958405055149317,
+        "TRAIN_AUROC": 0.9716619119605344,
+        "VAL_AUROC": 0.6884866830632108,
+        "VAL_AP": 0.1663857015530864,
+        "elapsed_seconds": 22.783958673477173
+      },
+      "best_VAL": {
+        "iteration": 27,
+        "epoch": 27,
+        "optimizer_updates": 540,
+        "TRAIN_BCE": 0.11501971426775758,
+        "TRAIN_objective": 0.11547582164364262,
+        "TRAIN_AUROC": 0.9680040659845796,
+        "VAL_AUROC": 0.691736562191251,
+        "VAL_AP": 0.1739652709690879,
+        "elapsed_seconds": 16.47163677215576
+      },
+      "curve_SHA256": "264d17e65c3f50a0f4938c63adfad3627fbfcd49cab7d7a00c73df5434ff3609",
+      "batch_curve_SHA256": "64a163a4afd122e615086f6ceb15b2a1232620d5f2bbb39b6221053283c3250f",
+      "checkpoint_SHA256": "36ec544add8f4831e48ad64cc7f2e80e04be3eced0c292cd58da2215afc89f9f",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Factuality/WD1e-4/CURVE.json",
+      "TRAIN_positions": 5098,
+      "VAL_positions": 1672
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "layer": 39,
+        "arm": "WD1e-3"
+      },
+      "weight_decay": 0.001,
+      "epochs": 37,
+      "optimizer_updates": 740,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 37,
+        "epoch": 37,
+        "optimizer_updates": 740,
+        "TRAIN_BCE": 0.11105468242253126,
+        "TRAIN_objective": 0.11647955420130901,
+        "TRAIN_AUROC": 0.9709273809467395,
+        "VAL_AUROC": 0.6869731559143175,
+        "VAL_AP": 0.16507576987380287,
+        "elapsed_seconds": 26.703536987304688
+      },
+      "best_VAL": {
+        "iteration": 27,
+        "epoch": 27,
+        "optimizer_updates": 540,
+        "TRAIN_BCE": 0.11648457799664627,
+        "TRAIN_objective": 0.12059587257676774,
+        "TRAIN_AUROC": 0.9675272131893337,
+        "VAL_AUROC": 0.6909713901326437,
+        "VAL_AP": 0.17320863978244938,
+        "elapsed_seconds": 16.43584179878235
+      },
+      "curve_SHA256": "6988c829d3a73518c447b6c8bcc53ebca0593c82b8989ffbdf5f9f801c791f9e",
+      "batch_curve_SHA256": "9699c6275f90ff5238d97b1f42aeb4bc06fdd3f8eef71817b7c44eb795938ea3",
+      "checkpoint_SHA256": "4e8c0278a30439d03f4a330029a8c2fdb94a5acc27ba7b122224223968578381",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Factuality/WD1e-3/CURVE.json",
+      "TRAIN_positions": 5098,
+      "VAL_positions": 1672
+    },
+    {
+      "task": {
+        "domain": "Factuality",
+        "layer": 39,
+        "arm": "WD1e-2"
+      },
+      "weight_decay": 0.01,
+      "epochs": 37,
+      "optimizer_updates": 740,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 37,
+        "epoch": 37,
+        "optimizer_updates": 740,
+        "TRAIN_BCE": 0.12869882499718602,
+        "TRAIN_objective": 0.14890743018251174,
+        "TRAIN_AUROC": 0.9635175031632223,
+        "VAL_AUROC": 0.6773748712450862,
+        "VAL_AP": 0.1588035237765298,
+        "elapsed_seconds": 31.46703815460205
+      },
+      "best_VAL": {
+        "iteration": 27,
+        "epoch": 27,
+        "optimizer_updates": 540,
+        "TRAIN_BCE": 0.12980093967021114,
+        "TRAIN_objective": 0.14856908765487625,
+        "TRAIN_AUROC": 0.962151512423052,
+        "VAL_AUROC": 0.6823274684156314,
+        "VAL_AP": 0.16585184771119865,
+        "elapsed_seconds": 24.292428493499756
+      },
+      "curve_SHA256": "e7c9472df8a2b19de7af988529d62208e3a5278ba3e8ffe0591018dc660aaba5",
+      "batch_curve_SHA256": "06437ba72710473b75684fb7ca577036ecfc6c46988a23dcfec52e5b3002add1",
+      "checkpoint_SHA256": "d8fbd7d1d13b2eb233dee2543daab9137d36f5919d9329bc0d21a61928e46f2a",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Factuality/WD1e-2/CURVE.json",
+      "TRAIN_positions": 5098,
+      "VAL_positions": 1672
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "layer": 29,
+        "arm": "WD1e-4"
+      },
+      "weight_decay": 0.0001,
+      "epochs": 11,
+      "optimizer_updates": 2695,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 11,
+        "epoch": 11,
+        "optimizer_updates": 2695,
+        "TRAIN_BCE": 0.26305564380879476,
+        "TRAIN_objective": 0.2669456325636016,
+        "TRAIN_AUROC": 0.8982939047043742,
+        "VAL_AUROC": 0.5947507351390582,
+        "VAL_AP": 0.20923656947736452,
+        "elapsed_seconds": 55.054155349731445
+      },
+      "best_VAL": {
+        "iteration": 1,
+        "epoch": 1,
+        "optimizer_updates": 245,
+        "TRAIN_BCE": 0.333315262754474,
+        "TRAIN_objective": 0.3335622597489601,
+        "TRAIN_AUROC": 0.8052368554897705,
+        "VAL_AUROC": 0.6126709405221225,
+        "VAL_AP": 0.22444274201792597,
+        "elapsed_seconds": 4.668388843536377
+      },
+      "curve_SHA256": "a9a47847e1c28c090f6890a37b17315e372202114e521f351338f49c2ba65c56",
+      "batch_curve_SHA256": "61ced905a9a3623c2170ee7d5b718f3840bbb4bc4a1ae1f81833307641cb8114",
+      "checkpoint_SHA256": "6f1e532a2e8eaed860497455a6b14823fdd1a849891f8b472a1ed02014f209e7",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Science/WD1e-4/CURVE.json",
+      "TRAIN_positions": 62558,
+      "VAL_positions": 19048
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "layer": 29,
+        "arm": "WD1e-3"
+      },
+      "weight_decay": 0.001,
+      "epochs": 11,
+      "optimizer_updates": 2695,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 11,
+        "epoch": 11,
+        "optimizer_updates": 2695,
+        "TRAIN_BCE": 0.27725962511618063,
+        "TRAIN_objective": 0.2960693102693397,
+        "TRAIN_AUROC": 0.8877397263835802,
+        "VAL_AUROC": 0.5983431691338433,
+        "VAL_AP": 0.2184501204858583,
+        "elapsed_seconds": 57.603145122528076
+      },
+      "best_VAL": {
+        "iteration": 1,
+        "epoch": 1,
+        "optimizer_updates": 245,
+        "TRAIN_BCE": 0.3343323265067865,
+        "TRAIN_objective": 0.3366348793371671,
+        "TRAIN_AUROC": 0.8038091424724766,
+        "VAL_AUROC": 0.6133270393214949,
+        "VAL_AP": 0.2248581377066251,
+        "elapsed_seconds": 5.13348650932312
+      },
+      "curve_SHA256": "c117c7798d167a8605d000931df5fad9d74d982b8de61573fb2be8109259291a",
+      "batch_curve_SHA256": "c9c7cfd812ba3c3c686f33d7de7a8889b965d328f64dbe50097e9bffc56358ab",
+      "checkpoint_SHA256": "309012780d52ef6cc07630d6cbf5eb20c72e5983a037504958422ec481cbda44",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Science/WD1e-3/CURVE.json",
+      "TRAIN_positions": 62558,
+      "VAL_positions": 19048
+    },
+    {
+      "task": {
+        "domain": "Science",
+        "layer": 29,
+        "arm": "WD1e-2"
+      },
+      "weight_decay": 0.01,
+      "epochs": 11,
+      "optimizer_updates": 2695,
+      "stop_reason": "VAL_patience10",
+      "last": {
+        "iteration": 11,
+        "epoch": 11,
+        "optimizer_updates": 2695,
+        "TRAIN_BCE": 0.3264478970506646,
+        "TRAIN_objective": 0.34786830270559976,
+        "TRAIN_AUROC": 0.8280756009767118,
+        "VAL_AUROC": 0.6135296704831754,
+        "VAL_AP": 0.24863453756081244,
+        "elapsed_seconds": 55.79421901702881
+      },
+      "best_VAL": {
+        "iteration": 1,
+        "epoch": 1,
+        "optimizer_updates": 245,
+        "TRAIN_BCE": 0.3436298596581664,
+        "TRAIN_objective": 0.35613817178632323,
+        "TRAIN_AUROC": 0.7889210474151183,
+        "VAL_AUROC": 0.6181051359722204,
+        "VAL_AP": 0.22830852890837028,
+        "elapsed_seconds": 4.959211587905884
+      },
+      "curve_SHA256": "52679f8fcfe3a58fdebd0a944a070e7accba1baf455a16c43f65a282b8ce2517",
+      "batch_curve_SHA256": "d078f79db1e0025227918751eac8fe86abefe9af676dfb5f772702beed88587d",
+      "checkpoint_SHA256": "d8fa726839b5614391bc7b8c34c96f1966f561de0201c611702b048ce462ff69",
+      "source_SHA256": "2561a054368e5075c91d39d306bdcdf7e42bb604eb200fbaa522828a69832dc1",
+      "TEST": false,
+      "curve_path": "Science/WD1e-2/CURVE.json",
+      "TRAIN_positions": 62558,
+      "VAL_positions": 19048
+    }
+  ],
+  "task_count": 9,
+  "max_epochs": 100,
+  "patience": 10,
+  "batch_size": 256,
+  "weight_decays": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "optimizer": "Adam",
+  "full_batch": false,
+  "TEST_evaluations": 0,
+  "current_TEST_rows": 0,
+  "gate": {
+    "status": "PASS",
+    "causal_prefix_exp_matches_reference": true,
+    "future_tokens_cannot_change_earlier_prefix": true,
+    "Simple_linear_initialization_exact": true,
+    "TRAIN_VAL_only": true,
+    "TEST": false,
+    "reference_model_SHA256": "7d02094b6e614019972f82eaf0b592b3260055964999cbbab7df534d7457ead4",
+    "pooling_SHA256": "e83ec3f8c59524d2ade670170b2cfb9a2b534afa86a8d651bfd294ec437dc1b4",
+    "torch_version": "2.8.0+cu128"
+  },
+  "time": 1796553767.541291
+}

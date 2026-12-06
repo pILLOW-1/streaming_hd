@@ -1,0 +1,43 @@
+{
+  "identity": "correction_prefix_wd_simple_adam_seed43_20261206",
+  "status": "COMPLETE_INDEPENDENT_TRAIN_VAL_ACCEPTED",
+  "domains": {
+    "Logic": 1,
+    "Factuality": 39,
+    "Science": 29
+  },
+  "arms": {
+    "WD1e-4": 0.0001,
+    "WD1e-3": 0.001,
+    "WD1e-2": 0.01
+  },
+  "seed": 42,
+  "input": "Fixed causal Prefix c_t = normalized exp(.003*j) weighted frozen tokens through current Step endpoint",
+  "normalization": "NONE; no PCA/centering/scaling",
+  "feature_width": 5120,
+  "eligibility": "previous original adjacent retained Prefix1, current Step0",
+  "target": "currentPrefix0 correction positive",
+  "initialization": "Same binary probe linear head seed42 default nn.Linear, held identical across weight decays",
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08
+  },
+  "regularization": "Coupled Adam weight_decay on all trainable parameters including bias; no extra N-dependent L2",
+  "batch_size": 256,
+  "batch": "Simple torch.randperm(seed42), positions split256; identical epoch orders across all decays",
+  "max_epochs": 100,
+  "patience": 10,
+  "metrics": "TRAIN batch BCE every update; full TRAIN/VAL AUROC/BCE each epoch",
+  "selection": "Best trained VAL AUROC then AP; epoch0 descriptive only; no TEST",
+  "TEST": "FORBIDDEN; current TEST records excluded before feature admission",
+  "resources": "One CPU5m 4vCPU32GB at0.26USD/hour; terminated; original1hour deadline",
+  "human_amendment": "Fixed c_t only; learnable pooling cancelled before any preparation or execution of that arm",
+  "device": "CPU FP32, all decay arms on identical hardware",
+  "GPU_inventory": "RTX2000/4000Ada unavailable; both attempts failed without creating pods",
+  "CPU3_mount_failure": "Closed without any fit; replacement CPU5 successfully mounted original volume"
+}

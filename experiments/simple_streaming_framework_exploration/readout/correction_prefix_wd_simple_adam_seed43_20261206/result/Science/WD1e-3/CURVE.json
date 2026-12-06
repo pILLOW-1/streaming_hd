@@ -1,0 +1,142 @@
+{
+  "task": {
+    "domain": "Science",
+    "layer": 29,
+    "arm": "WD1e-3"
+  },
+  "points": [
+    {
+      "iteration": 0,
+      "epoch": 0,
+      "optimizer_updates": 0,
+      "TRAIN_BCE": 0.7865936682660025,
+      "TRAIN_objective": 0.7867588085319284,
+      "TRAIN_AUROC": 0.5269911103684422,
+      "VAL_AUROC": 0.5148498656117906,
+      "VAL_AP": 0.16144902423462615,
+      "elapsed_seconds": 0.07371783256530762
+    },
+    {
+      "iteration": 1,
+      "epoch": 1,
+      "optimizer_updates": 245,
+      "TRAIN_BCE": 0.3343323265067865,
+      "TRAIN_objective": 0.3366348793371671,
+      "TRAIN_AUROC": 0.8038091424724766,
+      "VAL_AUROC": 0.6133270393214949,
+      "VAL_AP": 0.2248581377066251,
+      "elapsed_seconds": 5.13348650932312
+    },
+    {
+      "iteration": 2,
+      "epoch": 2,
+      "optimizer_updates": 490,
+      "TRAIN_BCE": 0.3161419700187676,
+      "TRAIN_objective": 0.32133667688594736,
+      "TRAIN_AUROC": 0.8467376597214898,
+      "VAL_AUROC": 0.5866133981023542,
+      "VAL_AP": 0.20226100879748207,
+      "elapsed_seconds": 10.312289953231812
+    },
+    {
+      "iteration": 3,
+      "epoch": 3,
+      "optimizer_updates": 735,
+      "TRAIN_BCE": 0.30228404250283436,
+      "TRAIN_objective": 0.3101795783981879,
+      "TRAIN_AUROC": 0.8576366098896393,
+      "VAL_AUROC": 0.5961411661907439,
+      "VAL_AP": 0.22214706768088077,
+      "elapsed_seconds": 15.478724241256714
+    },
+    {
+      "iteration": 4,
+      "epoch": 4,
+      "optimizer_updates": 980,
+      "TRAIN_BCE": 0.29784995446721163,
+      "TRAIN_objective": 0.30802185216485245,
+      "TRAIN_AUROC": 0.8658313452830472,
+      "VAL_AUROC": 0.5976001062803756,
+      "VAL_AP": 0.22079708626777245,
+      "elapsed_seconds": 20.873065948486328
+    },
+    {
+      "iteration": 5,
+      "epoch": 5,
+      "optimizer_updates": 1225,
+      "TRAIN_BCE": 0.2921196786014488,
+      "TRAIN_objective": 0.3042960461412739,
+      "TRAIN_AUROC": 0.873217032905121,
+      "VAL_AUROC": 0.5683995581311315,
+      "VAL_AP": 0.18072512185887354,
+      "elapsed_seconds": 25.973475694656372
+    },
+    {
+      "iteration": 6,
+      "epoch": 6,
+      "optimizer_updates": 1470,
+      "TRAIN_BCE": 0.28837518848864224,
+      "TRAIN_objective": 0.3021804782977614,
+      "TRAIN_AUROC": 0.8804871938176869,
+      "VAL_AUROC": 0.579987705347319,
+      "VAL_AP": 0.19230724584566328,
+      "elapsed_seconds": 31.357951402664185
+    },
+    {
+      "iteration": 7,
+      "epoch": 7,
+      "optimizer_updates": 1715,
+      "TRAIN_BCE": 0.28472802071213016,
+      "TRAIN_objective": 0.29990094926211247,
+      "TRAIN_AUROC": 0.8803117905443253,
+      "VAL_AUROC": 0.5945960528236207,
+      "VAL_AP": 0.21068847502120933,
+      "elapsed_seconds": 36.727930307388306
+    },
+    {
+      "iteration": 8,
+      "epoch": 8,
+      "optimizer_updates": 1960,
+      "TRAIN_BCE": 0.28208338237040986,
+      "TRAIN_objective": 0.29842776550299566,
+      "TRAIN_AUROC": 0.8824432559400274,
+      "VAL_AUROC": 0.5896564240222801,
+      "VAL_AP": 0.21359122639136796,
+      "elapsed_seconds": 42.0045268535614
+    },
+    {
+      "iteration": 9,
+      "epoch": 9,
+      "optimizer_updates": 2205,
+      "TRAIN_BCE": 0.28107560308885104,
+      "TRAIN_objective": 0.2983981948551077,
+      "TRAIN_AUROC": 0.8862054493028769,
+      "VAL_AUROC": 0.5925845308665434,
+      "VAL_AP": 0.20114330142743064,
+      "elapsed_seconds": 47.30925726890564
+    },
+    {
+      "iteration": 10,
+      "epoch": 10,
+      "optimizer_updates": 2450,
+      "TRAIN_BCE": 0.2786930807579413,
+      "TRAIN_objective": 0.29680135889016696,
+      "TRAIN_AUROC": 0.8862039730898217,
+      "VAL_AUROC": 0.600191919344548,
+      "VAL_AP": 0.2177604700407843,
+      "elapsed_seconds": 52.500755310058594
+    },
+    {
+      "iteration": 11,
+      "epoch": 11,
+      "optimizer_updates": 2695,
+      "TRAIN_BCE": 0.27725962511618063,
+      "TRAIN_objective": 0.2960693102693397,
+      "TRAIN_AUROC": 0.8877397263835802,
+      "VAL_AUROC": 0.5983431691338433,
+      "VAL_AP": 0.2184501204858583,
+      "elapsed_seconds": 57.603145122528076
+    }
+  ],
+  "TEST": false
+}

@@ -21,6 +21,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | correction_probe_iteration_curves_seed43_20261206 | Nine fixed raw correction probes; TRAIN/VAL iteration curves, no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_probe_iteration_curves_seed43_20261206/result/RESULTS.md) |
 | correction_probe_pca_seed43_20261206 | TRAIN-only PCA32/128/512 correction probes; no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_probe_pca_seed43_20261206/result/RESULTS.md) |
 | correction_step_learnable_adam_seed43_20261206 | Simple Adam fixed vs learnable Step pooling correction probes; no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_step_learnable_adam_seed43_20261206/result/RESULTS.md) |
+| correction_prefix_wd_simple_adam_seed43_20261206 | Fixed c_t Adam weight-decay sweep; no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_prefix_wd_simple_adam_seed43_20261206/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
