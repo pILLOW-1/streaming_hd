@@ -124,6 +124,52 @@
         "A_pre": -0.040129058277878715,
         "A_post": -0.017220782013451674
       }
+    },
+    {
+      "domain": "Science",
+      "level": "step",
+      "trajectory_batch": {
+        "AUROC": 0.8583618923377004,
+        "A_pre": 0.9077081892305434,
+        "A_post": 0.844584087180257,
+        "r": 0.7817346352670879
+      },
+      "position_batch": null,
+      "causal_encoder_trajectory_batch": {
+        "AUROC": 0.8662217232116654,
+        "A_pre": 0.9154467055482194,
+        "A_post": 0.8524777898627377,
+        "r": 0.7817346352670879
+      },
+      "delta_trajectory_minus_position": null,
+      "delta_causal_minus_matched_linear": {
+        "AUROC": 0.007859830873964913,
+        "A_pre": 0.00773851631767597,
+        "A_post": 0.007893702682480686
+      }
+    },
+    {
+      "domain": "Science",
+      "level": "prefix",
+      "trajectory_batch": {
+        "AUROC": 0.7766507205244084,
+        "A_pre": 0.9326358700561168,
+        "A_post": 0.6610835317104056,
+        "r": 0.5744202037882102
+      },
+      "position_batch": null,
+      "causal_encoder_trajectory_batch": {
+        "AUROC": 0.7671355815564691,
+        "A_pre": 0.9414177652161491,
+        "A_post": 0.638012379210719,
+        "r": 0.5744202037882102
+      },
+      "delta_trajectory_minus_position": null,
+      "delta_causal_minus_matched_linear": {
+        "AUROC": -0.009515138967939318,
+        "A_pre": 0.00878189516003225,
+        "A_post": -0.02307115249968661
+      }
     }
   ],
   "limits": [

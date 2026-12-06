@@ -397,21 +397,22 @@
       ],
       "domains": [
         "Logic",
-        "Factuality"
+        "Factuality",
+        "Science"
       ],
       "requested_domains": [
         "Logic",
         "Factuality",
         "Science"
       ],
-      "pending_domains": [
-        "Science"
-      ],
-      "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+      "pending_domains": [],
+      "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
       "result_index": "readout/fixed_exponential_trajectory_batch_seed43_20261206/result/index.json",
       "source": "code/ours/fixed_exponential_trajectory_batch_seed43_20261206",
       "matched_control": "saved fixed exponential; no refit",
-      "TEST_model_replayed": false
+      "TEST_model_replayed": false,
+      "run_state": "COMPLETE_GPU_CLOSED",
+      "pending_details": {}
     }
   ],
   "structure_index": "structure/index.json",

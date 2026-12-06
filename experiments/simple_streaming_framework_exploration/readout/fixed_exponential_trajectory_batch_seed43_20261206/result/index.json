@@ -1,13 +1,12 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "configuration": "FixedExponentialTrajectoryBatch",
   "completed_domains": [
     "Factuality",
-    "Logic"
-  ],
-  "pending_domains": [
+    "Logic",
     "Science"
   ],
+  "pending_domains": [],
   "results": [
     {
       "domain": "Logic",
@@ -18,6 +17,16 @@
       "domain": "Factuality",
       "path": "Factuality.json",
       "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "domain": "Science",
+      "path": "Science.json",
+      "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
     }
-  ]
+  ],
+  "run_state": "COMPLETE_GPU_CLOSED",
+  "paid_cards": "ALL_FOUR_DELETED_API_ABSENCE_VERIFIED",
+  "completed_candidate_fits": 192,
+  "frozen_TEST_calls": 3,
+  "within_original_hour": true
 }
