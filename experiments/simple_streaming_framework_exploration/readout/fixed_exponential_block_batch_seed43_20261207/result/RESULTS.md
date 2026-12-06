@@ -7,16 +7,16 @@ Original representations, heads, initialization, three-state CE and selection ar
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
-| Fixed exponential (mixed blocks256) |  |  |  |  | 90.53 |
-| Fixed exponential (mixed blocks512) |  |  |  |  | 90.20 |
+| Fixed exponential (mixed blocks256) |  |  | 91.28 |  | 90.53 |
+| Fixed exponential (mixed blocks512) |  |  | 91.00 |  | 90.20 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
-| Fixed exponential (mixed blocks256) |  |  |  |  | 89.01 |
-| Fixed exponential (mixed blocks512) |  |  |  |  | 89.25 |
+| Fixed exponential (mixed blocks256) |  |  | 84.80 |  | 89.01 |
+| Fixed exponential (mixed blocks512) |  |  | 84.31 |  | 89.25 |
 
 ## Selected models and decomposition
 
@@ -24,6 +24,8 @@ Original representations, heads, initialization, three-state CE and selection ar
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Factuality | 256 | 47 | 6 | 92.95 | 88.33 | 93.69 | 70.17 |
 | Factuality | 512 | 47 | 8 | 93.50 | 87.21 | 94.04 | 69.97 |
+| Logic | 256 | 47 | 5 | 93.69 | 85.88 | 93.61 | 52.47 |
+| Logic | 512 | 35 | 7 | 93.54 | 85.34 | 93.26 | 51.48 |
 
 ## Protocol
 

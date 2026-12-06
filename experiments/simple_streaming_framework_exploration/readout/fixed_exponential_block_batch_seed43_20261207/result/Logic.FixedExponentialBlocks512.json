@@ -1,0 +1,115 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Logic",
+  "configuration": "FixedExponentialBlocks512",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9100179819215312,
+      "AP": 0.20015010026497096,
+      "ACC": 0.9801525224872898,
+      "F1": 0.28771929824561404,
+      "precision": 0.25308641975308643,
+      "recall": 0.3333333333333333,
+      "FPR": 0.011974270163285502,
+      "TP": 41,
+      "FP": 121,
+      "TN": 9984,
+      "FN": 82,
+      "steps": 10228,
+      "positive": 123,
+      "negative": 10105,
+      "missing": 0,
+      "threshold": 0.09463656693696976,
+      "TPR_at_1pct_FPR": 0.3008130081300813
+    },
+    "prefix": {
+      "AUROC": 0.8430900492933702,
+      "AP": 0.4624458632480576,
+      "ACC": 0.8148220570981619,
+      "F1": 0.42079510703363915,
+      "precision": 0.3592689295039164,
+      "recall": 0.5077490774907749,
+      "FPR": 0.13828468387242196,
+      "TP": 688,
+      "FP": 1227,
+      "TN": 7646,
+      "FN": 667,
+      "steps": 10228,
+      "positive": 1355,
+      "negative": 8873,
+      "missing": 0,
+      "threshold": 0.31333690881729126,
+      "TPR_at_1pct_FPR": 0.16900369003690036
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.9353610794773086,
+      "A_post": 0.8533591579911957,
+      "r": 0.3090549233052944,
+      "n_positive": 123,
+      "n_negative_pre": 6982,
+      "n_negative_post": 3123,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9326104629376758,
+      "A_post": 0.5147700472270372,
+      "r": 0.2142454637664826,
+      "n_positive": 1355,
+      "n_negative_pre": 6972,
+      "n_negative_post": 1901,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Logic",
+    "arm": "FixedExponentialBlocks512",
+    "layer": 35,
+    "epoch": 7,
+    "metrics": {
+      "mean_AUROC": 0.8984281605927575,
+      "mean_AP": 0.3440716579527384,
+      "mean_BCE": 0.15422379638963346,
+      "step_AUROC": 0.9396611076121373,
+      "prefix_AUROC": 0.8571952135733778
+    },
+    "trained_epochs": 17,
+    "checkpoint_sha256": "9a4ff338914689bd30a82a9c6890a294049670bb3fef9bbaa7cb5b69264c9168",
+    "val_prediction_sha256": "b59f23e8b10a25081de13e273222cebb2f6c497e45b4023f40c0b3c123c9163e"
+  },
+  "positions": 10228,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "prediction_sha256": "e43c8c3e3e13770d8941735b8344019f161ee8ea33e30a6e84c2bad6084327db",
+  "source_sha256": {
+    "clock_gate.py": "b1e426081a1590671d78400dc21f5150259b0c31e09f918809579b25bc4eb6ba",
+    "controller_clock.py": "2adcef72f581370eb0142970ac4ce5a9cf16fbfcd958995da7a8d2e85bd61f49",
+    "worker_clock.py": "f465a5ff0dc5f4d73f7b5be4a090219952848433ffbbe74aab60e8695351f919",
+    "finalize_bridge.py": "a4e2516f8f88aee40796deeb90054ad77f4df1dcda158384d145f3c26e3e5e91",
+    "direct_io.py": "631b034e87667e19f852edeec05c0d68a51700504aee12f4bbcfa2c467d89938",
+    "controller_io.py": "66d12541ad05aa38e94b69da60c389ae50bf6b26c0de54cc4ef96c564de333db",
+    "worker_io.py": "3c3cce56ef0286191c9e66a74dd72567bfcaf14bbc36eb19ccbace3391d6e83b",
+    "source_cache.py": "61f37cd2e0b3c3687c1a9d472e7935f60750ddd58e1585d0c40b925ecff83314",
+    "controller_throughput.py": "37aeddfe6f33a4b9f7ea7c21ae1682565d732d2a2b52fa4b9fd130e1294e1eaf",
+    "controller_async.py": "fa8e184a1a5068d5faef08cd3ad16fa2002c8ba2d5901b5ae87abae3231df0f5",
+    "async_gate.py": "3f3c10f0cac6c8b4d3cdbeefb5d0b96ae2f4c96d7e45269df03175c867cc4c20",
+    "worker_async.py": "8311d96a73100df5ac90bd5c96b90fac0508d8de329a58ad7300491483ccebe0",
+    "accept.py": "8987a140e0f1e5cf56e4153845bbc264503bde063df831da67cd7a440d9a5531",
+    "worker.py": "16563dbf1f96361ce61e2754f862ba2b0c1ebf323a5f6b0ffd9bd6451a083759",
+    "stage.py": "712ced976b55acb62af350f2ec8f207e9602e1e55423c0447064308ceab8b054",
+    "controller.py": "9b26f5ecc9456f2776885040da23a751c44057bf0694acc7fcf920cd655da0fb"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN"
+  }
+}
