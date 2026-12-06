@@ -1,0 +1,42 @@
+{
+  "status": "ALL_SIX_ACCEPTED_ALL_OWNED_GPUS_DELETED",
+  "time": 1796564699.916167,
+  "remaining": [],
+  "round2_minutes": 6.4733395655949915,
+  "round2_cost_upper_USD": 0.18634960822330582,
+  "budget": {
+    "started": 1796564310.7829714,
+    "deadline": 1796565210.7829714,
+    "max_cards": 2,
+    "max_hourly_USD": 1.78,
+    "max_total_USD": 0.45,
+    "volume": "okw90e3tfg",
+    "hard_stop": true,
+    "authorization": "Direct human: at most two GPUs,15min,Science Prefix unfinished candidates only"
+  },
+  "source_features_and_existing_volume_retained": true,
+  "synthetic_resume_gate": {
+    "status": "PASS",
+    "actual_resume_function": true,
+    "synthetic_only": true,
+    "exact_final_parameters": true,
+    "exact_python_rng": true,
+    "all20_VAL_candidates_equal": true,
+    "scientific_TEST_calls": 0,
+    "worker_SHA256": "528909a35ea0dac58f1808aa85c379e603af98811750d82cc83169cca4dc903b"
+  },
+  "Science_prefix_DONE_layers": 64,
+  "full_state_continuation_layers": [
+    48,
+    49,
+    50
+  ],
+  "authorized_dominated_e_retirement": {
+    "files": 126,
+    "bytes": 166357110528,
+    "all_raw_and_all_c_preserved": true
+  },
+  "initial_four_cards_deleted_before_round2": true,
+  "original_one_hour_target_met": false,
+  "round1_max_seconds": 5400
+}

@@ -1,12 +1,14 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.prefix",
     "Factuality.step",
     "Logic.prefix",
     "Logic.step",
+    "Science.prefix",
     "Science.step"
   ],
-  "TEST_extra_replay": "WAIVED",
-  "mask": "First confirmed Step1 inclusive and all later valid positions in TRAIN VAL TEST"
+  "expected_cells": 6,
+  "results": "RESULTS.md",
+  "extra_model_replay": "WAIVED_BY_DIRECT_HUMAN"
 }

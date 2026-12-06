@@ -4,8 +4,8 @@ Test the original Streaming detector under supervision restricted to the first c
 
 | Configuration | Training positions | VAL/TEST positions | Status |
 |---|---|---|---|
-| Original Streaming reference | All valid, historical accepted fit | Original A_post, saved predictions only | Logic/Fact matched; Science unavailable |
-| Streaming post-error inclusive | First Step1 inclusive and later valid positions | Identical first-error-inclusive mask | PARTIAL_INDEPENDENTLY_ACCEPTED |
+| Best baseline reference | Historical accepted fits, highest overall AUROC per domain/arm | Original A_post from published decomposition | Verified public source |
+| Streaming post-error inclusive | First Step1 inclusive and later valid positions | Identical first-error-inclusive mask | COMPLETE_INDEPENDENTLY_ACCEPTED |
 
 | Training parameter | Value |
 |---|---|
@@ -18,10 +18,10 @@ Test the original Streaming detector under supervision restricted to the first c
 | Prefix objective | Weighted BCE, final30, frozen selected Step teacher synchronization120 |
 | Selection | Masked VAL AUROC then AP, native exact-tie guard |
 | TEST | Frozen selected model once per arm/domain, saved-only metric/coverage checks |
-| Resources | At most4 GPUs, total<=3.56USD/hour, hard1hour, immediate teardown |
+| Resources | Initial at most4 GPUs <=3.56USD/hour; human-approved30min extension, then max2GPU/15min/0.45USD unfinished Science Prefix continuation; immediate teardown |
 
 Original token banks and all c pools remain. The human explicitly authorized retiring own completed strictly VAL-dominated e caches while preserving all current-best teacher e banks and model/prediction/result records. No backbone extraction or new private data recipient. Candidate/accepted status is distinct; unfinished cells are empty. Only source/configuration and numeric reports are published.
 
 ## Accepted results
 
-[Results and original A_post reference](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
+[Results and original A_post reference](result/RESULTS.md). Status: COMPLETE_INDEPENDENTLY_ACCEPTED.

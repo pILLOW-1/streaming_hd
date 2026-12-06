@@ -30,6 +30,6 @@ for p in [S/'config.json',E/'config.json']:
 p=E/'README.md';t=p.read_text().split('\n## Accepted results')[0];lines=t.splitlines()
 for i,line in enumerate(lines):
  if line.startswith('| Streaming post-error inclusive |'):lines[i]='| Streaming post-error inclusive | First Step1 inclusive and later valid positions | Identical first-error-inclusive mask | '+status+' |'
- if line.startswith('| Original Streaming reference |'):lines[i]='| Original Streaming reference | All valid, historical accepted fit | Original A_post, saved predictions only | Logic/Fact matched; Science unavailable |'
+ if line.startswith('| Original Streaming reference |')or line.startswith('| Best baseline reference |'):lines[i]='| Best baseline reference | Historical accepted fits, highest overall AUROC per domain/arm | Original A_post from published decomposition | Verified public source |'
 t='\n'.join(lines)+'\n\n## Accepted results\n\n[Results and original A_post reference](result/RESULTS.md). Status: '+status+'.\n';p.write_text(t,encoding='utf-8')
 print(json.dumps(dict(status=status,completed=list(accepted))))

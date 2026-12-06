@@ -1,6 +1,6 @@
 # Streaming: first-error-inclusive supervision and evaluation
 
-PARTIAL_INDEPENDENTLY_ACCEPTED. Qwen, corrected whole-family Random43. TRAIN/VAL/TEST all retain the first confirmed Step1 and every later valid position. Error-free trajectories are excluded; recovery does not end eligibility. Original causal token history is preserved for pooled features. This is not the previous conditional recovery probe.
+COMPLETE_INDEPENDENTLY_ACCEPTED. Qwen, corrected whole-family Random43. TRAIN/VAL/TEST all retain the first confirmed Step1 and every later valid position. Error-free trajectories are excluded; recovery does not end eligibility. Original causal token history is preserved for pooled features. This is not the previous conditional recovery probe.
 
 New-model AUROC (%) is measured on the first-error-inclusive TEST cohort. The reference row reports the original A_post of the best completed baseline by overall AUROC; no same-cohort-recomputed reference column is displayed. Unfinished cells are empty.
 
@@ -16,7 +16,7 @@ New-model AUROC (%) is measured on the first-error-inclusive TEST cohort. The re
 | Configuration | Math | Science | Multi-hop | Logic | Fact |
 |---|---:|---:|---:|---:|---:|
 | Best baseline: original A_post | 60.91 | 58.95 | 72.64 | 49.37 | 69.92 |
-| Streaming, first-error-inclusive training |  |  |  | 53.91 | 67.93 |
+| Streaming, first-error-inclusive training |  | 60.07 |  | 53.91 | 67.93 |
 
 Best-baseline identities (Step / Prefix): Math: Streaming / Streaming; Science: SAPLMA / Global Mean; Multi-hop: Streaming / Streaming; Logic: HaMI / Streaming; Factuality: Streaming / Global Mean. See BEST_BASELINE_REFERENCE.json for the public source and selection values.
 
@@ -29,6 +29,7 @@ Best-baseline identities (Step / Prefix): Math: Streaming / Streaming; Science: 
 | Factuality | step | 53 | 23 | 88.69 | 87.82 | 63.44 | 6834 / 2284 / 2185 |
 | Factuality | prefix | 51 | 20 | 68.01 | 67.93 | 89.53 | 6834 / 2284 / 2185 |
 | Science | step | 51 | 24 | 82.83 | 85.43 | 26.97 | 96674 / 32261 / 25032 |
+| Science | prefix | 6 | 20 | 65.77 | 60.07 | 68.59 | 96674 / 32261 / 25032 |
 
 ## Protocol and limits
 
