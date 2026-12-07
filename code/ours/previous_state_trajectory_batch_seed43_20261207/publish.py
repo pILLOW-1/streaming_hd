@@ -70,7 +70,7 @@ for table in tables.values():
   lines[i]='| '+' | '.join(fields)+' |'
 updated='\n'.join(lines)+'\n';p.write_text(updated);run('diff','--check',cwd=work);run('add','--',rel,'code/ours/'+ident,summary,cwd=work)
 changed=git('diff','--cached','--name-only',cwd=work).splitlines();assert all(x==summary or x.startswith((rel+'/','code/ours/'+ident+'/'))for x in changed)
-if changed:run('commit','-m','Publish Qwen previous-state trajectory-batch accepted results',cwd=work);commit=git('rev-parse','HEAD',cwd=work);run('push','origin','HEAD:main',cwd=work)
+if changed:run('commit','-m','Record Qwen previous-state trajectory-batch completion and GPU teardown',cwd=work);commit=git('rev-parse','HEAD',cwd=work);run('push','origin','HEAD:main',cwd=work)
 else:commit=git('rev-parse','HEAD',cwd=work)
 run('fetch','origin','main');run('merge','--ff-only','origin/main');assert commit==git('rev-parse','HEAD')==git('rev-parse','origin/main')==git('ls-remote','origin','refs/heads/main').split()[0]
 for name,text in bundle['files'].items():assert(repo/name).read_bytes()==text.encode(),name

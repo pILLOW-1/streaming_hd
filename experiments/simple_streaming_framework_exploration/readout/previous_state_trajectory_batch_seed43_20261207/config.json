@@ -90,5 +90,12 @@
     "max_seconds": 3600,
     "close_immediately": true
   },
-  "status": "PREPARED"
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED_ALL_PODS_DELETED",
+  "completed_domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "executed_config_sha256": "2b83fe0542be8abb9498cb090f7e03a24756c1b08b23883603d4b14fcd4c268d",
+  "executed_config_frozen": true
 }

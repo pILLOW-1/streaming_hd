@@ -1,0 +1,35 @@
+{
+  "status": "ALL_THREE_ACCEPTED_ALL_FOUR_PODS_REMOVED",
+  "completed_candidates": 192,
+  "completed_domains": 3,
+  "actual_remaining_owned_pods": [],
+  "elapsed_minutes": 31.418968125184378,
+  "within_one_hour": true,
+  "hourly_USD": 2.9,
+  "compute_cost_USD_upper_bound": 1.5185834593839116,
+  "original_network_volume_GB": 3600,
+  "volume_expansion": false,
+  "raw_and_pooled_source_features_retained": true,
+  "TEST_evaluations": 3,
+  "TEST_model_replays": 0,
+  "extra_replay_requirement": "WAIVED_BY_DIRECT_HUMAN",
+  "checked": 1796604286.1242304,
+  "helpers": [
+    {
+      "pid": 19852,
+      "status": "TERMINATED_OWNED_COMPLETED_HELPER"
+    },
+    {
+      "pid": 1720,
+      "status": "ALREADY_EXITED"
+    },
+    {
+      "pid": 19184,
+      "status": "ALREADY_EXITED"
+    },
+    {
+      "pid": 40448,
+      "status": "ALREADY_EXITED"
+    }
+  ]
+}

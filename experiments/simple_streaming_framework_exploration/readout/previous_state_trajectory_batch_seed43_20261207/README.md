@@ -19,7 +19,7 @@ Test whether complete-trajectory batches improve the detached previous-state-con
 
 All original intermediate steps participate in causal state propagation without label inputs. Every trajectory resets previous Prefix to0. Every optimizer update refreshes the batch trajectories' detached rollout; no stale gate cache or repeated history inside a batch. The original control is reused without refitting. Extra independent model replay is WAIVED by direct human instruction.
 
-Status: prepared; unfinished cells remain empty.
+Status: all three domains independently accepted;192 candidates completed in31.42minutes. All four pods deleted, actual API absence verified; original feature banks and3600GB network volume retained.
 
 ## Step TEST AUROC (%)
 
