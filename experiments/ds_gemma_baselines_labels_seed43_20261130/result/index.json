@@ -138,6 +138,13 @@
     {
       "model": "deepseek_r1_distill_llama_8b",
       "domain": "Math",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "file": "deepseek_r1_distill_llama_8b.Math.icr_probe.prefix.json"
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Math",
       "method": "LLM-Check",
       "level": "prefix",
       "file": "deepseek_r1_distill_llama_8b.Math.llm_check.prefix.json"

@@ -6742,6 +6742,65 @@
       "no_model_replay": true,
       "replay_requirement": "WAIVED_BY_DIRECT_HUMAN_INSTRUCTION",
       "independent_validation": "Existing independent CPU saved-prediction acceptance; exact64 candidate model/VAL hashes, unique own VAL winner, frozen threshold, full corrected43 ID/label coverage and selected TEST. No detector/backbone inference for publication."
+    },
+    {
+      "model": "deepseek_r1_distill_llama_8b",
+      "domain": "Math",
+      "method": "ICR Probe",
+      "level": "prefix",
+      "status": "INDEPENDENT_CETUS_CPU_ACCEPTED",
+      "split_seed": 43,
+      "training_seed": 42,
+      "metrics": {
+        "AUROC": 0.8559605279431357,
+        "AP": 0.9508437795084798,
+        "ACC": 0.8671136848521792,
+        "F1": 0.921242774566474,
+        "precision": 0.8791082509767869,
+        "recall": 0.9676195294712876,
+        "FPR": 0.5431078988125968,
+        "TP": 38250,
+        "FP": 5260,
+        "TN": 4425,
+        "FN": 1280,
+        "steps": 49215,
+        "positive": 39530,
+        "negative": 9685,
+        "missing": 0,
+        "threshold": 0.4964466392993927,
+        "TPR_at_1pct_FPR": 0.13478370857576524
+      },
+      "selection": {
+        "layer": 0,
+        "feature_width": 32,
+        "recipe": {
+          "method_key": "icr_probe",
+          "level": "prefix",
+          "layers": [
+            0
+          ],
+          "seed": 42,
+          "select_weights_by_val_auroc": true,
+          "score_sign": 1,
+          "selection_tie_breaker": "VAL_BCE"
+        }
+      },
+      "threshold": 0.4964466392993927,
+      "source_experiment": "ds_gemma_baselines_labels_seed43_20261130",
+      "source_acceptance_SHA256": "53a6ce1b0a98f565628fe85a487c5e70880c683c8087f67a9a25f1a9b3ef6423",
+      "assignment_SHA256": "d61aeb2036a88ab0d4fc1ceeae97e084b338f02fdc555585253695dbb0ce5ef7",
+      "canonical_three_model_manifest_SHA256": "6b3479c29a92e3ac53259e1b691f08a95c60981ac9797bd3be2cc219936dc4fb",
+      "dataset_repo": "pillow-streaming/streaming-hd-v1",
+      "dataset_revision": "30a774ebe1fad3d500e5f1441b8bb1f2717e597d",
+      "prediction_SHA256": "d719c49395fbae707f21089b1d9eab53c53de97a72f305865e46f6b95cb931cc",
+      "TEST_model_replayed": false,
+      "publication_inference_replayed": false,
+      "independent_validation": "Method-specific stored CPU acceptance, current model-specific43 labels, IDs/coverage, frozen VAL selection and threshold; preserve explicitly recorded exception/limitation fields",
+      "source_contract_SHA256": "d43b6d8240dd357efdc9c4224257e870d7f538bb6faa8c68567187da4f47f24d",
+      "native_component_checkpoint_amendment_SHA256": "891d9481436f56e41c190c4b3da396a0a5819d9b999f65fa717c709b0d24fe9b",
+      "original_native_component_arithmetic_unchanged": true,
+      "layer_semantics": "One original probe across all true native full-attention components, not an independent scalar-layer shortcut",
+      "no_model_replay": true
     }
   ],
   "previous_seed42_results_withdrawn": true,

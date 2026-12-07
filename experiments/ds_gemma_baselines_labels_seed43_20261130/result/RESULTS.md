@@ -20,7 +20,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
 | DS-L8 Global Mean | 89.09 | 92.47 | 93.98 | **86.63** | 70.78 |
-| DS-L8 ICR Probe |  | 91.01 | 90.29 | 84.14 | 57.57 |
+| DS-L8 ICR Probe | 85.60 | 91.01 | 90.29 | 84.14 | 57.57 |
 | DS-L8 LLM-Check | 84.25 | 90.25 | 87.37 | 71.24 | 67.74 |
 | DS-L8 SAPLMA | 87.70 | 91.28 | 93.26 | 86.40 | 75.68 |
 | DS-L8 Streaming | **89.73** | **92.59** | **94.13** | 86.61 | **76.72** |
