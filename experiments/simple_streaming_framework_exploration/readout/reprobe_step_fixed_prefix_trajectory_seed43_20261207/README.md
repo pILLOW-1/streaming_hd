@@ -44,3 +44,7 @@ Status: stopped at the approved one-hour cap. Logic and Fact are independently a
 BF16 gradient failures affected Logic49,52,53,54,61 and Fact52,55,56. Logic49 also had overflowed Adam second moments in its last saved optimizer state, so it was not resumed from that state. Original failed attempts were archived; only failed layers were retried from seed42 with FP32 Step computation and unchanged Adam hyperparameters, loss, batches and early stopping. Each retry checks finite gradients before the update and finite Adam state before checkpointing. Selected TEST precision matches the selected candidate. This is a documented mixed-precision experiment; it does not establish that the full ReProbe recipe fails.
 
 Science completed layers1,2,4,6,7. Layer9 has saved full-state checkpoint files requiring restore-time validation; layers still loading had no optimizer state. Raw token and pooled sources were retained on the existing network volume. Science8 was held before any optimizer update to free space for failed-candidate recovery; no Science TEST was run. No paid continuation is authorized. See [execution status](result/EXECUTION_STATUS.json).
+
+## Verified results
+
+[Results](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
