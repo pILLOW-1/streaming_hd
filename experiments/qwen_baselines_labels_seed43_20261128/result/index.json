@@ -19,6 +19,20 @@
     {
       "model": "qwen3_8_27b",
       "domain": "Math",
+      "method": "Global Mean",
+      "level": "prefix",
+      "file": "qwen3_8_27b.Math.global_mean.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Math",
+      "method": "Global Mean",
+      "level": "step",
+      "file": "qwen3_8_27b.Math.global_mean.step.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Math",
       "method": "LLM-Check",
       "level": "prefix",
       "file": "qwen3_8_27b.Math.llm_check.prefix.json"
