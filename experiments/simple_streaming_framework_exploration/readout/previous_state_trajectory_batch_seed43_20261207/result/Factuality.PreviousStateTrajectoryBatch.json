@@ -1,0 +1,113 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Factuality",
+  "configuration": "PreviousStateTrajectoryBatch",
+  "metrics": {
+    "step": {
+      "AUROC": 0.899268126068261,
+      "AP": 0.5091803009694891,
+      "ACC": 0.8937644341801386,
+      "F1": 0.4876237623762376,
+      "precision": 0.4876237623762376,
+      "recall": 0.4876237623762376,
+      "FPR": 0.05926137990266247,
+      "TP": 197,
+      "FP": 207,
+      "TN": 3286,
+      "FN": 207,
+      "steps": 3897,
+      "positive": 404,
+      "negative": 3493,
+      "missing": 0,
+      "threshold": 0.2911556661128998,
+      "TPR_at_1pct_FPR": 0.1806930693069307
+    },
+    "prefix": {
+      "AUROC": 0.8994694331316053,
+      "AP": 0.842410474190295,
+      "ACC": 0.8054914036438285,
+      "F1": 0.8194378275369223,
+      "precision": 0.7272727272727273,
+      "recall": 0.9383524277141299,
+      "FPR": 0.3125,
+      "TP": 1720,
+      "FP": 645,
+      "TN": 1419,
+      "FN": 113,
+      "steps": 3897,
+      "positive": 1833,
+      "negative": 2064,
+      "missing": 0,
+      "threshold": 0.2789621353149414,
+      "TPR_at_1pct_FPR": 0.04091653027823241
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.9288641860575949,
+      "A_post": 0.8724037614029018,
+      "r": 0.5241912396221013,
+      "n_positive": 404,
+      "n_negative_pre": 1662,
+      "n_negative_post": 1831,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9477776688650535,
+      "A_post": 0.7051786456197079,
+      "r": 0.19912790697674418,
+      "n_positive": 1833,
+      "n_negative_pre": 1653,
+      "n_negative_post": 411,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Factuality",
+    "arm": "PreviousStateTrajectoryBatch",
+    "layer": 47,
+    "epoch": 5,
+    "metrics": {
+      "mean_AUROC": 0.8962689335587088,
+      "mean_AP": 0.6780126080914166,
+      "mean_BCE": 0.3116840365983039,
+      "step_AUROC": 0.9018253005717467,
+      "prefix_AUROC": 0.8907125665456711
+    },
+    "trained_epochs": 15,
+    "checkpoint_sha256": "7386d10eccfaf945c8d841a26e509015dab27ea7fde5e734ca80d88655be1594",
+    "val_prediction_sha256": "1776f350e47f5ab692c31da2559c66e24170692bfc7bee6575b02d75ffb2d33c"
+  },
+  "positions": 3897,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "prediction_sha256": "dddf5000097f0c5c011a7062cafc5f7ebe24f5c958052dac91cd97a117360523",
+  "source_sha256": {
+    "controller_measured_v2.py": "4c7d2358fd05cba2c9d56a294f30db34ed01f38949675ba1db53e386c4ec5b33",
+    "controller_measured.py": "40c62da678b577e7b2d6b547344e4063dc7671d16e4aba15930e97498e04443b",
+    "controller_fast.py": "92f2a2a4512de6d17ab551717e6c5350b0116198bd9a99963c46c266bf00b0a5",
+    "previous_fast_reference.py": "897b928dfb101ec57ec6cdb229fc0c9838a354a8c01e8566972777d72f021f25",
+    "worker_fast.py": "f193b42a3fc128471db867797029b013452ef18164c4f9206d8deb385a25648b",
+    "worker.py": "3fec37328fd9debd6b1ac9ce7f21600428d9a00acb3047f6986a40d7fe8637f8",
+    "stage.py": "0a6af3917d9d25b84a66f1224f9078a02b32b543868cfba5323dc52e77f1bb01",
+    "source_cache.py": "6162e66a48f9112ec526e27ae5a455b3799662bb04f411e18d74036d8d9a2d8d",
+    "previous_reference.py": "851eb686a414bb1cc78939315d42e3786f820afcde5c11073768296b0cf6c15b",
+    "finish.py": "0b40a3442a443671ad7f07b5339ba67101b0e41f4df84d335dcb00d51f1afb7b",
+    "finalize_bridge.py": "f820c061d1ef594aa972f62480a482067af6347e4153f3ac4fee4d173c93dc9f",
+    "direct_io.py": "348c9c932488ae228d6a6696aea8ecc8bc31cc599515c6cfc0bb629347d5be57",
+    "controller.py": "8bb22e4c478c4e671f925015511b737bb81b304f53ac284ccc4f0e58ab0e9f51",
+    "accept.py": "2f14b09ca307ae01cf6cae5836d06d08d5c122abbe9c8fd37886b80b968fda09"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN"
+  }
+}

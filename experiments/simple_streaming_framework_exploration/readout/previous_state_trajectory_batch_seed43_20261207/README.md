@@ -1,0 +1,40 @@
+# Previous-state conditioned Simple Streaming with trajectory batches
+
+Test whether complete-trajectory batches improve the detached previous-state-conditioned detector. Only the batch sampler changes from random supervised positions. Existing raw token sources are reused; generator and pooling stay frozen.
+
+| Configuration | Step | Prefix | Batch |
+|---|---|---|---|
+| Previous-state conditioned, trajectory batch | Original linear e head | Original two c heads, detached own previous Prefix | Complete trajectories until at least256 supervised positions |
+
+| Training parameter | Value |
+|---|---|
+| Models / domains | Qwen Logic, Fact, Science |
+| Candidates |64 independent layers per domain |
+| Optimizer | Adam, lr0.001, weight decay0.0001 |
+| Seed / epochs / patience |42 /100 /10 |
+| Split | Corrected-label seed43 |
+| Selection | Joint VAL mean Step/Prefix AUROC, AP, lower marginal BCE |
+| Evaluation | Frozen selected TEST once; independent metrics/ID/label/coverage from saved predictions |
+| Resources | At most4 GPUs,3.56USD/hour, at most1hour; immediate teardown |
+
+All original intermediate steps participate in causal state propagation without label inputs. Every trajectory resets previous Prefix to0. Every optimizer update refreshes the batch trajectories' detached rollout; no stale gate cache or repeated history inside a batch. The original control is reused without refitting. Extra independent model replay is WAIVED by direct human instruction.
+
+Status: prepared; unfinished cells remain empty.
+
+## Step TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Previous-state conditioned |79.85|85.35|91.19|93.52|90.36|
+| Previous-state conditioned (trajectory batch) | | | | | |
+
+## Prefix TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Previous-state conditioned |61.61|75.82|84.88|90.49|89.77|
+| Previous-state conditioned (trajectory batch) | | | | | |
+
+## Verified results
+
+[Results](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
