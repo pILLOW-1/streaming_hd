@@ -37,4 +37,4 @@ Status: prepared; unfinished cells remain empty.
 
 ## Verified results
 
-[Results](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
+[Results](result/RESULTS.md). Status: COMPLETE_INDEPENDENTLY_ACCEPTED.
