@@ -1,0 +1,40 @@
+{
+  "status": "INDEPENDENT_TRAIN_METRICS_ACCEPTED",
+  "domain": "Logic",
+  "split": "train",
+  "layer": 47,
+  "epoch": 4,
+  "AUROC": {
+    "step": 0.9582677628471823,
+    "prefix": 0.9216993418584309
+  },
+  "positions": 28956,
+  "checkpoint_sha256": "7df014e39261837bf852f93bf531eb249469c6c54eb6e532a9e6bf1736383539",
+  "prediction_sha256": "7408c87a9ce87d3bdab3e40a75bcf54f66dfb6a661822431e13ad6436baef3ff",
+  "worker_sha256": "b119a4870c2f3439035aca5aea426184aba959446ff808c596c6db474e2ea78b",
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "feature_proof": [
+    {
+      "reference_loader": "a092caba2fde448d28c7b914128673e3c733dc352a7ee68f256ea5c42cd225ee",
+      "reference_architecture": "5c424d3043d65aab57e2948dfc0185249a41031417fe19f4a211a382ac967109"
+    }
+  ],
+  "device": "CPU_FP32",
+  "training_updates": 0,
+  "VAL_inference": 0,
+  "TEST_inference": 0,
+  "new_backbone_forward": 0,
+  "independent_rank_AUROC": {
+    "step": 0.9582677628471822,
+    "prefix": 0.9216993418584308
+  },
+  "checks": {
+    "original_TRAIN_ID_label_order": true,
+    "unique_complete_positions": true,
+    "exact_selected_checkpoint_unchanged": true,
+    "independent_rank_AUROC": true,
+    "training_updates": 0,
+    "new_VAL_inference": 0,
+    "new_TEST_inference": 0
+  }
+}
