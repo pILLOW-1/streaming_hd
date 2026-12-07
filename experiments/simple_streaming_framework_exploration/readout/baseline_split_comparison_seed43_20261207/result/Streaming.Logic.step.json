@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE",
+  "model": "qwen3_8_27b",
+  "domain": "Logic",
+  "method": "Streaming",
+  "level": "step",
+  "TRAIN": null,
+  "VAL": {
+    "AUROC": 0.9142899048374991
+  },
+  "TEST": {
+    "AUROC": 0.892160767228652
+  },
+  "selection": {
+    "layer": 51,
+    "weight": 18,
+    "AUROC": 0.9142899048374991,
+    "AP": 0.20718937836784268,
+    "path": "layer_51/step_layer_51_update_18.pt",
+    "checkpoint_sha256": "8adaba5ee26ce0a0c92bb8cfd5e0016df4dd3e535400666ef4f4465df651f707"
+  },
+  "checkpoint_SHA256": "8adaba5ee26ce0a0c92bb8cfd5e0016df4dd3e535400666ef4f4465df651f707",
+  "reason": "CURRENT_TRAIN_SOURCE_BINDING_UNAVAILABLE_ON_CETUS",
+  "original_source_experiment": "qwen_logic_fact_random622_seed43_20261128",
+  "training_updates": 0,
+  "new_VAL_TEST_forward_calls": 0
+}

@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE",
+  "model": "qwen3_8_27b",
+  "domain": "Factuality",
+  "method": "Streaming",
+  "level": "prefix",
+  "TRAIN": null,
+  "VAL": {
+    "AUROC": 0.8816485096308057
+  },
+  "TEST": {
+    "AUROC": 0.8889422812604406
+  },
+  "selection": {
+    "layer": 51,
+    "weight": 20,
+    "AUROC": 0.8816485096308057,
+    "AP": 0.8679121500944298,
+    "path": "layer_51/prefix_layer_51_epoch_20.pt",
+    "checkpoint_sha256": "832f731b8ea693377fd51487586dcf0b86a8085b5892d395f9de21336deefedb"
+  },
+  "checkpoint_SHA256": "832f731b8ea693377fd51487586dcf0b86a8085b5892d395f9de21336deefedb",
+  "reason": "CURRENT_TRAIN_SOURCE_BINDING_UNAVAILABLE_ON_CETUS",
+  "original_source_experiment": "qwen_logic_fact_random622_seed43_20261128",
+  "training_updates": 0,
+  "new_VAL_TEST_forward_calls": 0
+}

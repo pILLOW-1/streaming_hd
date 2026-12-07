@@ -26,13 +26,14 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | previous_state_trajectory_batch_seed43_20261207 | Previous-state conditioned, complete-trajectory batches | Qwen Math, Science, Logic, Multi-hop, Fact | 5/5 independently accepted | [Results](previous_state_trajectory_batch_seed43_20261207/result/RESULTS.md) |
 | fixed_exponential_trajectory_train_eval_seed43_20261207 | Frozen fixed exponential trajectory-batch TRAIN/VAL/TEST | Qwen Math, Science, Logic, Multi-hop, Fact | 5/5 TRAIN accepted; original VAL/TEST preserved | [Results](fixed_exponential_trajectory_train_eval_seed43_20261207/README.md) |
 | reprobe_step_fixed_prefix_trajectory_seed43_20261207 | ReProbe Step with fixed-exponential Prefix, complete-trajectory batches | Qwen Logic,Fact,Science | 2/3 independently accepted domain cells | [Results](reprobe_step_fixed_prefix_trajectory_seed43_20261207/result/RESULTS.md) |
+| baseline_split_comparison_seed43_20261207 | Original Streaming / SAPLMA frozen split comparison | Qwen Math, Science, Logic, Multi-hop, Fact | TRAIN partially accepted; original VAL/TEST retained | [Results](baseline_split_comparison_seed43_20261207/README.md) |
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Streaming | 79.75 |  | 89.22 | 92.27 | 88.55 |
-| Best baseline | 79.75 | 86.34 | 90.28 | 92.27 | 88.55 |
+| Best baseline | **81.09** | 86.34 | 90.28 | 92.27 | 88.55 |
 | Simple Streaming (fixed exponential) | 79.53 | 85.35 | 90.44 | 93.52 | 90.19 |
 | Simple Streaming (previous-state conditioned) | 79.85 | 85.35 | 91.19 | 93.52 | 90.36 |
 | Simple Streaming (relation readout r64 k4) |  |  | **91.55** |  | 90.08 |
@@ -51,10 +52,10 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 91.17 |  | 90.36 |
 | Simple Streaming (history-conditioned current-Step query) |  |  | 91.17 |  | 90.19 |
 | Simple Streaming (causal token encoder64L1) |  | 86.62 | 88.08 |  | 85.73 |
-| Fixed exponential (trajectory batch) | **80.57** | 85.84 | 91.18 | **93.77** | 90.11 |
+| Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | **93.77** | 90.11 |
 | Fixed exponential (mixed blocks256) |  | 84.97 | 91.28 |  | **90.53** |
 | Fixed exponential (mixed blocks512) |  | 85.69 | 91.00 |  | 90.20 |
-| Simple Streaming (previous-state conditioned; trajectory batch) | **80.57** | **87.29** | 91.30 | 93.53 | 89.93 |
+| Simple Streaming (previous-state conditioned; trajectory batch) | 80.57 | **87.29** | 91.30 | 93.53 | 89.93 |
 | Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 90.72 |  | 89.24 |
 
 ## Prefix TEST AUROC (%)

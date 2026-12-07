@@ -1,0 +1,39 @@
+{
+  "experiment_id": "baseline_split_comparison_seed43_20261207",
+  "status": "PARTIAL_TRAIN_SOURCE_BLOCKED",
+  "model": "qwen3_8_27b",
+  "domains": [
+    "Math",
+    "Science",
+    "Logic",
+    "Multi-hop",
+    "Factuality"
+  ],
+  "methods": [
+    "Streaming",
+    "SAPLMA",
+    "FixedExponentialTrajectoryBatch (reference only)"
+  ],
+  "accepted_original_baseline_cells": 18,
+  "accepted_TRAIN_cells": 6,
+  "ineligible_cells": [
+    "Streaming.Science.step",
+    "Streaming.Science.prefix"
+  ],
+  "reference": "reports/main_result/result/comparison_random_split_update.json",
+  "reference_SHA256": "4f33d869622b5d4f8847f4463107ecd729688a4aa269512ef1c4824e685b2eb8",
+  "selection": "Streaming and SAPLMA: independent own-VAL Step/Prefix selections. Fixed exponential trajectory-batch: joint Step/Prefix own-VAL selection.",
+  "new_training_updates": 0,
+  "new_VAL_TEST_forward_calls": 0,
+  "new_backbone_forward_calls": 0,
+  "new_paid_compute": false,
+  "evaluation": "CPU FP32; frozen exact selected checkpoint; original2048-position inference batch; eval mode",
+  "feature_rules": {
+    "Streaming": "Original exponential Step/Prefix readouts followed by original torch L2 normalization dim1 eps1e-12; separate frozen linear heads",
+    "SAPLMA": "Original native h[end-1] endpoint for each retained Step; no feature normalization; original saved nonlinear head and any eval state",
+    "forbidden": "Fixed raw readouts without Streaming normalization; arithmetic means as exponential readouts; Answer endpoints as reasoning Step endpoints; historical train_challenge checkpoints"
+  },
+  "metric": "Saved-only sklearn AUROC and independent average-rank AUROC with float64 rank sums; canonical TRAIN IDs/labels/order/coverage and checkpoint SHA before/after",
+  "source_policy": "Read-only validated original sources; COPY only; missing/unbound caches block affected TRAIN cells, no generator reconstruction",
+  "input_bindings": "Private local config contains source paths/hashes; raw features, checkpoints, predictions and labels are not published"
+}

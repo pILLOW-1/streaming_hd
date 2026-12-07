@@ -1,0 +1,41 @@
+{
+  "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Math",
+  "method": "Streaming",
+  "level": "step",
+  "split": "train",
+  "TRAIN": {
+    "AUROC": 0.8105627867050345,
+    "positions": 300980,
+    "positive": 10819,
+    "negative": 290161
+  },
+  "VAL": {
+    "AUROC": 0.8037735303176682
+  },
+  "TEST": {
+    "AUROC": 0.7975440986426755
+  },
+  "selection": {
+    "layer": 51,
+    "weight": 24,
+    "AUROC": 0.8037735303176682,
+    "AP": 0.1866299913551572,
+    "checkpoint_sha256": "716cf7375c8f9f0c5eacd12409d9253e452d57915c2876ffd82fe95658055c68"
+  },
+  "checkpoint_SHA256": "716cf7375c8f9f0c5eacd12409d9253e452d57915c2876ffd82fe95658055c68",
+  "prediction_SHA256": "cf3303b718ae13aa2791b4d07efaeda8bc48813b413379f1e97fdc7b253b82ed",
+  "split_SHA256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "independent_rank_sum_AUROC": 0.8105627867050345,
+  "checks": {
+    "canonical_TRAIN_ID_label_order_coverage": true,
+    "checkpoint_unchanged": true,
+    "original_method_feature_and_normalization": true,
+    "eval_mode": true,
+    "new_training_updates": 0,
+    "new_VAL_TEST_inference": 0,
+    "new_backbone_forward": 0
+  },
+  "original_source_experiment": "qwen_baselines_labels_seed43_20261128"
+}

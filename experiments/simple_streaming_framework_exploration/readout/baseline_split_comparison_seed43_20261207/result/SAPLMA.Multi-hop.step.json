@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE",
+  "model": "qwen3_8_27b",
+  "domain": "Multi-hop",
+  "method": "SAPLMA",
+  "level": "step",
+  "TRAIN": null,
+  "VAL": {
+    "AUROC": 0.928041528446561
+  },
+  "TEST": {
+    "AUROC": 0.9199343090562367
+  },
+  "selection": {
+    "layer": 52,
+    "AUROC": 0.928041528446561,
+    "AP": 0.5885817210746802,
+    "BCE": 0.13717172832549254,
+    "checkpoint_SHA256": "6032fd781348875f956d36d9a6f9d205b225f15cf0bfb6269980767dd22b76a4",
+    "VAL_SHA256": "e90979a576edc1b13af4839b4f09159b9449039d6f0e210805f1e11cb21211c4"
+  },
+  "checkpoint_SHA256": "6032fd781348875f956d36d9a6f9d205b225f15cf0bfb6269980767dd22b76a4",
+  "reason": "CURRENT_REGISTERED_SOURCE_UNAVAILABLE_PENDING_VERIFIED_COPY",
+  "original_source_experiment": "qwen_baselines_labels_seed43_20261128",
+  "training_updates": 0,
+  "new_VAL_TEST_forward_calls": 0
+}

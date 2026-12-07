@@ -1,0 +1,267 @@
+{
+  "status": "PARTIAL_TRAIN_SOURCE_BLOCKED",
+  "accepted_TRAIN_cells": [
+    "Streaming.Math.step",
+    "Streaming.Math.prefix",
+    "Streaming.Multi-hop.step",
+    "Streaming.Multi-hop.prefix",
+    "SAPLMA.Math.step",
+    "SAPLMA.Math.prefix"
+  ],
+  "pending_TRAIN_cells": [
+    "SAPLMA.Logic.step",
+    "SAPLMA.Logic.prefix",
+    "Streaming.Logic.step",
+    "Streaming.Logic.prefix",
+    "SAPLMA.Factuality.step",
+    "SAPLMA.Factuality.prefix",
+    "Streaming.Factuality.step",
+    "Streaming.Factuality.prefix",
+    "SAPLMA.Multi-hop.prefix",
+    "SAPLMA.Multi-hop.step",
+    "SAPLMA.Science.step",
+    "SAPLMA.Science.prefix"
+  ],
+  "ineligible_cells": [
+    "Streaming.Science.step",
+    "Streaming.Science.prefix"
+  ],
+  "new_training_updates": 0,
+  "new_VAL_TEST_forward_calls": 0,
+  "summary_AUROC": {
+    "step": {
+      "Streaming": {
+        "TRAIN": {
+          "Math": 0.8105627867050345,
+          "Science": null,
+          "Logic": null,
+          "Multi-hop": 0.931517280624595,
+          "Factuality": null
+        },
+        "VAL": {
+          "Math": 0.8037735303176682,
+          "Science": null,
+          "Logic": 0.9142899048374991,
+          "Multi-hop": 0.9259970439267702,
+          "Factuality": 0.88919745284439
+        },
+        "TEST": {
+          "Math": 0.7975440986426755,
+          "Science": null,
+          "Logic": 0.892160767228652,
+          "Multi-hop": 0.9227102074083349,
+          "Factuality": 0.8855369862780724
+        }
+      },
+      "SAPLMA": {
+        "TRAIN": {
+          "Math": 0.8733512114167709,
+          "Science": null,
+          "Logic": null,
+          "Multi-hop": null,
+          "Factuality": null
+        },
+        "VAL": {
+          "Math": 0.8128102689437116,
+          "Science": 0.8447489854631105,
+          "Logic": 0.9424012354732674,
+          "Multi-hop": 0.928041528446561,
+          "Factuality": 0.8795817131950501
+        },
+        "TEST": {
+          "Math": 0.8109026005192467,
+          "Science": 0.8633841939807181,
+          "Logic": 0.8872505360382649,
+          "Multi-hop": 0.9199343090562367,
+          "Factuality": 0.8791238771744337
+        }
+      },
+      "Fixed exponential (trajectory batch)": {
+        "TRAIN": {
+          "Math": 0.8314684414430731,
+          "Science": 0.8611523944525562,
+          "Logic": 0.9582677628471823,
+          "Multi-hop": 0.9620811175058933,
+          "Factuality": 0.9587970090665252
+        },
+        "VAL": {
+          "Math": 0.8040796799386334,
+          "Science": 0.8341956016162654,
+          "Logic": 0.9413995703451905,
+          "Multi-hop": 0.9343336086668985,
+          "Factuality": 0.9005819716597694
+        },
+        "TEST": {
+          "Math": 0.8056813076024195,
+          "Science": 0.8583618923377004,
+          "Logic": 0.9118073239119329,
+          "Multi-hop": 0.9376957846555394,
+          "Factuality": 0.9010623793555995
+        }
+      }
+    },
+    "prefix": {
+      "Streaming": {
+        "TRAIN": {
+          "Math": 0.6795131642094362,
+          "Science": null,
+          "Logic": null,
+          "Multi-hop": 0.9356813604280672,
+          "Factuality": null
+        },
+        "VAL": {
+          "Math": 0.7019066994861118,
+          "Science": null,
+          "Logic": 0.853567235572496,
+          "Multi-hop": 0.8950268208833461,
+          "Factuality": 0.8816485096308057
+        },
+        "TEST": {
+          "Math": 0.677177100236512,
+          "Science": null,
+          "Logic": 0.8396285759318768,
+          "Multi-hop": 0.9164427949646263,
+          "Factuality": 0.8889422812604406
+        }
+      },
+      "SAPLMA": {
+        "TRAIN": {
+          "Math": 0.8417135136041691,
+          "Science": null,
+          "Logic": null,
+          "Multi-hop": null,
+          "Factuality": null
+        },
+        "VAL": {
+          "Math": 0.6618558069663499,
+          "Science": 0.7387777645546162,
+          "Logic": 0.8392886665755152,
+          "Multi-hop": 0.8806605167509923,
+          "Factuality": 0.8550750088266039
+        },
+        "TEST": {
+          "Math": 0.6281755689346188,
+          "Science": 0.7384481619683286,
+          "Logic": 0.8317551941438495,
+          "Multi-hop": 0.8824160727480129,
+          "Factuality": 0.8652691081253674
+        }
+      },
+      "Fixed exponential (trajectory batch)": {
+        "TRAIN": {
+          "Math": 0.7940895060512541,
+          "Science": 0.8089400627235862,
+          "Logic": 0.9216993418584309,
+          "Multi-hop": 0.9387728760672228,
+          "Factuality": 0.9741006031969174
+        },
+        "VAL": {
+          "Math": 0.7002456721051916,
+          "Science": 0.7574699394612252,
+          "Logic": 0.8574432059166578,
+          "Multi-hop": 0.9101503047838564,
+          "Factuality": 0.8851263069719787
+        },
+        "TEST": {
+          "Math": 0.6534395235091743,
+          "Science": 0.7766507205244084,
+          "Logic": 0.8502548674759823,
+          "Multi-hop": 0.9101974482044879,
+          "Factuality": 0.8914244979002525
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "SAPLMA.Logic.step",
+      "path": "SAPLMA.Logic.step.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "SAPLMA.Logic.prefix",
+      "path": "SAPLMA.Logic.prefix.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "Streaming.Logic.step",
+      "path": "Streaming.Logic.step.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "Streaming.Logic.prefix",
+      "path": "Streaming.Logic.prefix.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "SAPLMA.Factuality.step",
+      "path": "SAPLMA.Factuality.step.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "SAPLMA.Factuality.prefix",
+      "path": "SAPLMA.Factuality.prefix.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "Streaming.Factuality.step",
+      "path": "Streaming.Factuality.step.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "Streaming.Factuality.prefix",
+      "path": "Streaming.Factuality.prefix.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "SAPLMA.Multi-hop.prefix",
+      "path": "SAPLMA.Multi-hop.prefix.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "SAPLMA.Multi-hop.step",
+      "path": "SAPLMA.Multi-hop.step.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "SAPLMA.Science.step",
+      "path": "SAPLMA.Science.step.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "Streaming.Math.step",
+      "path": "Streaming.Math.step.json",
+      "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "id": "Streaming.Math.prefix",
+      "path": "Streaming.Math.prefix.json",
+      "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "id": "Streaming.Multi-hop.step",
+      "path": "Streaming.Multi-hop.step.json",
+      "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "id": "Streaming.Multi-hop.prefix",
+      "path": "Streaming.Multi-hop.prefix.json",
+      "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "id": "SAPLMA.Science.prefix",
+      "path": "SAPLMA.Science.prefix.json",
+      "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE"
+    },
+    {
+      "id": "SAPLMA.Math.step",
+      "path": "SAPLMA.Math.step.json",
+      "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED"
+    },
+    {
+      "id": "SAPLMA.Math.prefix",
+      "path": "SAPLMA.Math.prefix.json",
+      "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED"
+    }
+  ]
+}

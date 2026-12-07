@@ -1,0 +1,26 @@
+{
+  "status": "FROZEN_ACCEPTED_MODEL_TRAIN_PENDING_SOURCE",
+  "model": "qwen3_8_27b",
+  "domain": "Science",
+  "method": "SAPLMA",
+  "level": "step",
+  "TRAIN": null,
+  "VAL": {
+    "AUROC": 0.8447489854631105
+  },
+  "TEST": {
+    "AUROC": 0.8633841939807181
+  },
+  "selection": {
+    "layer": 51,
+    "AUROC": 0.8447489854631105,
+    "AP": 0.2148515638999206,
+    "BCE": 0.139481421567474,
+    "checkpoint_SHA256": "2bfcecc9521e3d731ddf82baeac4193233240865a201ec821542390f8b294376"
+  },
+  "checkpoint_SHA256": "2bfcecc9521e3d731ddf82baeac4193233240865a201ec821542390f8b294376",
+  "reason": "CURRENT_REGISTERED_SOURCE_UNAVAILABLE_PENDING_VERIFIED_COPY",
+  "original_source_experiment": "qwen_baselines_labels_seed43_20261128",
+  "training_updates": 0,
+  "new_VAL_TEST_forward_calls": 0
+}

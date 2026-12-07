@@ -438,6 +438,26 @@
       "new_VAL_inference": 0,
       "new_TEST_inference": 0,
       "source_checkpoints_unchanged": true
+    },
+    {
+      "id": "baseline_split_comparison_seed43_20261207",
+      "configuration": "Frozen original Streaming/SAPLMA TRAIN/VAL/TEST versus fixed exponential trajectory-batch",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Math",
+        "Science",
+        "Logic",
+        "Multi-hop",
+        "Factuality"
+      ],
+      "status": "PARTIAL_TRAIN_SOURCE_BLOCKED",
+      "specification": "baseline_split_comparison_seed43_20261207/README.md",
+      "result_index": "baseline_split_comparison_seed43_20261207/result/index.json",
+      "source": "code/ours/baseline_split_comparison_seed43_20261207",
+      "new_training_updates": 0,
+      "new_VAL_TEST_forward_calls": 0
     }
   ],
   "diagnostics": [
