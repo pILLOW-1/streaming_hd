@@ -72,3 +72,7 @@ AUROC (%). TRAIN is in-sample; VAL was used for selection. Blank TRAIN cells mea
 |SAPLMA|Math|prefix|19|original SAPLMA five-epoch selected state|Accepted|
 
 Source: the current [main baseline comparison](../../../../reports/main_result/comparison_random_split_update.md). Fixed reference: [frozen-model split report](../fixed_exponential_trajectory_train_eval_seed43_20261207/README.md). Executable CPU evaluation and saved-only verification are versioned under `code/ours/baseline_split_comparison_seed43_20261207`; set `BASELINE_SPLIT_CONFIG` to the private canonical input-binding JSON. No private paths, prediction arrays, labels, raw features, model weights or credentials are included in this report.
+
+## Source recovery status
+
+A bounded audit of registered alternate copies did not establish a complete admissible original source for the pending TRAIN cells. They remain blank until an existing byte-verified original copy is restored or bound. Shape and dtype alone do not establish equivalence. Accepted TRAIN predictions, original selected checkpoints and VAL/TEST results are unchanged; the recovery audit added no detector inference or training.

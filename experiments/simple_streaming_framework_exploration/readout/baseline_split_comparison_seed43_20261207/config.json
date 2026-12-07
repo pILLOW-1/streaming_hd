@@ -35,5 +35,7 @@
   },
   "metric": "Saved-only sklearn AUROC and independent average-rank AUROC with float64 rank sums; canonical TRAIN IDs/labels/order/coverage and checkpoint SHA before/after",
   "source_policy": "Read-only validated original sources; COPY only; missing/unbound caches block affected TRAIN cells, no generator reconstruction",
-  "input_bindings": "Private local config contains source paths/hashes; raw features, checkpoints, predictions and labels are not published"
+  "input_bindings": "Private local config contains source paths/hashes; raw features, checkpoints, predictions and labels are not published",
+  "source_recovery_status": "BOUNDED_RECOVERY_AUDIT_COMPLETE_NO_ADMISSIBLE_REPLACEMENT",
+  "additional_TRAIN_VAL_TEST_or_training_calls_during_recovery_audit": 0
 }
