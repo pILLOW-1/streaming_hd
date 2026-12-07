@@ -24,7 +24,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | correction_prefix_wd_simple_adam_seed43_20261206 | Fixed c_t Adam weight-decay sweep; no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_prefix_wd_simple_adam_seed43_20261206/result/RESULTS.md) |
 | fixed_exponential_block_batch_seed43_20261207 | Fixed exponential, mixed trajectory blocks256 /512 | Qwen Logic,Fact,Science | 6/6 independently accepted domain/arm cells | [Results](fixed_exponential_block_batch_seed43_20261207/result/RESULTS.md) |
 | previous_state_trajectory_batch_seed43_20261207 | Previous-state conditioned, complete-trajectory batches | Qwen Math, Science, Logic, Multi-hop, Fact | 4/5 independently accepted; Math pending | [Results](previous_state_trajectory_batch_seed43_20261207/result/RESULTS.md) |
-| reprobe_step_fixed_prefix_trajectory_seed43_20261207 | ReProbe Step with fixed-exponential Prefix, complete-trajectory batches | Qwen Logic,Fact,Science | 1/3 independently accepted domain cells | [Results](reprobe_step_fixed_prefix_trajectory_seed43_20261207/result/RESULTS.md) |
+| reprobe_step_fixed_prefix_trajectory_seed43_20261207 | ReProbe Step with fixed-exponential Prefix, complete-trajectory batches | Qwen Logic,Fact,Science | 2/3 independently accepted domain cells | [Results](reprobe_step_fixed_prefix_trajectory_seed43_20261207/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -54,7 +54,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Fixed exponential (mixed blocks256) |  | 84.97 | 91.28 |  | **90.53** |
 | Fixed exponential (mixed blocks512) |  | 85.69 | 91.00 |  | 90.20 |
 | Simple Streaming (previous-state conditioned; trajectory batch) |  | **87.29** | 91.30 | 93.53 | 89.93 |
-| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  |  |  | 89.24 |
+| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 90.72 |  | 89.24 |
 
 ## Prefix TEST AUROC (%)
 
@@ -84,7 +84,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Fixed exponential (mixed blocks256) |  | 75.62 | 84.80 |  | 89.01 |
 | Fixed exponential (mixed blocks512) |  | 77.52 | 84.31 |  | 89.25 |
 | Simple Streaming (previous-state conditioned; trajectory batch) |  | 76.67 | 84.08 | 90.81 | 89.95 |
-| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  |  |  | 88.17 |
+| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | **85.03** |  | 88.17 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

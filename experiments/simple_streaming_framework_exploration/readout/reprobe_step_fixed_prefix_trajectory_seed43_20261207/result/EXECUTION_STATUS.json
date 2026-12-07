@@ -1,0 +1,64 @@
+{
+  "status": "PARTIAL_AT_APPROVED_ONE_HOUR_CAP",
+  "completed_domains": [
+    "Logic",
+    "Factuality"
+  ],
+  "Science": {
+    "completed_candidates": [
+      1,
+      2,
+      4,
+      6,
+      7
+    ],
+    "total_candidates": 64,
+    "TEST_started": false,
+    "TEST_complete": false,
+    "checkpoint_files_present": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "unfinished": true,
+    "restore_validation_required_for_unfinished_checkpoints": true
+  },
+  "compute": {
+    "cards": 4,
+    "hourly_USD": 3.07,
+    "all_owned_cards_absent": true,
+    "all_owned_absent_elapsed_min": 59.88047832250595,
+    "within_one_hour": true,
+    "compute_upper_bound_USD": 3.063884474168221
+  },
+  "numerical_retries": {
+    "Logic": [
+      49,
+      52,
+      53,
+      54,
+      61
+    ],
+    "Factuality": [
+      52,
+      55,
+      56
+    ],
+    "precision": "FP32 Step fresh retries at unchanged seed/Adam/loss/batches; original BF16 failed attempts retained; finite-gradient and Adam checks before checkpoint"
+  },
+  "scientific_limits": [
+    "single seed; no significance or universal architecture claim",
+    "ReProbe step-local adaptation, not a full official training reproduction",
+    "Science incomplete; no TEST or completed-domain result",
+    "No additional independent model replay; saved-only acceptance"
+  ],
+  "storage": {
+    "existing_network_volume_GB": 3600,
+    "expanded": false,
+    "original_features_retained": true
+  },
+  "exact_source_archive": "code/ours/reprobe_step_fixed_prefix_trajectory_seed43_20261207/EXECUTED_SOURCE_ARCHIVE.json"
+}

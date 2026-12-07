@@ -7,20 +7,21 @@ Only the Step reader changes from fixed exponential to step-local ReProbe512L1H1
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
-| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  |  |  | 89.24 |
+| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 90.72 |  | 89.24 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
-| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  |  |  | 88.17 |
+| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 85.03 |  | 88.17 |
 
 ## Selected model and decomposition
 
 | Domain | Layer | Epoch | Step A_pre | Step A_post | Prefix A_pre | Prefix A_post |
 |---|---:|---:|---:|---:|---:|---:|
 | Factuality | 50 | 3 | 91.57 | 87.12 | 92.78 | 69.61 |
+| Logic | 44 | 5 | 93.23 | 85.10 | 93.55 | 53.76 |
 
 ## Selection and evaluation
 
