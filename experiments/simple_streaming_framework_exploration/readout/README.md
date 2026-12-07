@@ -28,10 +28,10 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Streaming | **79.75** |  | 89.22 | 92.27 | 88.55 |
-| Best baseline | **79.75** | **86.34** | 90.28 | 92.27 | 88.55 |
-| Simple Streaming (fixed exponential) | 79.53 | 85.35 | 90.44 | **93.52** | 90.19 |
-| Simple Streaming (previous-state conditioned) | **79.85** | 85.35 | 91.19 | **93.52** | **90.36** |
+| Streaming | 79.75 |  | 89.22 | 92.27 | 88.55 |
+| Best baseline | 79.75 | 86.34 | 90.28 | 92.27 | 88.55 |
+| Simple Streaming (fixed exponential) | 79.53 | 85.35 | 90.44 | 93.52 | 90.19 |
+| Simple Streaming (previous-state conditioned) | 79.85 | 85.35 | 91.19 | 93.52 | 90.36 |
 | Simple Streaming (relation readout r64 k4) |  |  | **91.55** |  | 90.08 |
 | Simple Streaming (c + relation readout r16 k4) |  |  | 89.54 |  | 90.19 |
 | Simple Streaming (learnable Step aggregation) |  |  | 90.44 |  | 89.09 |
@@ -44,12 +44,12 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (shared adapter, dual queries) |  |  | 89.25 |  | 88.97 |
 | Simple Streaming (Prefix adapter only) |  |  | 90.98 |  | 90.07 |
 | Simple Streaming (Prefix adapter residual) |  |  | 91.22 |  | 90.19 |
-| Simple Streaming (previous-state conditioned + token-mean Prefix) |  |  | 90.64 |  | **90.36** |
-| Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 91.17 |  | **90.36** |
+| Simple Streaming (previous-state conditioned + token-mean Prefix) |  |  | 90.64 |  | 90.36 |
+| Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 91.17 |  | 90.36 |
 | Simple Streaming (history-conditioned current-Step query) |  |  | 91.17 |  | 90.19 |
-|Simple Streaming (causal token encoder64L1)||86.62|88.08||85.73|
-| Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
-| Fixed exponential (mixed blocks256) |  | 84.97 | 91.28 |  | 90.53 |
+| Simple Streaming (causal token encoder64L1) |  | **86.62** | 88.08 |  | 85.73 |
+| Fixed exponential (trajectory batch) | **80.57** | 85.84 | 91.18 | **93.77** | 90.11 |
+| Fixed exponential (mixed blocks256) |  | 84.97 | 91.28 |  | **90.53** |
 | Fixed exponential (mixed blocks512) |  | 85.69 | 91.00 |  | 90.20 |
 
 ## Prefix TEST AUROC (%)
@@ -57,9 +57,9 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Streaming | **67.72** |  | 83.96 | **91.64** | 88.89 |
-| Best baseline | **67.72** | **73.98** | 83.96 | **91.64** | 89.05 |
-| Simple Streaming (fixed exponential) | 61.34 | **76.35** | 84.04 | 90.78 | 89.00 |
-| Simple Streaming (previous-state conditioned) | 61.61 | 75.82 | 84.88 | 90.49 | **89.77** |
+| Best baseline | **67.72** | 73.98 | 83.96 | **91.64** | 89.05 |
+| Simple Streaming (fixed exponential) | 61.34 | 76.35 | 84.04 | 90.78 | 89.00 |
+| Simple Streaming (previous-state conditioned) | 61.61 | 75.82 | 84.88 | 90.49 | 89.77 |
 | Simple Streaming (relation readout r64 k4) |  |  | 81.98 |  | 89.66 |
 | Simple Streaming (c + relation readout r16 k4) |  |  | 80.89 |  | 88.77 |
 | Simple Streaming (learnable Step aggregation) |  |  | 83.52 |  | 89.59 |
@@ -70,13 +70,13 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (HaMI Step + fixed Prefix) |  |  | 84.15 |  | 89.14 |
 | Simple Streaming (shared adapter, fixed queries) |  |  | 83.52 |  | 88.62 |
 | Simple Streaming (shared adapter, dual queries) |  |  | 84.61 |  | 89.05 |
-| Simple Streaming (Prefix adapter only) |  |  | **84.99** |  | 87.83 |
+| Simple Streaming (Prefix adapter only) |  |  | 84.99 |  | 87.83 |
 | Simple Streaming (Prefix adapter residual) |  |  | 81.82 |  | 88.26 |
 | Simple Streaming (previous-state conditioned + token-mean Prefix) |  |  | 83.04 |  | 89.70 |
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 83.82 |  | 89.38 |
-| Simple Streaming (history-conditioned current-Step query) |  |  | 85.00 |  | 90.06 |
-|Simple Streaming (causal token encoder64L1)||76.71|83.42||85.59|
-| Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
+| Simple Streaming (history-conditioned current-Step query) |  |  | 85.00 |  | **90.06** |
+| Simple Streaming (causal token encoder64L1) |  | 76.71 | 83.42 |  | 85.59 |
+| Fixed exponential (trajectory batch) | 65.34 | **77.67** | **85.03** | 91.02 | 89.14 |
 | Fixed exponential (mixed blocks256) |  | 75.62 | 84.80 |  | 89.01 |
 | Fixed exponential (mixed blocks512) |  | 77.52 | 84.31 |  | 89.25 |
 
