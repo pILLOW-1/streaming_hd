@@ -1,0 +1,84 @@
+{
+  "status": "COMPLETE",
+  "completed_domains": [
+    "Math",
+    "Science",
+    "Logic",
+    "Multi-hop",
+    "Factuality"
+  ],
+  "pending_domains": [],
+  "new_training_updates": 0,
+  "new_VAL_inference": 0,
+  "new_TEST_inference": 0,
+  "results": [
+    {
+      "domain": "Math",
+      "path": "Math.json"
+    },
+    {
+      "domain": "Science",
+      "path": "Science.json"
+    },
+    {
+      "domain": "Logic",
+      "path": "Logic.json"
+    },
+    {
+      "domain": "Multi-hop",
+      "path": "Multi-hop.json"
+    },
+    {
+      "domain": "Factuality",
+      "path": "Factuality.json"
+    }
+  ],
+  "summary_AUROC": {
+    "step": {
+      "TRAIN": {
+        "Math": 0.8314684414430731,
+        "Science": 0.8611523944525562,
+        "Logic": 0.9582677628471823,
+        "Multi-hop": 0.9620811175058933,
+        "Factuality": 0.9587970090665252
+      },
+      "VAL": {
+        "Math": 0.8040796799386334,
+        "Science": 0.8341956016162654,
+        "Logic": 0.9413995703451905,
+        "Multi-hop": 0.9343336086668985,
+        "Factuality": 0.9005819716597694
+      },
+      "TEST": {
+        "Math": 0.8056813076024195,
+        "Science": 0.8583618923377004,
+        "Logic": 0.9118073239119329,
+        "Multi-hop": 0.9376957846555394,
+        "Factuality": 0.9010623793555995
+      }
+    },
+    "prefix": {
+      "TRAIN": {
+        "Math": 0.7940895060512541,
+        "Science": 0.8089400627235862,
+        "Logic": 0.9216993418584309,
+        "Multi-hop": 0.9387728760672228,
+        "Factuality": 0.9741006031969174
+      },
+      "VAL": {
+        "Math": 0.7002456721051916,
+        "Science": 0.7574699394612252,
+        "Logic": 0.8574432059166578,
+        "Multi-hop": 0.9101503047838564,
+        "Factuality": 0.8851263069719787
+      },
+      "TEST": {
+        "Math": 0.6534395235091743,
+        "Science": 0.7766507205244084,
+        "Logic": 0.8502548674759823,
+        "Multi-hop": 0.9101974482044879,
+        "Factuality": 0.8914244979002525
+      }
+    }
+  }
+}

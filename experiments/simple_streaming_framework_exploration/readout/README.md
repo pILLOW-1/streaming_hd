@@ -24,6 +24,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | correction_prefix_wd_simple_adam_seed43_20261206 | Fixed c_t Adam weight-decay sweep; no TEST | Qwen Logic, Fact, Science | COMPLETE_INDEPENDENT_TRAIN_VAL_CURVES_ACCEPTED | [Results](correction_prefix_wd_simple_adam_seed43_20261206/result/RESULTS.md) |
 | fixed_exponential_block_batch_seed43_20261207 | Fixed exponential, mixed trajectory blocks256 /512 | Qwen Logic,Fact,Science | 6/6 independently accepted domain/arm cells | [Results](fixed_exponential_block_batch_seed43_20261207/result/RESULTS.md) |
 | previous_state_trajectory_batch_seed43_20261207 | Previous-state conditioned, complete-trajectory batches | Qwen Math, Science, Logic, Multi-hop, Fact | 5/5 independently accepted | [Results](previous_state_trajectory_batch_seed43_20261207/result/RESULTS.md) |
+| fixed_exponential_trajectory_train_eval_seed43_20261207 | Frozen fixed exponential trajectory-batch TRAIN/VAL/TEST | Qwen Math, Science, Logic, Multi-hop, Fact | 5/5 TRAIN accepted; original VAL/TEST preserved | [Results](fixed_exponential_trajectory_train_eval_seed43_20261207/README.md) |
 | reprobe_step_fixed_prefix_trajectory_seed43_20261207 | ReProbe Step with fixed-exponential Prefix, complete-trajectory batches | Qwen Logic,Fact,Science | 2/3 independently accepted domain cells | [Results](reprobe_step_fixed_prefix_trajectory_seed43_20261207/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)

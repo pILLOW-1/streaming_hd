@@ -1,0 +1,25 @@
+{
+  "configuration": "FixedExponentialTrajectoryBatch",
+  "evaluation": "Frozen selected model TRAIN-only supplementary inference",
+  "domains": [
+    "Math",
+    "Multi-hop"
+  ],
+  "split_seed": 43,
+  "training_seed": 42,
+  "checkpoint_policy": "Reuse previously accepted own-VAL selected checkpoint, no retraining or reselection",
+  "pooling": {
+    "step": "raw unnormalized FP32 exponential coefficient3",
+    "prefix": "raw unnormalized FP32 exponential coefficient0.003"
+  },
+  "model": "Original OrderedHeads linear,10242 parameters",
+  "inference": {
+    "device": "CPU",
+    "dtype": "FP32",
+    "batch_positions": 4096,
+    "split": "TRAIN only"
+  },
+  "training_updates_added": 0,
+  "VAL_TEST_model_forward_calls": 0,
+  "acceptance": "Independent saved-prediction ID/label/coverage/SHA plus rank-sum/sklearn AUROC"
+}

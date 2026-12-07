@@ -38,3 +38,7 @@ Both domains completed64 candidates, one frozen TEST, and independent saved-pred
 History is strictly earlier retained Prefix=1, using a fixed full positive pool. These are saved-score diagnostics, with no additional detector forward pass. Five-domain values reference the original accepted Logic/Factuality/Science results, which are preserved. This extension is separate from the original135 baseline cells and HaMI Prefix15; it does not restore cancelled HaMI previous-state experiments.
 
 The parent experiment reports and shared readout index were temporarily reserved by another publisher. This extension publishes its own immutable result index and complete five-domain comparison without rewriting those reserved reports.
+
+## Frozen-model TRAIN supplement
+
+[TRAIN Step/Prefix AUROC](train_metrics/README.md) uses the previously frozen selected checkpoints without retraining or additional VAL/TEST inference. Original TEST results above are unchanged.

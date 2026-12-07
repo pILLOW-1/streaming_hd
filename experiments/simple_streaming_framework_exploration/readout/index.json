@@ -416,6 +416,28 @@
       "source": "https://github.com/pILLOW-1/streaming_hd/tree/444fb277ae1e363efa4226593db8eb4112182fa4/code/ours/previous_state_trajectory_batch_seed43_20261207",
       "reference_retrained": false,
       "TEST_model_replayed": false
+    },
+    {
+      "id": "fixed_exponential_trajectory_train_eval_seed43_20261207",
+      "configuration": "Fixed exponential (trajectory batch): frozen-checkpoint TRAIN/VAL/TEST AUROC",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Math",
+        "Science",
+        "Logic",
+        "Multi-hop",
+        "Factuality"
+      ],
+      "status": "COMPLETE_INDEPENDENT_TRAIN_METRICS_ACCEPTED",
+      "specification": "fixed_exponential_trajectory_train_eval_seed43_20261207/README.md",
+      "result_index": "fixed_exponential_trajectory_train_eval_seed43_20261207/result/index.json",
+      "source": "code/ours/fixed_exponential_trajectory_train_eval_seed43_20261207",
+      "new_training_updates": 0,
+      "new_VAL_inference": 0,
+      "new_TEST_inference": 0,
+      "source_checkpoints_unchanged": true
     }
   ],
   "diagnostics": [

@@ -1,0 +1,43 @@
+{
+  "status": "INDEPENDENT_TRAIN_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Math",
+  "configuration": "FixedExponentialTrajectoryBatch",
+  "split": "train",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8314684414430731,
+      "positions": 300980,
+      "positive": 10819,
+      "negative": 290161,
+      "independent_rank_sum_AUROC": 0.8314684414430732,
+      "sklearn_input_dtype": "float64"
+    },
+    "prefix": {
+      "AUROC": 0.7940895060512541,
+      "positions": 300980,
+      "positive": 180307,
+      "negative": 120673,
+      "independent_rank_sum_AUROC": 0.7940895060512541,
+      "sklearn_input_dtype": "float64"
+    }
+  },
+  "selection": {
+    "layer": 35,
+    "epoch": 3,
+    "checkpoint_sha256": "d2a47d0c8173ce2d03e1b45e83a1237cac784555a806f9985d5382908e39d5d1"
+  },
+  "split_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "prediction_sha256": "aabbde0889d727eebbf786a49e758988f5746448b6eb90ef080894af1129ca2e",
+  "source_receipt_sha256": "b73706aa2d80c2397a353e9f3e64c52b29a0c76d4b2ecf57d827a965fb32d9d6",
+  "checks": {
+    "frozen_checkpoint_unchanged": true,
+    "canonical_TRAIN_ID_label_order_and_full_coverage": true,
+    "independent_rank_sum_AUROC": true,
+    "training_or_reselection": false,
+    "VAL_TEST_model_forward_calls": 0,
+    "source_originals_retained": true,
+    "FP32_original_pool_and_head": true
+  },
+  "prediction_scope": "TRAIN in-sample performance; frozen own-VAL-selected model; no retraining"
+}

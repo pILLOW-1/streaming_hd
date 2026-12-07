@@ -1,6 +1,6 @@
 {
   "experiment_id": "fixed_exponential_trajectory_train_eval_seed43_20261207",
-  "status": "RUNNING",
+  "status": "COMPLETE",
   "source_configuration": "FixedExponentialTrajectoryBatch",
   "split_seed": 43,
   "domains": {
@@ -100,5 +100,15 @@
     "max_total_USD": 0.5,
     "observed_hourly_USD": 0.26,
     "teardown": "immediately after completed results returned"
+  },
+  "new_inference": "CPU_FP32_TRAIN_ONLY_ALL_FIVE_DOMAINS",
+  "public_result_schema": "Aggregate AUROC only; private predictions retained at original sites",
+  "scientific_changes": "None; no training, new selection, VAL/TEST inference or backbone extraction",
+  "inference_batch_positions": {
+    "Logic": 2048,
+    "Factuality": 2048,
+    "Science": 2048,
+    "Math": 4096,
+    "Multi-hop": 4096
   }
 }

@@ -1,0 +1,42 @@
+{
+  "status": "INDEPENDENT_TRAIN_METRICS_ACCEPTED",
+  "domain": "Multi-hop",
+  "split": "train",
+  "layer": 47,
+  "epoch": 6,
+  "AUROC": {
+    "step": 0.9620811175058933,
+    "prefix": 0.9387728760672228
+  },
+  "positions": 29936,
+  "checkpoint_sha256": "5827c10714eca41e816403e1c111e6b78be6fe806c65c0fd736f72c50e5f97c4",
+  "prediction_sha256": "9a297d568175dd1412f113d64577d123a788be06c32f6bb834f4ffe670581604",
+  "worker_sha256": "e191545f1efe4081118a85a57582699a792196a1111b08204259c1658a3bf53f",
+  "split_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "feature_proof": [
+    {
+      "source_receipt_sha256": "3896bc16454b9e64fb7f1a548e99bf93e5084c740b6c7819d4743948aa255bb6",
+      "originals_retained": true,
+      "pooling": "raw_FP32_step_exp3_prefix_exp.003"
+    }
+  ],
+  "device": "CPU_FP32",
+  "training_updates": 0,
+  "VAL_inference": 0,
+  "TEST_inference": 0,
+  "new_backbone_forward": 0,
+  "independent_rank_AUROC": {
+    "step": 0.9620811175058932,
+    "prefix": 0.9387728760672228
+  },
+  "checks": {
+    "original_TRAIN_ID_label_order": true,
+    "unique_complete_positions": true,
+    "exact_selected_checkpoint_unchanged": true,
+    "independent_rank_AUROC": true,
+    "training_updates": 0,
+    "new_VAL_inference": 0,
+    "new_TEST_inference": 0
+  },
+  "source_record": "experiments/simple_streaming_framework_exploration/readout/fixed_exponential_trajectory_batch_seed43_20261206/extensions/cetus_math_multihop_20261206/train_metrics/Multi-hop.json"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "INDEPENDENT_TRAIN_METRICS_ACCEPTED",
+  "domain": "Math",
+  "split": "train",
+  "layer": 35,
+  "epoch": 3,
+  "AUROC": {
+    "step": 0.8314684414430731,
+    "prefix": 0.7940895060512541
+  },
+  "positions": 300980,
+  "checkpoint_sha256": "d2a47d0c8173ce2d03e1b45e83a1237cac784555a806f9985d5382908e39d5d1",
+  "prediction_sha256": "aabbde0889d727eebbf786a49e758988f5746448b6eb90ef080894af1129ca2e",
+  "worker_sha256": "e191545f1efe4081118a85a57582699a792196a1111b08204259c1658a3bf53f",
+  "split_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "feature_proof": [
+    {
+      "source_receipt_sha256": "b73706aa2d80c2397a353e9f3e64c52b29a0c76d4b2ecf57d827a965fb32d9d6",
+      "originals_retained": true,
+      "pooling": "raw_FP32_step_exp3_prefix_exp.003"
+    }
+  ],
+  "device": "CPU_FP32",
+  "training_updates": 0,
+  "VAL_inference": 0,
+  "TEST_inference": 0,
+  "new_backbone_forward": 0,
+  "independent_rank_AUROC": {
+    "step": 0.8314684414430732,
+    "prefix": 0.7940895060512541
+  },
+  "checks": {
+    "original_TRAIN_ID_label_order": true,
+    "unique_complete_positions": true,
+    "exact_selected_checkpoint_unchanged": true,
+    "independent_rank_AUROC": true,
+    "training_updates": 0,
+    "new_VAL_inference": 0,
+    "new_TEST_inference": 0
+  },
+  "source_record": "experiments/simple_streaming_framework_exploration/readout/fixed_exponential_trajectory_batch_seed43_20261206/extensions/cetus_math_multihop_20261206/train_metrics/Math.json"
+}
