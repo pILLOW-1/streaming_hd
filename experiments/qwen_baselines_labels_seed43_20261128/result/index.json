@@ -40,6 +40,13 @@
     {
       "model": "qwen3_8_27b",
       "domain": "Math",
+      "method": "SAPLMA",
+      "level": "step",
+      "file": "qwen3_8_27b.Math.saplma.step.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Math",
       "method": "Streaming",
       "level": "answer",
       "file": "qwen3_8_27b.Math.streaming.answer.json"
