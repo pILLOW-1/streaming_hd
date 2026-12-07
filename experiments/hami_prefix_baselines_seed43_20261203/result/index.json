@@ -18,6 +18,13 @@
     },
     {
       "model": "gemma_4_31b_it",
+      "domain": "Factuality",
+      "method": "HaMI",
+      "level": "prefix",
+      "file": "gemma_4_31b_it.Factuality.hami.prefix.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
       "domain": "Multi-hop",
       "method": "HaMI",
       "level": "prefix",

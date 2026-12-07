@@ -20,3 +20,7 @@ This extension tests the original HaMI scorer on all reasoning tokens visible th
 The official ori loss, ranking and smoothness terms retain their original settings. Tokens preserve their original causal context and BF16 source identities before conversion to detector inputs. Model, optimizer, BN, sampling-cycle and RNG states remain independent across layers.
 
 [Results](result/RESULTS.md) and the [result index](result/index.json) contain only independently accepted saved-prediction results. Unfinished configurations stay blank. Source acceptance, prediction, assignment and scientific-contract hashes are retained in each JSON; arrays, sample text, features, weights and machine paths are excluded. See [configuration](config.json) and the existing [HaMI implementation provenance](../../code/baselines/hami/README.md).
+
+## Explicit single-layer training exception
+
+Gemma Factuality Prefix layer1 was restarted once under direct human approval after19 updates from an attempt that lacked complete continuation state. The replacement retained the original100-update recipe; the prior attempt remains archived. Other candidates retain their original complete-state continuation budgets, and selected TEST was not replayed. The immutable approval hash is retained in the Factuality result JSON.

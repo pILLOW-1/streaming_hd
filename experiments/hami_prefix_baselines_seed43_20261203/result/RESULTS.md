@@ -7,6 +7,6 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
 | DS-L8 HaMI |  |  | **93.30** | **88.22** |  |
-| Gemma-4-31B HaMI |  |  |  | **94.08** |  |
+| Gemma-4-31B HaMI |  |  |  | **94.08** | **90.97** |
 
 Method-specific validation scope is retained in each JSON. In particular, Qwen Multi-hop Streaming Prefix records the directly approved selected-VAL recovery and immutable nonselected-VAL snapshot limitation; do not claim all nonselected VAL predictions were replayed or independently recomputed. Streaming Answer is a CPU derivation from the frozen Prefix scores, with its own Answer VAL threshold and no new fit.
