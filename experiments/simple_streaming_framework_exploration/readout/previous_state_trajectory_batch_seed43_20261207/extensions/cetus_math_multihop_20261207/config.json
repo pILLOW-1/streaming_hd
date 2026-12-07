@@ -87,9 +87,53 @@
   "evaluation": "One frozen selected TEST per domain; saved-only independent ID/label/coverage/SHA and metrics acceptance",
   "additional_model_replay": "WAIVED_BY_DIRECT_HUMAN",
   "execution": "Cetus PBS; one continuous all-layer entry per domain with measured independent layer refill; complete optimizer/RNG continuation; originals COPY ONLY",
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "results": {
-    "Math": null,
+    "Math": {
+      "metrics": {
+        "step": {
+          "AUROC": 0.8056813019257312,
+          "AP": 0.17502707246470864,
+          "ACC": 0.9090482738038137,
+          "F1": 0.24586831639416704,
+          "precision": 0.1880746349378042,
+          "recall": 0.3549374840520541,
+          "FPR": 0.0667964404894327,
+          "TP": 1391,
+          "FP": 6005,
+          "TN": 83895,
+          "FN": 2528,
+          "steps": 93819,
+          "positive": 3919,
+          "negative": 89900,
+          "missing": 0,
+          "threshold": 0.16059213876724243,
+          "TPR_at_1pct_FPR": 0.10844603215105894
+        },
+        "prefix": {
+          "AUROC": 0.6659498686627101,
+          "AP": 0.7601896240036115,
+          "ACC": 0.6803525938242787,
+          "F1": 0.7945297458770975,
+          "precision": 0.6645501432664757,
+          "recall": 0.9877178338415413,
+          "FPR": 0.8334662262216653,
+          "TP": 57982,
+          "FP": 29268,
+          "TN": 5848,
+          "FN": 721,
+          "steps": 93819,
+          "positive": 58703,
+          "negative": 35116,
+          "missing": 0,
+          "threshold": 0.1927204728126526,
+          "TPR_at_1pct_FPR": 0.06982607362485733
+        }
+      },
+      "layer": 35,
+      "epoch": 3,
+      "prediction_sha256": "2ddc77413c01d6fd01c78972aae3f0f3c01f5ce6046bdf953b3872c80c6b90fe"
+    },
     "Multi-hop": {
       "metrics": {
         "step": {

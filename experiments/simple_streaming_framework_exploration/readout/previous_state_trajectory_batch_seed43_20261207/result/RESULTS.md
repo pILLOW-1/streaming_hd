@@ -6,16 +6,16 @@ Only the sampler changes. Preserve raw fixed-exponential pools, all original ste
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Simple Streaming (previous-state conditioned) | **79.85** | 85.35 | 91.19 | 93.52 | **90.36** |
-| Simple Streaming (previous-state conditioned; trajectory batch) |  | **87.29** | **91.30** | **93.53** | 89.93 |
+| Simple Streaming (previous-state conditioned) | 79.85 | 85.35 | 91.19 | 93.52 | **90.36** |
+| Simple Streaming (previous-state conditioned; trajectory batch) | **80.57** | **87.29** | **91.30** | **93.53** | 89.93 |
 
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Simple Streaming (previous-state conditioned) | **61.61** | 75.82 | **84.88** | 90.49 | 89.77 |
-| Simple Streaming (previous-state conditioned; trajectory batch) |  | **76.67** | 84.08 | **90.81** | **89.95** |
+| Simple Streaming (previous-state conditioned) | 61.61 | 75.82 | **84.88** | 90.49 | 89.77 |
+| Simple Streaming (previous-state conditioned; trajectory batch) | **66.59** | **76.67** | 84.08 | **90.81** | **89.95** |
 
 
 ## Selected model and decomposition
@@ -27,6 +27,8 @@ Only the sampler changes. Preserve raw fixed-exponential pools, all original ste
 | Science | 47 | 3 | 91.46 | 86.13 | 93.54 | 64.16 |
 
 | Multi-hop | 34 | 9 | 95.90 | 92.24 | 95.82 | 70.81 |
+
+| Math | 35 | 3 | 91.77 | 79.58 | 96.79 | 58.75 |
 
 ## Selection and evaluation
 

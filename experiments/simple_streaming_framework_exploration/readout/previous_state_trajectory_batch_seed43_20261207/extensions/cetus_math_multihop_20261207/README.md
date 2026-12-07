@@ -25,20 +25,20 @@ Each epoch uses np.random.default_rng(42) trajectory order. Complete retained ch
 
 Cetus reuses the previously accepted full-step local/Prefix sources and the corrected seed43 label contract. Original files remain on their compute nodes; any private staging is COPY ONLY. No generator/backbone re-extraction or RunPod resources. One continuous PBS owner per domain handles all64 independent layers with measured resource admission and full-state continuation.
 
-Status: PARTIAL_INDEPENDENTLY_ACCEPTED. Accepted domains are published independently from saved-prediction checks.
+Status: COMPLETE_INDEPENDENTLY_ACCEPTED. Accepted domains are published independently from saved-prediction checks.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Simple Streaming (previous-state conditioned) | **79.85** | 85.35 | 91.19 | 93.52 | **90.36** |
-| Simple Streaming (previous-state conditioned; trajectory batch) |  | **87.29** | **91.30** | **93.53** | 89.93 |
+| Simple Streaming (previous-state conditioned) | 79.85 | 85.35 | 91.19 | 93.52 | **90.36** |
+| Simple Streaming (previous-state conditioned; trajectory batch) | **80.57** | **87.29** | **91.30** | **93.53** | 89.93 |
 
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Simple Streaming (previous-state conditioned) | **61.61** | 75.82 | **84.88** | 90.49 | 89.77 |
-| Simple Streaming (previous-state conditioned; trajectory batch) |  | **76.67** | 84.08 | **90.81** | **89.95** |
+| Simple Streaming (previous-state conditioned) | 61.61 | 75.82 | **84.88** | 90.49 | 89.77 |
+| Simple Streaming (previous-state conditioned; trajectory batch) | **66.59** | **76.67** | 84.08 | **90.81** | **89.95** |
 

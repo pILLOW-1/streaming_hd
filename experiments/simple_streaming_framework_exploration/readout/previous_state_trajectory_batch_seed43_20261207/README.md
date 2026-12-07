@@ -25,21 +25,21 @@ Status: all three domains independently accepted;192 candidates completed in31.4
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Simple Streaming (previous-state conditioned) | **79.85** | 85.35 | 91.19 | 93.52 | **90.36** |
-| Simple Streaming (previous-state conditioned; trajectory batch) |  | **87.29** | **91.30** | **93.53** | 89.93 |
+| Simple Streaming (previous-state conditioned) | 79.85 | 85.35 | 91.19 | 93.52 | **90.36** |
+| Simple Streaming (previous-state conditioned; trajectory batch) | **80.57** | **87.29** | **91.30** | **93.53** | 89.93 |
 
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Simple Streaming (previous-state conditioned) | **61.61** | 75.82 | **84.88** | 90.49 | 89.77 |
-| Simple Streaming (previous-state conditioned; trajectory batch) |  | **76.67** | 84.08 | **90.81** | **89.95** |
+| Simple Streaming (previous-state conditioned) | 61.61 | 75.82 | **84.88** | 90.49 | 89.77 |
+| Simple Streaming (previous-state conditioned; trajectory batch) | **66.59** | **76.67** | 84.08 | **90.81** | **89.95** |
 
 
 ## Verified results
 
-[Results](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
+[Results](result/RESULTS.md). Status: COMPLETE_INDEPENDENTLY_ACCEPTED.
 
 ## Cetus Math and Multi-hop extension
 
