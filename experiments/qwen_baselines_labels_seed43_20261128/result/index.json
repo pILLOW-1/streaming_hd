@@ -20,6 +20,13 @@
       "model": "qwen3_8_27b",
       "domain": "Math",
       "method": "Global Mean",
+      "level": "answer",
+      "file": "qwen3_8_27b.Math.global_mean.answer.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Math",
+      "method": "Global Mean",
       "level": "prefix",
       "file": "qwen3_8_27b.Math.global_mean.prefix.json"
     },
@@ -75,6 +82,13 @@
     {
       "model": "qwen3_8_27b",
       "domain": "Multi-hop",
+      "method": "Global Mean",
+      "level": "answer",
+      "file": "qwen3_8_27b.Multi-hop.global_mean.answer.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Multi-hop",
       "method": "ICR Probe",
       "level": "prefix",
       "file": "qwen3_8_27b.Multi-hop.icr_probe.prefix.json"
@@ -106,6 +120,13 @@
       "method": "Streaming",
       "level": "step",
       "file": "qwen3_8_27b.Multi-hop.streaming.step.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Science",
+      "method": "Global Mean",
+      "level": "answer",
+      "file": "qwen3_8_27b.Science.global_mean.answer.json"
     },
     {
       "model": "qwen3_8_27b",
