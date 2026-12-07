@@ -1,9 +1,10 @@
 {
-  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
+  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.PreviousStateTrajectoryBatch",
+    "Science.PreviousStateTrajectoryBatch",
     "Logic.PreviousStateTrajectoryBatch",
-    "Science.PreviousStateTrajectoryBatch"
+    "Multi-hop.PreviousStateTrajectoryBatch",
+    "Factuality.PreviousStateTrajectoryBatch"
   ],
-  "expected_cells": 3
+  "expected_cells": 5
 }

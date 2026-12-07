@@ -87,10 +87,54 @@
   "evaluation": "One frozen selected TEST per domain; saved-only independent ID/label/coverage/SHA and metrics acceptance",
   "additional_model_replay": "WAIVED_BY_DIRECT_HUMAN",
   "execution": "Cetus PBS; one continuous all-layer entry per domain with measured independent layer refill; complete optimizer/RNG continuation; originals COPY ONLY",
-  "status": "BOTH_DOMAINS_GPU_ALLOCATED_NOT_YET_ACCEPTED",
+  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "results": {
     "Math": null,
-    "Multi-hop": null
+    "Multi-hop": {
+      "metrics": {
+        "step": {
+          "AUROC": 0.9352625470725906,
+          "AP": 0.6365799314360612,
+          "ACC": 0.9401557724539091,
+          "F1": 0.6045602605863192,
+          "precision": 0.5583634175691937,
+          "recall": 0.6590909090909091,
+          "FPR": 0.03888123741921814,
+          "TP": 464,
+          "FP": 367,
+          "TN": 9072,
+          "FN": 240,
+          "steps": 10143,
+          "positive": 704,
+          "negative": 9439,
+          "missing": 0,
+          "threshold": 0.2847413122653961,
+          "TPR_at_1pct_FPR": 0.4247159090909091
+        },
+        "prefix": {
+          "AUROC": 0.9081289863006204,
+          "AP": 0.9139521534314335,
+          "ACC": 0.8684807256235828,
+          "F1": 0.89328,
+          "precision": 0.8586588741925562,
+          "recall": 0.93081027009003,
+          "FPR": 0.22171290711700845,
+          "TP": 5583,
+          "FP": 919,
+          "TN": 3226,
+          "FN": 415,
+          "steps": 10143,
+          "positive": 5998,
+          "negative": 4145,
+          "missing": 0,
+          "threshold": 0.5690425038337708,
+          "TPR_at_1pct_FPR": 0.15821940646882293
+        }
+      },
+      "layer": 34,
+      "epoch": 9,
+      "prediction_sha256": "9a244d667c425b30fda6d290f1868f1c817eab7159b6f936196a34882591e1a8"
+    }
   },
   "execution_note": "Multi-hop is fitting multiple independent layers; Math source/head fits are resumed after a conservative resource guard with completed layer1 retained. Continuous per-domain PBS owners and finite checkpoint callbacks are in place."
 }

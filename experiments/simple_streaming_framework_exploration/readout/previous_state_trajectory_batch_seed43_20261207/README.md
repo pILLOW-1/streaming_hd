@@ -25,16 +25,22 @@ Status: all three domains independently accepted;192 candidates completed in31.4
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Previous-state conditioned |79.85|85.35|91.19|93.52|90.36|
-| Previous-state conditioned (trajectory batch) | | | | | |
+| Simple Streaming (previous-state conditioned) | **79.85** | 85.35 | 91.19 | 93.52 | **90.36** |
+| Simple Streaming (previous-state conditioned; trajectory batch) |  | **87.29** | **91.30** | **93.53** | 89.93 |
+
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Previous-state conditioned |61.61|75.82|84.88|90.49|89.77|
-| Previous-state conditioned (trajectory batch) | | | | | |
+| Simple Streaming (previous-state conditioned) | **61.61** | 75.82 | **84.88** | 90.49 | 89.77 |
+| Simple Streaming (previous-state conditioned; trajectory batch) |  | **76.67** | 84.08 | **90.81** | **89.95** |
+
 
 ## Verified results
 
-[Results](result/RESULTS.md). Status: COMPLETE_INDEPENDENTLY_ACCEPTED.
+[Results](result/RESULTS.md). Status: PARTIAL_INDEPENDENTLY_ACCEPTED.
+
+## Cetus Math and Multi-hop extension
+
+[Protocol and execution status](extensions/cetus_math_multihop_20261207/README.md). These two independent64-layer searches reuse accepted full-step FP32 pools and keep the original15363-parameter model and selection protocol. Unfinished result cells remain blank.
