@@ -386,6 +386,37 @@
       "normalization": "NONE",
       "TEST_model_replayed": false,
       "TEST_evaluations": 0
+    },
+    {
+      "id": "previous_state_trajectory_batch_seed43_20261207",
+      "configuration": "Simple Streaming (previous-state conditioned; trajectory batch)",
+      "models": [
+        "Qwen3.8-27B"
+      ],
+      "domains": [
+        "Math",
+        "Science",
+        "Logic",
+        "Multi-hop",
+        "Factuality"
+      ],
+      "accepted_domains": [
+        "Science",
+        "Logic",
+        "Multi-hop",
+        "Factuality"
+      ],
+      "pending_domains": [
+        "Math"
+      ],
+      "expected_domain_cells": 5,
+      "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+      "specification": "previous_state_trajectory_batch_seed43_20261207/README.md",
+      "result_index": "previous_state_trajectory_batch_seed43_20261207/result/index.json",
+      "result_table": "previous_state_trajectory_batch_seed43_20261207/result/RESULTS.md",
+      "source": "https://github.com/pILLOW-1/streaming_hd/tree/444fb277ae1e363efa4226593db8eb4112182fa4/code/ours/previous_state_trajectory_batch_seed43_20261207",
+      "reference_retrained": false,
+      "TEST_model_replayed": false
     }
   ],
   "diagnostics": [
