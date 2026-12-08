@@ -1,25 +1,26 @@
 # Error-state filter results
 
-1 of 3 requested domains independently verified.
+2 of 3 requested domains independently verified.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
-| Error-state filter (trajectory batch) |  |  |  |  | 88.67 |
+| Error-state filter (trajectory batch) |  |  | 86.94 |  | 88.67 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
-| Error-state filter (trajectory batch) |  |  |  |  | 90.13 |
+| Error-state filter (trajectory batch) |  |  | 83.87 |  | 90.13 |
 
 ## Frozen models and error-history decomposition
 
 | Domain | Layer | Epoch | Step A_pre | Step A_post | Step r | Prefix A_pre | Prefix A_post | Prefix r |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Logic](Logic.ErrorStateFilterTrajectory.json) | 48 | 30 | 89.16 | 81.96 | 0.3091 | 92.60 | 51.84 | 0.2142 |
 | [Factuality](Factuality.ErrorStateFilterTrajectory.json) | 47 | 4 | 92.53 | 85.17 | 0.5242 | 95.17 | 69.83 | 0.1991 |
 
 AUROCs are percentages. Each decomposition keeps the same positive pool. A_pre and A_post use negatives before and after an earlier positive Prefix, respectively. The weight r is the fraction of negatives in the latter group.
