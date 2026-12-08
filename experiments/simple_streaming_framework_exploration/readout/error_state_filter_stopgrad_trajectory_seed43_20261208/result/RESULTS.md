@@ -1,6 +1,6 @@
 # Error-state filter with stopped gradients
 
-1 of 3 requested domains independently verified.
+2 of 3 requested domains independently verified.
 
 ## Step TEST AUROC (%)
 
@@ -8,7 +8,7 @@
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
 | Error-state filter (full BPTT; trajectory batch) |  | 83.04 | 86.94 |  | 88.67 |
-| Error-state filter (stop-gradient; trajectory batch) |  |  |  |  | 90.11 |
+| Error-state filter (stop-gradient; trajectory batch) |  |  | 90.81 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
@@ -16,7 +16,7 @@
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
 | Error-state filter (full BPTT; trajectory batch) |  | 78.36 | 83.87 |  | 90.13 |
-| Error-state filter (stop-gradient; trajectory batch) |  |  |  |  | 90.61 |
+| Error-state filter (stop-gradient; trajectory batch) |  |  | 86.08 |  | 90.61 |
 
 The comparison uses the published [fixed exponential](../../fixed_exponential_trajectory_batch_seed43_20261206/result/RESULTS.md) and [full-BPTT error-state filter](../../error_state_filter_trajectory_seed43_20261208/result/RESULTS.md) controls.
 
@@ -24,6 +24,7 @@ The comparison uses the published [fixed exponential](../../fixed_exponential_tr
 
 | Domain | Layer | Epoch | Step A_pre | Step A_post | Step r | Prefix A_pre | Prefix A_post | Prefix r |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Logic](Logic.ErrorStateFilterStopGradTrajectory.json) | 48 | 11 | 92.95 | 86.02 | 0.3091 | 94.57 | 54.93 | 0.2142 |
 | [Factuality](Factuality.ErrorStateFilterStopGradTrajectory.json) | 47 | 8 | 93.14 | 87.35 | 0.5242 | 95.05 | 72.75 | 0.1991 |
 
 AUROCs are percentages. Each decomposition keeps the same positive pool. A_pre and A_post use negatives before and after an earlier positive Prefix, respectively. The weight r is the fraction of negatives in the latter group.

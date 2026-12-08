@@ -28,7 +28,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | reprobe_step_fixed_prefix_trajectory_seed43_20261207 | ReProbe Step with fixed-exponential Prefix, complete-trajectory batches | Qwen Logic,Fact,Science | 2/3 independently accepted domain cells | [Results](reprobe_step_fixed_prefix_trajectory_seed43_20261207/result/RESULTS.md) |
 | baseline_split_comparison_seed43_20261207 | Original Streaming / SAPLMA frozen split comparison | Qwen Math, Science, Logic, Multi-hop, Fact | TRAIN partially accepted; original VAL/TEST retained | [Results](baseline_split_comparison_seed43_20261207/README.md) |
 | error_state_filter_trajectory_seed43_20261208 | Error-state filter with correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_trajectory_seed43_20261208/result/RESULTS.md) |
-| error_state_filter_stopgrad_trajectory_seed43_20261208 | Error-state filter with separate Step and Prefix gradients | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_stopgrad_trajectory_seed43_20261208/result/RESULTS.md) |
+| error_state_filter_stopgrad_trajectory_seed43_20261208 | Error-state filter with separate Step and Prefix gradients | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_stopgrad_trajectory_seed43_20261208/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -60,7 +60,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned; trajectory batch) | 80.57 | **87.29** | 91.30 | 93.53 | 89.93 |
 | Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 90.72 |  | 89.24 |
 | Error-state filter (trajectory batch) |  | 83.04 | 86.94 |  | 88.67 |
-| Error-state filter (stop-gradient; trajectory batch) |  |  |  |  | 90.11 |
+| Error-state filter (stop-gradient; trajectory batch) |  |  | 90.81 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
@@ -86,13 +86,13 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (previous-state conditioned + Step-mean Prefix) |  |  | 83.82 |  | 89.38 |
 | Simple Streaming (history-conditioned current-Step query) |  |  | 85.00 |  | 90.06 |
 | Simple Streaming (causal token encoder64L1) |  | 76.71 | 83.42 |  | 85.59 |
-| Fixed exponential (trajectory batch) | 65.34 | 77.67 | **85.03** | 91.02 | 89.14 |
+| Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
 | Fixed exponential (mixed blocks256) |  | 75.62 | 84.80 |  | 89.01 |
 | Fixed exponential (mixed blocks512) |  | 77.52 | 84.31 |  | 89.25 |
 | Simple Streaming (previous-state conditioned; trajectory batch) | 66.59 | 76.67 | 84.08 | 90.81 | 89.95 |
-| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | **85.03** |  | 88.17 |
+| Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 85.03 |  | 88.17 |
 | Error-state filter (trajectory batch) |  | **78.36** | 83.87 |  | 90.13 |
-| Error-state filter (stop-gradient; trajectory batch) |  |  |  |  | **90.61** |
+| Error-state filter (stop-gradient; trajectory batch) |  |  | **86.08** |  | **90.61** |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
