@@ -32,14 +32,14 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_conditional_ce_trajectory_seed43_20261208 | Stop-gradient error-state filter with conditional CE | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_conditional_ce_trajectory_seed43_20261208/result/RESULTS.md) |
 | error_state_filter_event_supervision_seed43_20261208 | Stop-gradient filter with direct correction and re-entry supervision | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_event_supervision_seed43_20261208/result/RESULTS.md) |
 | error_state_filter_simple_events_seed43_20261208 | Current-step event heads with marginal supervision | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_simple_events_seed43_20261208/result/RESULTS.md) |
-| qwen_error_state_filter_gain_seed43_20261209 | Retained-step error filter with VAL-selected readouts | Qwen Math, Science, Logic, Multi-hop, Fact | 1/5 independently accepted | [Results](qwen_error_state_filter_gain_seed43_20261209/result/RESULTS.md) |
+| qwen_error_state_filter_gain_seed43_20261209 | Retained-step error filter with VAL-selected readouts | Qwen Math, Science, Logic, Multi-hop, Fact | 2/5 independently accepted | [Results](qwen_error_state_filter_gain_seed43_20261209/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Streaming | 79.75 |  | 89.22 | 92.27 | 88.55 |
-| Best baseline | **81.09** | 86.34 | 90.28 | 92.27 | 88.55 |
+| Best baseline | 81.09 | 86.34 | 90.28 | 92.27 | 88.55 |
 | Simple Streaming (fixed exponential) | 79.53 | 85.35 | 90.44 | 93.52 | 90.19 |
 | Simple Streaming (previous-state conditioned) | 79.85 | 85.35 | 91.19 | 93.52 | 90.36 |
 | Simple Streaming (relation readout r64 k4) |  |  | **91.55** |  | 90.08 |
@@ -68,7 +68,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (conditional CE; trajectory batch) |  | **87.30** | 90.32 |  | 90.11 |
 | Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision | 80.51 | 86.01 | 91.23 | 93.64 | 90.11 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | 87.29 | 90.32 | 93.80 | 90.11 |
-| Error-state filter (VAL-selected pooled and token readouts) |  |  |  | **94.05** |  |
+| Error-state filter (VAL-selected pooled and token readouts) | **81.11** |  |  | **94.05** |  |
 
 ## Prefix TEST AUROC (%)
 
@@ -104,7 +104,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (conditional CE; trajectory batch) |  | 77.58 | 85.96 |  | 90.48 |
 | Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision | 66.44 | 75.79 | 85.54 | **92.72** | 90.58 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | **68.38** | 77.04 | 85.95 | 91.87 | 90.59 |
-| Error-state filter (VAL-selected pooled and token readouts) |  |  |  | 92.53 |  |
+| Error-state filter (VAL-selected pooled and token readouts) | 68.04 |  |  | 92.53 |  |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

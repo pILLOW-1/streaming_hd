@@ -30,7 +30,7 @@ In each domain, reproduce the archived reference single layer from VAL, checking
 
 ## Status
 
-1 of five domains have independently accepted TEST predictions.
+2 of five domains have independently accepted TEST predictions.
 
 The token arm was added after inspecting the archived three-domain VAL ensemble comparison, before any new TEST evaluation. Train it at the reference domain's existing joint-VAL layer. Use the previous retained step and up to three other past steps with the largest detached original Step probabilities. Each historical step has its own token matching distribution. A zero-initialized output makes the parent checkpoint the epoch-zero candidate. Fit and compare this arm on the same eligible positions. Training never labels a matched historical token or step as the ground-truth error source.
 
@@ -44,23 +44,23 @@ Lock this candidate set and selection rule across all five domains before any ne
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Error-state filter (VAL-selected pooled and token readouts) |  |  |  | 94.05 |  |
+| Error-state filter (VAL-selected pooled and token readouts) | 81.11 |  |  | 94.05 |  |
 | Best reported baseline | 81.09 | 86.34 | 90.28 | 92.27 | 88.55 |
-| Difference (pp) |  |  |  | +1.78 |  |
+| Difference (pp) | +0.02 |  |  | +1.78 |  |
 | Baseline method | SAPLMA | SAPLMA | HaMI | Streaming | Streaming |
 
-Mean difference across the 1 accepted domains is +1.78 pp.
+Mean difference across the 2 accepted domains is +0.90 pp.
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Error-state filter (VAL-selected pooled and token readouts) |  |  |  | 92.53 |  |
+| Error-state filter (VAL-selected pooled and token readouts) | 68.04 |  |  | 92.53 |  |
 | Best reported baseline | 67.72 | 73.98 | 83.96 | 91.64 | 89.05 |
-| Difference (pp) |  |  |  | +0.88 |  |
+| Difference (pp) | +0.32 |  |  | +0.88 |  |
 | Baseline method | Streaming | Global Mean | Streaming | Streaming | Global Mean |
 
-Mean difference across the 1 accepted domains is +0.88 pp.
+Mean difference across the 2 accepted domains is +0.60 pp.
 
 ## Baseline coverage
 

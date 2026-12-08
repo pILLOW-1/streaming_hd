@@ -1,9 +1,36 @@
 {
   "accepted_domains": [
+    "Math",
     "Multi-hop"
   ],
   "baseline_git_blob": "406b7f0c4ec6342906b663bdbeb1bf02c09c34de",
   "cells": {
+    "Math": {
+      "acceptance_sha256": "38bba309766775983484081be9ae8dbc29ba2e37fe6a04a34516f0b42efc08c8",
+      "prefix": {
+        "AUROC": 0.6803893633916471,
+        "baseline_is_exact": true,
+        "baseline_methods": [
+          "Streaming"
+        ],
+        "baseline_pp": 67.7177100236512,
+        "delta_pp": 0.32122631551351,
+        "rounded_reference_ambiguous_three": false,
+        "rounded_reference_ambiguous_zero": false
+      },
+      "receipt": "Math.json",
+      "step": {
+        "AUROC": 0.8111379545927387,
+        "baseline_is_exact": true,
+        "baseline_methods": [
+          "SAPLMA"
+        ],
+        "baseline_pp": 81.09026005192467,
+        "delta_pp": 0.0235354073492,
+        "rounded_reference_ambiguous_three": false,
+        "rounded_reference_ambiguous_zero": false
+      }
+    },
     "Multi-hop": {
       "acceptance_sha256": "d562c6541e8de429da12e009de64dc47108734d40d6ea779de4c83869bc3650f",
       "prefix": {
@@ -68,23 +95,22 @@
     }
   },
   "pending_domains": [
-    "Math",
     "Science",
     "Logic",
     "Factuality"
   ],
   "primary_coverage": {
     "prefix": {
-      "accepted": 1,
+      "accepted": 2,
       "definite_above_three": 0,
-      "definite_positive": 1,
-      "macro_delta_pp": 0.88288778205522
+      "definite_positive": 2,
+      "macro_delta_pp": 0.602057048784365
     },
     "step": {
-      "accepted": 1,
+      "accepted": 2,
       "definite_above_three": 0,
-      "definite_positive": 1,
-      "macro_delta_pp": 1.77851021872501
+      "definite_positive": 2,
+      "macro_delta_pp": 0.901022813037105
     }
   }
 }

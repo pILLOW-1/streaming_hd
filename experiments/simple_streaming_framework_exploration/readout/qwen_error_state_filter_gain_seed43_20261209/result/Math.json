@@ -1,0 +1,137 @@
+{
+  "acceptance_sha256": "38bba309766775983484081be9ae8dbc29ba2e37fe6a04a34516f0b42efc08c8",
+  "additional_model_replays": 0,
+  "checks": {
+    "decomposition": true,
+    "finite_ordered_marginals": true,
+    "position_id_labels_coverage": true,
+    "rank_sum_AUROC": true
+  },
+  "components": {
+    "base/31": {
+      "model_sha256": "19d9cf3987ba409ed93f912168ee30518ba79670b51f39793e58a698b77c2c43",
+      "prediction_sha256": "541bb4a411a71f8ae78c33a0c9e7b9becce968f3d2448ce9a618bc621f5de673",
+      "source": "one_frozen_component_forward"
+    },
+    "base/35": {
+      "model_sha256": "e68318705bb0a1c22ea66b9762758eb4bf9fdbd6f9b194ba8ab402d783d1a291",
+      "prediction_sha256": "55eccdc3981a89b444c53dd8dc98f2e5bc789d0c41e6fbaea9cf7b71c9ea9fab",
+      "source": "one_frozen_component_forward"
+    },
+    "base/46": {
+      "model_sha256": "010fe92e02187b743dcc5b40a6c6614138dd1d7c164268400f558cd8e24abac2",
+      "prediction_sha256": "b3d36e58c7db325f22374465f432fb665136c8a0616d68cdfafce27e5662d5a9",
+      "source": "one_frozen_component_forward"
+    },
+    "base/47": {
+      "model_sha256": "85a93a811b56a7caa1a565feddc6fff06ea1eaa097436b76d80adcfad6ace337",
+      "prediction_sha256": "e3093b8299cb77eb8c51eba76939295bea5df0f706f87f611872d08d1577ebea",
+      "source": "one_frozen_component_forward"
+    },
+    "base/48": {
+      "model_sha256": "287ebd20dca25603ea72ab6ff34b8a00012f19969dd2c163d92c6b9f900d780d",
+      "prediction_sha256": "ad2704f990454aae5eba5431fdd344cb0d03ce31dcded6be1bb23d649a71a8a8",
+      "source": "one_frozen_component_forward"
+    },
+    "base/49": {
+      "model_sha256": "f8c03af4d6811b830216ebe4fa7632e73575ff0ef6b1bb262acc80d7a021ede7",
+      "prediction_sha256": "33ffba7ac6e2eb963a787e2d90f6581cb027e82907ce1fa9ddf87c8d3e6cee66",
+      "source": "verified_archived_scores"
+    },
+    "base/50": {
+      "model_sha256": "3005d7e20b02ebdbe2aeb0e1a743504fdcf4acde1b77bc8fd7d4ba7c750fcbc4",
+      "prediction_sha256": "5a33f52033bf5c5418b89fee4f891ae1b9eeda6c6b15cc137b31a0b6197450fb",
+      "source": "one_frozen_component_forward"
+    },
+    "base/59": {
+      "model_sha256": "d9bf55822beaef702e65a93eb85d561ab5837a0023fe5838c94e84f218191641",
+      "prediction_sha256": "588517cc06f2ee610e57c0735504c1454935d8d2616ac9ce737170a32c8973f2",
+      "source": "one_frozen_component_forward"
+    },
+    "token/49": {
+      "model_sha256": "78e89b01fc337e09875eb009dda6b8c31a2bde027beeb2b89f231a2de53983be",
+      "prediction_sha256": "2e9912ea8b9e08b57df945fe98bc18b7f0ef7b5cc940dc0c82d024a9d27cef21",
+      "source": "one_frozen_component_forward"
+    }
+  },
+  "configuration": "SelectedErrorStateFilterGain",
+  "domain": "Math",
+  "manifest_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "metrics": {
+    "prefix": {
+      "AP": 0.7662445580607677,
+      "AUROC": 0.6803893633916471,
+      "A_post": 0.6054699131575086,
+      "A_pre": 0.9689001403189959,
+      "positions": 93819,
+      "positives": 58703,
+      "post_negatives": 27877,
+      "r": 0.7938546531495615
+    },
+    "step": {
+      "AP": 0.19007154596102532,
+      "AUROC": 0.8111379545927387,
+      "A_post": 0.8020022565510712,
+      "A_pre": 0.9150821483238808,
+      "positions": 93819,
+      "positives": 3919,
+      "post_negatives": 82637,
+      "r": 0.919210233592881
+    }
+  },
+  "model": "Qwen3-8-27B",
+  "positions": 93819,
+  "prediction_sha256": "304e53b521f4294b44ed2507a74865a183afe402bc053bf28ca0ffc11e507f42",
+  "selected": {
+    "family": "token_blend",
+    "prefix_members": [
+      "base/31",
+      "base/35",
+      "base/46",
+      "base/47",
+      "base/48",
+      "base/49",
+      "base/50",
+      "base/59",
+      "token/49"
+    ],
+    "step_members": [
+      "base/31",
+      "base/35",
+      "base/46",
+      "base/47",
+      "base/48",
+      "base/49",
+      "base/50",
+      "base/59",
+      "token/49"
+    ],
+    "token_blend": {
+      "inherited_weight": 0.5,
+      "member": "token/49",
+      "pooled_inherited": [
+        "base/31",
+        "base/35",
+        "base/46",
+        "base/47",
+        "base/48",
+        "base/49",
+        "base/50",
+        "base/59"
+      ],
+      "pooled_step": [
+        "base/31",
+        "base/35",
+        "base/46",
+        "base/47",
+        "base/48",
+        "base/49",
+        "base/50",
+        "base/59"
+      ],
+      "step_weight": 0.5
+    }
+  },
+  "selection_sha256": "d77b903cde97dddda6257a3599ddf11e32c0bf27399b917c463da4fa653f2421",
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+}
