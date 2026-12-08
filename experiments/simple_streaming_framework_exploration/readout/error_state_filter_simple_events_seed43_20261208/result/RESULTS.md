@@ -1,0 +1,39 @@
+# Error-state filter with three current-step event heads
+
+1 of 5 requested domains independently verified.
+
+## Step TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Error-state filter (stop-gradient; trajectory batch) | 80.51 | 87.16 | 90.81 | 93.80 | 90.11 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch) |  |  |  |  | 90.11 |
+
+## Prefix TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Error-state filter (stop-gradient; trajectory batch) | 67.05 | 77.61 | 86.08 | 91.88 | 90.61 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch) |  |  |  |  | 90.59 |
+
+The historical reference used marginal Step and Prefix BCE and all earlier original steps, including steps without retained labels, as detector history. The simplified heads use current-step features and the detector advances on retained steps. Both runs use the same marginal BCE objective. [Control results](../../error_state_filter_stopgrad_trajectory_seed43_20261208/result/RESULTS.md)
+
+## Change from the historical reference
+
+Differences are percentage points, computed before rounding for matching split identities and position counts. TEST Prefix A_post uses all Prefix positives and negatives following an earlier positive Prefix.
+
+| Domain | Selected layer / epoch | Δ Step TEST | Δ Prefix TEST | Control Prefix A_post | Current-step heads Prefix A_post | Δ Prefix A_post |
+|---|---:|---:|---:|---:|---:|---:|
+| [Factuality](Factuality.ErrorStateFilterSimpleEventsTrajectory.json) | 47 / 8 | 0.00 | -0.01 | 72.75 | 72.74 | -0.02 |
+
+## VAL correction AUROC from the selected checkpoint
+
+The correction score is rho. Eligible positions have previous original-step Prefix = 1 and current Step = 0. Current Prefix = 0 identifies a correction.
+
+| Domain | Corrections | Continuations | Control rho AUROC | Current-step heads rho AUROC | Δ rho AUROC |
+|---|---:|---:|---:|---:|---:|
+| [Factuality](Factuality.ErrorStateFilterSimpleEventsTrajectory.json) | 157 | 1515 |  | 62.56 |  |
+
+Control VAL correction scores were unavailable in the saved archives for Factuality (NOT_SAVED).
+
+Each domain selects one checkpoint across 64 layers by mean VAL AUROC, mean AP and lower marginal BCE. Each selected checkpoint is evaluated on TEST once.
