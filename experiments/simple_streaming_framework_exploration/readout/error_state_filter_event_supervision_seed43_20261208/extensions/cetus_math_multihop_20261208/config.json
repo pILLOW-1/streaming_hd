@@ -1,7 +1,7 @@
 {
   "configuration": "ErrorStateFilterEventSupervisionTrajectory",
   "extension": "error_state_filter_event_supervision_cetus_math_multihop_seed43_20261208",
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "model": "qwen3_8_27b",
   "domains": [
     "Math",
@@ -94,7 +94,53 @@
   "additional_model_replay": "WAIVED_BY_DIRECT_HUMAN",
   "source_manifest_sha256": "4ecf1cd761c5f4ef6f369ad27b077c06dc83decba8aa5eae304778201406bdb6",
   "results": {
-    "Math": null,
+    "Math": {
+      "metrics": {
+        "step": {
+          "AUROC": 0.8050938768118925,
+          "AP": 0.1743894250576108,
+          "ACC": 0.9035056864814164,
+          "F1": 0.2443869459978299,
+          "precision": 0.1815926569089556,
+          "recall": 0.3735646848685889,
+          "FPR": 0.07339265850945495,
+          "TP": 1464,
+          "FP": 6598,
+          "TN": 83302,
+          "FN": 2455,
+          "steps": 93819,
+          "positive": 3919,
+          "negative": 89900,
+          "missing": 0,
+          "threshold": 0.08804409950971603,
+          "TPR_at_1pct_FPR": 0.10665986220974738,
+          "BCE": 0.15041324022685498
+        },
+        "prefix": {
+          "AUROC": 0.6644040585280666,
+          "AP": 0.7544533285789449,
+          "ACC": 0.6761849945107068,
+          "F1": 0.7839905575859274,
+          "precision": 0.6728297880130341,
+          "recall": 0.9391513210568455,
+          "FPR": 0.7634126893723658,
+          "TP": 55131,
+          "FP": 26808,
+          "TN": 8308,
+          "FN": 3572,
+          "steps": 93819,
+          "positive": 58703,
+          "negative": 35116,
+          "missing": 0,
+          "threshold": 0.29301705956459045,
+          "TPR_at_1pct_FPR": 0.05061070132701906,
+          "BCE": 0.6623593312774186
+        }
+      },
+      "layer": 35,
+      "epoch": 5,
+      "prediction_sha256": "a7b2348940cafdbd1676f72075ace32dddbb10278cac93a0038247c41c2274be"
+    },
     "Multi-hop": {
       "metrics": {
         "step": {

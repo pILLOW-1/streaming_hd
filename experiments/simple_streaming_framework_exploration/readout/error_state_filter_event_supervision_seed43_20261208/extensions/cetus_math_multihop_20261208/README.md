@@ -19,7 +19,7 @@ Evaluate direct correction and re-entry supervision in the frozen retained-traje
 | Correction VAL diagnostic | Selected-checkpoint rho AUROC on current Step0 with an observed positive immediately preceding original-step Prefix; truth only supplies diagnostic targets |
 | Execution | One continuous independent-layer PBS owner per domain; measured safe refill and complete checkpoint continuation |
 
-**Status:** PARTIAL_INDEPENDENTLY_ACCEPTED. Each completed domain is independently checked from saved predictions.
+**Status:** COMPLETE_INDEPENDENTLY_ACCEPTED. Each completed domain is independently checked from saved predictions.
 
 The historical marginal-only reference used all original intermediate steps. This retained-only configuration changes the history policy as well as the loss; historical results retain their original interpretation. Previous control rho is reported only when it exists in saved VAL predictions. A missing control score is not recomputed or treated as zero.
 
