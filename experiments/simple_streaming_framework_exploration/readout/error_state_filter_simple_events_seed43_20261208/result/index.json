@@ -2,12 +2,14 @@
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.ErrorStateFilterSimpleEventsTrajectory",
-    "Logic.ErrorStateFilterSimpleEventsTrajectory"
+    "Logic.ErrorStateFilterSimpleEventsTrajectory",
+    "Science.ErrorStateFilterSimpleEventsTrajectory"
   ],
   "expected_cells": 5,
   "receipt_paths": {
     "Factuality": "result/Factuality.ErrorStateFilterSimpleEventsTrajectory.json",
-    "Logic": "result/Logic.ErrorStateFilterSimpleEventsTrajectory.json"
+    "Logic": "result/Logic.ErrorStateFilterSimpleEventsTrajectory.json",
+    "Science": "result/Science.ErrorStateFilterSimpleEventsTrajectory.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
