@@ -7,7 +7,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
 | DS-L8 Global Mean | 65.85 | 62.05 | 81.07 | 72.62 | 77.52 |
-| DS-L8 HaMI |  |  | **91.37** | 86.39 |  |
+| DS-L8 HaMI |  |  | **91.37** | 86.39 | 82.69 |
 | DS-L8 SAPLMA | 85.29 | 87.10 | 90.96 | 84.26 | 83.27 |
 | DS-L8 Streaming | **85.88** | **87.50** | 90.82 | **87.17** | **84.79** |
 | Gemma-4-31B Global Mean | 72.72 | 68.75 | 76.66 | 77.92 | 78.86 |
@@ -31,3 +31,5 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | Gemma-4-31B Streaming | 87.71 | 78.90 | 83.56 | **93.47** | 88.77 |
 
 Method-specific validation scope is retained in each JSON. In particular, Qwen Multi-hop Streaming Prefix records the directly approved selected-VAL recovery and immutable nonselected-VAL snapshot limitation; do not claim all nonselected VAL predictions were replayed or independently recomputed. Streaming Answer is a CPU derivation from the frozen Prefix scores, with its own Answer VAL threshold and no new fit.
+
+DS-L8 Factuality HaMI: the unchanged GPU-trained, own-VAL-selected checkpoint was evaluated on selected TEST once in CPU FP32. No TRAIN or VAL inference was replayed for finalization or publication.
