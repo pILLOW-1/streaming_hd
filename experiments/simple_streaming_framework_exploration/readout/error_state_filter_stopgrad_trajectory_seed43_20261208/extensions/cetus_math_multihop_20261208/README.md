@@ -19,6 +19,6 @@ Evaluate the frozen selective stop-gradient error-state filter on the two remain
 | Execution | One continuous multi-layer PBS owner per domain; independent state and measured safe refill; complete checkpoint continuation |
 | Data | Reuse exact accepted full-step pools; only COPY between allocated nodes; original feature banks retained |
 
-**Status:** PARTIAL_INDEPENDENTLY_ACCEPTED. Each completed domain is independently checked from saved predictions.
+**Status:** COMPLETE_INDEPENDENTLY_ACCEPTED. Each completed domain is independently checked from saved predictions.
 
 No RunPod instance, new backbone forward, new feature extraction, accepted result replay, or extra VAL/TEST evaluation is authorized by this extension. Existing healthy baseline jobs remain intact.

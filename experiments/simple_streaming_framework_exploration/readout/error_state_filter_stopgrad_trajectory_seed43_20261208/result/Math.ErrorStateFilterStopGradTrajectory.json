@@ -1,0 +1,113 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Math",
+  "configuration": "ErrorStateFilterStopGradTrajectory",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8050956862562554,
+      "AP": 0.17442041925957347,
+      "ACC": 0.9048913333120157,
+      "F1": 0.24515692411809492,
+      "precision": 0.18337129840546698,
+      "recall": 0.36973717785149274,
+      "FPR": 0.0717797552836485,
+      "TP": 1449,
+      "FP": 6453,
+      "TN": 83447,
+      "FN": 2470,
+      "steps": 93819,
+      "positive": 3919,
+      "negative": 89900,
+      "missing": 0,
+      "threshold": 0.08901672065258026,
+      "TPR_at_1pct_FPR": 0.10691502934422047,
+      "BCE": 0.15045329868272958
+    },
+    "prefix": {
+      "AUROC": 0.6704790864801833,
+      "AP": 0.753300266355114,
+      "ACC": 0.6884000042635288,
+      "F1": 0.797357622137193,
+      "precision": 0.6722104697233553,
+      "recall": 0.9797625334310002,
+      "FPR": 0.7986672741770133,
+      "TP": 57515,
+      "FP": 28046,
+      "TN": 7070,
+      "FN": 1188,
+      "steps": 93819,
+      "positive": 58703,
+      "negative": 35116,
+      "missing": 0,
+      "threshold": 0.34074240922927856,
+      "TPR_at_1pct_FPR": 0.047254825136705106,
+      "BCE": 0.6437658638508711
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.9131093546983724,
+      "A_post": 0.7956023204044566,
+      "r": 0.919210233592881,
+      "n_positive": 3919,
+      "n_negative_pre": 7263,
+      "n_negative_post": 82637,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9608913419778919,
+      "A_post": 0.5950658670681981,
+      "r": 0.7938546531495615,
+      "n_positive": 58703,
+      "n_negative_pre": 7239,
+      "n_negative_post": 27877,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Math",
+    "arm": "ErrorStateFilterStopGradTrajectory",
+    "layer": 35,
+    "epoch": 5,
+    "metrics": {
+      "mean_AUROC": 0.7416331815670463,
+      "mean_AP": 0.47105065480379943,
+      "mean_BCE": 0.4041619550500145,
+      "step_AUROC": 0.8018871789564624,
+      "prefix_AUROC": 0.6813791841776302
+    },
+    "trained_epochs": 15,
+    "checkpoint_sha256": "9e3a75ac61dca6c381a05eab1af2559332ad19ecb3e192a3ed8f2c47f0d85779",
+    "val_prediction_sha256": "4ce3c1c13b2e83ec6ea56203b23c0562652884797ab25245444465a3ab7eb493"
+  },
+  "positions": 93819,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "prediction_sha256": "fc0647270a27b76d1e96360cac6fd0673a772afd9a1c106c2764ed0f43faf484",
+  "source_sha256": {
+    "cache_transport.py": "8b3d386b0ce8991a32b50bacedfd569f87b8be4159bf77bde493d05cdfcd81e1",
+    "worker.py": "17fb332a252ff44822fa8ff4b055af4136ab5dc1cf99ea55ebd0c98cb4116f9a",
+    "cache_sender.py": "e14758ef79a6487c333092d5d2a9adcc537fc3ba4e8e045a41de456eee09176c",
+    "stage_test.py": "5764bc94f685179d671a3b105c5efb1943793660e23b949db10565d04ae79b60",
+    "deployment.py": "6edbf0c8fc7d938e0d852e127ad75900b32119619d40db92c5fc4c5d237042b9",
+    "test_state_model.py": "7bc0fe34b5259938170efd551e7a551d082c7126c6a4c5eb8204d3b606bb5867",
+    "entry.py": "416f665d4974847f703e3eeb4deac89f588b11f9b2272cf3ae3e3f81258674df",
+    "feature_inputs.py": "42b6e57337fdc6210ebf37f527c9fb0833506dd0803eb9f921a1a9c887d3af38",
+    "accept.py": "6cd55e877a33be4276e65cae743a45f45d4725cc5ce8640516de32e696691f4e",
+    "state_model.py": "09c68552728cd5d79e16c124349294537c44ffdf1a67b52629c59195df651ded",
+    "cpu_gate.py": "d40ff960fcb300bef2d7b4b63f5bdf643234768e85e9ab52a13c9269a4337978",
+    "previous_fast_reference.py": "3aef989234a62a4b889e187ff9deae19828646710e0ba9dfd5a964b8bdef5c07"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN"
+  }
+}

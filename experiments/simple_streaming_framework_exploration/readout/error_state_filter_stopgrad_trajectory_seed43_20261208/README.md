@@ -30,15 +30,15 @@ The history score uses detached historical Step probabilities. Correction and re
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | **80.57** | 85.84 | **91.18** | 93.77 | **90.11** |
 | Error-state filter (full BPTT; trajectory batch) |  | 83.04 | 86.94 |  | 88.67 |
-| Error-state filter (stop-gradient; trajectory batch) |  | **87.16** | 90.81 | **93.80** | **90.11** |
+| Error-state filter (stop-gradient; trajectory batch) | 80.51 | **87.16** | 90.81 | **93.80** | **90.11** |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Fixed exponential (trajectory batch) | **65.34** | 77.67 | 85.03 | 91.02 | 89.14 |
+| Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
 | Error-state filter (full BPTT; trajectory batch) |  | **78.36** | 83.87 |  | 90.13 |
-| Error-state filter (stop-gradient; trajectory batch) |  | 77.61 | **86.08** | **91.88** | **90.61** |
+| Error-state filter (stop-gradient; trajectory batch) | **67.05** | 77.61 | **86.08** | **91.88** | **90.61** |
 
 ## Cetus Math and Multi-hop extension
 

@@ -1,7 +1,7 @@
 {
   "configuration": "ErrorStateFilterStopGradTrajectory",
   "extension": "error_state_filter_stopgrad_trajectory_cetus_math_multihop_seed43_20261208",
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "model": "qwen3_8_27b",
   "domains": [
     "Math",
@@ -90,7 +90,53 @@
   "frozen_TEST_evaluations_per_domain": 1,
   "additional_model_replay": "WAIVED_BY_DIRECT_HUMAN",
   "results": {
-    "Math": null,
+    "Math": {
+      "metrics": {
+        "step": {
+          "AUROC": 0.8050956862562554,
+          "AP": 0.17442041925957347,
+          "ACC": 0.9048913333120157,
+          "F1": 0.24515692411809492,
+          "precision": 0.18337129840546698,
+          "recall": 0.36973717785149274,
+          "FPR": 0.0717797552836485,
+          "TP": 1449,
+          "FP": 6453,
+          "TN": 83447,
+          "FN": 2470,
+          "steps": 93819,
+          "positive": 3919,
+          "negative": 89900,
+          "missing": 0,
+          "threshold": 0.08901672065258026,
+          "TPR_at_1pct_FPR": 0.10691502934422047,
+          "BCE": 0.15045329868272958
+        },
+        "prefix": {
+          "AUROC": 0.6704790864801833,
+          "AP": 0.753300266355114,
+          "ACC": 0.6884000042635288,
+          "F1": 0.797357622137193,
+          "precision": 0.6722104697233553,
+          "recall": 0.9797625334310002,
+          "FPR": 0.7986672741770133,
+          "TP": 57515,
+          "FP": 28046,
+          "TN": 7070,
+          "FN": 1188,
+          "steps": 93819,
+          "positive": 58703,
+          "negative": 35116,
+          "missing": 0,
+          "threshold": 0.34074240922927856,
+          "TPR_at_1pct_FPR": 0.047254825136705106,
+          "BCE": 0.6437658638508711
+        }
+      },
+      "layer": 35,
+      "epoch": 5,
+      "prediction_sha256": "fc0647270a27b76d1e96360cac6fd0673a772afd9a1c106c2764ed0f43faf484"
+    },
     "Multi-hop": {
       "metrics": {
         "step": {
