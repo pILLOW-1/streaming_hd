@@ -1,0 +1,83 @@
+{
+  "git_blob_sha": "406b7f0c4ec6342906b663bdbeb1bf02c09c34de",
+  "observed_utc": "2026-12-08T13:47:00Z",
+  "path": "reports/main_result/comparison_random_split_update.md",
+  "qwen": {
+    "prefix": {
+      "Factuality": {
+        "Global Mean": 89.05,
+        "HaMI": null,
+        "ICR Probe": 80.44,
+        "LLM-Check": 81.17,
+        "SAPLMA": 86.53,
+        "Streaming": 88.89
+      },
+      "Logic": {
+        "Global Mean": 82.81,
+        "HaMI": null,
+        "ICR Probe": 80.83,
+        "LLM-Check": 82.52,
+        "SAPLMA": 83.18,
+        "Streaming": 83.96
+      },
+      "Math": {
+        "Global Mean": 67.42,
+        "HaMI": null,
+        "ICR Probe": null,
+        "LLM-Check": 64.85,
+        "SAPLMA": 62.82,
+        "Streaming": 67.72
+      },
+      "Multi-hop": {
+        "Global Mean": 91.24,
+        "HaMI": null,
+        "ICR Probe": 80.59,
+        "LLM-Check": 73.83,
+        "SAPLMA": 88.24,
+        "Streaming": 91.64
+      },
+      "Science": {
+        "Global Mean": 73.98,
+        "HaMI": null,
+        "ICR Probe": 73.23,
+        "LLM-Check": 71.23,
+        "SAPLMA": 73.84,
+        "Streaming": null
+      }
+    },
+    "step": {
+      "Factuality": {
+        "Global Mean": 76.21,
+        "HaMI": 87.91,
+        "SAPLMA": 87.91,
+        "Streaming": 88.55
+      },
+      "Logic": {
+        "Global Mean": 74.88,
+        "HaMI": 90.28,
+        "SAPLMA": 88.73,
+        "Streaming": 89.22
+      },
+      "Math": {
+        "Global Mean": 58.6,
+        "HaMI": null,
+        "SAPLMA": 81.09,
+        "Streaming": 79.75
+      },
+      "Multi-hop": {
+        "Global Mean": 71.79,
+        "HaMI": null,
+        "SAPLMA": 91.99,
+        "Streaming": 92.27
+      },
+      "Science": {
+        "Global Mean": 60.81,
+        "HaMI": null,
+        "SAPLMA": 86.34,
+        "Streaming": null
+      }
+    }
+  },
+  "repository": "pILLOW-1/streaming_hd",
+  "units": "AUROC percentage points as displayed; table precision 0.01"
+}

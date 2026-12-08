@@ -1,0 +1,84 @@
+{
+  "comparison_git_blob": "406b7f0c4ec6342906b663bdbeb1bf02c09c34de",
+  "qwen": {
+    "prefix": {
+      "Factuality": {
+        "AUROC": "0.8905435237696494",
+        "line": 126,
+        "method": "Global Mean",
+        "source": "decomposition_csv"
+      },
+      "Logic": {
+        "AUROC": "0.8396285759318768",
+        "line": 139,
+        "method": "Streaming",
+        "source": "decomposition_csv"
+      },
+      "Math": {
+        "AUROC": "0.677177100236512",
+        "line": 137,
+        "method": "Streaming",
+        "source": "decomposition_csv"
+      },
+      "Multi-hop": {
+        "AUROC": "0.9164427949646263",
+        "line": 140,
+        "method": "Streaming",
+        "source": "decomposition_csv"
+      },
+      "Science": {
+        "AUROC": "0.7397638690298121",
+        "line": 123,
+        "method": "Global Mean",
+        "source": "decomposition_csv"
+      }
+    },
+    "step": {
+      "Factuality": {
+        "AUROC": "0.8855369862780724",
+        "line": 51,
+        "method": "Streaming",
+        "source": "decomposition_csv"
+      },
+      "Logic": {
+        "AUROC": "0.9027745260134442",
+        "line": 19,
+        "method": "HaMI",
+        "source": "decomposition_csv"
+      },
+      "Math": {
+        "AUROC": "0.8109026005192467",
+        "field": "TEST.AUROC",
+        "method": "SAPLMA",
+        "source": "SAPLMA.Math.step"
+      },
+      "Multi-hop": {
+        "AUROC": "0.9227102074083349",
+        "line": 50,
+        "method": "Streaming",
+        "source": "decomposition_csv"
+      },
+      "Science": {
+        "AUROC": "0.8633841939807181",
+        "line": 3,
+        "method": "SAPLMA",
+        "source": "decomposition_csv"
+      }
+    }
+  },
+  "repository": "pILLOW-1/streaming_hd",
+  "sources": {
+    "SAPLMA.Math.step": {
+      "commit": "b31554e177bb33787e5676bbd1449090b88f5be8",
+      "git_blob": "635854becdacd082de35d90b1e7bdfeda1016ed2",
+      "path": "experiments/simple_streaming_framework_exploration/readout/baseline_split_comparison_seed43_20261207/result/SAPLMA.Math.step.json",
+      "sha256": "301fc0a7be70e76d1b18cbcd2fc3d20ce7bc299464098cadbdf3c9b276765614"
+    },
+    "decomposition_csv": {
+      "commit": "d4de07bbd10502a59a09d4b4f526e1ee8b403581",
+      "git_blob": "71d2d20562552cbd9c757ae0ecb6303e7796d54c",
+      "path": "weekly/assets/2026-12-04-theory/decomposition.csv",
+      "sha256": "a47eb5a242739ea7af6584cfd08204544cd32700e2f06df03d85ff505e592b3c"
+    }
+  }
+}

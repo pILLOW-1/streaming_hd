@@ -1,0 +1,90 @@
+{
+  "accepted_domains": [
+    "Multi-hop"
+  ],
+  "baseline_git_blob": "406b7f0c4ec6342906b663bdbeb1bf02c09c34de",
+  "cells": {
+    "Multi-hop": {
+      "acceptance_sha256": "d562c6541e8de429da12e009de64dc47108734d40d6ea779de4c83869bc3650f",
+      "prefix": {
+        "AUROC": 0.9252716727851785,
+        "baseline_is_exact": true,
+        "baseline_methods": [
+          "Streaming"
+        ],
+        "baseline_pp": 91.64427949646263,
+        "delta_pp": 0.88288778205522,
+        "rounded_reference_ambiguous_three": false,
+        "rounded_reference_ambiguous_zero": false
+      },
+      "receipt": "Multi-hop.json",
+      "step": {
+        "AUROC": 0.940495309595585,
+        "baseline_is_exact": true,
+        "baseline_methods": [
+          "Streaming"
+        ],
+        "baseline_pp": 92.27102074083349,
+        "delta_pp": 1.77851021872501,
+        "rounded_reference_ambiguous_three": false,
+        "rounded_reference_ambiguous_zero": false
+      }
+    }
+  },
+  "configuration": "SelectedErrorStateFilterGain",
+  "missing_baselines": {
+    "prefix": {
+      "Factuality": [
+        "HaMI"
+      ],
+      "Logic": [
+        "HaMI"
+      ],
+      "Math": [
+        "HaMI",
+        "ICR Probe"
+      ],
+      "Multi-hop": [
+        "HaMI"
+      ],
+      "Science": [
+        "HaMI",
+        "Streaming"
+      ]
+    },
+    "step": {
+      "Factuality": [],
+      "Logic": [],
+      "Math": [
+        "HaMI"
+      ],
+      "Multi-hop": [
+        "HaMI"
+      ],
+      "Science": [
+        "HaMI",
+        "Streaming"
+      ]
+    }
+  },
+  "pending_domains": [
+    "Math",
+    "Science",
+    "Logic",
+    "Factuality"
+  ],
+  "primary_coverage": {
+    "prefix": {
+      "accepted": 1,
+      "definite_above_three": 0,
+      "definite_positive": 1,
+      "macro_delta_pp": 0.88288778205522
+    },
+    "step": {
+      "accepted": 1,
+      "definite_above_three": 0,
+      "definite_positive": 1,
+      "macro_delta_pp": 1.77851021872501
+    }
+  }
+}
