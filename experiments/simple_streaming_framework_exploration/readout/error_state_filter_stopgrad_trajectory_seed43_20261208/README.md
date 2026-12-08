@@ -22,20 +22,24 @@ The history score uses detached historical Step probabilities. Correction and re
 | Evaluation | One frozen TEST evaluation after all 64 candidate layers per domain, then verify saved predictions |
 | RunPod | Existing volume, up to four cards, total at most USD 3.56/hour for at most one hour |
 
-**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 4 of 5 domains independently verified (three original domains plus the two-domain Cetus extension). [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
+| Fixed exponential (trajectory batch) | **80.57** | 85.84 | **91.18** | 93.77 | **90.11** |
 | Error-state filter (full BPTT; trajectory batch) |  | 83.04 | 86.94 |  | 88.67 |
-| Error-state filter (stop-gradient; trajectory batch) |  | 87.16 | 90.81 |  | 90.11 |
+| Error-state filter (stop-gradient; trajectory batch) |  | **87.16** | 90.81 | **93.80** | **90.11** |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
-| Error-state filter (full BPTT; trajectory batch) |  | 78.36 | 83.87 |  | 90.13 |
-| Error-state filter (stop-gradient; trajectory batch) |  | 77.61 | 86.08 |  | 90.61 |
+| Fixed exponential (trajectory batch) | **65.34** | 77.67 | 85.03 | 91.02 | 89.14 |
+| Error-state filter (full BPTT; trajectory batch) |  | **78.36** | 83.87 |  | 90.13 |
+| Error-state filter (stop-gradient; trajectory batch) |  | 77.61 | **86.08** | **91.88** | **90.61** |
+
+## Cetus Math and Multi-hop extension
+
+[Protocol and domain status](extensions/cetus_math_multihop_20261208/README.md). The two additional domains retain the frozen model, stop-gradient and selection definitions; unfinished cells remain blank.

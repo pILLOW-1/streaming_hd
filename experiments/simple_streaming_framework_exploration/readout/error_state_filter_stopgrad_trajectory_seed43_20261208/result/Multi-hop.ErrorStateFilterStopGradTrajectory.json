@@ -1,0 +1,113 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Multi-hop",
+  "configuration": "ErrorStateFilterStopGradTrajectory",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9380367900586541,
+      "AP": 0.6614798703309637,
+      "ACC": 0.9455782312925171,
+      "F1": 0.6118143459915611,
+      "precision": 0.6058495821727019,
+      "recall": 0.6178977272727273,
+      "FPR": 0.02998198961754423,
+      "TP": 435,
+      "FP": 283,
+      "TN": 9156,
+      "FN": 269,
+      "steps": 10143,
+      "positive": 704,
+      "negative": 9439,
+      "missing": 0,
+      "threshold": 0.24998867511749268,
+      "TPR_at_1pct_FPR": 0.4303977272727273,
+      "BCE": 0.1330118081317919
+    },
+    "prefix": {
+      "AUROC": 0.9187784750123785,
+      "AP": 0.9288728434606484,
+      "ACC": 0.8672976436951593,
+      "F1": 0.892851456774399,
+      "precision": 0.8543570993296771,
+      "recall": 0.9349783261087029,
+      "FPR": 0.23063932448733412,
+      "TP": 5608,
+      "FP": 956,
+      "TN": 3189,
+      "FN": 390,
+      "steps": 10143,
+      "positive": 5998,
+      "negative": 4145,
+      "missing": 0,
+      "threshold": 0.41287127137184143,
+      "TPR_at_1pct_FPR": 0.19673224408136045,
+      "BCE": 0.3526146712602568
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.960207603579443,
+      "A_post": 0.9259963384457623,
+      "r": 0.648055938129039,
+      "n_positive": 704,
+      "n_negative_pre": 3322,
+      "n_negative_post": 6117,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9676844518811449,
+      "A_post": 0.7234491818557993,
+      "r": 0.20024125452352232,
+      "n_positive": 5998,
+      "n_negative_pre": 3315,
+      "n_negative_post": 830,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Multi-hop",
+    "arm": "ErrorStateFilterStopGradTrajectory",
+    "layer": 48,
+    "epoch": 7,
+    "metrics": {
+      "mean_AUROC": 0.928168286613845,
+      "mean_AP": 0.7748996647111781,
+      "mean_BCE": 0.24320046919273322,
+      "step_AUROC": 0.935368765487513,
+      "prefix_AUROC": 0.9209678077401771
+    },
+    "trained_epochs": 17,
+    "checkpoint_sha256": "75a08f5ad22f1a5def624fd2904ef22217766eef1e6271f5c152f813526a9ce3",
+    "val_prediction_sha256": "f119670473c98efe1d673e21a72b4aef99451dd597c431b582f34bfe2cadb0a4"
+  },
+  "positions": 10143,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "prediction_sha256": "a7aa036590f4b671248efe538194d19053b94f3f427b0039df367fa05228a7f5",
+  "source_sha256": {
+    "cache_transport.py": "8b3d386b0ce8991a32b50bacedfd569f87b8be4159bf77bde493d05cdfcd81e1",
+    "worker.py": "17fb332a252ff44822fa8ff4b055af4136ab5dc1cf99ea55ebd0c98cb4116f9a",
+    "cache_sender.py": "e14758ef79a6487c333092d5d2a9adcc537fc3ba4e8e045a41de456eee09176c",
+    "stage_test.py": "5764bc94f685179d671a3b105c5efb1943793660e23b949db10565d04ae79b60",
+    "deployment.py": "6edbf0c8fc7d938e0d852e127ad75900b32119619d40db92c5fc4c5d237042b9",
+    "test_state_model.py": "7bc0fe34b5259938170efd551e7a551d082c7126c6a4c5eb8204d3b606bb5867",
+    "entry.py": "416f665d4974847f703e3eeb4deac89f588b11f9b2272cf3ae3e3f81258674df",
+    "feature_inputs.py": "42b6e57337fdc6210ebf37f527c9fb0833506dd0803eb9f921a1a9c887d3af38",
+    "accept.py": "6cd55e877a33be4276e65cae743a45f45d4725cc5ce8640516de32e696691f4e",
+    "state_model.py": "09c68552728cd5d79e16c124349294537c44ffdf1a67b52629c59195df651ded",
+    "cpu_gate.py": "d40ff960fcb300bef2d7b4b63f5bdf643234768e85e9ab52a13c9269a4337978",
+    "previous_fast_reference.py": "3aef989234a62a4b889e187ff9deae19828646710e0ba9dfd5a964b8bdef5c07"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN"
+  }
+}

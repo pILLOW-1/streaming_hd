@@ -1,10 +1,11 @@
 {
-  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
+  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.ErrorStateFilterStopGradTrajectory",
+    "Science.ErrorStateFilterStopGradTrajectory",
     "Logic.ErrorStateFilterStopGradTrajectory",
-    "Science.ErrorStateFilterStopGradTrajectory"
+    "Multi-hop.ErrorStateFilterStopGradTrajectory",
+    "Factuality.ErrorStateFilterStopGradTrajectory"
   ],
-  "expected_cells": 3,
+  "expected_cells": 5,
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
