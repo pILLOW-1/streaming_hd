@@ -1,20 +1,20 @@
 # Error-state filter with direct correction and re-entry supervision
 
-1 of 5 requested domains independently verified.
+2 of 5 requested domains independently verified.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (stop-gradient; trajectory batch) | 80.51 | 87.16 | 90.81 | 93.80 | 90.11 |
-| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  |  |  | 90.11 |
+| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  | 91.23 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (stop-gradient; trajectory batch) | 67.05 | 77.61 | 86.08 | 91.88 | 90.61 |
-| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  |  |  | 90.58 |
+| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  | 85.54 |  | 90.58 |
 
 The historical reference used marginal Step and Prefix BCE and all earlier original steps, including steps without retained labels, as detector history. The event-supervised detector uses only retained steps. Both the history policy and loss changed. [Control results](../../error_state_filter_stopgrad_trajectory_seed43_20261208/result/RESULTS.md)
 
@@ -24,6 +24,7 @@ Differences are percentage points, computed before rounding for matching split i
 
 | Domain | Selected layer / epoch | Δ Step TEST | Δ Prefix TEST | Control Prefix A_post | Event supervision Prefix A_post | Δ Prefix A_post |
 |---|---:|---:|---:|---:|---:|---:|
+| [Logic](Logic.ErrorStateFilterEventSupervisionTrajectory.json) | 48 / 5 | +0.42 | -0.53 | 54.93 | 53.12 | -1.80 |
 | [Factuality](Factuality.ErrorStateFilterEventSupervisionTrajectory.json) | 47 / 8 | 0.00 | -0.02 | 72.75 | 72.47 | -0.28 |
 
 ## VAL correction AUROC from the selected checkpoint
@@ -32,8 +33,9 @@ The correction score is rho. Eligible positions have previous original-step Pref
 
 | Domain | Corrections | Continuations | Control rho AUROC | Event supervision rho AUROC | Δ rho AUROC |
 |---|---:|---:|---:|---:|---:|
+| [Logic](Logic.ErrorStateFilterEventSupervisionTrajectory.json) | 286 | 865 |  | 52.73 |  |
 | [Factuality](Factuality.ErrorStateFilterEventSupervisionTrajectory.json) | 157 | 1515 |  | 60.82 |  |
 
-Control VAL correction scores were unavailable in the saved archives for Factuality (NOT_SAVED).
+Control VAL correction scores were unavailable in the saved archives for Logic (NOT_SAVED), Factuality (NOT_SAVED).
 
 Each domain selects one checkpoint across 64 layers by mean VAL AUROC, mean AP and lower marginal BCE. Each selected checkpoint is evaluated on TEST once.

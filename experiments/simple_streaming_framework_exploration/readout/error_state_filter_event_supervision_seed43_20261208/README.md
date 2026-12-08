@@ -21,18 +21,18 @@ Across all splits, the detector first selects the ordered retained original step
 
 On steps with current Step label zero, supervise correction when the previous retained Prefix is one, targeting one minus the current Prefix. Supervise re-entry when the previous retained Prefix is zero and a still earlier retained Prefix was one, targeting the current Prefix. Each auxiliary BCE averages over its own batch risk set, with unit weight and zero contribution for an empty set. The predicted state drives the forward recurrence. The two supervision terms reuse its event probabilities.
 
-**Status** 1 of 5 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 5 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (stop-gradient; trajectory batch) | 80.51 | 87.16 | 90.81 | 93.80 | 90.11 |
-| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  |  |  | 90.11 |
+| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  | 91.23 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (stop-gradient; trajectory batch) | 67.05 | 77.61 | 86.08 | 91.88 | 90.61 |
-| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  |  |  | 90.58 |
+| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  | 85.54 |  | 90.58 |
