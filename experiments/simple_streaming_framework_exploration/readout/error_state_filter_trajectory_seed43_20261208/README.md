@@ -20,18 +20,18 @@ The history score uses the unnormalized sum of earlier predicted Step probabilit
 | TEST | One frozen selected evaluation per domain after all 64 candidates, with independent saved-prediction checks |
 | Resources | Existing feature volume, at most four GPUs, total at most USD 3.56/hour for one hour, immediate teardown |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 80.57 | 85.84 | 91.18 | 93.77 | 90.11 |
-| Error-state filter (trajectory batch) |  |  | 86.94 |  | 88.67 |
+| Error-state filter (trajectory batch) |  | 83.04 | 86.94 |  | 88.67 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Fixed exponential (trajectory batch) | 65.34 | 77.67 | 85.03 | 91.02 | 89.14 |
-| Error-state filter (trajectory batch) |  |  | 83.87 |  | 90.13 |
+| Error-state filter (trajectory batch) |  | 78.36 | 83.87 |  | 90.13 |
