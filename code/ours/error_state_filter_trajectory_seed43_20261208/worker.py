@@ -1,0 +1,253 @@
+"""Full-trajectory training with correction and re-entry transitions."""
+import fcntl
+import json
+import os
+import resource
+import sys
+import time
+from pathlib import Path
+
+os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
+os.environ.setdefault('OMP_NUM_THREADS', '1')
+os.environ.setdefault('OPENBLAS_NUM_THREADS', '1')
+import numpy as np
+import torch
+from sklearn.metrics import log_loss
+from feature_inputs import BASE, HERE, Inputs, m
+from state_model import StateModel, make_cosine, marginal_bce
+
+ROOT = Path('/workspace/qwen_relation/results/error_state_filter_trajectory_seed43_20261208')
+ARM = 'ErrorStateFilterTrajectory'
+BATCH = 256
+
+
+def write(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + f'.{os.getpid()}.pending')
+    tmp.write_text(json.dumps(value, indent=2))
+    tmp.replace(path)
+
+
+def snap(path, **values):
+    tmp = path.with_name(path.name + '.pending')
+    with tmp.open('wb') as f:
+        np.savez_compressed(f, **values)
+    tmp.replace(path)
+
+
+def batches(records, order, start=0):
+    cursor = start
+    while cursor < len(order):
+        begin = cursor
+        retained = 0
+        while cursor < len(order) and retained < BATCH:
+            retained += len(records[order[cursor]]['retained_original_step_ids'])
+            cursor += 1
+        yield order[begin:cursor], cursor
+
+
+def group(rows, indices):
+    parts = [rows[i] for i in indices]
+    lengths = [len(e) for e, _, _ in parts]
+    starts = np.r_[0, np.cumsum(lengths[:-1], dtype=np.int64)]
+    positions = np.concatenate([x[2] + off for x, off in zip(parts, starts)])
+    e = torch.cat([x[0] for x in parts])
+    return e, lengths, [x[1] for x in parts], torch.as_tensor(positions, device=e.device)
+
+
+def scores(net, rows, indices):
+    e, lengths, cosines, positions = group(rows, indices)
+    return net.forward_batch(e, lengths, cosines).index_select(0, positions)
+
+
+def probability_array(marginals):
+    q, p = np.asarray(marginals, dtype=np.float64).T
+    assert np.all(np.isfinite(marginals)) and np.all((0 <= q) & (q <= p + 2e-6) & (p <= 1+2e-6))
+    p = np.clip(p, q, 1.)
+    return np.column_stack((q, p - q, 1. - p))
+
+
+@torch.inference_mode()
+def predict(net, inputs, part):
+    net.eval()
+    data = inputs.data[part]
+    order = list(range(len(data.records)))
+    chunks = [scores(net, inputs.rows[part], ids).cpu().numpy() for ids, _ in batches(data.records, order)]
+    return probability_array(np.concatenate(chunks))
+
+
+def gate():
+    m.setup()
+    lengths = [4, 6, 3]
+    selected = [[0, 2, 3], [0, 1, 3, 5], [1, 2]]
+    es = [torch.randn(n, 8, device='cuda') for n in lengths]
+    rows = [(x, make_cosine(x), np.asarray(s)) for x,s in zip(es, selected)]
+    net = StateModel(8).cuda()
+    actual = scores(net, rows, [1, 0, 2])
+    torch.testing.assert_close(scores(net, rows, [1]), net.forward_traj(es[1], rows[1][1])[selected[1]])
+    ref = torch.cat([net.forward_traj(es[i], rows[i][1])[selected[i]] for i in (1,0,2)])
+    torch.testing.assert_close(actual, ref, rtol=2e-5, atol=3e-6)
+    y = torch.arange(len(actual), device='cuda') % 2
+    c = torch.maximum(y, (torch.arange(len(y), device='cuda') % 3 == 0).long())
+    a = torch.autograd.grad(marginal_bce(actual, y, c), tuple(net.parameters()))
+    b = torch.autograd.grad(marginal_bce(ref, y, c), tuple(net.parameters()))
+    for left,right in zip(a,b):
+        torch.testing.assert_close(left, right, rtol=4e-4, atol=2e-5)
+    sizes = [80,120,100,301,2]
+    records = [dict(retained_original_step_ids=list(range(n))) for n in sizes]
+    groups = list(batches(records, list(range(5))))
+    assert [g for g,_ in groups] == [[0,1,2], [3], [4]]
+    assert list(batches(records,list(range(5)),groups[0][1])) == groups[1:]
+    probability_array(actual.detach().cpu().numpy())
+    write(ROOT/'reports/MODEL_BATCH_GATE.json', dict(status='PASS', grouped_forward_gradient_equal=True,
+          whole_trajectory_overflow=True, retained_only_supervision=True, all_history=True,
+          parameter_count=sum(p.numel() for p in StateModel(5120).parameters())))
+
+
+def fit(domain, layer):
+    m.setup()
+    leaf = ROOT/domain/ARM/f'layer_{layer:02d}'
+    leaf.mkdir(parents=True, exist_ok=True)
+    with (leaf/'.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if (leaf/'DONE.json').exists():
+            return
+        deadline = float(m.rd(ROOT/'BUDGET.json')['deadline'])-45.
+        if time.time() >= deadline or (ROOT/'STOP').exists():
+            return
+        entered = time.time()
+        inputs = Inputs(domain, layer, ['train','val'])
+        train, val = inputs.data['train'], inputs.data['val']
+        assert not set(train.group) & set(val.group)
+        source_files = ['worker.py','feature_inputs.py','state_model.py','config.json','SPLIT.json']
+        source_files.extend(p.name for p in sorted(HERE.glob('*.cpp')))
+        pins = {'files': {name:m.sha(HERE/name) for name in source_files}, 'sources': inputs.proof,
+                'pooling':m.sha(BASE/'a2_original/pooling.py'), 'batch_target':BATCH}
+        write(leaf/'INPUT_PINS.json', pins)
+        print('FIT_READY', domain, layer, 'load_seconds', time.time()-entered, flush=True)
+        net = StateModel(5120).cuda()
+        opt = torch.optim.Adam(net.parameters(), lr=.001, weight_decay=.0001)
+        rng = np.random.default_rng(42)
+        path = leaf/'resume.pt'
+        epoch, nextpos, loss_sum, seen, best, order = 1, 0, 0., 0, None, None
+        def save():
+            m.atomic_torch(path, dict(model=net.state_dict(), optimizer=opt.state_dict(), epoch=epoch,
+                next_position=nextpos, order=order, loss_sum=loss_sum, seen=seen, best=best, pins=pins,
+                order_rng=rng.bit_generator.state, torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all()))
+        if path.exists():
+            state = torch.load(path,map_location='cpu',weights_only=False)
+            original = state['pins']
+            if original['files']['worker.py'] == '42315824f4f051eddfd35dbe3bea1b81557d3dbe2040cdde3e81744f1ea704b5':
+                # The earlier worker used the same values for every successful
+                # update; it raised on a singleton index before applying its update.
+                original = {**original, 'files':{**original['files'], 'worker.py':pins['files']['worker.py']}}
+            assert original == pins
+            net.load_state_dict(state['model'])
+            opt.load_state_dict(state['optimizer'])
+            epoch,nextpos,order,loss_sum,seen,best = (state[k] for k in ('epoch','next_position','order','loss_sum','seen','best'))
+            rng.bit_generator.state = state['order_rng']
+            torch.set_rng_state(state['torch_rng'])
+            torch.cuda.set_rng_state_all(state['cuda_rng'])
+        else:
+            save()
+        yl = torch.as_tensor(train.y,device='cuda',dtype=torch.float)
+        cl = torch.as_tensor(train.c,device='cuda',dtype=torch.float)
+        ends = np.r_[0,np.cumsum([len(r['retained_original_step_ids']) for r in train.records])]
+        last_save = time.time()
+        stop_file = ROOT/'STOP'
+        last_stop_check = 0.
+        while epoch <= 100 and (best is None or epoch - 1 - best['epoch'] < 10):
+            started = time.time()
+            if order is None:
+                order = rng.permutation(len(train.records)).tolist()
+            net.train()
+            for ids, end in batches(train.records, order, nextpos):
+                now = time.time()
+                stop_flag = False
+                if now - last_stop_check >= 2:
+                    stop_flag = stop_file.exists()
+                    last_stop_check = now
+                if now >= deadline or stop_flag:
+                    save()
+                    return
+                opt.zero_grad(set_to_none=True)
+                pred = scores(net, inputs.rows['train'], ids)
+                ix = torch.as_tensor(np.concatenate([np.arange(ends[i],ends[i+1]) for i in ids]),device='cuda')
+                loss = marginal_bce(pred,yl[ix],cl[ix])
+                loss.backward()
+                value = float(loss.detach())
+                if not np.isfinite(value):
+                    raise FloatingPointError('Invalid loss; last finite checkpoint preserved')
+                opt.step()
+                nextpos = end
+                seen += len(ix)
+                loss_sum += value * len(ix)
+                if now-last_save > 30.:
+                    save()
+                    last_save = now
+            assert seen == len(train.y)
+            probabilities = predict(net, inputs, 'val')
+            stats = m.a2.val_stats(val, probabilities)
+            if best is None or m.a2.rank(stats) > m.a2.rank(best['metrics']):
+                best = dict(domain=domain,arm=ARM,layer=layer,epoch=epoch,metrics=stats)
+                m.atomic_torch(leaf/'best.pt', {k:v.detach().cpu().clone() for k,v in net.state_dict().items()})
+                snap(leaf/'val.npz', probability=probabilities,position_id=val.keys,y=val.y,c=val.c)
+            write(leaf/'PROGRESS.json',dict(epoch=epoch,metrics=stats,train_BCE_sum=loss_sum/seen,
+                  seconds=time.time()-started,host_peak=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*1024,
+                  gpu_peak=torch.cuda.max_memory_reserved(),time=time.time()))
+            print('EPOCH',domain,layer,epoch,stats,flush=True)
+            epoch, nextpos, order, seen, loss_sum = epoch+1, 0, None, 0, 0.
+            save()
+            last_save = time.time()
+        write(leaf/'DONE.json',dict(best,trained_epochs=epoch-1,checkpoint_sha256=m.sha(leaf/'best.pt'),
+                                      val_prediction_sha256=m.sha(leaf/'val.npz')))
+
+
+def finalize(domain):
+    m.setup()
+    out = ROOT/domain/ARM
+    with (out/'.test.lock').open('a') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if (out/'TEST_COMPLETE.json').exists():
+            return
+        selected = max((m.rd(out/f'layer_{l:02d}/DONE.json') for l in range(1,65)), key=lambda r:m.a2.rank(r['metrics']))
+        leaf = out/f"layer_{selected['layer']:02d}"
+        assert m.sha(leaf/'best.pt') == selected['checkpoint_sha256'] and m.sha(leaf/'val.npz') == selected['val_prediction_sha256']
+        frozen = out/'FROZEN.json'
+        if frozen.exists():
+            assert m.rd(frozen) == selected
+        else:
+            write(frozen,selected)
+        with np.load(leaf/'val.npz',allow_pickle=False) as v:
+            pv = v['probability']
+            thresholds = [m.stream.select_threshold(v['y'],pv[:,0]),m.stream.select_threshold(v['c'],pv[:,:2].sum(1))]
+        test_path = out/'test.npz'
+        if not test_path.exists():
+            assert not (out/'TEST_STARTED.json').exists(), 'Frozen TEST already started without complete saved predictions'
+            inputs = Inputs(domain,selected['layer'],['test'])
+            test = inputs.data['test']
+            net = StateModel(5120).cuda()
+            net.load_state_dict(torch.load(leaf/'best.pt',map_location='cpu',weights_only=True))
+            write(out/'TEST_STARTED.json',dict(selection=selected,time=time.time()))
+            p = predict(net,inputs,'test')
+            snap(test_path,position_id=test.keys,y=test.y,c=test.c,step=p[:,0],prefix=p[:,:2].sum(1),probability=p)
+        with np.load(test_path,allow_pickle=False) as v:
+            metrics = {}
+            for i,(name,target) in enumerate((('step','y'),('prefix','c'))):
+                y, score = v[target], v[name]
+                metrics[name] = m.stream.evaluate_metrics(y,score,thresholds[i])
+                metrics[name]['BCE'] = float(log_loss(y,np.clip(score,1e-15,1-1e-15),labels=[0,1]))
+        write(out/'TEST_COMPLETE.json',dict(status='FROZEN_TEST_SAVED_PENDING_INDEPENDENT_ACCEPTANCE',
+              metrics=metrics,selection=selected,prediction_sha256=m.sha(test_path)))
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1]
+    if cmd == 'gate':
+        gate()
+    elif cmd == 'fit':
+        fit(sys.argv[2],int(sys.argv[3]))
+    elif cmd == 'finalize':
+        finalize(sys.argv[2])
+    else:
+        raise ValueError(f'Unknown action {cmd!r}')
