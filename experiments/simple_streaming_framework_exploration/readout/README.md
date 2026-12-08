@@ -30,7 +30,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_trajectory_seed43_20261208 | Error-state filter with correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_trajectory_seed43_20261208/result/RESULTS.md) |
 | error_state_filter_stopgrad_trajectory_seed43_20261208 | Error-state filter with separate Step and Prefix gradients | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_stopgrad_trajectory_seed43_20261208/result/RESULTS.md) |
 | error_state_filter_conditional_ce_trajectory_seed43_20261208 | Stop-gradient error-state filter with conditional CE | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_conditional_ce_trajectory_seed43_20261208/result/RESULTS.md) |
-| error_state_filter_event_supervision_seed43_20261208 | Stop-gradient filter with direct correction and re-entry supervision | Qwen Math, Science, Logic, Multi-hop, Fact | 2/5 independently accepted | [Results](error_state_filter_event_supervision_seed43_20261208/result/RESULTS.md) |
+| error_state_filter_event_supervision_seed43_20261208 | Stop-gradient filter with direct correction and re-entry supervision | Qwen Math, Science, Logic, Multi-hop, Fact | 3/5 independently accepted | [Results](error_state_filter_event_supervision_seed43_20261208/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -64,7 +64,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (trajectory batch) |  | 83.04 | 86.94 |  | 88.67 |
 | Error-state filter (stop-gradient; trajectory batch) | 80.51 | 87.16 | 90.81 | **93.80** | 90.11 |
 | Error-state filter (conditional CE; trajectory batch) |  | **87.30** | 90.32 |  | 90.11 |
-| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  | 91.23 |  | 90.11 |
+| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  | 86.01 | 91.23 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
@@ -98,7 +98,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (trajectory batch) |  | **78.36** | 83.87 |  | 90.13 |
 | Error-state filter (stop-gradient; trajectory batch) | 67.05 | 77.61 | **86.08** | **91.88** | **90.61** |
 | Error-state filter (conditional CE; trajectory batch) |  | 77.58 | 85.96 |  | 90.48 |
-| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  |  | 85.54 |  | 90.58 |
+| Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision |  | 75.79 | 85.54 |  | 90.58 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
