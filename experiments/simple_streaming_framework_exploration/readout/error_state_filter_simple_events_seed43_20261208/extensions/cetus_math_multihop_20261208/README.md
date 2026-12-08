@@ -18,7 +18,7 @@ Test whether three linear readouts of the current frozen Step representation can
 | Evaluation | Freeze selected checkpoint, TEST once/domain; independently check saved predictions, IDs, labels and coverage |
 | Execution | One continuous PBS owner/domain, independent layer states with measured safe refill |
 
-**Status:** PARTIAL_INDEPENDENTLY_ACCEPTED. Each completed domain is independently checked from saved predictions.
+**Status:** COMPLETE_INDEPENDENTLY_ACCEPTED. Each completed domain is independently checked from saved predictions.
 
 All raw and pooled originals remain on their producer nodes. Copies are verified against their accepted byte identities. Previously full-hashed copies with unchanged object signatures are reused without redundant full-file hashing; every transferred stream receives a complete destination SHA check. Retained-only input construction and read-only mmap page release are tested separately from the unchanged portable scientific kernels. No generator extraction or previous-method fit is repeated.
 

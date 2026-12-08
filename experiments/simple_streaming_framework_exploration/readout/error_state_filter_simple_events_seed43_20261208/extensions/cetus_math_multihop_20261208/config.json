@@ -89,14 +89,60 @@
   "frozen_test_evaluations_per_domain": 1,
   "heads": "Independent linear layers with bias and sigmoid produce q, rho and eta from current step_exp3 only. At Qwen width 5120 this gives 15363 trainable parameters.",
   "historical_control": "Error-state filter (stop-gradient; trajectory batch), marginal BCE with history matching, on all original steps; compare as a historical reference.",
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "source_manifest_sha256": "fa69981c1b3702720374e7bf5c03fbd82efb955de2b8165a631344c6b77be428",
   "additional_model_replay": "WAIVED_BY_DIRECT_HUMAN",
   "source_originals_retained": true,
   "new_feature_extraction": false,
   "previous_method_parameters_or_optimizer_reused": false,
   "results": {
-    "Math": null,
+    "Math": {
+      "metrics": {
+        "step": {
+          "AUROC": 0.8032135533201387,
+          "AP": 0.1849377392088385,
+          "ACC": 0.9045609098370266,
+          "F1": 0.2401561439239647,
+          "precision": 0.17991099809281627,
+          "recall": 0.361061495279408,
+          "FPR": 0.07174638487208009,
+          "TP": 1415,
+          "FP": 6450,
+          "TN": 83450,
+          "FN": 2504,
+          "steps": 93819,
+          "positive": 3919,
+          "negative": 89900,
+          "missing": 0,
+          "threshold": 0.06906203925609589,
+          "TPR_at_1pct_FPR": 0.12094922174023985,
+          "BCE": 0.15672997700385938
+        },
+        "prefix": {
+          "AUROC": 0.6837585125066266,
+          "AP": 0.7651543138739826,
+          "ACC": 0.6918747801618009,
+          "F1": 0.7981876823836584,
+          "precision": 0.6762204426359432,
+          "recall": 0.9738343866582628,
+          "FPR": 0.7794737441622053,
+          "TP": 57167,
+          "FP": 27372,
+          "TN": 7744,
+          "FN": 1536,
+          "steps": 93819,
+          "positive": 58703,
+          "negative": 35116,
+          "missing": 0,
+          "threshold": 0.28145021200180054,
+          "TPR_at_1pct_FPR": 0.051649830502700035,
+          "BCE": 0.620101285018518
+        }
+      },
+      "layer": 49,
+      "epoch": 6,
+      "prediction_sha256": "a87b9b831cfb5f8b3c8010ddb7af71bf5479629685f28a49a49a71dc2f7a1c90"
+    },
     "Multi-hop": {
       "metrics": {
         "step": {
