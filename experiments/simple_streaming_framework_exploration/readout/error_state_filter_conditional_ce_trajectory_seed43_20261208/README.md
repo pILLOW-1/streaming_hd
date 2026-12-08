@@ -18,18 +18,18 @@ This experiment tests whether separating new-error supervision from the conditio
 
 Select one checkpoint per domain by joint VAL AUROC, then mean AP and lower marginal BCE. Evaluate each selected checkpoint on TEST once. On VAL, measure correction AUROC using the correction probability at positions with previous original Prefix = 1 and current Step = 0. A correction has current Prefix = 0.
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (stop-gradient; trajectory batch) |  | 87.16 | 90.81 | 93.80 | 90.11 |
-| Error-state filter (conditional CE; trajectory batch) |  |  |  |  | 90.11 |
+| Error-state filter (conditional CE; trajectory batch) |  |  | 90.32 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (stop-gradient; trajectory batch) |  | 77.61 | 86.08 | 91.88 | 90.61 |
-| Error-state filter (conditional CE; trajectory batch) |  |  |  |  | 90.48 |
+| Error-state filter (conditional CE; trajectory batch) |  |  | 85.96 |  | 90.48 |

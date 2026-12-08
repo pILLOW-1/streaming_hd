@@ -29,7 +29,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | baseline_split_comparison_seed43_20261207 | Original Streaming / SAPLMA frozen split comparison | Qwen Math, Science, Logic, Multi-hop, Fact | TRAIN partially accepted; original VAL/TEST retained | [Results](baseline_split_comparison_seed43_20261207/README.md) |
 | error_state_filter_trajectory_seed43_20261208 | Error-state filter with correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_trajectory_seed43_20261208/result/RESULTS.md) |
 | error_state_filter_stopgrad_trajectory_seed43_20261208 | Error-state filter with separate Step and Prefix gradients | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_stopgrad_trajectory_seed43_20261208/result/RESULTS.md) |
-| error_state_filter_conditional_ce_trajectory_seed43_20261208 | Stop-gradient error-state filter with conditional CE | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_conditional_ce_trajectory_seed43_20261208/result/RESULTS.md) |
+| error_state_filter_conditional_ce_trajectory_seed43_20261208 | Stop-gradient error-state filter with conditional CE | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_conditional_ce_trajectory_seed43_20261208/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -62,7 +62,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 90.72 |  | 89.24 |
 | Error-state filter (trajectory batch) |  | 83.04 | 86.94 |  | 88.67 |
 | Error-state filter (stop-gradient; trajectory batch) | 80.51 | 87.16 | 90.81 | **93.80** | 90.11 |
-| Error-state filter (conditional CE; trajectory batch) |  |  |  |  | 90.11 |
+| Error-state filter (conditional CE; trajectory batch) |  |  | 90.32 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
@@ -95,7 +95,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Simple Streaming (ReProbe Step + fixed Prefix; trajectory batch) |  |  | 85.03 |  | 88.17 |
 | Error-state filter (trajectory batch) |  | **78.36** | 83.87 |  | 90.13 |
 | Error-state filter (stop-gradient; trajectory batch) | 67.05 | 77.61 | **86.08** | **91.88** | **90.61** |
-| Error-state filter (conditional CE; trajectory batch) |  |  |  |  | 90.48 |
+| Error-state filter (conditional CE; trajectory batch) |  |  | 85.96 |  | 90.48 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
