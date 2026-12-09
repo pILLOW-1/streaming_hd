@@ -1,13 +1,15 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.CurrentStepFilterWD1e3",
-    "Logic.CurrentStepFilterWD1e3"
+    "Logic.CurrentStepFilterWD1e3",
+    "Science.CurrentStepFilterWD1e3"
   ],
   "expected_cells": 3,
   "receipt_paths": {
     "Factuality": "result/Factuality.CurrentStepFilterWD1e3.json",
-    "Logic": "result/Logic.CurrentStepFilterWD1e3.json"
+    "Logic": "result/Logic.CurrentStepFilterWD1e3.json",
+    "Science": "result/Science.CurrentStepFilterWD1e3.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
