@@ -1,4 +1,4 @@
-# Error-state filter with three current-step event heads
+# Adjacent-step concat with linear transition heads
 
 3 of 3 requested domains independently verified.
 
@@ -22,7 +22,7 @@ Both arms use fixed within-step exponential pooling, retained-step history and m
 
 Differences are percentage points, computed before rounding for matching split identities and position counts. TEST Prefix A_post uses all Prefix positives and negatives following an earlier positive Prefix.
 
-| Domain | Selected layer / epoch | Δ Step TEST | Δ Prefix TEST | Control Prefix A_post | Current-step heads Prefix A_post | Δ Prefix A_post |
+| Domain | Selected layer / epoch | Δ Step TEST | Δ Prefix TEST | Control Prefix A_post | Concat linear Prefix A_post | Δ Prefix A_post |
 |---|---:|---:|---:|---:|---:|---:|
 | [Science](Science.AdjacentStepConcatFilter.json) | 34 / 3 | -1.46 | +0.86 | 64.55 | 65.33 | +0.78 |
 | [Logic](Logic.AdjacentStepConcatFilter.json) | 34 / 11 | +1.11 | -0.17 | 53.94 | 54.74 | +0.79 |
@@ -32,7 +32,7 @@ Differences are percentage points, computed before rounding for matching split i
 
 The correction score is rho. Eligible positions have previous original-step Prefix = 1 and current Step = 0. Current Prefix = 0 identifies a correction.
 
-| Domain | Corrections | Continuations | Control rho AUROC | Current-step heads rho AUROC | Δ rho AUROC |
+| Domain | Corrections | Continuations | Control rho AUROC | Concat linear rho AUROC | Δ rho AUROC |
 |---|---:|---:|---:|---:|---:|
 | [Science](Science.AdjacentStepConcatFilter.json) | 2897 | 16151 | 57.88 | 56.51 | -1.38 |
 | [Logic](Logic.AdjacentStepConcatFilter.json) | 286 | 865 | 47.36 | 43.29 | -4.07 |
