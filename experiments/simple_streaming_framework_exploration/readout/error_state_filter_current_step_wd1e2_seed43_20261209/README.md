@@ -17,18 +17,18 @@ Test whether stronger regularization improves generalization when the three even
 | Selection | Highest VAL mean AUROC, then mean AP, then lower marginal BCE |
 | Evaluation | One frozen TEST pass per domain, separate saved-prediction verification |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | 87.29 | 90.32 | 93.80 | 90.11 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.40 |  | 90.13 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.38 | 91.40 |  | 90.13 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 68.38 | 77.04 | 85.95 | 91.87 | 90.59 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 86.19 |  | 90.59 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.53 | 86.19 |  | 90.59 |
