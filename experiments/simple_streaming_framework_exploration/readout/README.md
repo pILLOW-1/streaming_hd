@@ -38,6 +38,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_current_step_wd1e2_seed43_20261209 | Current-step filter with Adam weight decay 1e-2 | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_current_step_wd1e2_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_current_step_wd1e3_seed43_20261209 | Current-step filter with Adam weight decay 1e-3 | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_current_step_wd1e3_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_cur_state_ce_seed43_20261209 | Step BCE and full C/U/R state CE | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_cur_state_ce_seed43_20261209/result/RESULTS.md) |
+| error_state_filter_adjacent_step_heads_20261209 | Adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_adjacent_step_heads_20261209/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -79,6 +80,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | **87.38** | 91.40 | 93.55 | 90.13 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | 80.43 | 87.16 | 89.86 | 93.80 | 90.11 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 87.29 | 91.23 |  | 90.11 |
+| Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  |  |  |  | 89.93 |
 
 ## Prefix TEST AUROC (%)
 
@@ -120,6 +122,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | 68.07 | 77.60 | 85.65 | 91.89 | 90.58 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 77.58 | 86.13 |  | 90.15 |
+| Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  |  |  |  | 90.32 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
