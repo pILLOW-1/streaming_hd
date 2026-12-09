@@ -1,13 +1,15 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.AdjacentLastTokenFilter",
-    "Logic.AdjacentLastTokenFilter"
+    "Logic.AdjacentLastTokenFilter",
+    "Science.AdjacentLastTokenFilter"
   ],
   "expected_cells": 3,
   "receipt_paths": {
     "Factuality": "result/Factuality.AdjacentLastTokenFilter.json",
-    "Logic": "result/Logic.AdjacentLastTokenFilter.json"
+    "Logic": "result/Logic.AdjacentLastTokenFilter.json",
+    "Science": "result/Science.AdjacentLastTokenFilter.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
