@@ -41,7 +41,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_adjacent_step_heads_20261209 | Adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_adjacent_step_heads_20261209/result/RESULTS.md) |
 | error_state_filter_adjacent_step_rsp_mlp_20261209 | RSP MLP on adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_adjacent_step_rsp_mlp_20261209/result/RESULTS.md) |
 | error_state_filter_adjacent_last_tokens_20261209 | Adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_adjacent_last_tokens_20261209/result/RESULTS.md) |
-| error_state_filter_headwise_scalar_mix_20261210 | Independent Step, correction and re-entry scalar mixtures of all 64 layers | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_headwise_scalar_mix_20261210/result/RESULTS.md) |
+| error_state_filter_headwise_scalar_mix_20261210 | Independent Step, correction and re-entry scalar mixtures of all 64 layers | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_headwise_scalar_mix_20261210/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -78,7 +78,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (stop-gradient; trajectory batch) + correction and re-entry supervision | 80.51 | 86.01 | 91.23 | 93.64 | 90.11 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | 87.29 | 90.32 | 93.80 | 90.11 |
 | Error-state filter (VAL-selected pooled and token readouts) | **81.11** |  |  | **94.05** |  |
-| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 87.14 | **92.12** |  | 87.76 |
+| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 87.14 | 92.12 |  | 87.76 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 86.53 | 90.45 |  | 87.65 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | **87.38** | 91.40 | 93.55 | 90.13 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | 80.43 | 87.16 | 89.86 | 93.80 | 90.11 |
@@ -86,7 +86,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 85.84 | 91.43 |  | 89.93 |
 | Error-state filter (adjacent retained-step concat, RSP MLP; stop-gradient; trajectory batch) |  |  |  |  | 89.35 |
 | Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  | 84.33 | 91.00 |  | 89.45 |
-| Error-state filter (head-specific 64-layer scalar mix; stop-gradient; trajectory batch) |  | 87.24 |  |  | 89.41 |
+| Error-state filter (head-specific 64-layer scalar mix; stop-gradient; trajectory batch) |  | 87.24 | **92.26** |  | 89.41 |
 
 ## Prefix TEST AUROC (%)
 
@@ -131,7 +131,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 77.90 | 85.78 |  | 90.32 |
 | Error-state filter (adjacent retained-step concat, RSP MLP; stop-gradient; trajectory batch) |  |  |  |  | 89.79 |
 | Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  | 77.02 | 85.70 |  | 90.30 |
-| Error-state filter (head-specific 64-layer scalar mix; stop-gradient; trajectory batch) |  | 77.28 |  |  | 89.76 |
+| Error-state filter (head-specific 64-layer scalar mix; stop-gradient; trajectory batch) |  | 77.28 | 86.34 |  | 89.76 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
