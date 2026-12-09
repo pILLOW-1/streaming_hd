@@ -1,11 +1,13 @@
 {
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.HeadwiseScalarMix"
+    "Factuality.HeadwiseScalarMix",
+    "Science.HeadwiseScalarMix"
   ],
   "expected_cells": 3,
   "receipt_paths": {
-    "Factuality": "result/Factuality.HeadwiseScalarMix.json"
+    "Factuality": "result/Factuality.HeadwiseScalarMix.json",
+    "Science": "result/Science.HeadwiseScalarMix.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
