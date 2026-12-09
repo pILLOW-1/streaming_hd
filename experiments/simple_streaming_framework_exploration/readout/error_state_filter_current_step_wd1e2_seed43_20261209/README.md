@@ -17,18 +17,18 @@ Test whether stronger regularization changes generalization when three event hea
 | Selection | Highest own-VAL mean AUROC, then mean AP, then lower marginal BCE |
 | Evaluation | Frozen selected TEST once per domain; independent saved-prediction verification, no model replay |
 
-**Status** 4 of 5 requested domains independently verified. Pending: Math. [Results](result/RESULTS.md). [Cetus Math/Multi-hop extension](extensions/cetus_math_multihop_20261209/README.md).
+**Status** 5 of 5 requested domains independently verified. [Results](result/RESULTS.md). [Cetus Math/Multi-hop extension](extensions/cetus_math_multihop_20261209/README.md).
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Error-state filter (current-step heads; stop-gradient; trajectory batch) | **80.32** | 87.29 | 90.32 | **93.80** | 90.11 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | **87.38** | **91.40** | 93.55 | **90.13** |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | 87.29 | 90.32 | **93.80** | 90.11 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | **81.05** | **87.38** | **91.40** | 93.55 | **90.13** |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | **68.38** | 77.04 | 85.95 | 91.87 | **90.59** |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | **77.53** | **86.19** | **92.55** | 90.59 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | **77.53** | **86.19** | **92.55** | 90.59 |

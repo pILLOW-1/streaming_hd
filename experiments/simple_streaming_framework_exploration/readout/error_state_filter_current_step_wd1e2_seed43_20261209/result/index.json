@@ -1,8 +1,9 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.CurrentStepFilterWD1e2",
     "Logic.CurrentStepFilterWD1e2",
+    "Math.CurrentStepFilterWD1e2",
     "Multi-hop.CurrentStepFilterWD1e2",
     "Science.CurrentStepFilterWD1e2"
   ],
@@ -11,7 +12,8 @@
     "Factuality": "result/Factuality.CurrentStepFilterWD1e2.json",
     "Logic": "result/Logic.CurrentStepFilterWD1e2.json",
     "Science": "result/Science.CurrentStepFilterWD1e2.json",
-    "Multi-hop": "result/Multi-hop.CurrentStepFilterWD1e2.json"
+    "Multi-hop": "result/Multi-hop.CurrentStepFilterWD1e2.json",
+    "Math": "result/Math.CurrentStepFilterWD1e2.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }

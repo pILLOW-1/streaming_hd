@@ -20,11 +20,11 @@ Compare stronger Adam weight decay with the accepted current-step-heads filter w
 | Evaluation | Frozen selected TEST once per domain; saved-prediction IDs, labels, coverage, global selection and metrics independently verified |
 | Feature handling | Reuse exact accepted pools, verify original/copy signatures and hashes, retain every original |
 
-Status: Multi-hop independently accepted; Math pending.
+Status: Math, Multi-hop independently accepted; both requested domains complete.
 
 | Domain | Step TEST AUROC (%) | Prefix TEST AUROC (%) | Selected layer / epoch |
 |---|---:|---:|---:|
-| Math | | | |
+| [Math](result/Math.json) | 81.05 | 68.10 | 47 / 6 |
 | [Multi-hop](result/Multi-hop.json) | 93.55 | 92.55 | 48 / 20 |
 
 [Parent comparison](../../README.md), [frozen configuration](config.json), [public executable reference](https://github.com/pILLOW-1/streaming_hd/tree/99e07cfec6ab10444a81fd8748b786aaba194ed6/code/ours/error_state_filter_current_step_wd1e2_seed43_20261209). Extra model replay is waived, not marked as a passed replay. Raw inputs, predictions and weights remain private.
