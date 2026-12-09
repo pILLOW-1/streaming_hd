@@ -1,0 +1,22 @@
+{
+  "public_commit": "99e07cfec6ab10444a81fd8748b786aaba194ed6",
+  "public_scientific_file_SHA256": {
+    "worker.py": "fecfc54618a7ac89f7681f41cac2d1eefc5900377b1263c389f181bdf2321e34",
+    "accept.py": "ab435620131366e315a4ac74077005f4893723771dbeecc952c8277d9824fda7",
+    "state_model.py": "23ee2cea733c4c5d7529a81cea28a6ee4da3117b373722b02fe74c77e5423c32",
+    "retained_history.py": "d9029da6ae60e8cada0200bb1bf84685b40ba8e0fcaa48c4e2c858cbc109c286",
+    "test_state_model.py": "695ea2c163627a76ca3bf1cac5ec2a62b4d94c6f212d0ab6365249a460dc36d5",
+    "test_retained_history.py": "dc2abffc58edb5d5ab7e5f1dd92ca3e2d8ac4c90a9b8aa7d91b115f1af241226"
+  },
+  "worker_deployment_changes": [
+    "ROOT private output path",
+    "per-domain allocation deadline path"
+  ],
+  "acceptance_deployment_changes": [
+    "ROOT private output path",
+    "read-only1e-4 saved control archive path"
+  ],
+  "scientific_model_history_gradient_sampling_loss_unchanged": true,
+  "split_policy": "Canonical model-specific seed43 Math/Multi-hop retained original IDs",
+  "original_sources_retained": true
+}

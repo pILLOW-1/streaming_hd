@@ -1,34 +1,34 @@
 # Current-step error-state filter with Adam weight decay 1e-3
 
-Test whether stronger regularization improves generalization when the three event heads read a fixed representation of the current step.
+Test whether stronger regularization changes generalization when three event heads read a fixed current-step representation. Existing control results are reused.
 
 | Configuration | Step and event features | Detector history |
 |---|---|---|
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | Frozen within-step exponential pooling; separate linear sigmoid heads for new error, correction and re-entry | Ordered retained original step IDs on TRAIN, VAL and TEST; stop-gradient on the Step probability in both recursions |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | Original frozen within-step exponential pooling; independent biased linear sigmoid q, rho and eta heads | Ordered retained original step IDs on TRAIN, VAL and TEST; Step probability stopped in both state recursions; Prefix states retain trajectory gradients |
 
 | Training parameter | Setting |
 |---|---|
 | Model and domains | Qwen3.8-27B; Math, Science, Logic, Multi-hop and Fact |
 | Split / training seed | 43 / 42 |
 | Optimizer | Adam, learning rate 0.001, weight decay 0.001 |
-| Batch and loss | Whole shuffled trajectories to at least 256 retained positions; Step BCE plus Prefix BCE |
-| Candidates | Layers 1–64 independently initialized and optimized |
+| Batch and loss | Whole shuffled trajectories to at least 256 retained positions, overflow/tail kept; marginal Step BCE plus Prefix BCE |
+| Candidates | Layers 1–64 independently initialized and optimized per domain |
 | Early stopping | Up to 100 epochs, patience 10 |
-| Selection | Highest VAL mean AUROC, then mean AP, then lower marginal BCE |
-| Evaluation | One frozen TEST pass per domain, separate saved-prediction verification |
+| Selection | Highest own-VAL mean AUROC, then mean AP, then lower marginal BCE |
+| Evaluation | Frozen selected TEST once per domain; independent saved-prediction verification, no model replay |
 
-**Status** 4 of 5 requested domains independently verified; Math pending. [Results](result/RESULTS.md)
+**Status** 5 of 5 requested domains independently verified. [Results](result/RESULTS.md). [Cetus Math/Multi-hop extension](extensions/cetus_math_multihop_20261209/README.md).
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Error-state filter (current-step heads; stop-gradient; trajectory batch) | **80.32** | **87.29** | **90.32** | 93.80 | 90.11 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  | 87.16 | 89.86 | **93.80** | **90.11** |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | **87.29** | **90.32** | 93.80 | 90.11 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | **80.43** | 87.16 | 89.86 | **93.80** | **90.11** |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | **68.38** | 77.04 | **85.95** | 91.87 | **90.59** |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  | **77.60** | 85.65 | **91.89** | 90.58 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | 68.07 | **77.60** | 85.65 | **91.89** | 90.58 |
