@@ -36,7 +36,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_learnable_aggr_seed43_20261209 | Learnable within-step token pool with three current-step event heads | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_learnable_aggr_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_three_learnable_pools_seed43_20261209 | Separate within-step token pools for new error, correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_three_learnable_pools_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_current_step_wd1e2_seed43_20261209 | Current-step filter with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_current_step_wd1e2_seed43_20261209/result/RESULTS.md) |
-| error_state_filter_current_step_wd1e3_seed43_20261209 | Current-step filter with Adam weight decay 1e-3 | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_current_step_wd1e3_seed43_20261209/result/RESULTS.md) |
+| error_state_filter_current_step_wd1e3_seed43_20261209 | Current-step filter with Adam weight decay 1e-3 | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_current_step_wd1e3_seed43_20261209/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -76,7 +76,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 87.14 | **92.12** |  | 87.76 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 86.53 | 90.45 |  | 87.65 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.40 |  | 90.13 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  |  |  |  | 90.11 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  |  | 89.86 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
@@ -116,7 +116,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 77.64 | 86.67 |  | 88.71 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 78.15 | **87.10** |  | 89.91 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 86.19 |  | 90.59 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  |  |  |  | 90.58 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  |  | 85.65 |  | 90.58 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
