@@ -110,4 +110,6 @@ def run(layer,predecessor):
 
 if __name__=='__main__':
     if sys.argv[1]=='gate':gate()
-    else:run(int(sys.argv[3]),int(sys.argv[4]))
+    else:
+        import runpy
+        runpy.run_path(str(Path(__file__).with_name('science_verified_input.py')),run_name='__main__')
