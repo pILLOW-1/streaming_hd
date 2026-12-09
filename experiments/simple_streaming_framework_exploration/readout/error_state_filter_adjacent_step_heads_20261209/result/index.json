@@ -1,11 +1,13 @@
 {
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.AdjacentStepConcatFilter"
+    "Factuality.AdjacentStepConcatFilter",
+    "Logic.AdjacentStepConcatFilter"
   ],
   "expected_cells": 3,
   "receipt_paths": {
-    "Factuality": "result/Factuality.AdjacentStepConcatFilter.json"
+    "Factuality": "result/Factuality.AdjacentStepConcatFilter.json",
+    "Logic": "result/Logic.AdjacentStepConcatFilter.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }

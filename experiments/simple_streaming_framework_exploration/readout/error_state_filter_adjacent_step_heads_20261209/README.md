@@ -39,18 +39,18 @@ Gradients propagate through the two states across retained steps. The Step BCE t
 | Candidate selection | Corrected split seed 43, same candidate layers as the matched control; up to 100 epochs, patience 10; maximize joint VAL mean AUROC, then mean AP, then minimize marginal BCE |
 | Evaluation | Freeze the selected checkpoint and evaluate TEST once; report Step and Prefix AUROC and Prefix A_post on matched prediction IDs |
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | 87.29 | 90.32 | 93.80 | 90.11 |
-| Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  |  |  |  | 89.93 |
+| Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  |  | 91.43 |  | 89.93 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 68.38 | 77.04 | 85.95 | 91.87 | 90.59 |
-| Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  |  |  |  | 90.32 |
+| Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  |  | 85.78 |  | 90.32 |
