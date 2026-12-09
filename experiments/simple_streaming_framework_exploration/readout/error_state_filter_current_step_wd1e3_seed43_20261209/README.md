@@ -8,7 +8,7 @@ Test whether stronger regularization improves generalization when the three even
 
 | Training parameter | Setting |
 |---|---|
-| Model and domains | Qwen3.8-27B; Logic, Fact and Science |
+| Model and domains | Qwen3.8-27B; Math, Science, Logic, Multi-hop and Fact |
 | Split / training seed | 43 / 42 |
 | Optimizer | Adam, learning rate 0.001, weight decay 0.001 |
 | Batch and loss | Whole shuffled trajectories to at least 256 retained positions; Step BCE plus Prefix BCE |
@@ -17,18 +17,18 @@ Test whether stronger regularization improves generalization when the three even
 | Selection | Highest VAL mean AUROC, then mean AP, then lower marginal BCE |
 | Evaluation | One frozen TEST pass per domain, separate saved-prediction verification |
 
-**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 4 of 5 requested domains independently verified; Math pending. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | 87.29 | 90.32 | 93.80 | 90.11 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  | 87.16 | 89.86 |  | 90.11 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch) | **80.32** | **87.29** | **90.32** | 93.80 | 90.11 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  | 87.16 | 89.86 | **93.80** | **90.11** |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| Error-state filter (current-step heads; stop-gradient; trajectory batch) | 68.38 | 77.04 | 85.95 | 91.87 | 90.59 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  | 77.60 | 85.65 |  | 90.58 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch) | **68.38** | 77.04 | **85.95** | 91.87 | **90.59** |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) |  | **77.60** | 85.65 | **91.89** | 90.58 |

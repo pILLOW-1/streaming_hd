@@ -1,0 +1,147 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Multi-hop",
+  "configuration": "CurrentStepFilterWD1e3",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9380361881073689,
+      "AP": 0.661077175695939,
+      "ACC": 0.9450852804890072,
+      "F1": 0.6134628730048577,
+      "precision": 0.5997286295793759,
+      "recall": 0.6278409090909091,
+      "FPR": 0.03125331073206908,
+      "TP": 442,
+      "FP": 295,
+      "TN": 9144,
+      "FN": 262,
+      "steps": 10143,
+      "positive": 704,
+      "negative": 9439,
+      "missing": 0,
+      "threshold": 0.2410988062620163,
+      "TPR_at_1pct_FPR": 0.4289772727272727,
+      "BCE": 0.13296052467151
+    },
+    "prefix": {
+      "AUROC": 0.9188838579486287,
+      "AP": 0.9289799921478648,
+      "ACC": 0.8682835453021789,
+      "F1": 0.8934779142082603,
+      "precision": 0.8562041564792175,
+      "recall": 0.9341447149049683,
+      "FPR": 0.2270205066344994,
+      "TP": 5603,
+      "FP": 941,
+      "TN": 3204,
+      "FN": 395,
+      "steps": 10143,
+      "positive": 5998,
+      "negative": 4145,
+      "missing": 0,
+      "threshold": 0.4144948720932007,
+      "TPR_at_1pct_FPR": 0.19689896632210738,
+      "BCE": 0.3518878969703365
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.9606334833889771,
+      "A_post": 0.9257641241993253,
+      "r": 0.648055938129039,
+      "n_positive": 704,
+      "n_negative_pre": 3322,
+      "n_negative_post": 6117,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9676839740949346,
+      "A_post": 0.7239773699666958,
+      "r": 0.20024125452352232,
+      "n_positive": 5998,
+      "n_negative_pre": 3315,
+      "n_negative_post": 830,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Multi-hop",
+    "arm": "CurrentStepFilterWD1e3",
+    "layer": 48,
+    "epoch": 7,
+    "metrics": {
+      "mean_AUROC": 0.9282814300304945,
+      "mean_AP": 0.7747789502195952,
+      "mean_BCE": 0.24272421643267253,
+      "step_AUROC": 0.9355738048885431,
+      "prefix_AUROC": 0.9209890551724459
+    },
+    "val_correction_rho": {
+      "AUROC": 0.6631352026148694,
+      "n_correction": 472,
+      "n_continuation": 5424,
+      "positive": "current Prefix=0",
+      "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+    },
+    "trained_epochs": 17,
+    "checkpoint_sha256": "e11f2e6027f704cd7d5c401cea4797527923e1e5da7369c789967dd3634bab94",
+    "val_prediction_sha256": "928a2a91d2a01e09452d02d3ca6354b3df4bc166b2db8a8337e8a0da4f578351"
+  },
+  "positions": 10143,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "eafb51a6f37777c6df71f02e4fa9b5693e7a7c87c99517eedd92952c1e2a4ea2",
+  "prediction_sha256": "6b7bd02e4da2e4215b9797b6fc437948817179715c5eac8aa128d82250f295d9",
+  "source_sha256": {
+    "cache_transport.py": "124c6132cca2ca8d06109ff82e865f14db9b1a28ffd348999b77f82190b6d069",
+    "worker.py": "d778c62269febae889820adfdbe8e65c0da8aa2d948d3070b5d1bc54599678f6",
+    "cache_sender.py": "b46617e7718ba1703f7acf6749d8b2c3f2aaefaccda8f16e4c38e03e0165c9d0",
+    "stage_test.py": "6fd494a3862fb2a0af46f4589da3816c6a8adefa36f8039a3f81b902dc1aa16d",
+    "deployment.py": "6edbf0c8fc7d938e0d852e127ad75900b32119619d40db92c5fc4c5d237042b9",
+    "test_state_model.py": "695ea2c163627a76ca3bf1cac5ec2a62b4d94c6f212d0ab6365249a460dc36d5",
+    "entry.py": "b034d42c6b0181631bc4adc815d6c09ebc83a295d8816615f20e8d5736150775",
+    "feature_inputs.py": "4b96a2be3b72f04d87e482a925ec0b9da4b818bcd034f11b45c9b8f175822674",
+    "source_cache.py": "4d26d7c0903bcf0a1604df1225004f62c00765586baaf338254ef95b02453cb5",
+    "accept.py": "7029dca93b218b27b2fb52fa70539d766f0adf4a1c4d941515868774375058a1",
+    "state_model.py": "23ee2cea733c4c5d7529a81cea28a6ee4da3117b373722b02fe74c77e5423c32",
+    "test_retained_history.py": "dc2abffc58edb5d5ab7e5f1dd92ca3e2d8ac4c90a9b8aa7d91b115f1af241226",
+    "cpu_gate.py": "b1fbbc2bb647d22776e0f572bdff69ddb10229655f4278e77ffed6f47898ddce",
+    "previous_fast_reference.py": "3aef989234a62a4b889e187ff9deae19828646710e0ba9dfd5a964b8bdef5c07",
+    "direct_io.py": "631b034e87667e19f852edeec05c0d68a51700504aee12f4bbcfa2c467d89938",
+    "retained_history.py": "d9029da6ae60e8cada0200bb1bf84685b40ba8e0fcaa48c4e2c858cbc109c286"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN",
+    "all64_saved_VAL_rho_recomputed": true
+  },
+  "val_correction_rho": {
+    "status": "VERIFIED_FROM_SAVED_VAL",
+    "layer": 48,
+    "epoch": 7,
+    "val_prediction_sha256": "928a2a91d2a01e09452d02d3ca6354b3df4bc166b2db8a8337e8a0da4f578351",
+    "AUROC": 0.6631352026148694,
+    "n_correction": 472,
+    "n_continuation": 5424,
+    "positive": "current Prefix=0",
+    "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+  },
+  "control_val_correction_rho": {
+    "status": "VERIFIED_FROM_SAVED_VAL",
+    "AUROC": 0.663189887380631,
+    "n_correction": 472,
+    "n_continuation": 5424,
+    "layer": 48,
+    "epoch": 7,
+    "model_replays": 0,
+    "prediction_sha256": "b974d6855ebf38accf7f3360891b08ca91632337f3973ba31b2f638110d22fd4"
+  },
+  "selected_val_correction_receipt_sha256": "a9495d4be68d3b9965de6e0055b328e7314950600ad48f512e3171b3e38dd2f0"
+}
