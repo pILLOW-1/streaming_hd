@@ -1,4 +1,4 @@
-# Error-state filter with three current-step event heads
+# Adjacent-step concat with RSP MLP transition heads
 
 1 of 3 requested domains independently verified.
 
@@ -22,7 +22,7 @@ Both arms use fixed within-step exponential pooling, retained-step history and m
 
 Differences are percentage points, computed before rounding for matching split identities and position counts. TEST Prefix A_post uses all Prefix positives and negatives following an earlier positive Prefix.
 
-| Domain | Selected layer / epoch | Δ Step TEST | Δ Prefix TEST | Control Prefix A_post | Current-step heads Prefix A_post | Δ Prefix A_post |
+| Domain | Selected layer / epoch | Δ Step TEST | Δ Prefix TEST | Control Prefix A_post | Concat RSP MLP Prefix A_post | Δ Prefix A_post |
 |---|---:|---:|---:|---:|---:|---:|
 | [Factuality](Factuality.AdjacentStepRSPMLPFilter.json) | 35 / 12 | -0.76 | -0.80 | 72.74 | 68.88 | -3.86 |
 
@@ -30,7 +30,7 @@ Differences are percentage points, computed before rounding for matching split i
 
 The correction score is rho. Eligible positions have previous original-step Prefix = 1 and current Step = 0. Current Prefix = 0 identifies a correction.
 
-| Domain | Corrections | Continuations | Control rho AUROC | Current-step heads rho AUROC | Δ rho AUROC |
+| Domain | Corrections | Continuations | Control rho AUROC | Concat RSP MLP rho AUROC | Δ rho AUROC |
 |---|---:|---:|---:|---:|---:|
 | [Factuality](Factuality.AdjacentStepRSPMLPFilter.json) | 157 | 1515 | 62.56 | 49.43 | -13.13 |
 
