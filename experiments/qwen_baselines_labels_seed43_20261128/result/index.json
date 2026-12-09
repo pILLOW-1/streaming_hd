@@ -162,6 +162,13 @@
       "method": "SAPLMA",
       "level": "step",
       "file": "qwen3_8_27b.Science.saplma.step.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Multi-hop",
+      "method": "HaMI",
+      "level": "step",
+      "file": "qwen3_8_27b.Multi-hop.hami.step.json"
     }
   ]
 }

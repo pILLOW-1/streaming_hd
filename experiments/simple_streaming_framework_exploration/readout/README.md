@@ -48,7 +48,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Streaming | 79.75 |  | 89.22 | 92.27 | 88.55 |
-| Best baseline | 81.09 | 86.34 | 90.28 | 92.27 | 88.55 |
+| Best baseline | 81.09 | 86.34 | 90.28 | 92.87 | 88.55 |
 | Simple Streaming (fixed exponential) | 79.53 | 85.35 | 90.44 | 93.52 | 90.19 |
 | Simple Streaming (previous-state conditioned) | 79.85 | 85.35 | 91.19 | 93.52 | 90.36 |
 | Simple Streaming (relation readout r64 k4) |  |  | 91.55 |  | 90.08 |
