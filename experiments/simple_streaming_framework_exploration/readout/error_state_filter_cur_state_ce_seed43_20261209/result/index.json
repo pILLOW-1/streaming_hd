@@ -1,11 +1,13 @@
 {
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.CurrentStepCURStateCE"
+    "Factuality.CurrentStepCURStateCE",
+    "Logic.CurrentStepCURStateCE"
   ],
   "expected_cells": 3,
   "receipt_paths": {
-    "Factuality": "result/Factuality.CurrentStepCURStateCE.json"
+    "Factuality": "result/Factuality.CurrentStepCURStateCE.json",
+    "Logic": "result/Logic.CurrentStepCURStateCE.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
