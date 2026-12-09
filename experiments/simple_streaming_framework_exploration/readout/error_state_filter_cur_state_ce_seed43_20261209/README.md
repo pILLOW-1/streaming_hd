@@ -17,18 +17,18 @@ Test whether supervising recovered versus never-erroneous prefixes improves dete
 | Selection | Highest VAL mean AUROC, then mean AP, then lower marginal BCE |
 | Evaluation | One frozen TEST pass per domain, separate saved-prediction verification |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 80.32 | 87.29 | 90.32 | 93.80 | 90.11 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  |  | 91.23 |  | 90.11 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 87.29 | 91.23 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | 68.38 | 77.04 | 85.95 | 91.87 | 90.59 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  |  | 86.13 |  | 90.15 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 77.58 | 86.13 |  | 90.15 |
