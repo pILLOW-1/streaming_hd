@@ -35,6 +35,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | qwen_error_state_filter_gain_seed43_20261209 | Retained-step error filter with VAL-selected readouts | Qwen Math, Science, Logic, Multi-hop, Fact | 2/5 independently accepted | [Results](qwen_error_state_filter_gain_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_learnable_aggr_seed43_20261209 | Learnable within-step token pool with three current-step event heads | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_learnable_aggr_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_three_learnable_pools_seed43_20261209 | Separate within-step token pools for new error, correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_three_learnable_pools_seed43_20261209/result/RESULTS.md) |
+| error_state_filter_current_step_wd1e2_seed43_20261209 | Current-step filter with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_current_step_wd1e2_seed43_20261209/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -73,6 +74,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (VAL-selected pooled and token readouts) | **81.11** |  |  | **94.05** |  |
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 87.14 | **92.12** |  | 87.76 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 86.53 | 90.45 |  | 87.65 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.13 |
 
 ## Prefix TEST AUROC (%)
 
@@ -111,6 +113,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (VAL-selected pooled and token readouts) | 68.04 |  |  | 92.53 |  |
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 77.64 | 86.67 |  | 88.71 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 78.15 | **87.10** |  | 89.91 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.59 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
