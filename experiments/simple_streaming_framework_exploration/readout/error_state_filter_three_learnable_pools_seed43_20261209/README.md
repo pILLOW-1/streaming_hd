@@ -17,18 +17,18 @@ Compare one shared token distribution with a separate distribution for new error
 | Selection | Joint VAL mean AUROC, mean AP, lower BCE. Evaluate frozen selected TEST checkpoint once |
 | Contrasts | Compare Step and Prefix TEST AUROC and Prefix A_post against the shared-pool control |
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 87.14 | 92.12 |  | 87.76 |
-| Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  |  |  |  | 87.65 |
+| Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  |  | 90.45 |  | 87.65 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 77.64 | 86.67 |  | 88.71 |
-| Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  |  |  |  | 89.91 |
+| Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  |  | 87.10 |  | 89.91 |

@@ -1,11 +1,13 @@
 {
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.ThreeLearnablePoolsCurrentStepFilter"
+    "Factuality.ThreeLearnablePoolsCurrentStepFilter",
+    "Logic.ThreeLearnablePoolsCurrentStepFilter"
   ],
   "expected_cells": 3,
   "receipt_paths": {
-    "Factuality": "result/Factuality.ThreeLearnablePoolsCurrentStepFilter.json"
+    "Factuality": "result/Factuality.ThreeLearnablePoolsCurrentStepFilter.json",
+    "Logic": "result/Logic.ThreeLearnablePoolsCurrentStepFilter.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
