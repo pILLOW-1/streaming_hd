@@ -40,7 +40,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_cur_state_ce_seed43_20261209 | Step BCE and full C/U/R state CE | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_cur_state_ce_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_adjacent_step_heads_20261209 | Adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_adjacent_step_heads_20261209/result/RESULTS.md) |
 | error_state_filter_adjacent_step_rsp_mlp_20261209 | RSP MLP on adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_adjacent_step_rsp_mlp_20261209/result/RESULTS.md) |
-| error_state_filter_adjacent_last_tokens_20261209 | Adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_adjacent_last_tokens_20261209/result/RESULTS.md) |
+| error_state_filter_adjacent_last_tokens_20261209 | Adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_adjacent_last_tokens_20261209/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -84,7 +84,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 87.29 | 91.23 |  | 90.11 |
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 85.84 | 91.43 |  | 89.93 |
 | Error-state filter (adjacent retained-step concat, RSP MLP; stop-gradient; trajectory batch) |  |  |  |  | 89.35 |
-| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  |  |  | 89.45 |
+| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  | 91.00 |  | 89.45 |
 
 ## Prefix TEST AUROC (%)
 
@@ -128,7 +128,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 77.58 | 86.13 |  | 90.15 |
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 77.90 | 85.78 |  | 90.32 |
 | Error-state filter (adjacent retained-step concat, RSP MLP; stop-gradient; trajectory batch) |  |  |  |  | 89.79 |
-| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  |  |  | 90.30 |
+| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  | 85.70 |  | 90.30 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

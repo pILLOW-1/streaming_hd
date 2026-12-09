@@ -1,6 +1,6 @@
 # Adjacent last-token transition heads
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 Test whether adjacent reasoning-step endpoints carry stronger evidence of correction and re-entry than adjacent exponentially pooled steps.
 
@@ -23,11 +23,11 @@ Each split uses ordered retained original step IDs. Read the final token of each
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 85.84 | 91.43 |  | 89.93 |
-| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  |  |  | 89.45 |
+| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  | 91.00 |  | 89.45 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 77.90 | 85.78 |  | 90.32 |
-| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  |  |  | 90.30 |
+| Error-state filter (adjacent retained-step last-token concat; stop-gradient; trajectory batch) |  |  | 85.70 |  | 90.30 |

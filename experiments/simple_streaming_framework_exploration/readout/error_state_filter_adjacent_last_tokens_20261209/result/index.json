@@ -1,11 +1,13 @@
 {
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.AdjacentLastTokenFilter"
+    "Factuality.AdjacentLastTokenFilter",
+    "Logic.AdjacentLastTokenFilter"
   ],
   "expected_cells": 3,
   "receipt_paths": {
-    "Factuality": "result/Factuality.AdjacentLastTokenFilter.json"
+    "Factuality": "result/Factuality.AdjacentLastTokenFilter.json",
+    "Logic": "result/Logic.AdjacentLastTokenFilter.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
