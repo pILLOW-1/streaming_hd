@@ -1,0 +1,129 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Logic",
+  "configuration": "both",
+  "experiment": "error_state_filter_delta_age_content_seed43_20261210",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9184087407425287,
+      "AP": 0.21743152286674558,
+      "ACC": 0.983770043019163,
+      "F1": 0.3252032520325203,
+      "precision": 0.3252032520325203,
+      "recall": 0.3252032520325203,
+      "FPR": 0.008213755566551212,
+      "TP": 40,
+      "FP": 83,
+      "TN": 10022,
+      "FN": 83,
+      "steps": 10228,
+      "positive": 123,
+      "negative": 10105,
+      "missing": 0,
+      "threshold": 0.17785103619098663,
+      "TPR_at_1pct_FPR": 0.34959349593495936,
+      "BCE": 0.044650637680814
+    },
+    "prefix": {
+      "AUROC": 0.8636088669012465,
+      "AP": 0.48625199080924425,
+      "ACC": 0.854223699648025,
+      "F1": 0.43968432919954903,
+      "precision": 0.44793261868300155,
+      "recall": 0.4317343173431734,
+      "FPR": 0.0812577482249521,
+      "TP": 585,
+      "FP": 721,
+      "TN": 8152,
+      "FN": 770,
+      "steps": 10228,
+      "positive": 1355,
+      "negative": 8873,
+      "missing": 0,
+      "threshold": 0.7786614298820496,
+      "TPR_at_1pct_FPR": 0.16014760147601476,
+      "BCE": 0.4531164058519194
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.939631060590182,
+      "A_post": 0.8709626193284028,
+      "r": 0.3090549233052944,
+      "n_positive": 123,
+      "n_negative_pre": 6982,
+      "n_negative_post": 3123
+    },
+    "prefix": {
+      "A_pre": 0.9511499874034884,
+      "A_post": 0.5425480083312144,
+      "r": 0.2142454637664826,
+      "n_positive": 1355,
+      "n_negative_pre": 6972,
+      "n_negative_post": 1901
+    }
+  },
+  "selection": {
+    "domain": "Logic",
+    "variant": "both",
+    "layer": 48,
+    "epoch": 8,
+    "metrics": {
+      "mean_AUROC": 0.9033067077980497,
+      "mean_AP": 0.36744059505563786,
+      "mean_BCE": 0.2620881362336009,
+      "step_AUROC": 0.9437531814299395,
+      "prefix_AUROC": 0.8628602341661598
+    },
+    "diagnostics": {
+      "correction_previous_retained": {
+        "auc": 0.5676664376086341,
+        "positives": 286,
+        "negatives": 865
+      },
+      "correction_previous_original_adjacent": {
+        "auc": 0.5676664376086341,
+        "positives": 286,
+        "negatives": 865
+      },
+      "prefix_A_pre": {
+        "auc": 0.9096054580656058,
+        "positives": 1216,
+        "negatives": 8101
+      },
+      "prefix_A_post": {
+        "auc": 0.5781361297981796,
+        "positives": 1216,
+        "negatives": 1330
+      },
+      "step_A_pre": {
+        "auc": 0.9547662545813206,
+        "positives": 110,
+        "negatives": 8111
+      },
+      "step_A_post": {
+        "auc": 0.9069324739563815,
+        "positives": 110,
+        "negatives": 2426
+      }
+    },
+    "checkpoint_sha256": "f88cea0338f7c3f65fc61e742b910d872ef95fe72316cabb8c6d05c28b554bc7",
+    "val_prediction_sha256": "9318e7bfac2c78c4c1710f9c32378a39fb94199ed144a8eabcda074972630e2a"
+  },
+  "positions": 10228,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "prediction_sha256": "06012ae686531715b544a320ee5863934f49f52fd616f424d0881d9aa12d3a6a",
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "independent_AUROC_AP": true,
+    "finite_valid_NUR": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN"
+  }
+}

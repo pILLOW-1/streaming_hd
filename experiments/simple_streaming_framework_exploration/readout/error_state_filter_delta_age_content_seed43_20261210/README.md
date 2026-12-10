@@ -65,7 +65,7 @@ For this experiment the user explicitly authorized teacher forcing on TRAIN. Sco
 
 **VAL criteria.** Track correction AUROC for previous retained Prefix = 1 and current Step = 0, taking current Prefix = 0 as positive. Also report the consecutive-original-ID subset and the class counts. For Prefix $A_{\rm pre}$ and $A_{\rm post}$, use all positives against negatives with no earlier retained positive Prefix or at least one earlier positive Prefix, respectively. Compare the three ablations against the WD 0.01 current-step filter on the same positions, and separately against Fixed exponential (trajectory batch). The intended gain is higher Prefix $A_{\rm post}$ while preserving $A_{\rm pre}$. The archived sigmoid Delta also provides a direct historical comparison. The targets are not claimed improvements.
 
-**Status.** 1/9 Qwen domain–configuration cells independently verified. [Results](result/RESULTS.md)
+**Status.** 2/9 Qwen domain–configuration cells independently verified. [Results](result/RESULTS.md)
 
 ### Step TEST AUROC (%)
 
@@ -73,7 +73,7 @@ For this experiment the user explicitly authorized teacher forcing on TRAIN. Sco
 |---|---:|---:|---:|---:|---:|
 | Delta v2, age |  |  |  |  |  |
 | Delta v2, content |  |  |  |  |  |
-| Delta v2, age + content |  |  |  |  | **89.87** |
+| Delta v2, age + content |  |  | **91.84** |  | **89.87** |
 
 ### Prefix TEST AUROC (%)
 
@@ -81,4 +81,4 @@ For this experiment the user explicitly authorized teacher forcing on TRAIN. Sco
 |---|---:|---:|---:|---:|---:|
 | Delta v2, age |  |  |  |  |  |
 | Delta v2, content |  |  |  |  |  |
-| Delta v2, age + content |  |  |  |  | **90.54** |
+| Delta v2, age + content |  |  | **86.36** |  | **90.54** |
