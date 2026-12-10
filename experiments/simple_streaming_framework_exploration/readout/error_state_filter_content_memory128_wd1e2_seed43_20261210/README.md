@@ -22,18 +22,18 @@ Both memories start at zero and hold conditional mean content. A new error write
 
 Evaluate Qwen Logic, Fact and Science. On every split first select ordered retained_original_step_ids, preserve original output IDs, and use label values only as targets. Search layers 1–64 independently per domain; select by mean VAL AUROC, mean AP, then lower BCE. Evaluate the frozen selection on TEST once. Report Step and Prefix and their pre/post decomposition from saved predictions.
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
-| Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.48 |  | 89.52 |
+| Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 86.31 | 91.48 |  | 89.52 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
-| Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 77.86 |  | 81.10 |
+| Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 65.72 | 77.86 |  | 81.10 |

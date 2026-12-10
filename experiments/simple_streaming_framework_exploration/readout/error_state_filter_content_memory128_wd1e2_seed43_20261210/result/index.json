@@ -1,13 +1,15 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.ContentMemory128WD1e2",
-    "Logic.ContentMemory128WD1e2"
+    "Logic.ContentMemory128WD1e2",
+    "Science.ContentMemory128WD1e2"
   ],
   "expected_cells": 3,
   "receipt_paths": {
     "Factuality": "result/Factuality.ContentMemory128WD1e2.json",
-    "Logic": "result/Logic.ContentMemory128WD1e2.json"
+    "Logic": "result/Logic.ContentMemory128WD1e2.json",
+    "Science": "result/Science.ContentMemory128WD1e2.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
