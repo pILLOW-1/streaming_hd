@@ -29,18 +29,18 @@ The noisy-OR combines the candidates under a modeling assumption. A negative Pre
 | Epochs | At most 100, patience 10 |
 | Selection | Joint VAL mean AUROC, then mean AP, then lower mean BCE |
 | Evaluation | Frozen selected TEST once per arm and domain; saved-only verification |
-| Status | 5/6 independently verified |
+| Status | 6/6 independently verified |
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | SourceCosine |  | 86.81 | 90.31 |  | 90.11 |
-| SourceOnly |  |  | 90.31 |  | 90.11 |
+| SourceOnly |  | 86.81 | 90.31 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | SourceCosine |  | 76.26 | 85.58 |  | 90.54 |
-| SourceOnly |  |  | 85.58 |  | 90.54 |
+| SourceOnly |  | 76.14 | 85.58 |  | 90.54 |
