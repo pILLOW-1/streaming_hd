@@ -32,3 +32,5 @@ Test whether stronger regularization changes generalization when three event hea
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch) | **68.38** | 77.04 | 85.95 | 91.87 | **90.59** |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | **77.53** | **86.19** | **92.55** | 90.59 |
+
+DS/Gemma five-domain extension: [independently accepted results](extensions/cetus_ds_gemma_20261210/README.md).

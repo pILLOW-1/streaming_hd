@@ -1,0 +1,41 @@
+{
+  "configuration": "CurrentStepFilterWD1e2",
+  "models": {
+    "deepseek_r1_distill_llama_8b": {
+      "Math": {
+        "status": "PENDING"
+      },
+      "Science": {
+        "status": "PENDING"
+      },
+      "Logic": {
+        "status": "PENDING"
+      },
+      "Multi-hop": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/deepseek_r1_distill_llama_8b.Multi-hop.json"
+      },
+      "Factuality": {
+        "status": "PENDING"
+      }
+    },
+    "gemma_4_31b_it": {
+      "Math": {
+        "status": "PENDING"
+      },
+      "Science": {
+        "status": "PENDING"
+      },
+      "Logic": {
+        "status": "PENDING"
+      },
+      "Multi-hop": {
+        "status": "PENDING"
+      },
+      "Factuality": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/gemma_4_31b_it.Factuality.json"
+      }
+    }
+  }
+}
