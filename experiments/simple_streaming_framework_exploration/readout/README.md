@@ -46,6 +46,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_content_memory128_wd1e2_seed43_20261210 | Low-rank error-content memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_content_memory128_wd1e2_seed43_20261210/result/RESULTS.md) |
 | error_state_filter_delta_addressed_memory_sigmoid_seed43_20261210 | Sigmoid-gated delta memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_delta_addressed_memory_sigmoid_seed43_20261210/result/RESULTS.md) |
 | error_state_filter_current_step_apost_rank_seed43_20261210 | Final Prefix A_post pair ranking on the current-step filter | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_current_step_apost_rank_seed43_20261210/result/RESULTS.md) |
+| error_state_filter_delta_age_content_seed43_20261210 | Delta v2 error age and content ablations | Qwen Logic, Fact, Science | 1/9 independently verified | [Results](error_state_filter_delta_age_content_seed43_20261210/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -96,6 +97,9 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 86.31 | 91.48 |  | 89.52 |
 | Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  | **87.38** | 91.40 |  | 90.12 |
 | Error-state filter (current-step heads; Prefix A_post pair ranking; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.16 | 91.15 |  | 89.47 |
+| Error-state filter (Delta v2, age, teacher-forced memory, WD 1e-2) | | | | | |
+| Error-state filter (Delta v2, content, teacher-forced memory, WD 1e-2) | | | | | |
+| Error-state filter (Delta v2, age + content, teacher-forced memory, WD 1e-2) | | | | | 89.87 |
 
 ## Prefix TEST AUROC (%)
 
@@ -146,6 +150,9 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 65.72 | 77.86 |  | 81.10 |
 | Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.49 | 86.19 |  | 90.58 |
 | Error-state filter (current-step heads; Prefix A_post pair ranking; stop-gradient; trajectory batch; weight decay 1e-2) |  | 76.08 | 85.53 |  | 90.02 |
+| Error-state filter (Delta v2, age, teacher-forced memory, WD 1e-2) | | | | | |
+| Error-state filter (Delta v2, content, teacher-forced memory, WD 1e-2) | | | | | |
+| Error-state filter (Delta v2, age + content, teacher-forced memory, WD 1e-2) | | | | | 90.54 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
