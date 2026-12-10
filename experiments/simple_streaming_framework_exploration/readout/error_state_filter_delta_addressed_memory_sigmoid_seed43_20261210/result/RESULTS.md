@@ -1,0 +1,45 @@
+# Delta error memory
+
+1 of 3 requested domains independently verified.
+
+## Step TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
+| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.12 |
+
+## Prefix TEST AUROC (%)
+
+| Configuration | Math | Science | Logic | Multi-hop | Fact |
+|---|---:|---:|---:|---:|---:|
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
+| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.58 |
+
+Both arms use fixed within-step exponential pooling, retained-step history and marginal BCE. Both use Adam weight decay 0.01. The experimental event heads use two 32-dimensional delta memories. [Control results](../../error_state_filter_current_step_wd1e2_seed43_20261209/result/RESULTS.md)
+
+## Change from the current-step filter
+
+Differences are percentage points, computed before rounding for matching split identities and position counts. TEST Prefix A_post uses all Prefix positives and negatives following an earlier positive Prefix.
+
+| Domain | Selected layer / epoch | Δ Step TEST | Δ Prefix TEST | Control Prefix A_post | Delta memory Prefix A_post | Δ Prefix A_post |
+|---|---:|---:|---:|---:|---:|---:|
+| [Factuality](Factuality.DeltaSigmoidMemoryWD1e2.json) | 47 / 8 | 0.00 | -0.01 | 72.66 | 72.67 | +0.01 |
+
+## VAL correction AUROC from the selected checkpoint
+
+The correction score is rho. Eligible positions have previous original-step Prefix = 1 and current Step = 0. Current Prefix = 0 identifies a correction.
+
+| Domain | Corrections | Continuations | Control rho AUROC | Delta memory rho AUROC | Δ rho AUROC |
+|---|---:|---:|---:|---:|---:|
+| [Factuality](Factuality.DeltaSigmoidMemoryWD1e2.json) | 157 | 1515 | 61.61 | 61.55 | -0.05 |
+
+## Selected checkpoint validation diagnostics
+
+| Domain | Epoch | Lambda correction | Lambda reentry | Gamma Step | Address AUROC | Raw correction AUROC | Modulated correction AUROC | State within accumulated errors | Step A_post |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Factuality | 8 | 0.01812 | 0.01842 | -0.00687 | 57.95 | 61.54 | 61.55 | 67.09 | 87.08 |
+
+State within accumulated errors is Prefix AUROC where a retained Step error has occurred up to and including the current step. The linked JSON additionally reports the no-new-error subset and pair-weighted comparisons at the same count of prior Step errors. Correction AUROCs above use previous retained Prefix=1 and current Step=0; current Prefix=0 is positive. Each result JSON includes all epochs of the selected layer.
+
+Each domain selects one checkpoint across 64 layers by mean VAL AUROC, mean AP and lower marginal BCE. Each selected checkpoint is evaluated on TEST once.

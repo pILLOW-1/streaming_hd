@@ -1,0 +1,4480 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Factuality",
+  "configuration": "DeltaSigmoidMemoryWD1e2",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9012437888506858,
+      "AP": 0.5173355153597673,
+      "ACC": 0.8783679753656659,
+      "F1": 0.50625,
+      "precision": 0.4370503597122302,
+      "recall": 0.6014851485148515,
+      "FPR": 0.08960778700257659,
+      "TP": 243,
+      "FP": 313,
+      "TN": 3180,
+      "FN": 161,
+      "steps": 3897,
+      "positive": 404,
+      "negative": 3493,
+      "missing": 0,
+      "threshold": 0.2247825562953949,
+      "TPR_at_1pct_FPR": 0.18811881188118812,
+      "BCE": 0.2166164304544293
+    },
+    "prefix": {
+      "AUROC": 0.9058153279454616,
+      "AP": 0.8594570582435523,
+      "ACC": 0.7995894277649473,
+      "F1": 0.8131131849724814,
+      "precision": 0.7242114236999148,
+      "recall": 0.9268957992362248,
+      "FPR": 0.313468992248062,
+      "TP": 1699,
+      "FP": 647,
+      "TN": 1417,
+      "FN": 134,
+      "steps": 3897,
+      "positive": 1833,
+      "negative": 2064,
+      "missing": 0,
+      "threshold": 0.24001841247081757,
+      "TPR_at_1pct_FPR": 0.06164757228587016,
+      "BCE": 0.3988620173029284
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.9318800562366707,
+      "A_post": 0.8734352271928449,
+      "r": 0.5241912396221013,
+      "n_positive": 404,
+      "n_negative_pre": 1662,
+      "n_negative_post": 1831,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9503499893892604,
+      "A_post": 0.7267014706058036,
+      "r": 0.19912790697674418,
+      "n_positive": 1833,
+      "n_negative_pre": 1653,
+      "n_negative_post": 411,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Factuality",
+    "arm": "DeltaSigmoidMemoryWD1e2",
+    "layer": 47,
+    "epoch": 8,
+    "metrics": {
+      "mean_AUROC": 0.8952151768598482,
+      "mean_AP": 0.671733542856988,
+      "mean_BCE": 0.30672827783097395,
+      "step_AUROC": 0.9010754688578415,
+      "prefix_AUROC": 0.889354884861855
+    },
+    "val_correction_rho": {
+      "AUROC": 0.6155136532761556,
+      "n_correction": 157,
+      "n_continuation": 1515,
+      "positive": "current Prefix=0",
+      "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+    },
+    "val_event_diagnostics": {
+      "gates": {
+        "lambda_rho": 0.018122216686606407,
+        "lambda_eta": 0.018415752798318863,
+        "gamma_q": -0.006868425291031599
+      },
+      "address_correction": {
+        "auc": 0.5795337495532994,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6155136532761556,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6154127514662294,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.670900251784492,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6753291360932452,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.538553217455974,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5219728248629982,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5234604105571847,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.725098814229249,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5795656028368794,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7152477152477154,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9166666666666666,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8708461349970783,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "trained_epochs": 18,
+    "checkpoint_sha256": "5df99899abdf2c092efe56a947f0653d208bb8f3754282f6bb6d76717d14bff4",
+    "val_prediction_sha256": "8af1245f84301afaaa9d3accda37ba32fd5be55020e349d4333a07d4df51df41"
+  },
+  "positions": 3897,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "prediction_sha256": "ec896c7236e108d88e319a9f2e38950c922f82ddc960d45459d6814016d1f8ce",
+  "source_sha256": {
+    "worker.py": "205ec47cd5e6b0901e2dcee8c148cf8870e4c00a33bbbdc4cdbefacbf2dff8e7",
+    "test_state_model.py": "33fc4be4d981e24774e4132427811e09151afa3347f21716e01ddf2bcd2c70e8",
+    "test_scan.py": "768abf8517eaab4d970f45c2f1cf0e8846ea80e7a5741b9ee1bbac387459d9d2",
+    "test_retained_history.py": "5251ff9c33763d3f859dc5cbaaa5610995a8dc9124a7627be499c15e750938be",
+    "state_model.py": "41d105f1597e75779889239e8e669e831bede5134944c773585cbfe46bd5911a",
+    "source_cache.py": "357f472bec2ae08973108866674517711d68377e0a8dc90aa2039bff58e95dac",
+    "retained_history.py": "785420c0e14b0e5719180afb2d8cee7856e5f12b2c423ddf7d689b2b49f0d90a",
+    "publish_on_acceptance.py": "5668af1fa03aab155ed45b11c3c4b0574462d8342859aaa993e151d3ef931476",
+    "kernels.py": "9608dc546f072aaa98de0b7a2f0487c5872f940ed50e49eb658ad6d1b4897053",
+    "finalize_bridge.py": "cbb80ca9c0483537ce088c668f94aba992c843fd19ef9286e392f50279bcd78d",
+    "feature_inputs.py": "fc7327587c1cf7fa2cd2664c80d16a6fe57d9d941534425706bae6c46e9426d2",
+    "direct_io.py": "348c9c932488ae228d6a6696aea8ecc8bc31cc599515c6cfc0bb629347d5be57",
+    "diagnostics.py": "e8a05d1764418e67bce9552cf4b2487bce66fabaf470649869e37df80a04f111",
+    "controller.py": "b2ace2f53abc2c4b1fd6f13aa55a1362474de504f7d4ca96076c64b13fc28537",
+    "accept.py": "bab098fb329de529811c8cc73f82df14e0b9d40872a4ecc10d97e829b1cb7140"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN",
+    "all64_saved_VAL_rho_recomputed": true
+  },
+  "selected_layer_val_diagnostics_by_epoch": {
+    "1": {
+      "gates": {
+        "lambda_rho": 0.01808166690170765,
+        "lambda_eta": 0.01792833022773266,
+        "gamma_q": -0.006826712749898434
+      },
+      "address_correction": {
+        "auc": 0.5339261314666499,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.5571377519917597,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.5571335477496795,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6166519996088785,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6341550412175015,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5345105405173483,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5474213647624052,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.4693961952026468,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7088932806324111,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.4804964539007092,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.6507936507936508,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.25,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8413715664389518,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "2": {
+      "gates": {
+        "lambda_rho": 0.018148602917790413,
+        "lambda_eta": 0.018051788210868835,
+        "gamma_q": -0.00762429554015398
+      },
+      "address_correction": {
+        "auc": 0.5706627987639529,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.5719072544197095,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.5717643101889807,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6115231128385645,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6246621825648457,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5058399519455382,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5159522558366488,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.415858335213174,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.6936758893280632,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5684840425531915,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7431457431457431,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.2916666666666667,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8604145180964589,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "3": {
+      "gates": {
+        "lambda_rho": 0.018222030252218246,
+        "lambda_eta": 0.018136262893676758,
+        "gamma_q": -0.007744138594716787
+      },
+      "address_correction": {
+        "auc": 0.5824430850728385,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6036829160623068,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6034180488112505,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6401391537107657,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6480017815623396,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5197318866143534,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5180842279108175,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.4544702609218738,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7021739130434782,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.6059397163120569,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7739297739297738,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.7916666666666666,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8681870689956943,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "4": {
+      "gates": {
+        "lambda_rho": 0.018217530101537704,
+        "lambda_eta": 0.01825147494673729,
+        "gamma_q": -0.009710007347166538
+      },
+      "address_correction": {
+        "auc": 0.5682537680519645,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6181202833659163,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6178133736940573,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6491655055245917,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6529671316846333,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5256433481755514,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5279933938893476,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.45883149108955557,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7235177865612649,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5578457446808511,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7498797498797499,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.3333333333333333,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.875,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8699709993510533,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "5": {
+      "gates": {
+        "lambda_rho": 0.018188470974564552,
+        "lambda_eta": 0.018353130668401718,
+        "gamma_q": -0.008654431439936161
+      },
+      "address_correction": {
+        "auc": 0.5340858926656997,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6064913497719199,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6065375964348028,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6478744988755256,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6547619047619047,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5348823905187784,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5357555739058629,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.4713136326039552,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7316205533596838,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5625,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7797017797017797,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.75,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8716970361175214,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "6": {
+      "gates": {
+        "lambda_rho": 0.018148789182305336,
+        "lambda_eta": 0.01840745471417904,
+        "gamma_q": -0.008742442354559898
+      },
+      "address_correction": {
+        "auc": 0.5810136427655505,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6104223161169621,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6101910828025477,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6683258775789576,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6651134613642541,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5448746674802872,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5378725320921852,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5152643055868862,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.6743083003952569,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.6216755319148938,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.6623376623376623,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.875,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8726691098658754,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "7": {
+      "gates": {
+        "lambda_rho": 0.01812884584069252,
+        "lambda_eta": 0.018409056589007378,
+        "gamma_q": -0.007967297919094563
+      },
+      "address_correction": {
+        "auc": 0.5853440121082172,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6229761829686155,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6227659708646024,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6706909406473063,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6727926744572275,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5484310790324273,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5305157270475189,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5381231671554252,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7011857707509881,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5729166666666667,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.8253968253968255,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.875,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8706509124298881,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "8": {
+      "gates": {
+        "lambda_rho": 0.018122216686606407,
+        "lambda_eta": 0.018415752798318863,
+        "gamma_q": -0.006868425291031599
+      },
+      "address_correction": {
+        "auc": 0.5795337495532994,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6155136532761556,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6154127514662294,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.670900251784492,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6753291360932452,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.538553217455974,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5219728248629982,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5234604105571847,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.725098814229249,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5795656028368794,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7152477152477154,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9166666666666666,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8708461349970783,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "9": {
+      "gates": {
+        "lambda_rho": 0.018076304346323013,
+        "lambda_eta": 0.018420254811644554,
+        "gamma_q": -0.003421906614676118
+      },
+      "address_correction": {
+        "auc": 0.6017868028841101,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6040276639128881,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6036913245464675,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6487377163391024,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6552205060844882,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5083856942630219,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.49790556264544705,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.47165200391006845,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7602766798418973,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5206117021276595,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.6685906685906686,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 1.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9583333333333334,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8738014007555786,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "10": {
+      "gates": {
+        "lambda_rho": 0.018008125945925713,
+        "lambda_eta": 0.018391478806734085,
+        "gamma_q": -0.003959699533879757
+      },
+      "address_correction": {
+        "auc": 0.6042042420802589,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6170818355720922,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6168926446784806,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6635269996088784,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6675159283751547,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5313736520437449,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5056377148862699,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5294759004436423,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7525691699604743,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.6023936170212766,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.6820586820586819,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 1.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9583333333333334,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8701971882564875,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "11": {
+      "gates": {
+        "lambda_rho": 0.017895029857754707,
+        "lambda_eta": 0.018347354605793953,
+        "gamma_q": -0.003825466614216566
+      },
+      "address_correction": {
+        "auc": 0.5577389586092367,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6152403775409387,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6151184545206113,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6675512735895179,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6716961832291573,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5396973713065283,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.505772839876886,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5488006617038875,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7602766798418972,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.6460549645390071,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7383357383357383,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.875,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8676094794693177,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "12": {
+      "gates": {
+        "lambda_rho": 0.017792660742998123,
+        "lambda_eta": 0.018303675577044487,
+        "gamma_q": -0.003810603404417634
+      },
+      "address_correction": {
+        "auc": 0.5489226629669337,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6125917050303756,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6125622753358139,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6591238266353769,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6619315608297853,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5226590135486885,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.505652728774116,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.4996240318820964,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7420948616600791,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5764627659574468,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7065897065897065,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9166666666666666,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8687660048846033,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "13": {
+      "gates": {
+        "lambda_rho": 0.017657585442066193,
+        "lambda_eta": 0.018248839303851128,
+        "gamma_q": -0.005550486501306295
+      },
+      "address_correction": {
+        "auc": 0.5865884677639738,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6127304450190242,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6126421559353388,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6682907377530067,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6701920463810127,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5337859097453305,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5063583815028903,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5425595909466878,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7274703557312253,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5755762411347518,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7325637325637325,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 1.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9583333333333334,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8664785349421468,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "14": {
+      "gates": {
+        "lambda_rho": 0.017507433891296387,
+        "lambda_eta": 0.01819588430225849,
+        "gamma_q": -0.005418596789240837
+      },
+      "address_correction": {
+        "auc": 0.5629690357570789,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6091820647032856,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6091694519770449,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6693693776278478,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6720509858984811,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5338335828224369,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5156820058554162,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5057147153921348,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7464426877470356,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.6371897163120568,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7296777296777297,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.8333333333333334,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8692547344838449,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "15": {
+      "gates": {
+        "lambda_rho": 0.01741829700767994,
+        "lambda_eta": 0.018168408423662186,
+        "gamma_q": -0.0009615841554477811
+      },
+      "address_correction": {
+        "auc": 0.5594080427150995,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6075718399865464,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6075760442286267,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6681761513640364,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6668025485400249,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5474204097977708,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5193904361534419,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5688021655763591,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.6883399209486166,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5948581560283688,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.7243867243867244,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 0.6666666666666666,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.6666666666666666,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8626871780510594,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "16": {
+      "gates": {
+        "lambda_rho": 0.01730482280254364,
+        "lambda_eta": 0.018133914098143578,
+        "gamma_q": 0.0011779600754380226
+      },
+      "address_correction": {
+        "auc": 0.5644657459376511,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6060709255638941,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6059237770910849,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6695099369316515,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.670286408793067,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5321650251237117,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.4952931461601982,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5704940221069253,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7462450592885376,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5507535460992907,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.656084656084656,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 1.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9583333333333334,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8667962764997805,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "17": {
+      "gates": {
+        "lambda_rho": 0.017184697091579437,
+        "lambda_eta": 0.01810358464717865,
+        "gamma_q": 0.0038782311603426933
+      },
+      "address_correction": {
+        "auc": 0.5021798995186142,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6056378886296273,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6056294801454668,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6798517404908575,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6736645831446085,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5474776174902986,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.5088356729975227,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5900067674261222,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7055335968379446,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.6320921985815603,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.6676286676286677,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 1.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9583333333333334,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8692695444717008,
+        "positive": 371,
+        "negative": 2002
+      }
+    },
+    "18": {
+      "gates": {
+        "lambda_rho": 0.017081785947084427,
+        "lambda_eta": 0.018054679036140442,
+        "gamma_q": 0.005859866738319397
+      },
+      "address_correction": {
+        "auc": 0.5503310840638204,
+        "positive": 157,
+        "negative": 1515
+      },
+      "modulated_correction": {
+        "auc": 0.6106955918521789,
+        "positive": 157,
+        "negative": 1515
+      },
+      "unmodulated_correction": {
+        "auc": 0.6106787748838578,
+        "positive": 157,
+        "negative": 1515
+      },
+      "state_within_accum": {
+        "auc": 0.6702020387210326,
+        "positive": 1948,
+        "negative": 336
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.6670686505420178,
+        "positive": 1577,
+        "negative": 336
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.5320029366615499,
+        "comparable_pairs": 104881,
+        "strata": {
+          "1": {
+            "auc": 0.49892650701899266,
+            "positive": 385,
+            "negative": 173
+          },
+          "2": {
+            "auc": 0.5573727347920897,
+            "positive": 286,
+            "negative": 93
+          },
+          "3": {
+            "auc": 0.7213438735177866,
+            "positive": 220,
+            "negative": 23
+          },
+          "4": {
+            "auc": 0.5875443262411348,
+            "positive": 188,
+            "negative": 24
+          },
+          "5": {
+            "auc": 0.6801346801346801,
+            "positive": 99,
+            "negative": 21
+          },
+          "6": {
+            "auc": null,
+            "positive": 45,
+            "negative": 0
+          },
+          "7": {
+            "auc": null,
+            "positive": 32,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 56,
+            "negative": 0
+          },
+          "9": {
+            "auc": null,
+            "positive": 23,
+            "negative": 0
+          },
+          "10": {
+            "auc": null,
+            "positive": 17,
+            "negative": 0
+          },
+          "11": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "12": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "13": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "14": {
+            "auc": null,
+            "positive": 18,
+            "negative": 0
+          },
+          "15": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "16": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "17": {
+            "auc": null,
+            "positive": 14,
+            "negative": 0
+          },
+          "18": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "19": {
+            "auc": 1.0,
+            "positive": 3,
+            "negative": 1
+          },
+          "20": {
+            "auc": null,
+            "positive": 30,
+            "negative": 0
+          },
+          "21": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "22": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "23": {
+            "auc": null,
+            "positive": 34,
+            "negative": 0
+          },
+          "24": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "25": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "26": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          },
+          "27": {
+            "auc": 0.9583333333333334,
+            "positive": 24,
+            "negative": 1
+          },
+          "31": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "32": {
+            "auc": null,
+            "positive": 6,
+            "negative": 0
+          },
+          "34": {
+            "auc": null,
+            "positive": 3,
+            "negative": 0
+          },
+          "36": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          },
+          "37": {
+            "auc": null,
+            "positive": 1,
+            "negative": 0
+          },
+          "38": {
+            "auc": null,
+            "positive": 4,
+            "negative": 0
+          },
+          "39": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "41": {
+            "auc": null,
+            "positive": 8,
+            "negative": 0
+          },
+          "42": {
+            "auc": null,
+            "positive": 12,
+            "negative": 0
+          },
+          "43": {
+            "auc": null,
+            "positive": 7,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8669834208917766,
+        "positive": 371,
+        "negative": 2002
+      }
+    }
+  },
+  "val_correction_rho": {
+    "status": "VERIFIED_FROM_SAVED_VAL",
+    "layer": 47,
+    "epoch": 8,
+    "val_prediction_sha256": "8af1245f84301afaaa9d3accda37ba32fd5be55020e349d4333a07d4df51df41",
+    "AUROC": 0.6155136532761556,
+    "n_correction": 157,
+    "n_continuation": 1515,
+    "positive": "current Prefix=0",
+    "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+  },
+  "control_val_correction_rho": {
+    "status": "VERIFIED_FROM_SAVED_VAL",
+    "AUROC": 0.6160517962624289,
+    "n_correction": 157,
+    "n_continuation": 1515,
+    "layer": 47,
+    "epoch": 8,
+    "model_replays": 0,
+    "prediction_sha256": "57d8150c99433d724ebc4477e6a1d50c23a96a6b2c83cfb5e3fd65591613c566"
+  },
+  "selected_val_correction_receipt_sha256": "1702555cbccd84a2f07f3cddc37192e96041876c8d3a5f38fddb8eb45ab621ef"
+}
