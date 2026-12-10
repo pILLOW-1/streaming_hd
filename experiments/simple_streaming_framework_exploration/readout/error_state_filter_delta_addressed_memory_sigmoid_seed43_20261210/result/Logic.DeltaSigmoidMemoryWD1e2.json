@@ -1,0 +1,2380 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Logic",
+  "configuration": "DeltaSigmoidMemoryWD1e2",
+  "metrics": {
+    "step": {
+      "AUROC": 0.9140496333216672,
+      "AP": 0.18946861926839825,
+      "ACC": 0.9835745013687915,
+      "F1": 0.288135593220339,
+      "precision": 0.3008849557522124,
+      "recall": 0.2764227642276423,
+      "FPR": 0.007817911924789709,
+      "TP": 34,
+      "FP": 79,
+      "TN": 10026,
+      "FN": 89,
+      "steps": 10228,
+      "positive": 123,
+      "negative": 10105,
+      "missing": 0,
+      "threshold": 0.08831802010536194,
+      "TPR_at_1pct_FPR": 0.3089430894308943,
+      "BCE": 0.047694363217152154
+    },
+    "prefix": {
+      "AUROC": 0.8619462085525847,
+      "AP": 0.4481674373096625,
+      "ACC": 0.845522096206492,
+      "F1": 0.40601503759398494,
+      "precision": 0.41379310344827586,
+      "recall": 0.3985239852398524,
+      "FPR": 0.08621661219429731,
+      "TP": 540,
+      "FP": 765,
+      "TN": 8108,
+      "FN": 815,
+      "steps": 10228,
+      "positive": 1355,
+      "negative": 8873,
+      "missing": 0,
+      "threshold": 0.23594771325588226,
+      "TPR_at_1pct_FPR": 0.14981549815498155,
+      "BCE": 0.2972756823142767
+    }
+  },
+  "decomposition": {
+    "step": {
+      "A_pre": 0.939603114163482,
+      "A_post": 0.8569204616157593,
+      "r": 0.3090549233052944,
+      "n_positive": 123,
+      "n_negative_pre": 6982,
+      "n_negative_post": 3123,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    },
+    "prefix": {
+      "A_pre": 0.9519299125865613,
+      "A_post": 0.5319270688761595,
+      "r": 0.2142454637664826,
+      "n_positive": 1355,
+      "n_negative_pre": 6972,
+      "n_negative_post": 1901,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool"
+    }
+  },
+  "selection": {
+    "domain": "Logic",
+    "arm": "DeltaSigmoidMemoryWD1e2",
+    "layer": 48,
+    "epoch": 13,
+    "metrics": {
+      "mean_AUROC": 0.9036556476325286,
+      "mean_AP": 0.35255462630504963,
+      "mean_BCE": 0.14868478741013136,
+      "step_AUROC": 0.9442233859904924,
+      "prefix_AUROC": 0.8630879092745648
+    },
+    "val_correction_rho": {
+      "AUROC": 0.47737378228707705,
+      "n_correction": 286,
+      "n_continuation": 865,
+      "positive": "current Prefix=0",
+      "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+    },
+    "val_event_diagnostics": {
+      "gates": {
+        "lambda_rho": 0.025051020085811615,
+        "lambda_eta": 0.01783357374370098,
+        "gamma_q": 0.00587764335796237
+      },
+      "address_correction": {
+        "auc": 0.5189457940903028,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.47737378228707705,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4570172601964509,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5763608817538532,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.574287951364967,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.45470153609612346,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.39409926177319465,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7071511345370266,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3316993464052288,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6312727272727273,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6121194379391101,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.34756097560975613,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8998875815034101,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "trained_epochs": 23,
+    "checkpoint_sha256": "530e1d6e7b85257ecd1c5f5c1b576a0df0ece7b01a2e2e32e15e6790de8632b7",
+    "val_prediction_sha256": "57688ffee810640632a9301dc4453878d7b377d562b47f9550577cc11cb5b037"
+  },
+  "positions": 10228,
+  "split_seed": 43,
+  "training_seed": 42,
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "prediction_sha256": "c4f601effd6c17748d104bea353e6b1b1eacf2bcbc2fce4dc625408507b63935",
+  "source_sha256": {
+    "worker.py": "205ec47cd5e6b0901e2dcee8c148cf8870e4c00a33bbbdc4cdbefacbf2dff8e7",
+    "test_state_model.py": "33fc4be4d981e24774e4132427811e09151afa3347f21716e01ddf2bcd2c70e8",
+    "test_scan.py": "768abf8517eaab4d970f45c2f1cf0e8846ea80e7a5741b9ee1bbac387459d9d2",
+    "test_retained_history.py": "5251ff9c33763d3f859dc5cbaaa5610995a8dc9124a7627be499c15e750938be",
+    "state_model.py": "41d105f1597e75779889239e8e669e831bede5134944c773585cbfe46bd5911a",
+    "source_cache.py": "357f472bec2ae08973108866674517711d68377e0a8dc90aa2039bff58e95dac",
+    "retained_history.py": "785420c0e14b0e5719180afb2d8cee7856e5f12b2c423ddf7d689b2b49f0d90a",
+    "publish_on_acceptance.py": "5668af1fa03aab155ed45b11c3c4b0574462d8342859aaa993e151d3ef931476",
+    "kernels.py": "9608dc546f072aaa98de0b7a2f0487c5872f940ed50e49eb658ad6d1b4897053",
+    "finalize_bridge.py": "cbb80ca9c0483537ce088c668f94aba992c843fd19ef9286e392f50279bcd78d",
+    "feature_inputs.py": "fc7327587c1cf7fa2cd2664c80d16a6fe57d9d941534425706bae6c46e9426d2",
+    "direct_io.py": "348c9c932488ae228d6a6696aea8ecc8bc31cc599515c6cfc0bb629347d5be57",
+    "diagnostics.py": "e8a05d1764418e67bce9552cf4b2487bce66fabaf470649869e37df80a04f111",
+    "controller.py": "b2ace2f53abc2c4b1fd6f13aa55a1362474de504f7d4ca96076c64b13fc28537",
+    "accept.py": "bab098fb329de529811c8cc73f82df14e0b9d40872a4ecc10d97e829b1cb7140"
+  },
+  "checks": {
+    "all64_candidates": true,
+    "all64_saved_VAL_recomputed": true,
+    "global_VAL_selection": true,
+    "ids_labels_coverage": true,
+    "finite_valid_NUR": true,
+    "independent_AUROC_AP": true,
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN",
+    "all64_saved_VAL_rho_recomputed": true
+  },
+  "selected_layer_val_diagnostics_by_epoch": {
+    "1": {
+      "gates": {
+        "lambda_rho": 0.01833650842308998,
+        "lambda_eta": 0.017676038667559624,
+        "gamma_q": -0.008877836167812347
+      },
+      "address_correction": {
+        "auc": 0.581175471926917,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.5712538906180524,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4579631351307652,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5540340874806544,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5536240296410417,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.41299773642925275,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.34263368576774134,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7077305521288924,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3349673202614379,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6078787878787878,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.580503512880562,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.36585365853658536,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8612418496589972,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "2": {
+      "gates": {
+        "lambda_rho": 0.01866188459098339,
+        "lambda_eta": 0.017803722992539406,
+        "gamma_q": -0.007708175107836723
+      },
+      "address_correction": {
+        "auc": 0.4868507215328025,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.45801972593880114,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4591192044949271,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5462322260582824,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5397826829916621,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4131030850049115,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3519956779648726,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6550596239392918,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.37472766884531594,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6135757575757576,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6191451990632317,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.2073170731707317,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.877096604961403,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "3": {
+      "gates": {
+        "lambda_rho": 0.019168009981513023,
+        "lambda_eta": 0.017999589443206787,
+        "gamma_q": -0.007846927270293236
+      },
+      "address_correction": {
+        "auc": 0.477408140991956,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4389223493269736,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4518169691580096,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5632881975645275,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5599457159544824,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4318209643665561,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.36869642779445677,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6890209711786477,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.36655773420479304,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6286060606060606,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.5913348946135831,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.2865853658536585,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8982949861350521,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "4": {
+      "gates": {
+        "lambda_rho": 0.019505523145198822,
+        "lambda_eta": 0.018167084082961082,
+        "gamma_q": -0.006432021968066692
+      },
+      "address_correction": {
+        "auc": 0.49839524637212507,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4595820364606492,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4596386272686851,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5697487063489605,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5729724402685632,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4392864769443219,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.36636499441616266,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7462711674329932,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3415032679738562,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6416363636363636,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.5968969555035128,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.3780487804878049,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9050176122311324,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "5": {
+      "gates": {
+        "lambda_rho": 0.019741414114832878,
+        "lambda_eta": 0.018216753378510475,
+        "gamma_q": -0.005107344128191471
+      },
+      "address_correction": {
+        "auc": 0.4667852378835038,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4880896560087312,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5081814139617608,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5617519614734168,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5585569702197221,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4278461910795382,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3637398656978346,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6889088258382865,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3404139433551199,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6226060606060606,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6282201405152225,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.27439024390243905,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8983474481001275,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "6": {
+      "gates": {
+        "lambda_rho": 0.02013266459107399,
+        "lambda_eta": 0.018160609528422356,
+        "gamma_q": -0.004803777672350407
+      },
+      "address_correction": {
+        "auc": 0.46967541129390844,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.46883059137394395,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4767290512955253,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.565403376131588,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5642059828178881,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.43515795168201815,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3725471000304573,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.690179806362379,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3169934640522876,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6291515151515152,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6226580796252927,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.4268292682926829,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8955032601364011,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "7": {
+      "gates": {
+        "lambda_rho": 0.020551810041069984,
+        "lambda_eta": 0.01804508827626705,
+        "gamma_q": -0.00376797653734684
+      },
+      "address_correction": {
+        "auc": 0.47987388334209136,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4841262783459316,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5261934597194713,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5632091026065458,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5602278049318556,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4312344290534288,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3654875342644563,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6959739822810362,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3583877995642702,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6439999999999999,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6129976580796251,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.25,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8979989507606986,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "8": {
+      "gates": {
+        "lambda_rho": 0.021261179819703102,
+        "lambda_eta": 0.01782727614045143,
+        "gamma_q": -0.0008164360770024359
+      },
+      "address_correction": {
+        "auc": 0.4607057682202191,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4690145115000607,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5274243097942519,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5688839619887571,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5616821001886018,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.43779878422049173,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3756780373899549,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6843669395536616,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.4940087145969499,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6253939393939394,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.655152224824356,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.4329268292682927,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9069399685228209,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "9": {
+      "gates": {
+        "lambda_rho": 0.02183501236140728,
+        "lambda_eta": 0.017735052853822708,
+        "gamma_q": 0.001138559659011662
+      },
+      "address_correction": {
+        "auc": 0.4416063705081046,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.5033024778689519,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5051901855370063,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5717350498298235,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5704264064215023,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.43645060717793943,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3710387387779373,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7123285110836978,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.29030501089324623,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6261212121212121,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.5667447306791569,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.27439024390243905,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9068537810087687,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "10": {
+      "gates": {
+        "lambda_rho": 0.02277425117790699,
+        "lambda_eta": 0.0180782750248909,
+        "gamma_q": 0.0033613438718020916
+      },
+      "address_correction": {
+        "auc": 0.45877763854642467,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4373943975100044,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4514410445046283,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5609430728309635,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5574494093309971,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4202781771849152,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3516947308880477,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6969832903442861,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.33769063180827885,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6404242424242423,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.606264637002342,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.3902439024390244,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9055722101476428,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "11": {
+      "gates": {
+        "lambda_rho": 0.02368047460913658,
+        "lambda_eta": 0.017954813316464424,
+        "gamma_q": 0.0034089512191712856
+      },
+      "address_correction": {
+        "auc": 0.5062169044828004,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.439785359149521,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.44350620477788105,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5595177327634148,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5564132748179531,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4271742380023632,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.36269924146833166,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.687843445104856,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3142701525054466,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6312121212121212,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6252927400468384,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.42073170731707316,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.904878962752005,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "12": {
+      "gates": {
+        "lambda_rho": 0.024415530264377594,
+        "lambda_eta": 0.017987899482250214,
+        "gamma_q": 0.0033091979566961527
+      },
+      "address_correction": {
+        "auc": 0.4063179594971502,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.5568697198755003,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5633554306964712,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5699949607542234,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5685358677942993,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4378571530259243,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.37142308082785824,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7213375200927069,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.36111111111111116,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.604909090909091,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.5986533957845434,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.38414634146341464,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9037060631042494,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "13": {
+      "gates": {
+        "lambda_rho": 0.025051020085811615,
+        "lambda_eta": 0.01783357374370098,
+        "gamma_q": 0.00587764335796237
+      },
+      "address_correction": {
+        "auc": 0.5189457940903028,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.47737378228707705,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4570172601964509,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5763608817538532,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.574287951364967,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.45470153609612346,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.39409926177319465,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7071511345370266,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3316993464052288,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6312727272727273,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6121194379391101,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.34756097560975613,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8998875815034101,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "14": {
+      "gates": {
+        "lambda_rho": 0.025761162862181664,
+        "lambda_eta": 0.01782907173037529,
+        "gamma_q": 0.003945109900087118
+      },
+      "address_correction": {
+        "auc": 0.510719915922228,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.5110594607704434,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5412829944621852,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5631463158873231,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5615035342493992,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.44354597611149865,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.38020855995010805,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7021232851108369,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3300653594771242,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6415757575757576,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6132903981264638,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.40853658536585363,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.897028404406805,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "15": {
+      "gates": {
+        "lambda_rho": 0.027720168232917786,
+        "lambda_eta": 0.018557855859398842,
+        "gamma_q": 0.004371264949440956
+      },
+      "address_correction": {
+        "auc": 0.47393993289947045,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.47562148833825135,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5431424067262217,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.557847769114479,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5565778267214209,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4263399911734977,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3602263992226138,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6932077305521289,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3420479302832244,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6372727272727273,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6103629976580797,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.43902439024390244,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9045979165105299,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "16": {
+      "gates": {
+        "lambda_rho": 0.029554959386587143,
+        "lambda_eta": 0.01908929832279682,
+        "gamma_q": 0.009142914786934853
+      },
+      "address_correction": {
+        "auc": 0.534419337887546,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.5344779497958688,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5458324912082138,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5649296217956349,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5610867297027036,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4363822729667013,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3727102641082539,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6991701244813279,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.36710239651416127,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6193939393939395,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6144613583138174,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.4329268292682927,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9076407104848985,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "17": {
+      "gates": {
+        "lambda_rho": 0.03151654824614525,
+        "lambda_eta": 0.01981874741613865,
+        "gamma_q": 0.011620576493442059
+      },
+      "address_correction": {
+        "auc": 0.4428473260843203,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.44346982497271514,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5491794332834796,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5756270110096919,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5744642569758254,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.44131941972865624,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3725108413465025,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7353183058577248,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.37527233115468406,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6121212121212122,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.604215456674473,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.40853658536585363,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9085550475904969,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "18": {
+      "gates": {
+        "lambda_rho": 0.03347107768058777,
+        "lambda_eta": 0.020293673500418663,
+        "gamma_q": 0.01783093437552452
+      },
+      "address_correction": {
+        "auc": 0.4796798577145398,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.48068232345688994,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5519200452726465,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5630688517532173,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5586826444756671,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4305852540466666,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3659987817082191,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6941609659451983,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3872549019607843,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.622,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6173887587822013,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.3902439024390244,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9027392640335757,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "19": {
+      "gates": {
+        "lambda_rho": 0.034840334206819534,
+        "lambda_eta": 0.020362436771392822,
+        "gamma_q": 0.026054291054606438
+      },
+      "address_correction": {
+        "auc": 0.510788633331986,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.5306196693479931,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5337867334977162,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5610197215531315,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5599529490051843,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.42699486069786313,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.35783332608159657,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7113565848005682,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.34586056644880175,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6313939393939394,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.610655737704918,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.4878048780487805,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 0.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9041857153563666,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "20": {
+      "gates": {
+        "lambda_rho": 0.035478800535202026,
+        "lambda_eta": 0.02025429718196392,
+        "gamma_q": 0.025208240374922752
+      },
+      "address_correction": {
+        "auc": 0.4764905614616597,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4581793928614738,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.46619911880027487,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5616956980496977,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.557572371192929,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.42684680324018054,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.3646862173490551,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6720870247841202,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.35893246187363836,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6317575757575759,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6469555035128806,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.5121951219512195,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9081465937195533,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "21": {
+      "gates": {
+        "lambda_rho": 0.03607978671789169,
+        "lambda_eta": 0.020155727863311768,
+        "gamma_q": 0.019396483898162842
+      },
+      "address_correction": {
+        "auc": 0.49875500222321034,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.4366425482032419,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4363858684667933,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.596738841495335,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5853102165032901,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.49973093404324986,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.4612902290098479,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.663152779335352,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.3556644880174292,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6115757575757576,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.5787470725995316,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.5426829268292683,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8995353368807615,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "22": {
+      "gates": {
+        "lambda_rho": 0.03829960897564888,
+        "lambda_eta": 0.02097722701728344,
+        "gamma_q": 0.02286352589726448
+      },
+      "address_correction": {
+        "auc": 0.5516835765390679,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.5499130926876592,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.5060633008609887,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5629652944370966,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5587513584573349,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4293950998676025,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.36405169037984597,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.7023662666816194,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.35947712418300654,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6061212121212122,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.6141686182669789,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.41463414634146345,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.9040433185940193,
+        "positive": 110,
+        "negative": 2426
+      }
+    },
+    "23": {
+      "gates": {
+        "lambda_rho": 0.039878275245428085,
+        "lambda_eta": 0.02127176523208618,
+        "gamma_q": 0.0279304850846529
+      },
+      "address_correction": {
+        "auc": 0.5329035126722987,
+        "positive": 286,
+        "negative": 865
+      },
+      "modulated_correction": {
+        "auc": 0.47097295767815994,
+        "positive": 286,
+        "negative": 865
+      },
+      "unmodulated_correction": {
+        "auc": 0.4736872953635959,
+        "positive": 286,
+        "negative": 865
+      },
+      "state_within_accum": {
+        "auc": 0.5323522840503795,
+        "positive": 1121,
+        "negative": 1094
+      },
+      "state_within_accum_no_new": {
+        "auc": 0.5306138870956951,
+        "positive": 1011,
+        "negative": 1094
+      },
+      "state_matched_prior_error_count": {
+        "auc": 0.4037128254772718,
+        "comparable_pairs": 351215,
+        "strata": {
+          "1": {
+            "auc": 0.339983175970645,
+            "positive": 423,
+            "negative": 652
+          },
+          "2": {
+            "auc": 0.6599566371350604,
+            "positive": 222,
+            "negative": 241
+          },
+          "3": {
+            "auc": 0.4215686274509804,
+            "positive": 68,
+            "negative": 27
+          },
+          "4": {
+            "auc": 0.6004242424242424,
+            "positive": 150,
+            "negative": 110
+          },
+          "5": {
+            "auc": 0.5892857142857143,
+            "positive": 56,
+            "negative": 61
+          },
+          "6": {
+            "auc": 0.12195121951219512,
+            "positive": 82,
+            "negative": 2
+          },
+          "7": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "8": {
+            "auc": null,
+            "positive": 2,
+            "negative": 0
+          },
+          "10": {
+            "auc": 1.0,
+            "positive": 1,
+            "negative": 1
+          },
+          "11": {
+            "auc": null,
+            "positive": 5,
+            "negative": 0
+          }
+        }
+      },
+      "step_A_post": {
+        "auc": 0.8898673461740237,
+        "positive": 110,
+        "negative": 2426
+      }
+    }
+  },
+  "val_correction_rho": {
+    "status": "VERIFIED_FROM_SAVED_VAL",
+    "layer": 48,
+    "epoch": 13,
+    "val_prediction_sha256": "57688ffee810640632a9301dc4453878d7b377d562b47f9550577cc11cb5b037",
+    "AUROC": 0.47737378228707705,
+    "n_correction": 286,
+    "n_continuation": 865,
+    "positive": "current Prefix=0",
+    "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+  },
+  "control_val_correction_rho": {
+    "status": "VERIFIED_FROM_SAVED_VAL",
+    "AUROC": 0.4416104127086786,
+    "n_correction": 286,
+    "n_continuation": 865,
+    "layer": 48,
+    "epoch": 13,
+    "model_replays": 0,
+    "prediction_sha256": "3b5f98a53401ca1677813a3ea73b31b3d1376f11a8e5b8759b3318cffe595734"
+  },
+  "selected_val_correction_receipt_sha256": "efbaab3b457dc0d78ac11d3c14992964d60fb0a5fc12c28e6ab340975fad2303"
+}
