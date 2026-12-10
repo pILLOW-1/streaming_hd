@@ -2,15 +2,15 @@
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| SourceCosine |  |  |  |  | 90.11 |
-| SourceOnly |  |  |  |  | 90.11 |
+| SourceCosine |  |  | 90.31 |  | 90.11 |
+| SourceOnly |  |  | 90.31 |  | 90.11 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
-| SourceCosine |  |  |  |  | 90.54 |
-| SourceOnly |  |  |  |  | 90.54 |
+| SourceCosine |  |  | 85.58 |  | 90.54 |
+| SourceOnly |  |  | 85.58 |  | 90.54 |
 
 ## Prefix after an error
 
@@ -20,3 +20,5 @@ TEST AUROC in percent. A_post compares all Prefix-positive positions with Prefix
 |---|---|---:|---:|---:|---:|---:|---:|
 | Factuality | SourceCosine | 47 | 8 | 72.99 | 71.62 | 151 | 1331 |
 | Factuality | SourceOnly | 47 | 8 | 73.00 | 71.62 | 151 | 1331 |
+| Logic | SourceCosine | 48 | 13 | 53.82 | 49.20 | 362 | 923 |
+| Logic | SourceOnly | 48 | 13 | 53.83 | 49.21 | 362 | 923 |
