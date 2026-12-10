@@ -4,6 +4,7 @@ One Markdown file per report, named by date. The site at <https://pillow-1.githu
 
 | Date | Report |
 |---|---|
+| 2026-12-11 | [Tracking the Error State](2026-12-11.md) |
 | 2026-12-08 | [From Accumulation to Events](2026-12-08.md) |
 | 2026-12-04 | [Challenge and History](2026-12-04.md) |
 | 2026-12-04 | [Decomposing AUROC by Error History](2026-12-04-theory.md) |
