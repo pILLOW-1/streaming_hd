@@ -44,7 +44,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_headwise_scalar_mix_20261210 | Independent Step, correction and re-entry scalar mixtures of all 64 layers | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_headwise_scalar_mix_20261210/result/RESULTS.md) |
 | error_state_filter_multiple_candidates_20261210 | Multi-candidate error-state filter with source propensities and optional cosine matching | Qwen Logic, Fact, Science | 6/6 independently accepted | [Results](error_state_filter_multiple_candidates_20261210/result/RESULTS.md) |
 | error_state_filter_content_memory128_wd1e2_seed43_20261210 | Low-rank error-content memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_content_memory128_wd1e2_seed43_20261210/result/RESULTS.md) |
-| error_state_filter_delta_addressed_memory_sigmoid_seed43_20261210 | Sigmoid-gated delta memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_delta_addressed_memory_sigmoid_seed43_20261210/result/RESULTS.md) |
+| error_state_filter_delta_addressed_memory_sigmoid_seed43_20261210 | Sigmoid-gated delta memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_delta_addressed_memory_sigmoid_seed43_20261210/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -93,7 +93,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (multiple candidates; source + cosine; trajectory batch) |  | 86.81 | 90.31 |  | 90.11 |
 | Error-state filter (multiple candidates; source only; trajectory batch) |  | 86.81 | 90.31 |  | 90.11 |
 | Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 86.31 | 91.48 |  | 89.52 |
-| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.40 |  | 90.12 |
+| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  | **87.38** | 91.40 |  | 90.12 |
 
 ## Prefix TEST AUROC (%)
 
@@ -142,7 +142,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (multiple candidates; source + cosine; trajectory batch) |  | 76.26 | 85.58 |  | 90.54 |
 | Error-state filter (multiple candidates; source only; trajectory batch) |  | 76.14 | 85.58 |  | 90.54 |
 | Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 65.72 | 77.86 |  | 81.10 |
-| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 86.19 |  | 90.58 |
+| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.49 | 86.19 |  | 90.58 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
