@@ -1,0 +1,49 @@
+{
+  "configuration": "ErrorStateFilterSimpleEventsTrajectory",
+  "models": {
+    "deepseek_r1_distill_llama_8b": {
+      "Math": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/deepseek_r1_distill_llama_8b.Math.json"
+      },
+      "Science": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/deepseek_r1_distill_llama_8b.Science.json"
+      },
+      "Logic": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/deepseek_r1_distill_llama_8b.Logic.json"
+      },
+      "Multi-hop": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/deepseek_r1_distill_llama_8b.Multi-hop.json"
+      },
+      "Factuality": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/deepseek_r1_distill_llama_8b.Factuality.json"
+      }
+    },
+    "gemma_4_31b_it": {
+      "Math": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/gemma_4_31b_it.Math.json"
+      },
+      "Science": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/gemma_4_31b_it.Science.json"
+      },
+      "Logic": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/gemma_4_31b_it.Logic.json"
+      },
+      "Multi-hop": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/gemma_4_31b_it.Multi-hop.json"
+      },
+      "Factuality": {
+        "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+        "result": "result/gemma_4_31b_it.Factuality.json"
+      }
+    }
+  }
+}

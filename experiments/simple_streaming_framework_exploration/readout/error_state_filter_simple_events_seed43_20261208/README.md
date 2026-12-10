@@ -42,3 +42,5 @@ Let q, rho and eta denote the Step, correction and re-entry probabilities predic
 ## Cetus Math and Multi-hop extension
 
 [Protocol and domain status](extensions/cetus_math_multihop_20261208/README.md). The two additional domains retain the frozen model, stop-gradient and selection definitions; unfinished cells remain blank.
+
+DS/Gemma five-domain extension: [independently accepted results](extensions/cetus_ds_gemma_20261209/README.md).
