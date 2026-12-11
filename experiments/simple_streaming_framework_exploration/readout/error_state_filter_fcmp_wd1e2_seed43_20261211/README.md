@@ -18,18 +18,18 @@ The current-step error-state filter conditions its event heads on the current re
 
 The memory resets to zero for each sequence of retained original step IDs. Use joint VAL AUROC, AP, and marginal BCE to select a layer and checkpoint. Evaluate frozen TEST once and independently verify saved predictions.
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
-| Error-state filter (trajectory-mean memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.74 |  | 89.42 |
+| Error-state filter (trajectory-mean memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 85.63 | 91.74 |  | 89.42 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
-| Error-state filter (trajectory-mean memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 85.94 |  | 89.62 |
+| Error-state filter (trajectory-mean memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 80.15 | 85.94 |  | 89.62 |
