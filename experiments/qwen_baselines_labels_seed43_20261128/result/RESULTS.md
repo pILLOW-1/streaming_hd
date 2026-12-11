@@ -7,9 +7,9 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
 | Qwen Global Mean | 58.60 |  |  | 71.79 |  |
-| Qwen SAPLMA | **81.09** | **86.34** |  | 91.99 |  |
+| Qwen SAPLMA | **81.09** | 86.34 |  | 91.99 |  |
 | Qwen Streaming | 79.75 | 86.18 |  | 92.27 |  |
-| Qwen HaMI |  |  |  | **92.87** |  |
+| Qwen HaMI |  | **87.01** |  | **92.87** |  |
 
 ## Prefix
 

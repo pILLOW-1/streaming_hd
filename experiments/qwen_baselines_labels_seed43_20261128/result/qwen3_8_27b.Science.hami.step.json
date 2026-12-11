@@ -1,0 +1,58 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "model": "qwen3_8_27b",
+  "domain": "Science",
+  "method": "HaMI",
+  "level": "step",
+  "metrics": {
+    "AUROC": 0.8700953741504067,
+    "AP": 0.2042877812470145,
+    "ACC": 0.9100881247303876,
+    "F1": 0.27521112767014405,
+    "precision": 0.19037800687285222,
+    "recall": 0.496415770609319,
+    "FPR": 0.07518029229689195,
+    "TP": 554,
+    "FP": 2356,
+    "TN": 28982,
+    "FN": 562,
+    "steps": 32454,
+    "positive": 1116,
+    "negative": 31338,
+    "missing": 0,
+    "threshold": 0.993218719959259,
+    "TPR_at_1pct_FPR": 0.13440860215053763
+  },
+  "selection": {
+    "layer": 47,
+    "rank": [
+      0.8471144740248285,
+      0.19581005761309578,
+      -1.1529633350745767
+    ],
+    "checkpoint_sha256": "227264c1c6bc7aaeecaff4135c679dbb26bb838e5bcb9480a453aff1b61ca6e9",
+    "val_sha256": "962b99e9d0e5577ef96e31f8a0805cda4d6dd2bb8556ed5ee53d7b2586d1304a",
+    "identity": {
+      "arm": "HaMI_step",
+      "layer": 47,
+      "domain": "Science",
+      "split_sha256": "61a2bb4ed3a95435f96b555c2fa894b6c245cbcfb978f0b32db248610f8736ac",
+      "training_sha256": "9d5630a433e5e1016cdd8569b5adb97cbf56966fa75980b6814fe0ee9d2b9592",
+      "train": {
+        "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+        "positions_sha256": "275656f29c8983ee3777052e082cc6efca973398c24e24a9523b2b1e2f1711c4"
+      },
+      "val": {
+        "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+        "positions_sha256": "a748eb13092fb818bb5f99a9c5e19433ada787c8cc0f2428c7f95b6629cfa6d4"
+      }
+    }
+  },
+  "prediction_sha256": "6e447963f0c1aebb5096414061b9c4b0a5cbc9a97e9a6581e1fdb643f5b11f13",
+  "candidate_layers": 64,
+  "TEST_calls": 1,
+  "extra_model_replay": "WAIVED_BY_DIRECT_HUMAN",
+  "split_seed": 43,
+  "training_seed": 42,
+  "source_experiment": "qwen_hami_missing_runpod_20261211"
+}
