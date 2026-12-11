@@ -8,7 +8,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 |---|---:|---:|---:|---:|---:|
 | Qwen Global Mean | 58.60 |  |  | 71.79 |  |
 | Qwen SAPLMA | **81.09** | **86.34** |  | 91.99 |  |
-| Qwen Streaming | 79.75 |  |  | 92.27 |  |
+| Qwen Streaming | 79.75 | 86.18 |  | 92.27 |  |
 | Qwen HaMI |  |  |  | **92.87** |  |
 
 ## Prefix
