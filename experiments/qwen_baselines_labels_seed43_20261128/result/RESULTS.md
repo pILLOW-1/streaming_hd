@@ -15,7 +15,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| Qwen HaMI |  |  |  |  | 87.02 |
+| Qwen HaMI |  |  | 81.83 |  | 87.02 |
 | Qwen Global Mean | 67.42 | 73.98 |  |  |  |
 | Qwen ICR Probe |  | 73.23 |  | 80.59 |  |
 | Qwen LLM-Check | 64.85 | 71.23 |  | 73.83 |  |

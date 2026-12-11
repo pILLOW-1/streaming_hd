@@ -7113,6 +7113,58 @@
       "split_seed": 43,
       "training_seed": 42,
       "source_experiment": "qwen_hami_missing_runpod_20261211"
+    },
+    {
+      "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+      "model": "qwen3_8_27b",
+      "domain": "Logic",
+      "method": "HaMI",
+      "level": "prefix",
+      "metrics": {
+        "AUROC": 0.8182763081998002,
+        "AP": 0.31171858179197004,
+        "ACC": 0.8439577630035198,
+        "F1": 0.34212695795548226,
+        "precision": 0.38748832866479926,
+        "recall": 0.3062730627306273,
+        "FPR": 0.07393215372478305,
+        "TP": 415,
+        "FP": 656,
+        "TN": 8217,
+        "FN": 940,
+        "steps": 10228,
+        "positive": 1355,
+        "negative": 8873,
+        "missing": 0,
+        "threshold": 0.8857401609420776,
+        "TPR_at_1pct_FPR": 0.016974169741697416
+      },
+      "selection": {
+        "layer": 41,
+        "rank": [
+          0.8514649249535406,
+          0.3929366771143068,
+          -1.2159587938151308
+        ],
+        "checkpoint_sha256": "393ea89a1d8554493efc56731462031334ff63fc01a44cf8a221b5a2d81cd562",
+        "val_sha256": "8ff9a0873557a499a14913dcc62106cc71d43e04526350936be32f5a595e6294",
+        "identity": {
+          "domain": "Logic",
+          "arm": "HaMI_prefix",
+          "layer": 41,
+          "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+          "training_sha256": "9d5630a433e5e1016cdd8569b5adb97cbf56966fa75980b6814fe0ee9d2b9592",
+          "train_ids": "26e651bd649ab2b14b36ab28f2aedc3b13e56c27f5dd49fbe0c78dce80075f45",
+          "val_ids": "6b9c38450a5569119a9e0ed95aa4659ac34c849e7d92365614ff2fa6edb1d4db"
+        }
+      },
+      "prediction_sha256": "3c7e58fe5a5343ad1fc4d2239893fb2ccdb7ad14fbdacde386bd2c1d2ac999eb",
+      "candidate_layers": 64,
+      "TEST_calls": 1,
+      "extra_model_replay": "WAIVED_BY_DIRECT_HUMAN",
+      "split_seed": 43,
+      "training_seed": 42,
+      "source_experiment": "qwen_hami_missing_runpod_20261211"
     }
   ],
   "previous_seed42_results_withdrawn": true,
