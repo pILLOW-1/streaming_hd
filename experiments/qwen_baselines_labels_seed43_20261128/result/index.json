@@ -183,6 +183,13 @@
       "level": "prefix",
       "method": "Streaming",
       "file": "qwen3_8_27b.Science.streaming.prefix.json"
+    },
+    {
+      "model": "qwen3_8_27b",
+      "domain": "Factuality",
+      "level": "prefix",
+      "method": "HaMI",
+      "file": "qwen3_8_27b.Factuality.hami.prefix.json"
     }
   ]
 }
