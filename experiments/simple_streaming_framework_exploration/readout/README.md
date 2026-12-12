@@ -92,6 +92,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_recursive_influence_seed43_20261213 | Trajectory influence | Qwen Logic Fact Science | TRAIN audit only | [Results](error_state_filter_recursive_influence_seed43_20261213/result/RESULTS.md) |
 | error_state_filter_temporal_kernel_train_seed43_20261213 | Temporal kernel and weighting | Qwen Logic Fact Science | TRAIN audit only, no VAL or TEST | [Results](error_state_filter_temporal_kernel_train_seed43_20261213/result/RESULTS.md) |
 | error_state_filter_prefix_pair_sources_seed43_20261213 | Prefix pair sources | Qwen Logic Fact Science | TRAIN audit only | [Results](error_state_filter_prefix_pair_sources_seed43_20261213/result/RESULTS.md) |
+| error_state_filter_cross_pair_refit_train_seed43_20261213 | Cross-trajectory refit | Qwen Logic Fact Science | TRAIN audit only, no VAL or TEST | [Results](error_state_filter_cross_pair_refit_train_seed43_20261213/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
