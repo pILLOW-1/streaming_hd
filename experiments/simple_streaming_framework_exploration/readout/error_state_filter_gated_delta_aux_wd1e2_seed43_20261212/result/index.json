@@ -1,11 +1,13 @@
 {
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.GatedDeltaAuxWD1e2"
+    "Factuality.GatedDeltaAuxWD1e2",
+    "Logic.GatedDeltaAuxWD1e2"
   ],
   "expected_cells": 3,
   "receipt_paths": {
-    "Factuality": "result/Factuality.GatedDeltaAuxWD1e2.json"
+    "Factuality": "result/Factuality.GatedDeltaAuxWD1e2.json",
+    "Logic": "result/Logic.GatedDeltaAuxWD1e2.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }
