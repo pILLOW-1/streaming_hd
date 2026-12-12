@@ -86,6 +86,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_factorized_persistence_seed43_20261212 | Factorized persistence | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_factorized_persistence_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_depth_consensus_seed43_20261213 | Depth agreement | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_depth_consensus_seed43_20261213/result/RESULTS.md) |
 | error_state_filter_position_prior_seed43_20261213 | Position prior | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_position_prior_seed43_20261213/result/RESULTS.md) |
+| error_state_filter_within_step_dynamics_seed43_20261213 | Within-step dynamics | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_within_step_dynamics_seed43_20261213/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
