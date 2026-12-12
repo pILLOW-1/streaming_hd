@@ -78,6 +78,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_anchored_profile_memory_seed43_20261212 | anchored profile memory | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_anchored_profile_memory_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_anchored_profile_logic_fact_seed43_20261212 | anchored profile memory | Qwen Logic and Fact | VAL screen only, no TEST | [Results](error_state_filter_anchored_profile_logic_fact_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_heldout_anchor_residual_seed43_20261212 | cross-fitted score residuals | Qwen Logic and Fact | VAL screen only, no TEST | [Results](error_state_filter_heldout_anchor_residual_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_heldout_anchor_science_seed43_20261212 | cross-fitted score residuals | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_heldout_anchor_science_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
