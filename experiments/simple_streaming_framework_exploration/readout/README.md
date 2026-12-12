@@ -51,6 +51,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_gated_delta_wd1e2_seed43_20261212 | Gated delta with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_gated_delta_wd1e2_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_gated_delta_aux_wd1e2_seed43_20261212 | Gated delta with transition supervision (Adam weight decay 1e-2) | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_gated_delta_aux_wd1e2_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_recent_evidence_seed43_20261212 | Recent evidence with VAL-selected half-life | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_recent_evidence_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_selective_recovery_seed43_20261212 | Selective recovery | Qwen Logic, Fact, Science | VAL screen only, no TEST | [Results](error_state_filter_selective_recovery_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
