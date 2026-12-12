@@ -81,6 +81,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_heldout_anchor_science_seed43_20261212 | cross-fitted score residuals | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_heldout_anchor_science_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_nonlinear_token_residual_seed43_20261212 | nonlinear token residuals | Qwen Logic and Fact | VAL screen only, no TEST | [Results](error_state_filter_nonlinear_token_residual_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_transition_identifiability_seed43_20261212 | Transition identifiability | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_transition_identifiability_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_equilibrium_preserving_filter_seed43_20261212 | Equilibrium-preserving filter | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_equilibrium_preserving_filter_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
