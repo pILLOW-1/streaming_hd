@@ -48,7 +48,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_current_step_apost_rank_seed43_20261210 | Final Prefix A_post pair ranking on the current-step filter | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_current_step_apost_rank_seed43_20261210/result/RESULTS.md) |
 | error_state_filter_delta_age_content_seed43_20261210 | Delta v2 error age and content ablations | Qwen Logic, Fact, Science | 2/9 independently verified | [Results](error_state_filter_delta_age_content_seed43_20261210/result/RESULTS.md) |
 | error_state_filter_fcmp_wd1e2_seed43_20261211 | Trajectory-mean memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_fcmp_wd1e2_seed43_20261211/result/RESULTS.md) |
-| error_state_filter_gated_delta_wd1e2_seed43_20261212 | Gated delta with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_gated_delta_wd1e2_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_gated_delta_wd1e2_seed43_20261212 | Gated delta with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_gated_delta_wd1e2_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -103,7 +103,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (Delta v2, content, teacher-forced memory, WD 1e-2) | | | | | |
 | Error-state filter (Delta v2, age + content, teacher-forced memory, WD 1e-2) | | | 91.84 | | 89.87 |
 | Error-state filter (trajectory-mean memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 85.63 | 91.74 |  | 89.42 |
-| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.23 |
+| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.61 |  | 90.23 |
 
 ## Prefix TEST AUROC (%)
 
@@ -158,7 +158,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (Delta v2, content, teacher-forced memory, WD 1e-2) | | | | | |
 | Error-state filter (Delta v2, age + content, teacher-forced memory, WD 1e-2) | | | 86.36 | | 90.54 |
 | Error-state filter (trajectory-mean memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | **80.15** | 85.94 |  | 89.62 |
-| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.28 |
+| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 83.70 |  | 90.28 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 

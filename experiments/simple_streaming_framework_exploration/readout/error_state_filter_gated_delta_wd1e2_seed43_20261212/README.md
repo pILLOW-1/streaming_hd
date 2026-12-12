@@ -18,18 +18,18 @@ Test whether preventing the inversion of unresolved and recovered states improve
 
 Only ordered retained steps enter the detector. Step is detached in both state updates. Select by joint VAL AUROC, AP and lower marginal BCE. Evaluate frozen TEST once per domain and independently check saved scores.
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
-| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.23 |
+| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.61 |  | 90.23 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
-| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.28 |
+| Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 83.70 |  | 90.28 |
