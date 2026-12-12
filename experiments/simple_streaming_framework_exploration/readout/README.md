@@ -71,6 +71,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_token_profile_seed43_20261212 | single-depth token profiles with mismatched projection origins | Qwen Logic, Fact and Science | VAL screen only, no TEST | [Results](error_state_filter_token_profile_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_aligned_token_profile_seed43_20261212 | aligned token score profiles | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_aligned_token_profile_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_profile_step_deep_events_seed43_20261212 | profile Step and L32 events | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_profile_step_deep_events_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_profile_temporal_residual_seed43_20261212 | temporal profile residuals | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_profile_temporal_residual_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
