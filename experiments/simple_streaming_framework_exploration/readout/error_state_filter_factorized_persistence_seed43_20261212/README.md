@@ -18,4 +18,4 @@ Estimate whether an error occurred separately from whether it persists. Freeze t
 | Evidence | Frozen same-layer Step, correction and re-entry token logits. Ten statistics per direction, TRAIN-only centering and scaling, zero initial residual |
 | Numerics | Prior denominator offset 1e-8. Clip to [1e-6,1-1e-6] before logit |
 
-Up to 100 epochs with patience 10. Select on VAL Prefix AUROC, AP and BCE, equivalent to mean selection with fixed Step. Check saved scores and IDs without model replay. No TEST. Verified VAL domains: Science, Factuality, Logic, Multi-hop. Empty cells are pending. [Results](result/RESULTS.md).
+Up to 100 epochs with patience 10. Select on VAL Prefix AUROC, AP and BCE, equivalent to mean selection with fixed Step. Check saved scores and IDs without model replay. No TEST. Verified VAL domains: Science, Factuality, Logic, Math, Multi-hop. Empty cells are pending. [Results](result/RESULTS.md).
