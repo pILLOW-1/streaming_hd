@@ -75,6 +75,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_within_trajectory_state_seed43_20261212 | Within-trajectory state | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_within_trajectory_state_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_within_clean_ranking_seed43_20261212 | within-trajectory ranking | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_within_clean_ranking_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_transition_velocity_seed43_20261212 | adjacent transition supervision | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_transition_velocity_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_anchored_profile_memory_seed43_20261212 | anchored profile memory | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_anchored_profile_memory_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
