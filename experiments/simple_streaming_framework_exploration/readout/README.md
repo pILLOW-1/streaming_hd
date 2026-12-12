@@ -59,6 +59,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_causal_evidence_seed43_20261212 | Causal evidence | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_causal_evidence_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_layer_frontier_seed43_20261212 | Layer frontier | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_layer_frontier_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_local_contrast_seed43_20261212 | Within-trajectory contrasts | Qwen Logic, Fact and Science | VAL screen only, no TEST | [Results](error_state_filter_local_contrast_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_token_delta_seed43_20261212 | Token Delta memory | Qwen Logic, Fact and Science | VAL screen only, no TEST | [Results](error_state_filter_token_delta_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
