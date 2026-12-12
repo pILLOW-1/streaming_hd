@@ -57,6 +57,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_delta_factor_val_seed43_20261212 | Delta factorization | Qwen Logic, Fact, Science | VAL screen only, no TEST | [Results](error_state_filter_delta_factor_val_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_delta_transfer_seed43_20261212 | Independent Delta filters | Qwen Logic, Fact, Science | VAL screen only, no TEST | [Results](error_state_filter_delta_transfer_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_causal_evidence_seed43_20261212 | Causal evidence | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_causal_evidence_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_layer_frontier_seed43_20261212 | Layer frontier | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_layer_frontier_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
