@@ -73,6 +73,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_profile_step_deep_events_seed43_20261212 | profile Step and L32 events | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_profile_step_deep_events_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_profile_temporal_residual_seed43_20261212 | temporal profile residuals | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_profile_temporal_residual_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_within_trajectory_state_seed43_20261212 | Within-trajectory state | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_within_trajectory_state_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_within_clean_ranking_seed43_20261212 | within-trajectory ranking | Qwen Science | VAL screen only, no TEST | [Results](error_state_filter_within_clean_ranking_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
