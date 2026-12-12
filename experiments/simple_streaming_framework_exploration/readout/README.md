@@ -88,6 +88,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_position_prior_seed43_20261213 | Position prior | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_position_prior_seed43_20261213/result/RESULTS.md) |
 | error_state_filter_within_step_dynamics_seed43_20261213 | Within-step dynamics | Qwen five domains | VAL screen only, no TEST | [Results](error_state_filter_within_step_dynamics_seed43_20261213/result/RESULTS.md) |
 | error_state_filter_recursive_innovation_train_seed43_20261213 | Recursive innovation | Qwen Logic Fact Science | TRAIN audit only, no VAL or TEST | [Results](error_state_filter_recursive_innovation_train_seed43_20261213/result/RESULTS.md) |
+| error_state_filter_recursive_split_heads_train_seed43_20261213 | Recursive split heads | Qwen Logic Fact Science | TRAIN audit only, no VAL or TEST | [Results](error_state_filter_recursive_split_heads_train_seed43_20261213/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
