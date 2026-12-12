@@ -68,6 +68,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_event_depth_seed43_20261212 | separate event depths | Qwen Logic, Fact and Science | VAL screen only, no TEST | [Results](error_state_filter_event_depth_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_crossfit_events_seed43_20261212 | cross-fitted event inputs | Qwen Logic, Fact and Science | VAL screen only, no TEST | [Results](error_state_filter_crossfit_events_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_observation_update_seed43_20261212 | state observation update | Qwen Logic, Fact and Science | VAL screen only, no TEST | [Results](error_state_filter_observation_update_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_token_profile_seed43_20261212 | single-depth token profiles with mismatched projection origins | Qwen Logic, Fact and Science | VAL screen only, no TEST | [Results](error_state_filter_token_profile_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
