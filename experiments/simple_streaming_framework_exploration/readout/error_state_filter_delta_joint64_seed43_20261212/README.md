@@ -20,18 +20,18 @@ Read the previous matrix with a normalized query. Add three linear residuals to 
 | Selection | Joint VAL mean AUROC, then AP, then lower BCE |
 | Evaluation | One frozen TEST per domain with saved-prediction checks |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
-| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.32 |  | 90.10 |
+| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.39 | 91.32 |  | 90.10 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
-| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 86.32 |  | 90.55 |
+| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.71 | 86.32 |  | 90.55 |

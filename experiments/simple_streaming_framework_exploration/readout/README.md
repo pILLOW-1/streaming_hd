@@ -53,7 +53,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_recent_evidence_seed43_20261212 | Recent evidence with VAL-selected half-life | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_recent_evidence_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_selective_recovery_seed43_20261212 | Selective recovery | Qwen Logic, Fact, Science | VAL screen only, no TEST | [Results](error_state_filter_selective_recovery_seed43_20261212/result/RESULTS.md) |
 | error_state_filter_delta_associative_seed43_20261212 | Associative Delta memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_delta_associative_seed43_20261212/result/RESULTS.md) |
-| error_state_filter_delta_joint64_seed43_20261212 | Joint associative Delta memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 2/3 independently accepted | [Results](error_state_filter_delta_joint64_seed43_20261212/result/RESULTS.md) |
+| error_state_filter_delta_joint64_seed43_20261212 | Joint associative Delta memory with Adam weight decay 1e-2 | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_delta_joint64_seed43_20261212/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -92,7 +92,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (VAL-selected pooled and token readouts) | **81.11** |  |  | **94.05** |  |
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 87.14 | 92.12 |  | 87.76 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 86.53 | 90.45 |  | 87.65 |
-| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | **87.38** | 91.40 | 93.55 | 90.13 |
+| Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | 80.43 | 87.16 | 89.86 | 93.80 | 90.11 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 87.29 | 91.23 |  | 90.11 |
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 85.84 | 91.43 |  | 89.93 |
@@ -102,7 +102,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (multiple candidates; source + cosine; trajectory batch) |  | 86.81 | 90.31 |  | 90.11 |
 | Error-state filter (multiple candidates; source only; trajectory batch) |  | 86.81 | 90.31 |  | 90.11 |
 | Error-state filter (low-rank error-content memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 86.31 | 91.48 |  | 89.52 |
-| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  | **87.38** | 91.40 |  | 90.12 |
+| Error-state filter (delta error memory, sigmoid gates; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.38 | 91.40 |  | 90.12 |
 | Error-state filter (current-step heads; Prefix A_post pair ranking; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.16 | 91.15 |  | 89.47 |
 | Error-state filter (Delta v2, age, teacher-forced memory, WD 1e-2) | | | | | |
 | Error-state filter (Delta v2, content, teacher-forced memory, WD 1e-2) | | | | | |
@@ -110,9 +110,9 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (trajectory-mean memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 85.63 | 91.74 |  | 89.42 |
 | Error-state filter (gated delta; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.19 | 91.61 |  | 90.23 |
 | Error-state filter (gated delta with transition supervision; stop-gradient; trajectory batch; weight decay 1e-2) |  | 85.70 | 91.60 |  | 90.13 |
-| Error-state filter (recent evidence; VAL-selected half-life; WD 1e-2) |  | **87.38** | 91.40 |  | 90.13 |
+| Error-state filter (recent evidence; VAL-selected half-life; WD 1e-2) |  | 87.38 | 91.40 |  | 90.13 |
 | Error-state filter (associative Delta memory, frozen current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.34 | 91.41 |  | 90.14 |
-| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.32 |  | 90.10 |
+| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | **87.39** | 91.32 |  | 90.10 |
 
 ## Prefix TEST AUROC (%)
 
@@ -171,7 +171,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (gated delta with transition supervision; stop-gradient; trajectory batch; weight decay 1e-2) |  | 75.67 | 86.74 |  | **90.73** |
 | Error-state filter (recent evidence; VAL-selected half-life; WD 1e-2) |  | 77.28 | 86.11 |  | 90.20 |
 | Error-state filter (associative Delta memory, frozen current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 78.29 | 86.21 |  | 90.62 |
-| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 86.32 |  | 90.55 |
+| Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.71 | 86.32 |  | 90.55 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
