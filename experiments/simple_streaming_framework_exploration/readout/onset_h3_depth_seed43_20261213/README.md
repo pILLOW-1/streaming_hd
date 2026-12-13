@@ -18,20 +18,20 @@ Test whether changing the common correction and re-entry layer improves post-err
 | Layer | Maximize Prefix VAL post with overall at least WD and pre loss at most 0.5 pp. Fall back to best overall if empty. Ties by overall then lower layer |
 | TEST | Once after freeze or reuse identical prior result. No model replay per user. Exploratory after prior TEST comparisons |
 | Execution | Four workers per domain. Logic adds a fifth through layer 53 after measuring 8 GiB free against 2.86 GB peak. All workers share exclusive layer locks. |
-| Status | 1 of 2 verified |
+| Status | 2 of 2 verified |
 
 ## Step TEST AUROC (%)
 
 | Arm | Logic | Fact |
 |---|---:|---:|
-| WD |  | 90.126 |
-| H3 fixed |  | 90.126 |
-| H3 search |  | 90.126 |
+| WD | 91.404 | 90.126 |
+| H3 fixed | 91.404 | 90.126 |
+| H3 search | 91.404 | 90.126 |
 
 ## Prefix TEST AUROC (%)
 
 | Arm | Logic | Fact |
 |---|---:|---:|
-| WD |  | 90.588 |
-| H3 fixed |  | 90.365 |
-| H3 search |  | 90.167 |
+| WD | 86.191 | 90.588 |
+| H3 fixed | 85.880 | 90.365 |
+| H3 search | 86.348 | 90.167 |
