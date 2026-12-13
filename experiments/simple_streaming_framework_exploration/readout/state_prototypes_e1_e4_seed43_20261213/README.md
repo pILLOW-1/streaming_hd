@@ -25,4 +25,4 @@ Can the detector separate unresolved errors from recovered histories across traj
 
 The frozen history stays unchanged. E3 and E4 adjust the conditional persistence logit with U minus R similarity. E4 adjusts the Step logit with N minus the mean similarity to C, U and R. Diagnostics do not produce marginal scores.
 
-Status: 4/12 verified. [Results](result/RESULTS.md)
+Status: 8/12 verified. [Results](result/RESULTS.md)
