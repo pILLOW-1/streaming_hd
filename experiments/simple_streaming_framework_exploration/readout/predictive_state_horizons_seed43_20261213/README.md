@@ -19,3 +19,7 @@ A strong Step readout can still fail to recognize old errors. Learn a causal for
 | Stop | No TEST unless VAL gains reach Step +1 pp, Prefix +2 pp and both post-error gains are positive. |
 
 Status: development screening complete. No frozen TEST result. [Development results](result/RESULTS.md)
+
+## Reproduction note
+
+The original worker (3c400d0fc89e9c6a30f444e268dd35ced9c33a956f858e020bff1bae0064623e) recorded the launcher digest. The collected receipt preserves that digest separately and identifies the executed worker. This copy hashes its own source directly. The change affects provenance only. No prediction was rerun.

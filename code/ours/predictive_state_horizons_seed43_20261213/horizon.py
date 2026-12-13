@@ -104,7 +104,7 @@ def run():
  win=[chosen[k] if merit(chosen[k],k)>0 else 'WD' for k in [0,1]]
  write(dest/'FROZEN_TRAIN.json',dict(mean=avg,chosen=chosen,win=win))
  print(d,'TRAIN',win,[avg[k] for k in chosen],flush=True)
- result=dict(domain=d,chosen=chosen,win=win,mean=avg,source=m.sha(HERE/'proto.py'),test='NOT_RUN')
+ result=dict(domain=d,chosen=chosen,win=win,mean=avg,source=m.sha(Path(__file__)),test='NOT_RUN')
  if win!=['WD','WD']:
   old=ROOT.parent/cfg['base']/d/w.ARM/f'layer_{l:02d}'/'val.npz'
   assert m.sha(old)==cfg['pins'][d]['val_prediction_sha256']
