@@ -18,24 +18,24 @@ Test if errors can be detected even when past error counts favor the wrong ranki
 | Matching | Within whole-trajectory batches, retained position gap at most max(2, floor(earlier zero-based position / 4)). Prefer cross-trajectory pairs, fallback to within if none. Equal mass per ordered trajectory pair. Skip empty terms. |
 | Training | Adam lr .001, weight decay .01. Shuffle whole trajectories to at least 256 positions. 100 epochs maximum, patience 10. |
 | Selection | Highest VAL mean AUROC, then mean AP, then lower BCE. Exploratory VAL screen only. No TEST, generator replay or independent model replay. Verify stored predictions, IDs, labels and AUROC. |
-| Status | 2 domains verified, VAL only |
+| Status | 3 domains verified, VAL only |
 
 ## Step VAL AUROC (%)
 
 | Arm | Logic | Fact | Science | Math | Multi-hop |
 |---|---:|---:|---:|---:|---:|
-| WD | 94.423 | 90.108 |  |  |  |
-| E1 | 94.423 | 90.108 |  |  |  |
-| E2 | 94.609 | 90.168 |  |  |  |
-| E3 | 94.609 | 90.108 |  |  |  |
-| E4 | 93.310 | 90.014 |  |  |  |
+| WD | 94.423 | 90.108 | 84.354 |  |  |
+| E1 | 94.423 | 90.108 | 84.354 |  |  |
+| E2 | 94.609 | 90.168 | 84.354 |  |  |
+| E3 | 94.609 | 90.108 | 84.354 |  |  |
+| E4 | 93.310 | 90.014 | 83.875 |  |  |
 
 ## Prefix VAL AUROC (%)
 
 | Arm | Logic | Fact | Science | Math | Multi-hop |
 |---|---:|---:|---:|---:|---:|
-| WD | 86.702 | 88.909 |  |  |  |
-| E1 | 85.767 | 88.419 |  |  |  |
-| E2 | 85.955 | 88.272 |  |  |  |
-| E3 | 85.675 | 88.594 |  |  |  |
-| E4 | 85.545 | 88.578 |  |  |  |
+| WD | 86.702 | 88.909 | 74.049 |  |  |
+| E1 | 85.767 | 88.419 | 74.159 |  |  |
+| E2 | 85.955 | 88.272 | 73.493 |  |  |
+| E3 | 85.675 | 88.594 | 73.645 |  |  |
+| E4 | 85.545 | 88.578 | 73.273 |  |  |
