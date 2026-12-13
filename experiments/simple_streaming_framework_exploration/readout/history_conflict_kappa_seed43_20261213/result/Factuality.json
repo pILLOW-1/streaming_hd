@@ -1,0 +1,292 @@
+{
+  "pairs": {
+    "WD": {
+      "persist_repair": [
+        163330.0,
+        237855
+      ],
+      "persist_recovered": [
+        235050.0,
+        346935
+      ],
+      "return_repair": [
+        8786.0,
+        15857
+      ],
+      "return_recovered": [
+        12555.0,
+        23129
+      ]
+    },
+    "E1": {
+      "persist_repair": [
+        163042.0,
+        237855
+      ],
+      "persist_recovered": [
+        221306.0,
+        346935
+      ],
+      "return_repair": [
+        8991.0,
+        15857
+      ],
+      "return_recovered": [
+        11658.0,
+        23129
+      ]
+    },
+    "E2": {
+      "persist_repair": [
+        157963.0,
+        237855
+      ],
+      "persist_recovered": [
+        219192.0,
+        346935
+      ],
+      "return_repair": [
+        8886.0,
+        15857
+      ],
+      "return_recovered": [
+        12058.0,
+        23129
+      ]
+    },
+    "E3": {
+      "persist_repair": [
+        161722.0,
+        237855
+      ],
+      "persist_recovered": [
+        225742.0,
+        346935
+      ],
+      "return_repair": [
+        8809.0,
+        15857
+      ],
+      "return_recovered": [
+        11847.0,
+        23129
+      ]
+    },
+    "E4": {
+      "persist_repair": [
+        161776.0,
+        237855
+      ],
+      "persist_recovered": [
+        226860.0,
+        346935
+      ],
+      "return_repair": [
+        8744.0,
+        15857
+      ],
+      "return_recovered": [
+        11907.0,
+        23129
+      ]
+    }
+  },
+  "domain": "Factuality",
+  "control": [
+    90.10804393332178,
+    93.48336924218795,
+    87.08340177342873,
+    88.90900867430177,
+    93.69466194807907,
+    66.79085986492693,
+    67.3083228481394
+  ],
+  "val": {
+    "E1": [
+      90.10804393332178,
+      93.48336924218795,
+      87.08340177342873,
+      88.4188956245428,
+      93.68497813985552,
+      64.08031736724257,
+      64.9695458282388
+    ],
+    "E2": [
+      90.16847071253895,
+      93.51612292547485,
+      87.16862652172625,
+      88.27245476509695,
+      93.77651117932504,
+      62.834017866177504,
+      63.8469974657865
+    ],
+    "E3": [
+      90.10804393332178,
+      93.48336924218795,
+      87.08340177342873,
+      88.5936277688422,
+      93.74016181222507,
+      64.8075740553836,
+      65.49900101271629
+    ],
+    "E4": [
+      90.01374691475493,
+      93.05005904677766,
+      87.29289578346182,
+      88.57848985459756,
+      93.69985471480764,
+      64.9087621068909,
+      65.68345428320845
+    ]
+  },
+  "count": 4167,
+  "groups": 203,
+  "sha": "57d8150c99433d724ebc4477e6a1d50c23a96a6b2c83cfb5e3fd65591613c566",
+  "test": false,
+  "fits": {
+    "E1": {
+      "domain": "Factuality",
+      "arm": "E1",
+      "layer": 47,
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.8926346977893229,
+        "mean_AP": 0.6644820110486381,
+        "mean_BCE": 0.3117162120092977,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8841889562454281
+      },
+      "val_correction_rho": {
+        "AUROC": 0.6057219734712325,
+        "n_correction": 157,
+        "n_continuation": 1515,
+        "positive": "current Prefix=0",
+        "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+      },
+      "counts": {
+        "Step": [
+          0,
+          0,
+          0
+        ],
+        "Prefix": [
+          721,
+          222177,
+          715
+        ],
+        "batches": 747
+      },
+      "trained_epochs": 18,
+      "checkpoint_sha256": "946f4f470b1219be09eea2c0e8b6e7bb9a5d61d72f8771d8b05c3f0242932c9a",
+      "val_prediction_sha256": "8cdfd068ddcd169a939e1aa7c76eb713b7f537253a50e7a7b026d270e6bb88ff"
+    },
+    "E2": {
+      "domain": "Factuality",
+      "arm": "E2",
+      "layer": 47,
+      "epoch": 5,
+      "metrics": {
+        "mean_AUROC": 0.8922046273881795,
+        "mean_AP": 0.6656775149457266,
+        "mean_BCE": 0.31694229904970633,
+        "step_AUROC": 0.9016847071253895,
+        "prefix_AUROC": 0.8827245476509695
+      },
+      "val_correction_rho": {
+        "AUROC": 0.568636354081268,
+        "n_correction": 157,
+        "n_continuation": 1515,
+        "positive": "current Prefix=0",
+        "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+      },
+      "counts": {
+        "Step": [
+          0,
+          0,
+          0
+        ],
+        "Prefix": [
+          588,
+          9074,
+          547
+        ],
+        "batches": 622
+      },
+      "trained_epochs": 15,
+      "checkpoint_sha256": "716b41c4a4e9a47c20e82edcf39ec09da77cff1a273485647b04b52abb046553",
+      "val_prediction_sha256": "386d80eba22b6349f2631f12e64d831bba05ef89e264d226cae7faa4eabac9ab"
+    },
+    "E3": {
+      "domain": "Factuality",
+      "arm": "E3",
+      "layer": 47,
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.8935083585108199,
+        "mean_AP": 0.6625322772877686,
+        "mean_BCE": 0.3097386334178786,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8859362776884221
+      },
+      "val_correction_rho": {
+        "AUROC": 0.5745096802673898,
+        "n_correction": 157,
+        "n_continuation": 1515,
+        "positive": "current Prefix=0",
+        "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+      },
+      "counts": {
+        "Step": [
+          0,
+          0,
+          0
+        ],
+        "Prefix": [
+          705,
+          28838,
+          670
+        ],
+        "batches": 747
+      },
+      "trained_epochs": 18,
+      "checkpoint_sha256": "e68c3be29d42721d9058942106b2f5e8875e446674ad8d6e4cc334570e2b9944",
+      "val_prediction_sha256": "58844b3fbab443ceb4d0b741e509bc35e7980b8492318591db3d95fc66caecad"
+    },
+    "E4": {
+      "domain": "Factuality",
+      "arm": "E4",
+      "layer": 47,
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.8929611838467624,
+        "mean_AP": 0.6626471294950627,
+        "mean_BCE": 0.3098018014239249,
+        "step_AUROC": 0.9001374691475492,
+        "prefix_AUROC": 0.8857848985459755
+      },
+      "val_correction_rho": {
+        "AUROC": 0.5786004078114818,
+        "n_correction": 157,
+        "n_continuation": 1515,
+        "positive": "current Prefix=0",
+        "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+      },
+      "counts": {
+        "Step": [
+          746,
+          143079,
+          734
+        ],
+        "Prefix": [
+          705,
+          28838,
+          670
+        ],
+        "batches": 747
+      },
+      "trained_epochs": 18,
+      "checkpoint_sha256": "f57983ee5f8b555e7b8adfa7710f8952c751a312a6df40888b21258906292caf",
+      "val_prediction_sha256": "52926d68b15652a1bc91bc2d34c22574f39fbb08fd0d29e915a2b2764fa348ff"
+    }
+  }
+}
