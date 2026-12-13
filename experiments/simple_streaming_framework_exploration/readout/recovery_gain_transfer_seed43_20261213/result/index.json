@@ -1,0 +1,22 @@
+{
+  "domains": [
+    "Logic",
+    "Science"
+  ],
+  "arms": [
+    "Both10",
+    "Step01",
+    "GuardStep01"
+  ],
+  "stage": "exploratory VAL only",
+  "test": false,
+  "order": [
+    "step",
+    "step_pre",
+    "step_post",
+    "prefix",
+    "prefix_pre",
+    "prefix_post",
+    "cross_ur"
+  ]
+}
