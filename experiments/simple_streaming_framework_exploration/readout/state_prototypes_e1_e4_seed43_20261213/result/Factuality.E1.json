@@ -1,0 +1,165 @@
+{
+  "domain": "Factuality",
+  "arm": "E1",
+  "selection": {
+    "layer": 43,
+    "epoch": 10,
+    "score": 0.6193236605736787,
+    "val": {
+      "cross": 0.6193236605736787,
+      "within": 0.5390406539040654,
+      "pooled": 0.6187253116503361,
+      "cross_pairs": 619127,
+      "U": 1616,
+      "R": 386
+    },
+    "gates": [
+      0.0,
+      0.0
+    ],
+    "trained_epochs": 16,
+    "checkpoint": "d232872773d0c900b7a723ba290527bc1ef5198ef6e874112aff21c782675d83",
+    "val_sha": "ea88c7df8def6726a1e71b94c4edd27bb1a7fa689d232ebea03ea7486638bc63"
+  },
+  "candidates": [
+    {
+      "layer": 47,
+      "epoch": 15,
+      "score": 0.6083953696091432,
+      "val": {
+        "cross": 0.6083953696091432,
+        "within": 0.5497956549795655,
+        "pooled": 0.6079586261734982,
+        "cross_pairs": 619127,
+        "U": 1616,
+        "R": 386
+      },
+      "gates": [
+        0.0,
+        0.0
+      ],
+      "trained_epochs": 21,
+      "checkpoint": "6cd9e6ad0ad78fc4a4b883b73cf2dadff587e9c9c1ef1412aa32d0bb425e7821",
+      "val_sha": "2c70e067821f06710ded5dfd0a9da4df6db911fe57f2a7a4cb6fe084776c0f80"
+    },
+    {
+      "layer": 43,
+      "epoch": 10,
+      "score": 0.6193236605736787,
+      "val": {
+        "cross": 0.6193236605736787,
+        "within": 0.5390406539040654,
+        "pooled": 0.6187253116503361,
+        "cross_pairs": 619127,
+        "U": 1616,
+        "R": 386
+      },
+      "gates": [
+        0.0,
+        0.0
+      ],
+      "trained_epochs": 16,
+      "checkpoint": "d232872773d0c900b7a723ba290527bc1ef5198ef6e874112aff21c782675d83",
+      "val_sha": "ea88c7df8def6726a1e71b94c4edd27bb1a7fa689d232ebea03ea7486638bc63"
+    },
+    {
+      "layer": 51,
+      "epoch": 5,
+      "score": 0.5894913321499466,
+      "val": {
+        "cross": 0.5894913321499466,
+        "within": 0.5855022585502259,
+        "pooled": 0.5894616016005746,
+        "cross_pairs": 619127,
+        "U": 1616,
+        "R": 386
+      },
+      "gates": [
+        0.0,
+        0.0
+      ],
+      "trained_epochs": 11,
+      "checkpoint": "c262eafcdd5807a8c69efabbc35be2163eb5354d47cc24bdcd61e98f15cc36c7",
+      "val_sha": "efc0f0eff3266432a7053568c05fb3216faccc8c9275cc6e023ef60f2a399816"
+    }
+  ],
+  "cv": [
+    {
+      "cross": 0.4382833360389156,
+      "within": 0.6029933044505711,
+      "pooled": 0.4388665074165645,
+      "cross_pairs": 714572,
+      "U": 1853,
+      "R": 387
+    },
+    {
+      "cross": 0.6499936323887032,
+      "within": 0.6100878435817512,
+      "pooled": 0.6497109710569627,
+      "cross_pairs": 494691,
+      "U": 1718,
+      "R": 290
+    },
+    {
+      "cross": 0.5506895627996342,
+      "within": 0.5881178232651023,
+      "pooled": 0.550918983762478,
+      "cross_pairs": 324771,
+      "U": 1373,
+      "R": 238
+    }
+  ],
+  "control": {
+    "val": {
+      "cross": 0.673083228481394,
+      "within": 0.6446547644654764,
+      "pooled": 0.6728713512542964,
+      "cross_pairs": 619127,
+      "U": 1616,
+      "R": 386,
+      "step": [
+        0.9010804393332178,
+        0.9348336924218794,
+        0.8708340177342873
+      ],
+      "prefix": [
+        0.8890900867430177,
+        0.9369466194807907,
+        0.6679085986492692
+      ]
+    },
+    "test": {
+      "cross": 0.7396132533817916,
+      "within": 0.5596890616324264,
+      "pooled": 0.738502792913197,
+      "cross_pairs": 580018,
+      "U": 1420,
+      "R": 411,
+      "step": [
+        0.9012607959908502,
+        0.9319053746529887,
+        0.8734446901817434
+      ],
+      "prefix": [
+        0.9058795573825262,
+        0.9504486709182234,
+        0.7266271372499048
+      ]
+    }
+  },
+  "test": {
+    "cross": 0.5829077718277709,
+    "within": 0.526929483620211,
+    "pooled": 0.5825622836777355,
+    "cross_pairs": 580018,
+    "U": 1420,
+    "R": 411
+  },
+  "sha": "077358a5c9cf08fd46c2faf6c93324b57108bb84c06a4d5fc07c92fb9c71ca11",
+  "n": 3897,
+  "status": "ACCEPTED",
+  "source": "02357d4cfadafde72c8a0448dda13ea7e43125199ac39e3573149eca9d686040",
+  "split": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "independent": "Recomputed from saved predictions and split. Model replay waived by instruction.",
+  "audit_sha": "d46fe5d6468ed56dbde94e054092be404c05b8deb6536f565eeee7be577cb4d7"
+}
