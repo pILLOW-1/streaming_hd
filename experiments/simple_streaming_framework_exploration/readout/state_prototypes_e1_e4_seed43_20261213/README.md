@@ -8,7 +8,7 @@ Can the detector separate unresolved errors from recovered histories across traj
 | E1 | Current step | U vs R probe |
 | E2 | Current step, deviation from past mean and previous step | U vs R probe |
 | E3 | E2 with conditional Prefix log-odds residual | Step fixed, Prefix revised |
-| E4 | Four prototype sets C,N,U,R with Step and conditional Prefix residuals | Step and Prefix revised |
+| E4 | Four class-specific prototype sets C,N,U,R with Step and conditional Prefix residuals | Step and Prefix revised |
 
 | Setting | Value |
 |---|---|
@@ -25,4 +25,8 @@ Can the detector separate unresolved errors from recovered histories across traj
 
 The frozen history stays unchanged. E3 and E4 adjust the conditional persistence logit with U minus R similarity. E4 adjusts the Step logit with N minus the mean similarity to C, U and R. Diagnostics do not produce marginal scores.
 
-Status: 8/12 verified. [Results](result/RESULTS.md)
+For the post-error diagnostic, U requires a previous positive Prefix, a negative current Step and a positive current Prefix. R requires a previous positive Prefix and a negative current Prefix. Count all U/R pairs from different trajectories with half credit for ties. The post-error decomposition retains all Prefix positives, even when there is no earlier observed positive.
+
+The new feature layer is selected independently of the fixed filter. Its archived VAL and TEST predictions are reused. Only TRAIN probabilities are computed from the original checkpoint. Parameter updates use the detached Step probability in the Prefix output. The state recurrence does not consume the corrected outputs.
+
+Status: 12/12 verified. [Results](result/RESULTS.md)
