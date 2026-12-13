@@ -19,7 +19,7 @@ Does the change since a suspected error distinguish persistence from recovery be
 | Training | Split 43, seed 42, full trajectories to 256 positions, Adam 0.001, WD 0.01 |
 | Selection | Joint VAL AUROC, AP, then lower BCE. Up to 100 epochs, patience 10 |
 | Evaluation | One frozen TEST per arm. ID, label, coverage and pair checks. Independent replay waived by user. |
-| Status | 8/12 verified |
+| Status | 12/12 verified |
 
 WD is the historical current-step filter at weight decay 0.01. H1-H4 reuse the Step predictions and the prior E2 VAL event depth. TEST is descriptive across variants.
 
@@ -27,18 +27,18 @@ WD is the historical current-step filter at weight decay 0.01. H1-H4 reuse the S
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD | 91.404 | 90.126 |  |
-| H1 | 91.404 | 90.126 |  |
-| H2 | 91.404 | 90.126 |  |
-| H3 | 91.404 | 90.126 |  |
-| H4 | 91.404 | 90.126 |  |
+| WD | 91.404 | 90.126 | 87.380 |
+| H1 | 91.404 | 90.126 | 87.380 |
+| H2 | 91.404 | 90.126 | 87.380 |
+| H3 | 91.404 | 90.126 | 87.380 |
+| H4 | 91.404 | 90.126 | 87.380 |
 
 ## Prefix TEST AUROC (%)
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD | 86.191 | 90.588 |  |
-| H1 | 86.315 | 90.403 |  |
-| H2 | 86.129 | 90.682 |  |
-| H3 | 85.880 | 90.365 |  |
-| H4 | 86.032 | 90.478 |  |
+| WD | 86.191 | 90.588 | 77.535 |
+| H1 | 86.315 | 90.403 | 78.195 |
+| H2 | 86.129 | 90.682 | 78.092 |
+| H3 | 85.880 | 90.365 | 79.587 |
+| H4 | 86.032 | 90.478 | 78.300 |
