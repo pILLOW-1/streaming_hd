@@ -1,0 +1,342 @@
+{
+  "E0": {
+    "selection": {
+      "layer": 34,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.7987163436588901,
+        "mean_AP": 0.4714379340280903,
+        "mean_BCE": 0.3652586410923577,
+        "step_AUROC": 0.8435404838775338,
+        "prefix_AUROC": 0.7538922034402464
+      },
+      "sha": "918dcc282c20986c9c6c280da65f5b1c09d4819ee1aae127c96dd0dd766e2712",
+      "valsha": "3a3b87f5f00e217efabced9f0deed9bc99fe3ebe2e3f08b20a1f340c5653d291",
+      "trained_epochs": 13
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7976796191867308,
+          "mean_AP": 0.4720887782578538,
+          "mean_BCE": 0.3693197132973499,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7518187544959278
+        },
+        "sha": "6901e35dae1711e5b2aba27b5c63ab4adef60757bf0040856ef4128ba95f5e10",
+        "valsha": "25f57869658358ee5211db0de415f1b62c3e1993b2fe9ccdad05eff6f0b0589d",
+        "trained_epochs": 13
+      },
+      {
+        "layer": 34,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7987163436588901,
+          "mean_AP": 0.4714379340280903,
+          "mean_BCE": 0.3652586410923577,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7538922034402464
+        },
+        "sha": "918dcc282c20986c9c6c280da65f5b1c09d4819ee1aae127c96dd0dd766e2712",
+        "valsha": "3a3b87f5f00e217efabced9f0deed9bc99fe3ebe2e3f08b20a1f340c5653d291",
+        "trained_epochs": 13
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.8738024261314548,
+        "A_pre": 0.9160354309459432,
+        "A_post": 0.8620106981156535,
+        "r": 0.7817346352670879
+      },
+      "prefix": {
+        "AUROC": 0.7822281718534384,
+        "A_pre": 0.9541180012834074,
+        "A_post": 0.6548774308849731,
+        "r": 0.5744202037882102
+      }
+    },
+    "domain": "Science",
+    "layer": 34,
+    "step_layer": 47,
+    "arm": "E0",
+    "n": 32454,
+    "test_sha": "8fc69b98091ba55bc5eb0196d276e29bb1c889766eed1d97749fd2d3c7ab5049",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E1": {
+    "selection": {
+      "layer": 34,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.7987142374283578,
+        "mean_AP": 0.47142271244631134,
+        "mean_BCE": 0.36513664349159625,
+        "step_AUROC": 0.8435404838775338,
+        "prefix_AUROC": 0.7538879909791818
+      },
+      "sha": "89bd7eecc3873ef399e8b9f580918fb3a13d85bd73dab88b37f4aff72731cb0c",
+      "valsha": "6e3c159805cd4dc3565e79f9bd86889ff8373680100f59af25e1468eee8cef08",
+      "trained_epochs": 13
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7976356313721513,
+          "mean_AP": 0.47206675452357966,
+          "mean_BCE": 0.36765935069120026,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7517307788667689
+        },
+        "sha": "8699b29c4e5cc04e30bf9bd2ad99e4dffdbb8b94fbd2009255ef90e97242ede2",
+        "valsha": "db0ed3d95be79b06f195338939afbe36c531d30888708abc168741c293eaea2a",
+        "trained_epochs": 13
+      },
+      {
+        "layer": 34,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7987142374283578,
+          "mean_AP": 0.47142271244631134,
+          "mean_BCE": 0.36513664349159625,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7538879909791818
+        },
+        "sha": "89bd7eecc3873ef399e8b9f580918fb3a13d85bd73dab88b37f4aff72731cb0c",
+        "valsha": "6e3c159805cd4dc3565e79f9bd86889ff8373680100f59af25e1468eee8cef08",
+        "trained_epochs": 13
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.8738024261314548,
+        "A_pre": 0.9160354309459432,
+        "A_post": 0.8620106981156535,
+        "r": 0.7817346352670879
+      },
+      "prefix": {
+        "AUROC": 0.782187972452406,
+        "A_pre": 0.9541000789937413,
+        "A_post": 0.6548207266875339,
+        "r": 0.5744202037882102
+      }
+    },
+    "domain": "Science",
+    "layer": 34,
+    "step_layer": 47,
+    "arm": "E1",
+    "n": 32454,
+    "test_sha": "f3e7686279e27a23a7b3c91ac5dd6fb02aa2b10bb839380f67e7a1e68f318fa7",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E2": {
+    "selection": {
+      "layer": 34,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.7968866478225474,
+        "mean_AP": 0.4674530219929895,
+        "mean_BCE": 0.3650465277053355,
+        "step_AUROC": 0.8435404838775338,
+        "prefix_AUROC": 0.750232811767561
+      },
+      "sha": "b9fed17faa334eae09604d31e6c613f041c1435a223c9c249db2e260bcc9f992",
+      "valsha": "f37c4031ac6d132ce532209e33f1877dbf3f3fb6863f361b92706ab712831ea5",
+      "trained_epochs": 13
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7947346228493088,
+          "mean_AP": 0.47323774623080167,
+          "mean_BCE": 0.3680743408928143,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7459287618210838
+        },
+        "sha": "89eed42d01ca42a41960b2c1d3dd4d367b22c8b52a49da119ad26dcc56fcc898",
+        "valsha": "7bc950e412069bb654435e3acd09fafac6ae5fcddb8700d6851f8fc49fc152f7",
+        "trained_epochs": 13
+      },
+      {
+        "layer": 34,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7968866478225474,
+          "mean_AP": 0.4674530219929895,
+          "mean_BCE": 0.3650465277053355,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.750232811767561
+        },
+        "sha": "b9fed17faa334eae09604d31e6c613f041c1435a223c9c249db2e260bcc9f992",
+        "valsha": "f37c4031ac6d132ce532209e33f1877dbf3f3fb6863f361b92706ab712831ea5",
+        "trained_epochs": 13
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.8738024261314548,
+        "A_pre": 0.9160354309459432,
+        "A_post": 0.8620106981156535,
+        "r": 0.7817346352670879
+      },
+      "prefix": {
+        "AUROC": 0.7873744890696203,
+        "A_pre": 0.9569787128897036,
+        "A_post": 0.6617171209373832,
+        "r": 0.5744202037882102
+      }
+    },
+    "domain": "Science",
+    "layer": 34,
+    "step_layer": 47,
+    "arm": "E2",
+    "n": 32454,
+    "test_sha": "074e3dac55b57a4f7e84142d0d4580068c05e4f175d8fed72553fd266cee3f5b",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E3": {
+    "selection": {
+      "layer": 34,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.7969695211789636,
+        "mean_AP": 0.467664424940535,
+        "mean_BCE": 0.3649991340711253,
+        "step_AUROC": 0.8435404838775338,
+        "prefix_AUROC": 0.7503985584803934
+      },
+      "sha": "cefff7f1661edf502a586172b8f3d3a06d3f4af3c961304fbc40ed1efcc6e7f5",
+      "valsha": "f4a0efe2b2df993a428560bcb40ac751145e6b6dcfd5e12f4d8102f02d5462bd",
+      "trained_epochs": 13
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7876300822390703,
+          "mean_AP": 0.4617339994657071,
+          "mean_BCE": 0.3682237522994479,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7317196806006067
+        },
+        "sha": "77d14b36ee9640cac576724fba07e3ad0d3569ff0895daf40a6c356fdab2c727",
+        "valsha": "b3726c2b3a3bffcbe7c1b7ca652efbd426b666174daecd19cdac590cf342b3f2",
+        "trained_epochs": 13
+      },
+      {
+        "layer": 34,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7969695211789636,
+          "mean_AP": 0.467664424940535,
+          "mean_BCE": 0.3649991340711253,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7503985584803934
+        },
+        "sha": "cefff7f1661edf502a586172b8f3d3a06d3f4af3c961304fbc40ed1efcc6e7f5",
+        "valsha": "f4a0efe2b2df993a428560bcb40ac751145e6b6dcfd5e12f4d8102f02d5462bd",
+        "trained_epochs": 13
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.8738024261314548,
+        "A_pre": 0.9160354309459432,
+        "A_post": 0.8620106981156535,
+        "r": 0.7817346352670879
+      },
+      "prefix": {
+        "AUROC": 0.7874206824850938,
+        "A_pre": 0.9570223583062709,
+        "A_post": 0.6617652021291709,
+        "r": 0.5744202037882102
+      }
+    },
+    "domain": "Science",
+    "layer": 34,
+    "step_layer": 47,
+    "arm": "E3",
+    "n": 32454,
+    "test_sha": "ee37e68f008edeced470f3280d270bb38a753f80639cba55e8c6e2269f2bc18e",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E4": {
+    "selection": {
+      "layer": 34,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.7969730457075894,
+        "mean_AP": 0.4676727233596965,
+        "mean_BCE": 0.3650035080373214,
+        "step_AUROC": 0.8435404838775338,
+        "prefix_AUROC": 0.7504056075376451
+      },
+      "sha": "9e6bd4a706d54b5a23d689b0169f93468b1d9e9f2e636c1f70245e52826f0797",
+      "valsha": "47bba5cd3c9f81374b45f70420c69bc1c2e55274cba2a325769df117f07b0989",
+      "trained_epochs": 13
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7824195379315972,
+          "mean_AP": 0.45488524823660825,
+          "mean_BCE": 0.36939483897886405,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7212985919856607
+        },
+        "sha": "faa8853f95a891e7e738ce1d9951faeafd1ed5f099aa16d811d49c1a32cbc5d0",
+        "valsha": "927d0b40164b8b6e3c2a0beba62ae51d105c36a3551f772ecc9f4b22a489a8d1",
+        "trained_epochs": 13
+      },
+      {
+        "layer": 34,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.7969730457075894,
+          "mean_AP": 0.4676727233596965,
+          "mean_BCE": 0.3650035080373214,
+          "step_AUROC": 0.8435404838775338,
+          "prefix_AUROC": 0.7504056075376451
+        },
+        "sha": "9e6bd4a706d54b5a23d689b0169f93468b1d9e9f2e636c1f70245e52826f0797",
+        "valsha": "47bba5cd3c9f81374b45f70420c69bc1c2e55274cba2a325769df117f07b0989",
+        "trained_epochs": 13
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.8738024261314548,
+        "A_pre": 0.9160354309459432,
+        "A_post": 0.8620106981156535,
+        "r": 0.7817346352670879
+      },
+      "prefix": {
+        "AUROC": 0.7874230375478017,
+        "A_pre": 0.9570236078682993,
+        "A_post": 0.6617683762416806,
+        "r": 0.5744202037882102
+      }
+    },
+    "domain": "Science",
+    "layer": 34,
+    "step_layer": 47,
+    "arm": "E4",
+    "n": 32454,
+    "test_sha": "48ee0dce8cbf9e508f6cfe382c59db22a9d1084be5b31a1674e0252b6c641688",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  }
+}
