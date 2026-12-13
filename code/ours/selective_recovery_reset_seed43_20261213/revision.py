@@ -1,0 +1,73 @@
+from pathlib import Path
+import time,os,json,hashlib,sys
+import numpy as np
+root=Path.cwd()
+cfg=json.loads((root/'config.json').read_bytes())
+base=root.parent
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def write(p,o):
+ t=p.with_suffix('.tmp')
+ t.write_text(json.dumps(o,allow_nan=False));t.replace(p)
+def pair(x,y):
+ y=np.sort(y)
+ return np.array([.5*(y.searchsorted(x,'left')+y.searchsorted(x,'right')).sum(),len(x)*len(y)])
+def metrics(q,p,y,c,idx):
+ h=np.concatenate([np.maximum.accumulate(np.r_[False,c[i][:-1]]) for i in idx])
+ u=c&~y&h;r=~c&h
+ total=pair(p[u],p[r]);same=sum(pair(p[i][u[i]],p[i][r[i]]) for i in idx)
+ def auc(v):return 100*v[0]/v[1]
+ def measure(s,t):return [auc(pair(s[t],s[~t&j])) for j in [np.ones(len(y),bool),~h,h]]
+ return measure(q,y)+measure(p,c)+[auc(total-same)]
+def expit(x):return 1/(1+np.exp(-x))
+def logit(x):
+ a=x.clip(1e-6,1-1e-6)
+ return np.log(a/(1-a))
+def predict(q,p,rho,I):
+ h=np.divide(p-q,1-q,out=np.zeros_like(q),where=q<1).clip(0,1)
+ def avg(v):
+  out=np.zeros_like(v)
+  for i in I:
+   a=v[i[0]]
+   for j in i:out[j]=a;a=.85*a+.15*v[j]
+  return out
+ # Use the positive part of correction surprise to turn off historical smoothing.
+ l=logit(p);b=avg(l)
+ old=np.zeros_like(p)
+ for i in I:old[i[1:]]=p[i[:-1]]
+ r=logit(rho);sur=(r-avg(r)).clip(0,3)
+ release=old*(1-q)*sur
+ rise=np.maximum(l-b,0).clip(0,2)
+ smooth=.3*(b-l).clip(-2,2)
+ safe=np.where(smooth>0,smooth*np.exp(-sur),smooth*np.exp(-rise))
+ # Directly discount the conditional old-error probability after a correction.
+ repair=q+(1-q)*expit(logit(h)-.5*release)
+ guarded=np.maximum(q,expit(l+safe))
+ combined=np.maximum(q,expit(l+safe-.4*release))
+ for name,v in [('Guard',guarded),('Repair',repair),('Both',combined)]:
+  yield name,q,v
+def run(d):
+ local=d in ('Math','Multi-hop')
+ f=root/(d+'.npz') if local else base/cfg['base']/d/'CurrentStepFilterWD1e2'/('layer_%02d'%cfg['layers'][d])/'val.npz'
+ pin=cfg['pins'][d]
+ assert sha(f)==pin['val_prediction_sha256']
+ with np.load(f) as z:
+  ids=z['position_id'].astype(str).tolist()
+  y,c=z['y'].astype(bool),z['c'].astype(bool)
+  q=z['probability'][:,0];p=z['probability'][:,:2].sum(1)
+  rho=z['rho'].reshape(-1).astype(float)
+ assert len(set(ids))==len(ids)==len(rho) and np.all(~y|c)
+ names=[a.rsplit(':',1)[0] for a in ids];steps=np.array([int(a.rsplit(':',1)[1]) for a in ids])
+ idx=np.split(np.arange(len(ids)),np.flatnonzero(np.array(names[:-1])!=np.array(names[1:]))+1)
+ assert len(set(names))==len(idx) and all(np.all(np.diff(steps[i])>0) for i in idx)
+ ref=metrics(q,p,y,c,idx)
+ assert max(abs(ref[i]-100*pin['metrics'][k+'_AUROC']) for i,k in [(0,'step'),(3,'prefix')])<.003
+ prev=np.concatenate([np.r_[False,c[i][:-1]] for i in idx]);m=prev&~c
+ def boundary(v):
+  x,n=pair(v[c],v[m]);return float(100*x/n)
+ output=dict(boundary={},domain=d,control=ref,val={},count=len(ids),groups=len(idx),sha=sha(f),test=False)
+ for name,u,v in predict(q.astype(float),p.astype(float),rho,idx):
+  assert np.all(np.isfinite(v)) and (u<=v+1e-7).all()
+  output['boundary'][name]=boundary(v)-boundary(p)
+  output['val'][name]=metrics(u,v,y,c,idx)
+ write(root/(d+'.json'),output)
+run(sys.argv[1])

@@ -1,0 +1,25 @@
+{
+  "domains": [
+    "Math",
+    "Science",
+    "Logic",
+    "Multi-hop",
+    "Factuality"
+  ],
+  "arms": [
+    "Guard",
+    "Repair",
+    "Both"
+  ],
+  "stage": "exploratory VAL only",
+  "test": false,
+  "order": [
+    "step",
+    "step_pre",
+    "step_post",
+    "prefix",
+    "prefix_pre",
+    "prefix_post",
+    "cross_ur"
+  ]
+}
