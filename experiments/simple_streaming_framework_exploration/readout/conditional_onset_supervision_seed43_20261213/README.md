@@ -16,24 +16,24 @@ Can the correction head infer which positive segment is still active? Given unre
 | Training | Separate domains. Sum positive losses over all batch positions and divide by batch length. Add to marginal BCE. Full trajectories to 256 positions. Split 43, seed 42. Adam 0.001, WD 0.01 |
 | Epoch | Joint VAL AUROC, then AP and lower BCE. Patience 10, maximum 100 epochs |
 | Decision | VAL screen only. Require Prefix gains of 2 pp overall and 2.5 pp post, pre loss at most 0.5 pp vs WD before promotion |
-| Status | 1 domains verified, VAL only |
+| Status | 2 domains verified, VAL only |
 
 ## Step VAL AUROC (%)
 
 | Arm | Logic | Fact |
 |---|---:|---:|
-| WD |  | 90.108 |
-| H3 |  | 90.108 |
-| O1 |  | 90.108 |
-| O2 |  | 90.108 |
-| O3 |  | 90.108 |
+| WD | 94.423 | 90.108 |
+| H3 | 94.423 | 90.108 |
+| O1 | 94.423 | 90.108 |
+| O2 | 94.423 | 90.108 |
+| O3 | 94.423 | 90.108 |
 
 ## Prefix VAL AUROC (%)
 
 | Arm | Logic | Fact |
 |---|---:|---:|
-| WD |  | 88.909 |
-| H3 |  | 89.477 |
-| O1 |  | 89.239 |
-| O2 |  | 89.315 |
-| O3 |  | 89.395 |
+| WD | 86.702 | 88.909 |
+| H3 | 86.135 | 89.477 |
+| O1 | 85.878 | 89.239 |
+| O2 | 85.860 | 89.315 |
+| O3 | 85.902 | 89.395 |
