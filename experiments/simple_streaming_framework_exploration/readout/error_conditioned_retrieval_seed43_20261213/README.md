@@ -18,7 +18,7 @@ Test whether reading current tokens with unresolved and recovered memories impro
 | Memory | Shared 32-D projection per fit. Unit keys. Temperature 0.2, write gain 1. Zero relation weights |
 | Selection | Up to 100 epochs, patience 10. Joint VAL mean AUROC, AP, lower BCE |
 | Evaluation | Frozen TEST once per arm. Check saved predictions and IDs. Extra replay waived |
-| Status | 4/12 verified |
+| Status | 8/12 verified |
 
 WD is the historical current-step filter at weight decay 0.01. E1¨CE4 use its VAL-selected depth and fit from scratch. Only the event heads read memory. TEST is descriptive across variants.
 
@@ -26,18 +26,18 @@ WD is the historical current-step filter at weight decay 0.01. E1¨CE4 use its VA
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD |  | 90.126 |  |
-| E1 |  | 90.126 |  |
-| E2 |  | 90.126 |  |
-| E3 |  | 90.126 |  |
-| E4 |  | 90.126 |  |
+| WD | 91.404 | 90.126 |  |
+| E1 | 91.404 | 90.126 |  |
+| E2 | 91.404 | 90.126 |  |
+| E3 | 91.404 | 90.126 |  |
+| E4 | 91.404 | 90.126 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD |  | 90.588 |  |
-| E1 |  | 90.589 |  |
-| E2 |  | 90.585 |  |
-| E3 |  | 90.586 |  |
-| E4 |  | 90.601 |  |
+| WD | 86.191 | 90.588 |  |
+| E1 | 85.981 | 90.589 |  |
+| E2 | 85.973 | 90.585 |  |
+| E3 | 86.003 | 90.586 |  |
+| E4 | 85.991 | 90.601 |  |
