@@ -1,0 +1,26 @@
+{
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "arms": [
+    "Step01",
+    "Prefix01",
+    "Both01",
+    "Step10",
+    "Prefix10",
+    "Both10"
+  ],
+  "stage": "exploratory TRAIN OOF only",
+  "test": false,
+  "order": [
+    "step",
+    "step_pre",
+    "step_post",
+    "prefix",
+    "prefix_pre",
+    "prefix_post",
+    "cross_ur"
+  ]
+}
