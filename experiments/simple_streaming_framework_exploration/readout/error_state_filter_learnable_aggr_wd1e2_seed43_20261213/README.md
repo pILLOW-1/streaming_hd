@@ -16,18 +16,18 @@ Test whether learning which tokens within each retained step matter improves new
 | Selection | 64 layers per domain, up to 100 epochs, patience 10. Joint VAL mean AUROC, then mean AP, then lower marginal BCE |
 | Evaluation | One frozen TEST per domain after all candidates. Original IDs and saved prediction metrics verified |
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---|---|---|---|---|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
-| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 88.69 |
+| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 86.04 | 91.98 |  | 88.69 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---|---|---|---|---|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
-| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 89.23 |
+| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.34 | 86.05 |  | 89.23 |

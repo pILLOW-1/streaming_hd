@@ -93,7 +93,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_temporal_kernel_train_seed43_20261213 | Temporal kernel and weighting | Qwen Logic Fact Science | TRAIN audit only, no VAL or TEST | [Results](error_state_filter_temporal_kernel_train_seed43_20261213/result/RESULTS.md) |
 | error_state_filter_prefix_pair_sources_seed43_20261213 | Prefix pair sources | Qwen Logic Fact Science | TRAIN audit only | [Results](error_state_filter_prefix_pair_sources_seed43_20261213/result/RESULTS.md) |
 | error_state_filter_cross_pair_refit_train_seed43_20261213 | Cross-trajectory refit | Qwen Logic Fact Science | TRAIN audit only, no VAL or TEST | [Results](error_state_filter_cross_pair_refit_train_seed43_20261213/result/RESULTS.md) |
-| error_state_filter_learnable_aggr_wd1e2_seed43_20261213 | Learnable within-step token pool (WD 0.01) with three current-step event heads | Qwen Logic, Fact, Science | 1/3 independently accepted | [Results](error_state_filter_learnable_aggr_wd1e2_seed43_20261213/result/RESULTS.md) |
+| error_state_filter_learnable_aggr_wd1e2_seed43_20261213 | Learnable within-step token pool (WD 0.01) with three current-step event heads | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_learnable_aggr_wd1e2_seed43_20261213/result/RESULTS.md) |
 
 ## Step TEST AUROC (%)
 
@@ -153,7 +153,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (recent evidence; VAL-selected half-life; WD 1e-2) |  | 87.38 | 91.40 |  | 90.13 |
 | Error-state filter (associative Delta memory, frozen current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.34 | 91.41 |  | 90.14 |
 | Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | **87.39** | 91.32 |  | 90.10 |
-| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 88.69 |
+| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 86.04 | 91.98 |  | 88.69 |
 
 ## Prefix TEST AUROC (%)
 
@@ -213,7 +213,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (recent evidence; VAL-selected half-life; WD 1e-2) |  | 77.28 | 86.11 |  | 90.20 |
 | Error-state filter (associative Delta memory, frozen current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 78.29 | 86.21 |  | 90.62 |
 | Error-state filter (joint associative Delta memory; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.71 | 86.32 |  | 90.55 |
-| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 89.23 |
+| Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.34 | 86.05 |  | 89.23 |
 
 Structural controls are maintained in [structure/](../structure/README.md). Best baseline includes Streaming. Missing cells remain empty; no additional domains are authorized by this record.
 
