@@ -1,0 +1,142 @@
+{
+  "E1": {
+    "selection": {
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.8950863014621132,
+        "mean_AP": 0.6715579750884082,
+        "mean_BCE": 0.30694584235002864,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8890921635910086
+      },
+      "sha": "e11f5e4abb92adab132f96b07178028b425340b836db5c97713410c13ff997b2",
+      "valsha": "6550a506c5528376b91076268b901cc6610bf39b3b9f9056219ae8bf4ca77af1",
+      "trained_epochs": 18
+    },
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.9058915838820587,
+        "A_pre": 0.9505407516760185,
+        "A_post": 0.7263171937034338,
+        "r": 0.19912790697674418
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "arm": "E1",
+    "n": 3897,
+    "test_sha": "ed0a0896281d18b225e1ce06bc452194ad765e6e97f03dd35f752601f2502dd9",
+    "extra_model_replay": "waived"
+  },
+  "E2": {
+    "selection": {
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.8950846861358981,
+        "mean_AP": 0.6715619009189131,
+        "mean_BCE": 0.3069529220446706,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8890889329385785
+      },
+      "sha": "a5377c87a50bc0a8d5a36fa40b0dfc720ddb4e3922da4404f3794a4a97d4982b",
+      "valsha": "e7c57c6ced290092e966b1bc2effcfdf5d784047efb5fdab6a30f57c333f1464",
+      "trained_epochs": 18
+    },
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.9058488964166846,
+        "A_pre": 0.9505216094396309,
+        "A_post": 0.7261798097331564,
+        "r": 0.19912790697674418
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "arm": "E2",
+    "n": 3897,
+    "test_sha": "8f45a7474b196953994faebed74e53f4b0d8f7bbc468453abc740027db7985cb",
+    "extra_model_replay": "waived"
+  },
+  "E3": {
+    "selection": {
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.895094147332301,
+        "mean_AP": 0.6715768097873248,
+        "mean_BCE": 0.3069351042198822,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8891078553313841
+      },
+      "sha": "c0fa11ca58ac77c37304ed6ae832748e358d54faf17ccb49683ec11787312261",
+      "valsha": "ce8eb904dca13939b7edef96f6c5c1791d94d7cd08db62a3a7d22449659ddc1b",
+      "trained_epochs": 18
+    },
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.905861319394224,
+        "A_pre": 0.9504955363935168,
+        "A_post": 0.7263470597839289,
+        "r": 0.19912790697674418
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "arm": "E3",
+    "n": 3897,
+    "test_sha": "adfa8b630cfdc6f4c24b300f57647420a827e3878905d72d7ea4d5cc6b34ffe4",
+    "extra_model_replay": "waived"
+  },
+  "E4": {
+    "selection": {
+      "epoch": 8,
+      "metrics": {
+        "mean_AUROC": 0.8951039546700357,
+        "mean_AP": 0.6714993310813486,
+        "mean_BCE": 0.3069856321863424,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8891274700068537
+      },
+      "sha": "93516b79db1507a37e752f8896bbbabf8e86a21ba95045187c487412e877c4bd",
+      "valsha": "c0593be9cf569d503f5a5eba9e355737ea0a18f24cb0ecb1b531243e8032299f",
+      "trained_epochs": 18
+    },
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.9060101308060239,
+        "A_pre": 0.9507004903382862,
+        "A_post": 0.7262700716653194,
+        "r": 0.19912790697674418
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "arm": "E4",
+    "n": 3897,
+    "test_sha": "aa23872bb011ea8b7f4bb74ba3f415f783d07e6d5ffc1212817f3d5ab29ceded",
+    "extra_model_replay": "waived"
+  }
+}
