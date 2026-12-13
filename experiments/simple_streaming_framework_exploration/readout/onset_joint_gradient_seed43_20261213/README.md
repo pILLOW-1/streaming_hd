@@ -23,4 +23,4 @@ All three heads start from scratch. The two extra event projections start at zer
 
 Seven initial workers exceeded device memory during loading or preparation. Resume and chain workers keep features in host memory and transfer the active batch. The same CUDA history arithmetic, optimizer and selection protocol apply. The remote driver ran as driver2.py.
 
-Verified domains include Factuality. See [results](result/RESULTS.md).
+Verified domains include Logic, Factuality. See [results](result/RESULTS.md).
