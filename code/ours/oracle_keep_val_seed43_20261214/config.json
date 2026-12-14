@@ -1,0 +1,43 @@
+{
+  "identity": "oracle_keep_val_seed43_20261214",
+  "base": "error_state_filter_shared_update_gate_wd1e2_seed43_20261214",
+  "layers": {
+    "Logic": 48,
+    "Factuality": 47,
+    "Science": 35
+  },
+  "pins": {
+    "Logic": {
+      "metrics": {
+        "mean_AUROC": 0.9063595249352623,
+        "mean_AP": 0.3833372845252274,
+        "mean_BCE": 0.15512715597481744,
+        "step_AUROC": 0.9437531814299396,
+        "prefix_AUROC": 0.868965868440585
+      },
+      "val_prediction_sha256": "0f554853bcea3fadf3fd9ee825d897cad714bf8301741eeb93eebb459a7c2fd8"
+    },
+    "Factuality": {
+      "metrics": {
+        "mean_AUROC": 0.8971628131528472,
+        "mean_AP": 0.6735136904670032,
+        "mean_BCE": 0.3077616361767236,
+        "step_AUROC": 0.9014865981782497,
+        "prefix_AUROC": 0.8928390281274446
+      },
+      "val_prediction_sha256": "bae4bab3113d57c3d2b8ab34bc51a1ad95b55e0d7cb263f024f253a311d96965"
+    },
+    "Science": {
+      "metrics": {
+        "mean_AUROC": 0.7956052097450461,
+        "mean_AP": 0.46968610227687824,
+        "mean_BCE": 0.36210462709239033,
+        "step_AUROC": 0.8347147762395213,
+        "prefix_AUROC": 0.756495643250571
+      },
+      "val_prediction_sha256": "36a376847456cb48b0f6bd989e69dc34920808cb266b3bd7e7c6de7503f3ba2b"
+    }
+  },
+  "history": "Retained steps only, VAL. Labels used exclusively for offline oracle diagnostics.",
+  "test": false
+}
