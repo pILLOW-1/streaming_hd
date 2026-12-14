@@ -41,18 +41,18 @@ Gradients propagate through the two states across retained steps. The Step BCE t
 
 Independent replay waived by user. Verify saved scores and IDs.
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.13 | 87.38 |
-| Error-state filter (adjacent-step concat; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.17 |  |
+| Error-state filter (adjacent-step concat; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.17 | 85.99 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.19 | 90.59 | 77.53 |
-| Error-state filter (adjacent-step concat; stop-gradient; trajectory batch; weight decay 1e-2) | 85.92 | 90.33 |  |
+| Error-state filter (adjacent-step concat; stop-gradient; trajectory batch; weight decay 1e-2) | 85.92 | 90.33 | 77.98 |
