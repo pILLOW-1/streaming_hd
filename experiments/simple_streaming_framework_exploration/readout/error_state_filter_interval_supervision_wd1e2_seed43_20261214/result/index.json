@@ -1,11 +1,13 @@
 {
   "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
   "completed": [
-    "Factuality.Interval"
+    "Factuality.Interval",
+    "Logic.Interval"
   ],
   "expected_cells": 3,
   "receipt_paths": {
-    "Factuality": "result/Factuality.Interval.json"
+    "Factuality": "result/Factuality.Interval.json",
+    "Logic": "result/Logic.Interval.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }

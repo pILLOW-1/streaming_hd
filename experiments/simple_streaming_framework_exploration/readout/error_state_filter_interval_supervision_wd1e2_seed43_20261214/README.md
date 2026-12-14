@@ -21,18 +21,18 @@ For every retained start i at or after the first positive Prefix, select the obs
 | Selection | Separate joint VAL mean AUROC, mean AP, lower marginal BCE per domain and arm |
 | Evaluation | One frozen TEST per detector. Verify saved scores, original IDs and coverage. Additional replay waived by user |
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.13 | 87.38 |
-| Error-state filter (current-step interval supervision; stop-gradient; trajectory batch; weight decay 1e-2) |  | 90.13 |  |
+| Error-state filter (current-step interval supervision; stop-gradient; trajectory batch; weight decay 1e-2) | 91.60 | 90.13 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.19 | 90.59 | 77.53 |
-| Error-state filter (current-step interval supervision; stop-gradient; trajectory batch; weight decay 1e-2) |  | 90.55 |  |
+| Error-state filter (current-step interval supervision; stop-gradient; trajectory batch; weight decay 1e-2) | 86.62 | 90.55 |  |
