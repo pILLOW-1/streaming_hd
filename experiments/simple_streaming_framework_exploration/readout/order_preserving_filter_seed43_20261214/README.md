@@ -19,4 +19,4 @@ Both g and s are sigmoid linear heads on the same fixed exponential step pool. E
 
 Rank by VAL mean AUROC, mean AP, lower BCE and lowest layer. One frozen TEST per domain. Additional inference waived by user. Report overall, pre and post alongside archived WD 0.01.
 
-Verified domains include Factuality. See [results](result/RESULTS.md).
+Verified domains include Logic, Factuality, Science. See [results](result/RESULTS.md).
