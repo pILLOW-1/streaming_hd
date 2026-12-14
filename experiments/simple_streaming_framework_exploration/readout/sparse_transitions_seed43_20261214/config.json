@@ -1,0 +1,55 @@
+{
+  "identity": "sparse_transitions_seed43_20261214",
+  "base": "error_state_filter_current_step_wd1e2_seed43_20261209",
+  "layers": {
+    "Logic": 48,
+    "Factuality": 47,
+    "Science": 47
+  },
+  "pins": {
+    "Logic": {
+      "val_prediction_sha256": "3b5f98a53401ca1677813a3ea73b31b3d1376f11a8e5b8759b3318cffe595734",
+      "metrics": {
+        "mean_AUROC": 0.9056254715490115,
+        "mean_AP": 0.3570420052719553,
+        "mean_BCE": 0.14714412937355903,
+        "step_AUROC": 0.9442294253151233,
+        "prefix_AUROC": 0.8670215177828996
+      }
+    },
+    "Factuality": {
+      "val_prediction_sha256": "57d8150c99433d724ebc4477e6a1d50c23a96a6b2c83cfb5e3fd65591613c566",
+      "metrics": {
+        "mean_AUROC": 0.8950852630381178,
+        "mean_AP": 0.6715759368014349,
+        "mean_BCE": 0.3069441639671091,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8890900867430177
+      }
+    },
+    "Science": {
+      "val_prediction_sha256": "b9b466b6a014d9b83270a4e395e2c7f6bf5d784417a4abcc57459dfd64b9cc45",
+      "metrics": {
+        "mean_AUROC": 0.7920155557404218,
+        "mean_AP": 0.4683092552814351,
+        "mean_BCE": 0.36973158120595206,
+        "step_AUROC": 0.8435404838775338,
+        "prefix_AUROC": 0.7404906276033099
+      }
+    }
+  },
+  "history": "retained_original_step_ids only. Labels are targets only.",
+  "test": false,
+  "grid": [
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "folds": 3,
+  "selection": "Max Prefix AUROC on other VAL trajectories. First maximum in ascending grid.",
+  "eta_floor": 1e-05
+}
