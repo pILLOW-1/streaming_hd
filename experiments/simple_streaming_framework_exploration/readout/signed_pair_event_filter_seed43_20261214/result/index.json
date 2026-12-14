@@ -1,0 +1,186 @@
+{
+  "scope": "VAL only",
+  "staged": {
+    "hsr.py": "6ca6f98db92ffdc2ee85090a240964caad27b152255d0713e0812f6a7d566ee4",
+    "config.json": "00bffa7b158c7831a00d9971949be6c9c9b8e37ffd190b0d82b6d52a1db1c2dc"
+  },
+  "domains": {
+    "Logic": {
+      "domain": "Logic",
+      "layer": 48,
+      "val": 10647,
+      "events": [
+        1151,
+        1275
+      ],
+      "step": 94.42294,
+      "err": 4.424079323370189e-10,
+      "missing": 200,
+      "results": {
+        "WD": {
+          "overall": 86.70215,
+          "pre": 91.16597,
+          "post": 59.51313,
+          "repair": 44.16104,
+          "reentry": 59.27502
+        },
+        "difference": {
+          "overall": 86.66639,
+          "pre": 91.13412,
+          "post": 59.45359,
+          "repair": 44.904,
+          "reentry": 60.05954
+        },
+        "signed": {
+          "overall": 86.68015,
+          "pre": 91.14748,
+          "post": 59.46973,
+          "repair": 44.83003,
+          "reentry": 60.32244
+        },
+        "reverse": {
+          "overall": 86.64108,
+          "pre": 91.10222,
+          "post": 59.46837,
+          "repair": 43.61009,
+          "reentry": 58.13388
+        },
+        "repair_only": {
+          "overall": 86.63925,
+          "pre": 91.11194,
+          "post": 59.39615,
+          "repair": 44.83003,
+          "reentry": 59.27502
+        }
+      },
+      "evidence": {
+        "difference": {
+          "repair": 54.37043,
+          "reentry": 54.45216
+        },
+        "signed": {
+          "repair": 53.6683,
+          "reentry": 55.78486
+        }
+      }
+    },
+    "Factuality": {
+      "domain": "Factuality",
+      "layer": 47,
+      "val": 4167,
+      "events": [
+        1672,
+        330
+      ],
+      "step": 90.10804,
+      "err": 4.7558833538019485e-08,
+      "missing": 203,
+      "results": {
+        "WD": {
+          "overall": 88.90901,
+          "pre": 93.69466,
+          "post": 66.79086,
+          "repair": 61.60518,
+          "reentry": 49.21527
+        },
+        "difference": {
+          "overall": 88.89839,
+          "pre": 93.62878,
+          "post": 67.03566,
+          "repair": 61.80824,
+          "reentry": 49.06395
+        },
+        "signed": {
+          "overall": 88.78047,
+          "pre": 93.65399,
+          "post": 66.25625,
+          "repair": 61.35419,
+          "reentry": 49.86381
+        },
+        "reverse": {
+          "overall": 89.07601,
+          "pre": 93.70196,
+          "post": 67.69597,
+          "repair": 61.29869,
+          "reentry": 48.78291
+        },
+        "repair_only": {
+          "overall": 88.79914,
+          "pre": 93.66957,
+          "post": 66.2892,
+          "repair": 61.35419,
+          "reentry": 49.21527
+        }
+      },
+      "evidence": {
+        "difference": {
+          "repair": 53.84289,
+          "reentry": 48.96018
+        },
+        "signed": {
+          "repair": 53.00961,
+          "reentry": 53.89338
+        }
+      }
+    },
+    "Science": {
+      "domain": "Science",
+      "layer": 47,
+      "val": 39445,
+      "events": [
+        19049,
+        12054
+      ],
+      "step": 84.35405,
+      "err": 2.4926578634509866e-08,
+      "missing": 218,
+      "results": {
+        "WD": {
+          "overall": 74.04906,
+          "pre": 92.53312,
+          "post": 64.27875,
+          "repair": 57.8533,
+          "reentry": 57.88184
+        },
+        "difference": {
+          "overall": 73.98725,
+          "pre": 92.49781,
+          "post": 64.20294,
+          "repair": 57.84673,
+          "reentry": 57.87803
+        },
+        "signed": {
+          "overall": 74.04873,
+          "pre": 92.52532,
+          "post": 64.28237,
+          "repair": 57.94743,
+          "reentry": 57.89748
+        },
+        "reverse": {
+          "overall": 73.99154,
+          "pre": 92.49921,
+          "post": 64.20875,
+          "repair": 57.73668,
+          "reentry": 57.83
+        },
+        "repair_only": {
+          "overall": 74.04564,
+          "pre": 92.52309,
+          "post": 64.27882,
+          "repair": 57.94743,
+          "reentry": 57.88184
+        }
+      },
+      "evidence": {
+        "difference": {
+          "repair": 50.15947,
+          "reentry": 51.06097
+        },
+        "signed": {
+          "repair": 51.84963,
+          "reentry": 52.23333
+        }
+      }
+    }
+  }
+}
