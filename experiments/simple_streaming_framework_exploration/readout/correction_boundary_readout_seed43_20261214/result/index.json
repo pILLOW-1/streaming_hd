@@ -1,0 +1,148 @@
+{
+  "scope": "VAL diagnostic only",
+  "domains": {
+    "Logic": {
+      "domain": "Logic",
+      "layer": 47,
+      "train": 3479,
+      "val": 1151,
+      "positive": 286,
+      "results": {
+        "control": {
+          "auc": 54.4763,
+          "within": 52.8942,
+          "age": 49.9571,
+          "matched": 47.9167
+        },
+        "matched_current": {
+          "auc": 54.117,
+          "within": 52.6316,
+          "age": 52.336,
+          "matched": 47.9167
+        },
+        "matched_open": {
+          "auc": 51.8889,
+          "within": 50.279,
+          "age": 48.8012,
+          "matched": 46.131
+        },
+        "matched_change": {
+          "auc": 50.5873,
+          "within": 49.3927,
+          "age": 45.0837,
+          "matched": 43.9484
+        },
+        "return_only": {
+          "auc": 53.72,
+          "within": 46.9964,
+          "age": 51.5828,
+          "matched": 52.8274
+        },
+        "return_joint": {
+          "auc": 52.2337,
+          "within": 48.8456,
+          "age": 46.5416,
+          "matched": 47.8671
+        }
+      },
+      "sha256": "8ff9cdabab370c0f2d18b348ba4ecaabcb03d68737eed2511aa05e378beaf1d7"
+    },
+    "Factuality": {
+      "domain": "Factuality",
+      "layer": 47,
+      "train": 5099,
+      "val": 1672,
+      "positive": 157,
+      "results": {
+        "control": {
+          "auc": 58.2939,
+          "within": 61.6253,
+          "age": 48.435,
+          "matched": 52.549
+        },
+        "matched_current": {
+          "auc": 51.1101,
+          "within": 52.7088,
+          "age": 59.0895,
+          "matched": 57.451
+        },
+        "matched_open": {
+          "auc": 51.0584,
+          "within": 51.2415,
+          "age": 61.6693,
+          "matched": 57.9412
+        },
+        "matched_change": {
+          "auc": 50.0019,
+          "within": 39.1648,
+          "age": 54.2776,
+          "matched": 49.1176
+        },
+        "return_only": {
+          "auc": 48.8293,
+          "within": 52.2573,
+          "age": 50.9074,
+          "matched": 52.0098
+        },
+        "return_joint": {
+          "auc": 49.9233,
+          "within": 42.5508,
+          "age": 54.5242,
+          "matched": 50.2941
+        }
+      },
+      "sha256": "a5fe191ba66317b22af46fdc83e09266bd9e44cb7f2ea2e86d1af64e4e8f7da6"
+    },
+    "Science": {
+      "domain": "Science",
+      "layer": 34,
+      "train": 62560,
+      "val": 19049,
+      "positive": 2897,
+      "results": {
+        "control": {
+          "auc": 61.2306,
+          "within": 51.8925,
+          "age": 56.549,
+          "matched": 54.7544
+        },
+        "matched_current": {
+          "auc": 57.4749,
+          "within": 50.8442,
+          "age": 60.6451,
+          "matched": 57.2322
+        },
+        "matched_open": {
+          "auc": 56.483,
+          "within": 51.2675,
+          "age": 60.4415,
+          "matched": 57.27
+        },
+        "matched_change": {
+          "auc": 52.719,
+          "within": 50.1448,
+          "age": 54.7707,
+          "matched": 53.0276
+        },
+        "return_only": {
+          "auc": 49.8877,
+          "within": 49.5722,
+          "age": 51.1181,
+          "matched": 50.6685
+        },
+        "return_joint": {
+          "auc": 52.3776,
+          "within": 49.9139,
+          "age": 54.4245,
+          "matched": 53.0327
+        }
+      },
+      "sha256": "e2cbb722c03ec496b6d1140001fc73f05324b8569aa4aedb2df57c352351a3fa"
+    }
+  },
+  "code": {
+    "hsr.py": "5af05d3d13845e3849fd27d480a2a15163baf7861c008439f8398f9f958d83ce",
+    "config.json": "769b30d7483f2938e0382aed1ae0841a46be9efe089ffad9f283200b7f711a26",
+    "science_resume": "3e34973fe6f3153b62ef84adc79118cba3a0ed63ef07360e8ed3f01cce347586"
+  }
+}
