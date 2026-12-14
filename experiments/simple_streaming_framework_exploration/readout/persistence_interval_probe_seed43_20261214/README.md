@@ -23,4 +23,6 @@ Can changes within an interval identify whether its initial Prefix state survive
 
 TRAIN pools unresolved and recovered starts. VAL separates these groups. Matched AUROC counts only positive-negative pairs with equal lag and equal floor-log2 bins of start position, prior Prefix-positive count plus one and prior Step-positive count plus one. Ties count half. Empty cells have no comparable pairs. Overlapping windows are dependent.
 
-Status Logic, Factuality verified on VAL. 2/3 domains. [Results](result/RESULTS.md)
+Science uses science.py to materialize one representation at a time after the original implementation exhausted memory before fitting. Logic and Fact use train.py. Each lag has a separate probe per representation. U and R are pooled for fitting. VAL strata use ground truth solely for analysis. No inference on TEST.
+
+Status Logic, Factuality, Science verified on VAL. 3/3 domains. [Results](result/RESULTS.md)
