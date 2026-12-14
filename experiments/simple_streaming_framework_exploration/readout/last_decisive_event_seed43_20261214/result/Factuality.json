@@ -1,0 +1,290 @@
+{
+  "E1": {
+    "val": {
+      "step": {
+        "AUROC": 0.9010804393332178,
+        "A_pre": 0.9348336924218795,
+        "A_post": 0.8708340177342874,
+        "r": 0.5273972602739726
+      },
+      "prefix": {
+        "AUROC": 0.877238669063503,
+        "A_pre": 0.9267544814980317,
+        "A_post": 0.6483883856873393,
+        "r": 0.17788018433179723,
+        "new": 0.6664245911484156,
+        "carry": 0.6442731137155931
+      }
+    },
+    "selection": {
+      "layer": 47,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.8891595541983603,
+        "mean_AP": 0.6614873345178498,
+        "mean_BCE": 0.3226134248272816,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.877238669063503
+      },
+      "sha": "298f9b8482879eb2d3f42bb6bc8b734aba90fb45c078702ba904dafef182ba3d",
+      "valsha": "b6cee8b3634da2b38e7aadf0d2477a187ca3a1f119bddde0d7d6864c0498eb96",
+      "trained_epochs": 13
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.8891595541983603,
+          "mean_AP": 0.6614873345178498,
+          "mean_BCE": 0.3226134248272816,
+          "step_AUROC": 0.9010804393332178,
+          "prefix_AUROC": 0.877238669063503
+        },
+        "sha": "298f9b8482879eb2d3f42bb6bc8b734aba90fb45c078702ba904dafef182ba3d",
+        "valsha": "b6cee8b3634da2b38e7aadf0d2477a187ca3a1f119bddde0d7d6864c0498eb96",
+        "trained_epochs": 13
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.8950443421002552,
+        "A_pre": 0.9391804944571674,
+        "A_post": 0.7175332475844978,
+        "r": 0.19912790697674418,
+        "new": 0.7114078196140782,
+        "carry": 0.719264999089081
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "step_layer": 47,
+    "arm": "E1",
+    "n": 3897,
+    "test_sha": "4f3edacac26e8e740ebb05eb48710840cbf7000ff1e4a6cd8764b4532a4cf4d9",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E2": {
+    "val": {
+      "step": {
+        "AUROC": 0.9010804393332178,
+        "A_pre": 0.9348336924218795,
+        "A_post": 0.8708340177342874,
+        "r": 0.5273972602739726
+      },
+      "prefix": {
+        "AUROC": 0.8786862321131467,
+        "A_pre": 0.9307658236233274,
+        "A_post": 0.6379867729054722,
+        "r": 0.17788018433179723,
+        "new": 0.6835816935044621,
+        "carry": 0.6275835038143127
+      }
+    },
+    "selection": {
+      "layer": 47,
+      "epoch": 3,
+      "metrics": {
+        "mean_AUROC": 0.8898833357231822,
+        "mean_AP": 0.6577511907104889,
+        "mean_BCE": 0.316043492417092,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8786862321131467
+      },
+      "sha": "bfdca70073e36369219d84210f302656969dc514a60ed48a58ab88400d067aec",
+      "valsha": "4da6ee5d84626142afdfd74adcd1d86dfee7e86476b5d14e121ecc2634ec7bc6",
+      "trained_epochs": 13
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 3,
+        "metrics": {
+          "mean_AUROC": 0.8898833357231822,
+          "mean_AP": 0.6577511907104889,
+          "mean_BCE": 0.316043492417092,
+          "step_AUROC": 0.9010804393332178,
+          "prefix_AUROC": 0.8786862321131467
+        },
+        "sha": "bfdca70073e36369219d84210f302656969dc514a60ed48a58ab88400d067aec",
+        "valsha": "4da6ee5d84626142afdfd74adcd1d86dfee7e86476b5d14e121ecc2634ec7bc6",
+        "trained_epochs": 13
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.8976632114929988,
+        "A_pre": 0.9396996451095381,
+        "A_post": 0.7285969711812234,
+        "r": 0.19912790697674418,
+        "new": 0.744591794945918,
+        "carry": 0.7240749916144379
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "step_layer": 47,
+    "arm": "E2",
+    "n": 3897,
+    "test_sha": "08c0ae7b63d5299113b86f98056b3f20a6e0885a64fd92a14b5d7a209aff320c",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E3": {
+    "val": {
+      "step": {
+        "AUROC": 0.9010804393332178,
+        "A_pre": 0.9348336924218795,
+        "A_post": 0.8708340177342874,
+        "r": 0.5273972602739726
+      },
+      "prefix": {
+        "AUROC": 0.8773180508089322,
+        "A_pre": 0.9263893036864714,
+        "A_post": 0.6505224157479743,
+        "r": 0.17788018433179723,
+        "new": 0.6781210284485287,
+        "carry": 0.6442253153101479
+      }
+    },
+    "selection": {
+      "layer": 47,
+      "epoch": 7,
+      "metrics": {
+        "mean_AUROC": 0.8891992450710751,
+        "mean_AP": 0.655880367158846,
+        "mean_BCE": 0.3249034868690353,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8773180508089322
+      },
+      "sha": "a606c048c5ecb71c02e1b7fd14e13646077317d87ee061a86d89eb878224f8a8",
+      "valsha": "97ef9c674a3685a965e0cd29c053bf7c2e32b44622bc5b5fd1da5c5053168adc",
+      "trained_epochs": 17
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 7,
+        "metrics": {
+          "mean_AUROC": 0.8891992450710751,
+          "mean_AP": 0.655880367158846,
+          "mean_BCE": 0.3249034868690353,
+          "step_AUROC": 0.9010804393332178,
+          "prefix_AUROC": 0.8773180508089322
+        },
+        "sha": "a606c048c5ecb71c02e1b7fd14e13646077317d87ee061a86d89eb878224f8a8",
+        "valsha": "97ef9c674a3685a965e0cd29c053bf7c2e32b44622bc5b5fd1da5c5053168adc",
+        "trained_epochs": 17
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.8975323737508301,
+        "A_pre": 0.9409501612073338,
+        "A_post": 0.722910469454964,
+        "r": 0.19912790697674418,
+        "new": 0.7332755173327552,
+        "carry": 0.7199801130220544
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "step_layer": 47,
+    "arm": "E3",
+    "n": 3897,
+    "test_sha": "2cd2e2614997cefeac8b5ed9167303ec8f7a5dc606f7fdf38da9f853b1e162aa",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E4": {
+    "val": {
+      "step": {
+        "AUROC": 0.9010804393332178,
+        "A_pre": 0.9348336924218795,
+        "A_post": 0.8708340177342874,
+        "r": 0.5273972602739726
+      },
+      "prefix": {
+        "AUROC": 0.8712776538079008,
+        "A_pre": 0.9170678663735513,
+        "A_post": 0.6596462050588836,
+        "r": 0.17788018433179723,
+        "new": 0.6773808359984916,
+        "carry": 0.6555997425259226
+      }
+    },
+    "selection": {
+      "layer": 47,
+      "epoch": 10,
+      "metrics": {
+        "mean_AUROC": 0.8861790465705592,
+        "mean_AP": 0.6583914919641951,
+        "mean_BCE": 0.3520695476803145,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8712776538079008
+      },
+      "sha": "05debff369759f082cb7dbb0d59a9559ee4eeaa2c34a9377855f2b42927f774b",
+      "valsha": "0f0fb80ef4255e221bb5ce1d32919322b3316c86a57d0b8df683243f7764e6a5",
+      "trained_epochs": 20
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 10,
+        "metrics": {
+          "mean_AUROC": 0.8861790465705592,
+          "mean_AP": 0.6583914919641951,
+          "mean_BCE": 0.3520695476803145,
+          "step_AUROC": 0.9010804393332178,
+          "prefix_AUROC": 0.8712776538079008
+        },
+        "sha": "05debff369759f082cb7dbb0d59a9559ee4eeaa2c34a9377855f2b42927f774b",
+        "valsha": "0f0fb80ef4255e221bb5ce1d32919322b3316c86a57d0b8df683243f7764e6a5",
+        "trained_epochs": 20
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.8925190415170622,
+        "A_pre": 0.9389692697797882,
+        "A_post": 0.7057009701830326,
+        "r": 0.19912790697674418,
+        "new": 0.7062525595625255,
+        "carry": 0.7055450274893201
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "step_layer": 47,
+    "arm": "E4",
+    "n": 3897,
+    "test_sha": "7172ecb421a06c1e75ecc0d11899b553b459ed1ca823833e221f16b794bd292c",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  }
+}
