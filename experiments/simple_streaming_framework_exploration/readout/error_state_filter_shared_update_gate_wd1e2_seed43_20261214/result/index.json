@@ -1,13 +1,15 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.SharedUpdateGateWD1e2",
-    "Logic.SharedUpdateGateWD1e2"
+    "Logic.SharedUpdateGateWD1e2",
+    "Science.SharedUpdateGateWD1e2"
   ],
   "expected_cells": 3,
   "receipt_paths": {
     "Factuality": "result/Factuality.SharedUpdateGateWD1e2.json",
-    "Logic": "result/Logic.SharedUpdateGateWD1e2.json"
+    "Logic": "result/Logic.SharedUpdateGateWD1e2.json",
+    "Science": "result/Science.SharedUpdateGateWD1e2.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }

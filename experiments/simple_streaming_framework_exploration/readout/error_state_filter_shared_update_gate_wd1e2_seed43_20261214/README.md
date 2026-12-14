@@ -19,18 +19,18 @@ Can learned update speeds preserve state while allowing corrections and re-entry
 | Selection | Joint VAL mean AUROC, mean AP, lower marginal BCE |
 | Evaluation | Single frozen TEST per domain, saved-score verification. Extra replay waived by user |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.13 | 87.38 |
-| Error-state filter (current-step heads; shared update gate; stop-gradient; trajectory batch; weight decay 1e-2) | 91.84 | 90.23 |  |
+| Error-state filter (current-step heads; shared update gate; stop-gradient; trajectory batch; weight decay 1e-2) | 91.84 | 90.23 | 85.73 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.19 | 90.59 | 77.53 |
-| Error-state filter (current-step heads; shared update gate; stop-gradient; trajectory batch; weight decay 1e-2) | 86.67 | 90.61 |  |
+| Error-state filter (current-step heads; shared update gate; stop-gradient; trajectory batch; weight decay 1e-2) | 86.67 | 90.61 | 78.57 |
