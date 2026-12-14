@@ -21,4 +21,4 @@ Does separating transient and stable recovery improve discrimination after the f
 | Selection | Separate joint VAL mean AUROC, mean AP, lower marginal BCE per domain and arm |
 | Evaluation | One frozen TEST per detector. Verify saved scores, original IDs and coverage. Additional replay waived by user |
 
-**Status** 3/9 independently verified. [Results](result/RESULTS.md)
+**Status** 5/9 independently verified. [Results](result/RESULTS.md)
