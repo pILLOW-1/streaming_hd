@@ -24,24 +24,24 @@ Can direct retrieval of the latest Prefix change distinguish unresolved and reco
 
 All splits use ordered retained original IDs. Generator text is unchanged. Labels only define targets and evaluation groups. Time counts retained positions. Independent fits per domain. This is an exploratory comparison on a reused benchmark.
 
-Status 8/12 verified. [All metrics](result/RESULTS.md). TEST comparisons across arms are descriptive.
+Status 12/12 verified. [All metrics](result/RESULTS.md). TEST comparisons across arms are descriptive.
 
 ## Step TEST AUROC (%)
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD | 91.404 | 90.126 |  |
-| E1 | 91.404 | 90.126 |  |
-| E2 | 91.404 | 90.126 |  |
-| E3 | 91.404 | 90.126 |  |
-| E4 | 91.404 | 90.126 |  |
+| WD | 91.404 | 90.126 | 87.380 |
+| E1 | 91.404 | 90.126 | 87.380 |
+| E2 | 91.404 | 90.126 | 87.380 |
+| E3 | 91.404 | 90.126 | 87.380 |
+| E4 | 91.404 | 90.126 | 87.380 |
 
 ## Prefix TEST AUROC (%)
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD | 86.191 | 90.588 |  |
-| E1 | 83.703 | 89.504 |  |
-| E2 | 83.871 | 89.766 |  |
-| E3 | 83.484 | 89.753 |  |
-| E4 | 81.190 | 89.252 |  |
+| WD | 86.191 | 90.588 | 77.535 |
+| E1 | 83.703 | 89.504 | 77.266 |
+| E2 | 83.871 | 89.766 | 77.332 |
+| E3 | 83.484 | 89.753 | 76.950 |
+| E4 | 81.190 | 89.252 | 77.766 |
