@@ -1,0 +1,69 @@
+{
+  "domain": "Science",
+  "layer": 47,
+  "val": 39445,
+  "events": [
+    19049,
+    12054
+  ],
+  "step": 84.35405,
+  "err": 2.4926578634509866e-08,
+  "missing": 218,
+  "results": {
+    "WD": {
+      "overall": 74.04906,
+      "pre": 92.53312,
+      "post": 64.27875,
+      "repair": 57.8533,
+      "reentry": 57.88184
+    },
+    "slow05": {
+      "overall": 76.40126,
+      "pre": 95.24369,
+      "post": 66.44152,
+      "repair": 57.8533,
+      "reentry": 57.88184
+    },
+    "softmax": {
+      "overall": 75.54631,
+      "pre": 93.36399,
+      "post": 66.12824,
+      "repair": 54.73937,
+      "reentry": 50.94982
+    },
+    "softmax_ce": {
+      "overall": 74.75218,
+      "pre": 94.33398,
+      "post": 64.40163,
+      "repair": 53.08092,
+      "reentry": 61.05047
+    }
+  },
+  "best": {
+    "softmax": {
+      "epoch": 14,
+      "trained": 24,
+      "sha": "28e82d40a6dea4bb62f7c4947e1a262e447503ebe59828af08f9cb39b0c91013",
+      "stable_flips": 392,
+      "hits": 63
+    },
+    "softmax_ce": {
+      "epoch": 14,
+      "trained": 24,
+      "sha": "a549144d014d6cb87c37e50b0070b746082e5a180366260b9434e18e4bca11c7",
+      "stable_flips": 728,
+      "hits": 95
+    },
+    "WD": {
+      "stable_flips": 4077,
+      "hits": 391
+    },
+    "slow05": {
+      "stable_flips": 325,
+      "hits": 42
+    }
+  },
+  "q_train_sha": "b4a8fdcf270d8f61a317fdb4e33f3291f7cb1241c574e07e91ee2bd20d0fb02d",
+  "pin": "88b02175516a10a94bb0b0c2f5e5c3ad7275e96940d613957762520d5261dce0",
+  "trajectories": 218
+}
