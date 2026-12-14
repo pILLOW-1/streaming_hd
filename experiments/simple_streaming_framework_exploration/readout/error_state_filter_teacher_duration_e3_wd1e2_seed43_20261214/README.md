@@ -21,18 +21,18 @@ Predicted ages start at zero. For each nonempty destination, its age is one plus
 | Selection | Separate joint VAL mean AUROC, mean AP, lower marginal BCE per domain and arm |
 | Evaluation | One frozen TEST per detector. Verify saved scores, original IDs and coverage. Additional replay waived by user |
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.13 | 87.38 |
-| Error-state filter (current-step E3 duration; stop-gradient; trajectory batch; weight decay 1e-2) |  | 90.13 |  |
+| Error-state filter (current-step E3 duration; stop-gradient; trajectory batch; weight decay 1e-2) | 90.48 | 90.13 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.19 | 90.59 | 77.53 |
-| Error-state filter (current-step E3 duration; stop-gradient; trajectory batch; weight decay 1e-2) |  | 90.73 |  |
+| Error-state filter (current-step E3 duration; stop-gradient; trajectory batch; weight decay 1e-2) | 84.32 | 90.73 |  |
