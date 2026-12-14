@@ -19,18 +19,18 @@ Test whether placing more weight on early tokens improves discrimination between
 | Selection | Joint VAL mean AUROC, mean AP, lower marginal BCE |
 | Evaluation | One frozen TEST per domain. Check saved scores, IDs and coverage. Extra replay waived by user |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.13 | 87.38 |
-| Error-state filter (current-step Exp-1; stop-gradient; trajectory batch; weight decay 1e-2) | 92.22 | 90.07 |  |
+| Error-state filter (current-step Exp-1; stop-gradient; trajectory batch; weight decay 1e-2) | 92.22 | 90.07 | 87.21 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.19 | 90.59 | 77.53 |
-| Error-state filter (current-step Exp-1; stop-gradient; trajectory batch; weight decay 1e-2) | 86.24 | 90.24 |  |
+| Error-state filter (current-step Exp-1; stop-gradient; trajectory batch; weight decay 1e-2) | 86.24 | 90.24 | 77.73 |
