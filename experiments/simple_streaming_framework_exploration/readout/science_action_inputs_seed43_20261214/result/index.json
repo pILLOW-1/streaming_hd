@@ -1,0 +1,126 @@
+{
+  "domain": "Science",
+  "layer": 47,
+  "val": 39445,
+  "events": [
+    19049,
+    12054
+  ],
+  "step": 84.35405,
+  "err": 2.4926578634509866e-08,
+  "missing": 218,
+  "results": {
+    "WD": {
+      "overall": 74.04906,
+      "pre": 92.53312,
+      "post": 64.27875,
+      "repair": 57.8533,
+      "reentry": 57.88184
+    },
+    "slow05": {
+      "overall": 76.40126,
+      "pre": 95.24369,
+      "post": 66.44152,
+      "repair": 57.8533,
+      "reentry": 57.88184
+    },
+    "E1": {
+      "overall": 73.75903,
+      "pre": 89.98666,
+      "post": 65.18142,
+      "repair": 55.47045,
+      "reentry": 46.82869
+    },
+    "E2": {
+      "overall": 73.11453,
+      "pre": 89.63029,
+      "post": 64.38463,
+      "repair": 56.40081,
+      "reentry": 47.95098
+    },
+    "E3": {
+      "overall": 58.39455,
+      "pre": 65.00572,
+      "post": 54.90001,
+      "repair": 49.99203,
+      "reentry": 48.33397
+    },
+    "E4": {
+      "overall": 58.39455,
+      "pre": 65.00572,
+      "post": 54.90001,
+      "repair": 49.94644,
+      "reentry": 48.59787
+    },
+    "E0": {
+      "overall": 75.54631,
+      "pre": 93.36399,
+      "post": 66.12824,
+      "repair": 54.73937,
+      "reentry": 50.94982
+    }
+  },
+  "best": {
+    "E1": {
+      "epoch": 21,
+      "trained": 31,
+      "sha": "8b287194e7cd5cd417e10e3deb22e4777b734595cf6c4bfc43d74476bc9bc7cb",
+      "stable_flips": 474,
+      "hits": 47
+    },
+    "E2": {
+      "epoch": 8,
+      "trained": 18,
+      "sha": "adfe7f9f210587599b77de1f845b46cdbda2052315ad6bdd4ec9c2423b834dda",
+      "stable_flips": 481,
+      "hits": 74
+    },
+    "E3": {
+      "epoch": 11,
+      "trained": 21,
+      "sha": "226cd607de25516d2c94760683e9e64f43ec759ce8ec3443afd9f518968ea4ef",
+      "stable_flips": 50,
+      "hits": 10
+    },
+    "E4": {
+      "epoch": 1,
+      "trained": 11,
+      "sha": "e24d4bfc7cc76a11d2d4b2ad495d563c1e78629ab191016290058720b539b8d3",
+      "stable_flips": 50,
+      "hits": 10
+    },
+    "E0": {
+      "epoch": 14,
+      "trained": 24,
+      "sha": "28e82d40a6dea4bb62f7c4947e1a262e447503ebe59828af08f9cb39b0c91013",
+      "stable_flips": 392,
+      "hits": 63
+    },
+    "WD": {
+      "stable_flips": 4077,
+      "hits": 391
+    },
+    "slow05": {
+      "stable_flips": 325,
+      "hits": 42
+    }
+  },
+  "q_train_sha": "b4a8fdcf270d8f61a317fdb4e33f3291f7cb1241c574e07e91ee2bd20d0fb02d",
+  "errors": [
+    2.2351741790771484e-07,
+    3.814697265625e-06,
+    3.5762786865234375e-07
+  ],
+  "E0_source": "b9793369737acfbb9c84609647bb513f618590270faed502f15d5ed60d943da6",
+  "step_only_prefix": {
+    "metrics": [
+      58.3945,
+      65.0057,
+      54.9
+    ],
+    "stable_flips": 50,
+    "hits": 10
+  },
+  "pin": "88b02175516a10a94bb0b0c2f5e5c3ad7275e96940d613957762520d5261dce0",
+  "trajectories": 218
+}
