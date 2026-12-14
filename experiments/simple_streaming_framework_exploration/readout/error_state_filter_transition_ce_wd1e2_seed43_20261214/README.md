@@ -23,18 +23,18 @@ Can explicit supervision of the direction of a Prefix change improve discriminat
 
 With previous unresolved and recovered probabilities p and w, Break has mass (1-p)q+(1-q)w eta. Repair has mass (1-q)p rho. Hold receives the remaining mass. The target is the signed change between consecutive retained Prefix labels with initial state zero. All three losses average over retained positions.
 
-**Status** 1 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.38 | 91.40 |  | 90.13 |
-| Error-state filter (current-step heads; transition CE; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.13 |
+| Error-state filter (current-step heads; transition CE; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 91.23 |  | 90.13 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Math | Science | Logic | Multi-hop | Fact |
 |---|---:|---:|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) |  | 77.53 | 86.19 |  | 90.59 |
-| Error-state filter (current-step heads; transition CE; stop-gradient; trajectory batch; weight decay 1e-2) |  |  |  |  | 90.65 |
+| Error-state filter (current-step heads; transition CE; stop-gradient; trajectory batch; weight decay 1e-2) |  |  | 85.15 |  | 90.65 |
