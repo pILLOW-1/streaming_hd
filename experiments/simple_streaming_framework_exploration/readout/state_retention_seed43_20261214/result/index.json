@@ -1,0 +1,57 @@
+{
+  "report": "README.md",
+  "split": "VAL",
+  "domains": {
+    "Logic": {
+      "file": "Logic.json",
+      "sha256": "9cbd4753c15bb0692bf9f9d754591f708e347cc7296c03785f08f029aef0b480",
+      "positions": 10647,
+      "trajectories": 200
+    },
+    "Factuality": {
+      "file": "Factuality.json",
+      "sha256": "4e214ba79c4f6d0873e7990f690db90d7bbf30fd47b4fdb0bd49c662ef1ac4a4",
+      "positions": 4167,
+      "trajectories": 203
+    },
+    "Science": {
+      "file": "Science.json",
+      "sha256": "5d39925f7e925284e4ca7a7d58446f10b28b39668ca9141778b126ce23e50277",
+      "positions": 39445,
+      "trajectories": 218
+    },
+    "Math": {
+      "file": "Math.json",
+      "sha256": "1e431c2aa3f4b0e3442ae3798a1ce8844d58158bfc12418d167551291c0d5e94",
+      "positions": 87108,
+      "trajectories": 200
+    },
+    "Multi-hop": {
+      "file": "Multi-hop.json",
+      "sha256": "e492bbfcc1ab5e055e1ea12c76fc32e4505235b1bcddd87c3e9c6b3fd219af81",
+      "positions": 11316,
+      "trajectories": 232
+    }
+  },
+  "columns": [
+    "cohort",
+    "k",
+    "overlap",
+    "nU",
+    "nR",
+    "stable",
+    "eligible",
+    "gap",
+    "oracle",
+    "opposite",
+    "abs_effect",
+    "anchor_gap",
+    "auc",
+    "oracle_auc",
+    "one_minus_rho_auc",
+    "effect",
+    "negative_fraction",
+    "meanU",
+    "meanR"
+  ]
+}

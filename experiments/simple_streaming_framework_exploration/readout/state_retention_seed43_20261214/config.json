@@ -1,0 +1,67 @@
+{
+  "identity": "state_retention_seed43_20261214",
+  "base": "error_state_filter_current_step_wd1e2_seed43_20261209",
+  "layers": {
+    "Science": 47,
+    "Logic": 48,
+    "Factuality": 47,
+    "Math": 47,
+    "Multi-hop": 48
+  },
+  "pins": {
+    "Science": {
+      "val_prediction_sha256": "b9b466b6a014d9b83270a4e395e2c7f6bf5d784417a4abcc57459dfd64b9cc45",
+      "metrics": {
+        "mean_AUROC": 0.7920155557404218,
+        "mean_AP": 0.4683092552814351,
+        "mean_BCE": 0.36973158120595206,
+        "step_AUROC": 0.8435404838775338,
+        "prefix_AUROC": 0.7404906276033099
+      }
+    },
+    "Logic": {
+      "val_prediction_sha256": "3b5f98a53401ca1677813a3ea73b31b3d1376f11a8e5b8759b3318cffe595734",
+      "metrics": {
+        "mean_AUROC": 0.9056254715490115,
+        "mean_AP": 0.3570420052719553,
+        "mean_BCE": 0.14714412937355903,
+        "step_AUROC": 0.9442294253151233,
+        "prefix_AUROC": 0.8670215177828996
+      }
+    },
+    "Factuality": {
+      "val_prediction_sha256": "57d8150c99433d724ebc4477e6a1d50c23a96a6b2c83cfb5e3fd65591613c566",
+      "metrics": {
+        "mean_AUROC": 0.8950852630381178,
+        "mean_AP": 0.6715759368014349,
+        "mean_BCE": 0.3069441639671091,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8890900867430177
+      }
+    },
+    "Math": {
+      "val_prediction_sha256": "0ddcbb17085170f7e328877754e4a266e9eaa33ee0e41a56a44e301920b560e8",
+      "metrics": {
+        "mean_AUROC": 0.7464106022256605,
+        "mean_AP": 0.47785300193704705,
+        "mean_BCE": 0.3874467223188195,
+        "step_AUROC": 0.8069121837740493,
+        "prefix_AUROC": 0.6859090206772718
+      }
+    },
+    "Multi-hop": {
+      "val_prediction_sha256": "88b02175516a10a94bb0b0c2f5e5c3ad7275e96940d613957762520d5261dce0",
+      "metrics": {
+        "mean_AUROC": 0.9299467075926928,
+        "mean_AP": 0.7788388706757798,
+        "mean_BCE": 0.23462692958502568,
+        "step_AUROC": 0.9347091601086813,
+        "prefix_AUROC": 0.9251842550767043
+      }
+    }
+  },
+  "history": "retained_original_step_ids only. Labels are targets only.",
+  "test": false,
+  "source": "../../../../experiments/simple_streaming_framework_exploration/readout/causal_covariance_filter_seed43_20261213/runtime/private",
+  "result": "../../../../experiments/simple_streaming_framework_exploration/readout/state_retention_seed43_20261214/result"
+}
