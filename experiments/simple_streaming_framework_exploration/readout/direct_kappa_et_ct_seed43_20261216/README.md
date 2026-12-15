@@ -1,0 +1,65 @@
+# Direct kappa ablation on Qwen
+
+Can a direct conditional readout replace the correction and re-entry recurrence after an error?
+Both arms use p = sg(q) + (1 - sg(q)) kappa. Each head is a linear sigmoid.
+
+|Configuration|Step|Kappa|
+|---|---|---|
+|Ke|Current step|Current step|
+|Kc|Current step|Retained prefix including current step|
+
+|Training parameter|Value|
+|---|---|
+|Split / fit seed|43 / 42|
+|Features|Frozen original text, within-step exponential slope 3, prefix token decay 0.003|
+|Batch|Whole shuffled trajectories, target 256 positions with overflow|
+|Loss|Step BCE + Prefix BCE, stop gradient through q in Prefix|
+|Adam|lr 0.001, weight decay 0.01|
+|Epochs / patience|100 / 10|
+
+Use ordered retained_original_step_ids before pooling on every split. Keep original IDs. Labels are targets only.
+Train each domain, arm and layer independently. Select epoch and layer from 1–64 by VAL mean AUROC, mean AP, then lower BCE. Evaluate once on TEST per selection. Extra model replay waived by user. Check saved IDs, labels, coverage and AUROC.
+
+Status: 2/6 domain configurations verified. [Details](result/RESULTS.md)
+
+## Step TEST AUROC (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| Ke |  | 90.126 |  |
+| Kc |  | 90.126 |  |
+
+## Step TEST A_pre (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| Ke |  | 93.191 |  |
+| Kc |  | 93.191 |  |
+
+## Step TEST A_post (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| Ke |  | 87.344 |  |
+| Kc |  | 87.344 |  |
+
+## Prefix TEST AUROC (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| Ke |  | 87.796 |  |
+| Kc |  | 89.170 |  |
+
+## Prefix TEST A_pre (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| Ke |  | 92.976 |  |
+| Kc |  | 93.903 |  |
+
+## Prefix TEST A_post (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| Ke |  | 66.966 |  |
+| Kc |  | 70.131 |  |
