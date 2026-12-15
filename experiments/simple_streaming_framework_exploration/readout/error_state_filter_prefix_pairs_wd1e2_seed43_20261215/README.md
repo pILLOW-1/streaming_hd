@@ -18,4 +18,4 @@ Does separating the current step from its preceding context help detect correcti
 | Selection | Independent layers 1-64 per arm, at most 100 epochs with patience 10, VAL mean AUROC then mean AP then lower BCE |
 | Evaluation | Frozen TEST once per domain and arm, independent saved-prediction checks. Additional replay waived by user. |
 
-**Status** 6/9 independently verified. [Results](result/RESULTS.md)
+**Status** 9/9 independently verified. [Results](result/RESULTS.md)
