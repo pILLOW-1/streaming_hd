@@ -1,0 +1,25 @@
+{
+  "cell": "InternalMonologue.gemma_4_31b_it.Logic",
+  "method": "InternalMonologue",
+  "model": "gemma_4_31b_it",
+  "level": "prefix",
+  "domain": "Logic",
+  "positions": 6631,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "e8a2e00fdda99117f860508e0e4968c4d284373753b00053f5e702ec4c502358",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8209277952091848,
+  "selection": {
+    "layer": 40,
+    "epoch": 3,
+    "update": 57
+  }
+}

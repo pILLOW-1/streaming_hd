@@ -1,0 +1,25 @@
+{
+  "cell": "InternalMonologue.deepseek_r1_distill_llama_8b.Logic",
+  "method": "InternalMonologue",
+  "model": "deepseek_r1_distill_llama_8b",
+  "level": "prefix",
+  "domain": "Logic",
+  "positions": 9424,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "c3cb9d3f0eff99fd68efd465c2ad83c874de478639b3d90ef4f44d35bec72c8c",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.9359273329405481,
+  "selection": {
+    "layer": 31,
+    "epoch": 4,
+    "update": 72
+  }
+}

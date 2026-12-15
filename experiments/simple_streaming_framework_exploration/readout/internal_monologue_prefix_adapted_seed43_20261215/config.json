@@ -1,0 +1,15 @@
+{
+  "level": "prefix",
+  "epochs": 5,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "warmup": 0.05,
+  "schedule": "cosine",
+  "hidden": [
+    1024,
+    512,
+    256
+  ],
+  "paper": "https://arxiv.org/pdf/2605.18549"
+}
