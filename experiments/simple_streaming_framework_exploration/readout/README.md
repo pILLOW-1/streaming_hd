@@ -36,7 +36,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | error_state_filter_learnable_aggr_seed43_20261209 | Learnable within-step token pool with three current-step event heads | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_learnable_aggr_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_three_learnable_pools_seed43_20261209 | Separate within-step token pools for new error, correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_three_learnable_pools_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_current_step_wd1e2_seed43_20261209 | Current-step filter with Adam weight decay 1e-2 | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_current_step_wd1e2_seed43_20261209/result/RESULTS.md) |
-| error_state_filter_prefix_events_wd1e2_seed43_20261215 | E1, prefix inputs for correction and re-entry, WD 0.01 | Qwen Logic, Fact, Science, Multi-hop | 4/5 independently accepted | [Results](error_state_filter_prefix_events_wd1e2_seed43_20261215/result/RESULTS.md), [Multi-hop](error_state_filter_prefix_events_wd1e2_seed43_20261215/extensions/cetus_math_multihop_20261215/result/Multi-hop.json) |
+| error_state_filter_prefix_events_wd1e2_seed43_20261215 | E1, prefix inputs for correction and re-entry, WD 0.01 | Qwen Math, Science, Logic, Multi-hop, Fact | 5/5 independently accepted | [Results](error_state_filter_prefix_events_wd1e2_seed43_20261215/result/RESULTS.md), [Math / Multi-hop](error_state_filter_prefix_events_wd1e2_seed43_20261215/extensions/cetus_math_multihop_20261215/README.md) |
 | error_state_filter_current_step_wd1e3_seed43_20261209 | Current-step filter with Adam weight decay 1e-3 | Qwen five domains | 5/5 independently accepted | [Results](error_state_filter_current_step_wd1e3_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_cur_state_ce_seed43_20261209 | Step BCE and full C/U/R state CE | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_cur_state_ce_seed43_20261209/result/RESULTS.md) |
 | error_state_filter_adjacent_step_heads_20261209 | Adjacent retained-step concatenation for correction and re-entry | Qwen Logic, Fact, Science | 3/3 independently accepted | [Results](error_state_filter_adjacent_step_heads_20261209/result/RESULTS.md) |
@@ -134,7 +134,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 87.14 | 92.12 |  | 87.76 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 86.53 | 90.45 |  | 87.65 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 81.05 | 87.38 | 91.40 | 93.55 | 90.13 |
-| Error-state filter (E1, prefix inputs for correction and re-entry; stop-gradient; trajectory batch; weight decay 1e-2) |  | 87.38 | 91.60 | 93.81 | 90.13 |
+| Error-state filter (E1, prefix inputs for correction and re-entry; stop-gradient; trajectory batch; weight decay 1e-2) | 79.93 | 87.38 | 91.60 | 93.81 | 90.13 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | 80.43 | 87.16 | 89.86 | 93.80 | 90.11 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 87.29 | 91.23 |  | 90.11 |
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 85.84 | 91.43 |  | 89.93 |
@@ -195,7 +195,7 @@ Explore historical readout changes under the corrected-label seed43 protocol. Ea
 | Error-state filter (learnable step aggregation; current-step heads; stop-gradient; trajectory batch) |  | 77.64 | 86.67 |  | 88.71 |
 | Error-state filter (three learnable token pools; current-step heads; stop-gradient; trajectory batch) |  | 78.15 | **87.10** |  | 89.91 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 68.10 | 77.53 | 86.19 | 92.55 | 90.59 |
-| Error-state filter (E1, prefix inputs for correction and re-entry; stop-gradient; trajectory batch; weight decay 1e-2) |  | 78.60 | 86.63 | 92.17 | 90.53 |
+| Error-state filter (E1, prefix inputs for correction and re-entry; stop-gradient; trajectory batch; weight decay 1e-2) | 65.42 | 78.60 | 86.63 | 92.17 | 90.53 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-3) | 68.07 | 77.60 | 85.65 | 91.89 | 90.58 |
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; C/U/R state CE) |  | 77.58 | 86.13 |  | 90.15 |
 | Error-state filter (adjacent retained-step concat; stop-gradient; trajectory batch) |  | 77.90 | 85.78 |  | 90.32 |
