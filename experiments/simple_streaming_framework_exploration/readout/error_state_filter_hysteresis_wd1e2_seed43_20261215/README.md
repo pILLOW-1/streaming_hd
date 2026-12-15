@@ -17,18 +17,18 @@ Preserve the previous unresolved share whenever the current step is compatible w
 | Selection | Layers 1-64, up to 100 epochs, patience 10. Joint VAL mean AUROC, then mean AP, then lower BCE |
 | Evaluation | One frozen TEST per domain, independent checks from saved scores. Additional replay waived by direct user instruction |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.13 | 87.38 |
-| Error-state filter (current-step hysteresis; stop-gradient; trajectory batch; weight decay 1e-2) | 91.81 | 90.13 |  |
+| Error-state filter (current-step hysteresis; stop-gradient; trajectory batch; weight decay 1e-2) | 91.81 | 90.13 | 86.79 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.19 | 90.59 | 77.53 |
-| Error-state filter (current-step hysteresis; stop-gradient; trajectory batch; weight decay 1e-2) | 86.62 | 90.37 |  |
+| Error-state filter (current-step hysteresis; stop-gradient; trajectory batch; weight decay 1e-2) | 86.62 | 90.37 | 78.14 |

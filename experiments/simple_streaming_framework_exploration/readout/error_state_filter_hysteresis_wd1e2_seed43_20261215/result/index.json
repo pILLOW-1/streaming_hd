@@ -1,13 +1,15 @@
 {
-  "status": "PARTIAL_INDEPENDENTLY_ACCEPTED",
+  "status": "COMPLETE_INDEPENDENTLY_ACCEPTED",
   "completed": [
     "Factuality.Hysteresis",
-    "Logic.Hysteresis"
+    "Logic.Hysteresis",
+    "Science.Hysteresis"
   ],
   "expected_cells": 3,
   "receipt_paths": {
     "Factuality": "result/Factuality.Hysteresis.json",
-    "Logic": "result/Logic.Hysteresis.json"
+    "Logic": "result/Logic.Hysteresis.json",
+    "Science": "result/Science.Hysteresis.json"
   },
   "extra_replay": "WAIVED_BY_DIRECT_HUMAN"
 }

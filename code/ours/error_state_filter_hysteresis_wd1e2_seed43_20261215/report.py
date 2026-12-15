@@ -186,6 +186,19 @@ def result_texts(root, readme_text, cells):
         m,h,k=r['val_retention']['post']
         assert n==m
         body.append(f"| {d} | {l} | {k} | {b-l} | {h-k} | {100*ctrl['scores']['raw'][2]:.2f} | {100*r['val_retention']['A_post']:.2f} |")
+    projection=root/'runtime/VAL_PROJECTION.json'
+    if projection.is_file():
+        diagnostics=read(projection)
+        body.extend(['','## VAL projection at the selected checkpoints','',
+            'Among steps with an earlier positive retained Prefix and no new gold Step error, compare unchanged and changed gold Prefix states relative to the previous retained step. Retention here means the old unresolved mass already lay inside the predicted bounds before the new-error write. Saved VAL scores only. This check does not affect selection.','',
+            '| Domain | Unchanged, retained / total | Changed, retained / total | Max absolute recurrence error |',
+            '|---|---:|---:|---:|'])
+        for d,v in diagnostics.items():
+            if d not in cells or v.get('sha')!=cells[d]['selection']['val_prediction_sha256']:continue
+            def ratio(k):
+                n,r=v['counts'][k]
+                return f'{r}/{n} ({100*r/n:.2f}%)'
+            body.append(f"| {d} | {ratio('stay')} | {ratio('switch')} | {v['maxerr']:.3g} |")
     body.extend(['', 'Each domain selects one checkpoint across 64 layers by mean VAL AUROC, mean AP and lower marginal BCE. Each selected checkpoint is evaluated on TEST once.', ''])
     return {
         'README.md': render_readme(readme_text, status, cells, controls),
