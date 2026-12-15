@@ -261,7 +261,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td>88.89</td>
 </tr>
 
-<tr><td>Monitoring the Internal Monologue (adapted)</td>
+<tr><td>MIM</td>
 <td></td>
 <td></td>
 <td></td>
@@ -279,7 +279,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td></td>
 </tr>
 
-<tr><td>RSP (adapted)</td>
+<tr><td>RSP</td>
 <td></td>
 <td></td>
 <td></td>
