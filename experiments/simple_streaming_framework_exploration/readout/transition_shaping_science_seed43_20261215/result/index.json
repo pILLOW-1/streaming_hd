@@ -1,0 +1,191 @@
+{
+  "domain": "Science",
+  "layer": 47,
+  "train": 117857,
+  "val": 39445,
+  "events": [
+    [
+      19049,
+      2897
+    ],
+    [
+      12054,
+      2285
+    ]
+  ],
+  "results": {
+    "WD": {
+      "overall": 74.04906,
+      "pre": 92.53312,
+      "post": 64.27875,
+      "repair": 57.8533,
+      "reentry": 57.88184,
+      "step": 84.35405
+    },
+    "E0": {
+      "train": [
+        67.75966,
+        75.94206
+      ],
+      "repair": 58.3398,
+      "reentry": 67.10682,
+      "matched": [
+        [
+          55.5522,
+          151967,
+          14003
+        ],
+        [
+          60.237,
+          145600,
+          10743
+        ]
+      ]
+    },
+    "E1": {
+      "train": [
+        54.66333,
+        56.03819
+      ],
+      "repair": 51.44487,
+      "reentry": 51.90539,
+      "matched": [
+        [
+          52.1047,
+          151967,
+          14003
+        ],
+        [
+          52.7081,
+          145600,
+          10743
+        ]
+      ]
+    },
+    "E2": {
+      "train": [
+        52.90212,
+        53.50395
+      ],
+      "repair": 51.36823,
+      "reentry": 52.25708,
+      "matched": [
+        [
+          51.6533,
+          151967,
+          14003
+        ],
+        [
+          53.0165,
+          145600,
+          10743
+        ]
+      ]
+    },
+    "E3": {
+      "train": [
+        55.77011,
+        58.41017
+      ],
+      "repair": 51.78686,
+      "reentry": 52.96822,
+      "matched": [
+        [
+          52.1528,
+          151967,
+          14003
+        ],
+        [
+          53.0419,
+          145600,
+          10743
+        ]
+      ]
+    },
+    "E4ctrl": {
+      "train": [
+        61.80911,
+        61.47557
+      ],
+      "repair": 56.95945,
+      "reentry": 57.95863,
+      "matched": [
+        [
+          57.9231,
+          151967,
+          14003
+        ],
+        [
+          53.8633,
+          145600,
+          10743
+        ]
+      ],
+      "overall": 74.34726,
+      "pre": 95.29595,
+      "post": 63.27419,
+      "step": 84.0235
+    },
+    "E4": {
+      "train": [
+        59.2753,
+        61.90785
+      ],
+      "repair": 57.96278,
+      "reentry": 58.47761,
+      "matched": [
+        [
+          58.162,
+          151967,
+          14003
+        ],
+        [
+          55.7383,
+          145600,
+          10743
+        ]
+      ],
+      "overall": 73.9707,
+      "pre": 92.08323,
+      "post": 64.39677,
+      "step": 84.35405
+    }
+  },
+  "best": {
+    "E0": {
+      "epoch": 8,
+      "trained": 18,
+      "sha": "b5cca782dc896349f390bac5e410c2b20065461e6d0c774c800cba058cec37ee"
+    },
+    "E1": {
+      "epoch": 2,
+      "trained": 12,
+      "sha": "1501d3b52916622ff7f56a6d0f5bccb90c4b44c56b8f8fae91aa9eb2e66eabdf"
+    },
+    "E2": {
+      "epoch": 10,
+      "trained": 20,
+      "sha": "99a6440786f97d48a522a2c72f51aeff8ab53655a918fff536739751976a27d2"
+    },
+    "E3": {
+      "epoch": 13,
+      "trained": 23,
+      "sha": "562a22fe2bd14165e9c7e7d35dc72d05b2f625edbef2056d987a7b9c14c3dc9c"
+    },
+    "E4ctrl": {
+      "epoch": 14,
+      "trained": 24,
+      "sha": "61bbca2bc5c1ca1126204c24c47b82f1418ac13b0300608f3762e937ed211a3d"
+    },
+    "E4": {
+      "epoch": 3,
+      "trained": 13,
+      "sha": "f8726544227415dfed54cb3168d521d58548337f170968c9030c5577f21b020b"
+    }
+  },
+  "status": "TRAIN_VAL_DIAGNOSTIC_ONLY",
+  "split": 43,
+  "seed": 42,
+  "history": "Ordered retained_original_step_ids. No gold input.",
+  "rates_note": "WD re-entry inverted from saved marginals, setting zero where previous recovered mass times (1-q) <= 1e-9. Other event scores read directly."
+}
