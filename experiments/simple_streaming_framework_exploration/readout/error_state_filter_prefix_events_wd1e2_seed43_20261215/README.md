@@ -17,18 +17,18 @@ Does preceding context help distinguish unresolved from recovered errors?
 | Selection | Layers 1-64, 100 epochs, patience 10. VAL mean AUROC, then mean AP, then lower marginal BCE |
 | Evaluation | Single frozen TEST per domain. Verify saved predictions. No additional replay per user instruction. |
 
-**Status** 2 of 3 requested domains independently verified. [Results](result/RESULTS.md)
+**Status** 3 of 3 requested domains independently verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.40 | 90.13 | 87.38 |
-| Error-state filter (prefix event heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.60 | 90.13 |  |
+| Error-state filter (prefix event heads; stop-gradient; trajectory batch; weight decay 1e-2) | 91.60 | 90.13 | 87.38 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
 | Error-state filter (current-step heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.19 | 90.59 | 77.53 |
-| Error-state filter (prefix event heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.63 | 90.53 |  |
+| Error-state filter (prefix event heads; stop-gradient; trajectory batch; weight decay 1e-2) | 86.63 | 90.53 | 78.60 |
