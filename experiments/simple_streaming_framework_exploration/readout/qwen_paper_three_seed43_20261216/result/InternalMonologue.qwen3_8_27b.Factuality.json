@@ -1,0 +1,53 @@
+{
+  "domain": "Factuality",
+  "method": "InternalMonologue",
+  "level": "prefix",
+  "model": "qwen3_8_27b",
+  "selection": {
+    "layer": 48,
+    "epoch": 4,
+    "update": 65,
+    "metrics": {
+      "AUROC": 0.8881062376975601,
+      "AP": 0.8672996075405575,
+      "BCE": 0.4539374301853577,
+      "TPR_at_1pct_FPR": 0.20981472208312468
+    },
+    "checkpoint_SHA256": "0786f7b2654ab300716378a4587c37af389ee38903e1bbb2066171945b51817b",
+    "VAL_SHA256": "8a55ecb99c6e5c963b38f3d89acfd9b1102f3007f6954d6cbbe0630d4d28840a"
+  },
+  "threshold": {
+    "value": 0.22511209547519684,
+    "comparison": "score > threshold",
+    "VAL_F1": 0.8162723855847889,
+    "VAL_precision": 0.730799683293745,
+    "tie": "precision then largest threshold"
+  },
+  "positions": 3897,
+  "metrics": {
+    "AUROC": 0.8991844976042156,
+    "AP": 0.8707555337367315,
+    "BCE": 0.42012886804568433,
+    "TPR_at_1pct_FPR": 0.12056737588652482,
+    "TP": 1673,
+    "FP": 674,
+    "TN": 1390,
+    "FN": 160,
+    "ACC": 0.7859892224788299,
+    "F1": 0.8004784688995216,
+    "precision": 0.7128248828291436,
+    "recall": 0.9127114020731042,
+    "FPR": 0.32655038759689925,
+    "threshold": 0.22511209547519684
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "62e80a01fabbee9f9c4e667ee954fce60ea840bf63a94e192419325a59e9e9e4",
+  "checks": {
+    "IDs_labels_complete_unique": true,
+    "all_eligible_saved_VAL_verified": true,
+    "independent_float64_rank_AUROC": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  }
+}

@@ -1,0 +1,33 @@
+# Qwen paper baselines
+
+Compare a step-local readout and two prefix readouts using the same frozen generator and split. Retain only ordered retained_original_step_ids before detection on every split. The frozen representations encode the original text. Labels are targets only.
+
+|Configuration|Readout|Level|
+|---|---|---|
+|ReProbe|512-wide within-step Transformer, 16 heads|Step|
+|MIM|Token MLP, cumulative coordinate maximum|Prefix|
+|RSP|Break and repair MLPs on adjacent last tokens|Prefix|
+
+|AdamW|Epochs|LR|Decay|Batch|Schedule|
+|---|---:|---:|---:|---:|---|
+|ReProbe|5|0.0005|0.1|128 steps|linear, 5% warmup|
+|MIM|5|0.001|0.01|32 trajectories|cosine, 5% warmup|
+|RSP|2|0.000005|0.01|32 trajectories|constant|
+
+Seed 43 split, RNG 42. Independent 64-layer search per method and domain. VAL AUROC, AP, lower BCE. One selected TEST per cell. Independent saved-score verification, extra model replay waived. 3/9 independently verified. [Result index](result/index.json)
+
+## Step TEST AUROC (%)
+
+|Method|Logic|Fact|Science|
+|---|---|---|---|
+|ReProbe||88.944||
+|MIM||||
+|RSP||||
+
+## Prefix TEST AUROC (%)
+
+|Method|Logic|Fact|Science|
+|---|---|---|---|
+|ReProbe||||
+|MIM||89.918||
+|RSP||87.562||
