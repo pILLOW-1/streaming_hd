@@ -1,0 +1,35 @@
+{
+  "split": 43,
+  "seed": 42,
+  "layer": 47,
+  "domain": "Science",
+  "arms": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+  ],
+  "prior": "transition_shaping_science_seed43_20261215",
+  "E0": {
+    "train": [
+      67.75966,
+      75.94206
+    ],
+    "repair": 58.3398,
+    "reentry": 67.10682,
+    "matched": [
+      [
+        55.5522,
+        151967,
+        14003
+      ],
+      [
+        60.237,
+        145600,
+        10743
+      ]
+    ]
+  },
+  "pin": "b5cca782dc896349f390bac5e410c2b20065461e6d0c774c800cba058cec37ee"
+}
