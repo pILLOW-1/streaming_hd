@@ -2,12 +2,12 @@
   "configuration": "PrefixEventsWD1e2",
   "model": "qwen3_8_27b",
   "accepted": [
+    "Math",
     "Multi-hop"
   ],
-  "pending": [
-    "Math"
-  ],
+  "pending": [],
   "results": {
+    "Math": "result/Math.json",
     "Multi-hop": "result/Multi-hop.json"
   },
   "no_extra_TEST_replay": true
