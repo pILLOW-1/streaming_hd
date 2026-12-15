@@ -17,40 +17,40 @@ Test whether a shared depth limits new-error detection and state tracking.
 
 Search layers 1-64 separately per stage by target VAL AUROC, AP, negative BCE and lower layer. Step BCE then Prefix BCE. Targets never enter features. One joint TEST after both selections. Independent replay waived.
 
-Status: 2/3 domains verified. [Details](result/RESULTS.md)
+Status: 3/3 domains verified. [Details](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| H3ind | 91.596 | 89.868 |  |
+| H3ind | 91.596 | 89.868 | 87.380 |
 
 ## Step TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| H3ind | 93.939 | 92.834 |  |
+| H3ind | 93.939 | 92.834 | 91.604 |
 
 ## Step TEST A_post (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| H3ind | 86.357 | 87.176 |  |
+| H3ind | 86.357 | 87.176 | 86.201 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| H3ind | 86.584 | 90.568 |  |
+| H3ind | 86.584 | 90.568 | 77.339 |
 
 ## Prefix TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| H3ind | 95.150 | 95.539 |  |
+| H3ind | 95.150 | 95.539 | 96.766 |
 
 ## Prefix TEST A_post (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| H3ind | 55.171 | 70.577 |  |
+| H3ind | 55.171 | 70.577 | 62.945 |
