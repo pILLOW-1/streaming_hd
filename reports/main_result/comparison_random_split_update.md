@@ -53,7 +53,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td>82.69</td>
 <td></td>
 <td></td>
-<td><strong>90.35</strong></td>
+<td>90.35</td>
 <td><strong>90.45</strong></td>
 <td><strong>88.11</strong></td>
 <td></td>
@@ -105,7 +105,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td><strong>92.25</strong></td>
 <td></td>
 <td></td>
 <td></td>
@@ -264,12 +264,12 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>MIM</td>
 <td></td>
 <td></td>
+<td>93.59</td>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
-<td></td>
-<td></td>
+<td>82.09</td>
 <td></td>
 <td></td>
 <td></td>
@@ -282,9 +282,9 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>RSP</td>
 <td></td>
 <td></td>
+<td>92.24</td>
 <td></td>
-<td></td>
-<td></td>
+<td>70.51</td>
 <td></td>
 <td></td>
 <td></td>
