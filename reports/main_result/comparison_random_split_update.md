@@ -97,6 +97,24 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td><strong>88.55</strong></td>
 </tr>
 
+<tr><td>ReProbe</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
 <tr><td>Ours</td>
 <td></td>
 <td></td>
@@ -241,6 +259,42 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td><strong>83.96</strong></td>
 <td><strong>91.64</strong></td>
 <td>88.89</td>
+</tr>
+
+<tr><td>Monitoring the Internal Monologue (adapted)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr><td>RSP (adapted)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 
 <tr><td>Ours</td>
