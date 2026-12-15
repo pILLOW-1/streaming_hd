@@ -1,0 +1,32 @@
+{
+  "reference": {
+    "commit": "981e254d2d1d65bf469e5ef7487909791e060163",
+    "files": {
+      "finalize_bridge.py": "06ca42101f899b413933a142030ab22e4da84bedfe1687b457f48431aca7226a",
+      "worker.py": "25d42169fb0eadbf5f4f31105bee66cfb23dd9a4eeac29f22659919920cd3fb8",
+      "test_state_model.py": "5413535046e39bf6d1ce83db12e7c4c295c14dd4ca08423afe3ed13f969acd2b",
+      "config.json": "7f452ad23b188f19874094977b143de8351ab80405c4602a686aa1c6b793a326",
+      "feature_inputs.py": "29a69be1919dae901cdd198029b52f3ee607d0fac22033137d2b61cd3b2f1e7e",
+      "source_cache.py": "4442fb04535203420911d112cd6ad4ae69f94b2c7742bb5abfb48ff0d5638439",
+      "accept.py": "ac4da3ebe765928bcf2a289de31ce68295df5bb7509a6f4fa425c1076f2886ea",
+      "state_model.py": "0b6e42738a279637f42982cf6543df1e12346b91ffd7c115edfe92c8b09996dd",
+      "controller.py": "66ad8e6d8643bf949eb5e1f40735df6f29bc59ee98f200c6e4e9808ad716cbd9",
+      "test_retained_history.py": "5480c784306ebac81c52627562326bf1671c3ec87e6bdc39e958131666870a89",
+      "direct_io.py": "348c9c932488ae228d6a6696aea8ecc8bc31cc599515c6cfc0bb629347d5be57",
+      "retained_history.py": "785420c0e14b0e5719180afb2d8cee7856e5f12b2c423ddf7d689b2b49f0d90a"
+    }
+  },
+  "scientific_equivalence": {
+    "model_and_recurrence_AST_equal": true,
+    "retained_history_AST_equal": true,
+    "frozen_exact_pool_functions_AST_equal": true,
+    "worker_changes": [
+      "ROOT deployment directory",
+      "per-domain BUDGET file path"
+    ],
+    "real_CPU_gate_required": true
+  },
+  "executed_source_freeze_SHA256": "8e4552e6e6652eef9512a601162b7924009e9f623b4c4f4d1f3cc856a1ada943",
+  "accepted_prediction_SHA256": "49473ce5c31bde05aea07fbadec996940570326f38fcac7b4f2e3135ed50a8e2",
+  "raw_sources_retained": true
+}
