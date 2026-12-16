@@ -48,7 +48,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>HaMI</td>
 <td></td>
 <td><strong>87.63</strong></td>
-<td><strong>91.37</strong></td>
+<td>91.37</td>
 <td>86.39</td>
 <td>82.69</td>
 <td></td>
@@ -100,7 +100,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <tr><td>ReProbe</td>
 <td></td>
 <td></td>
-<td></td>
+<td><strong>92.42</strong></td>
 <td></td>
 <td>84.72</td>
 <td></td>
@@ -283,7 +283,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td></td>
 <td></td>
 <td>92.24</td>
-<td></td>
+<td>85.09</td>
 <td>70.51</td>
 <td></td>
 <td></td>
