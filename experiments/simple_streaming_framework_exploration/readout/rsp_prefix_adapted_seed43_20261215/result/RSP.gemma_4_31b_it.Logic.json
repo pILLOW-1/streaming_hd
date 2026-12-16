@@ -1,0 +1,25 @@
+{
+  "cell": "RSP.gemma_4_31b_it.Logic",
+  "method": "RSP",
+  "model": "gemma_4_31b_it",
+  "level": "prefix",
+  "domain": "Logic",
+  "positions": 6631,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "31dbe5adeaf7f09fec266721858f743818bf33265d77f822b5409d70d250f6fa",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8102961862402116,
+  "selection": {
+    "layer": 29,
+    "epoch": 2,
+    "update": 38
+  }
+}
