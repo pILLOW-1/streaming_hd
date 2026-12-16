@@ -16,7 +16,7 @@ Compare [this readout](https://arxiv.org/pdf/2609.39220) on the retained reasoni
 |schedule|constant|
 |dropout|0.1|
 
-7/15 independently verified. Blank cells are pending. [Result index](result/index.json)
+8/15 independently verified. Blank cells are pending. [Result index](result/index.json)
 
 ## Step TEST AUROC (%)
 
