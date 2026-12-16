@@ -14,7 +14,7 @@ Compare a step-local readout and two prefix readouts using the same frozen gener
 |MIM|5|0.001|0.01|32 trajectories|cosine, 5% warmup|
 |RSP|2|0.000005|0.01|32 trajectories|constant|
 
-Seed 43 split, RNG 42. Independent 64-layer search per method and domain. VAL AUROC, AP, lower BCE. One selected TEST per cell. Independent saved-score verification, extra model replay waived. 7/9 independently verified. [Result index](result/index.json)
+Seed 43 split, RNG 42. Independent 64-layer search per method and domain. VAL AUROC, AP, lower BCE. One selected TEST per cell. Independent saved-score verification, extra model replay waived. 8/9 independently verified. [Result index](result/index.json)
 
 ## Step TEST AUROC (%)
 
@@ -29,5 +29,5 @@ Seed 43 split, RNG 42. Independent 64-layer search per method and domain. VAL AU
 |Method|Logic|Fact|Science|
 |---|---|---|---|
 |ReProbe||||
-|MIM|82.296|89.918||
+|MIM|82.296|89.918|74.175|
 |RSP|83.406|87.562|75.173|

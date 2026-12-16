@@ -1,0 +1,53 @@
+{
+  "domain": "Science",
+  "method": "InternalMonologue",
+  "level": "prefix",
+  "model": "qwen3_8_27b",
+  "selection": {
+    "layer": 64,
+    "epoch": 2,
+    "update": 42,
+    "metrics": {
+      "AUROC": 0.7599653610201031,
+      "AP": 0.7417399041289907,
+      "BCE": 0.5930248766472708,
+      "TPR_at_1pct_FPR": 0.0876817367058355
+    },
+    "checkpoint_SHA256": "8eafb5f73ced5815edbb4fbda46c270f799eebf2e160a03a138564fdc0a6a928",
+    "VAL_SHA256": "f127a01f287b0196c5eb600942fe740e9eeb13d3722924d413f7ba592368e435"
+  },
+  "threshold": {
+    "value": 0.404811292886734,
+    "comparison": "score > threshold",
+    "VAL_F1": 0.7409902463217061,
+    "VAL_precision": 0.6333545287551222,
+    "tie": "precision then largest threshold"
+  },
+  "positions": 32454,
+  "metrics": {
+    "AUROC": 0.7417509911746722,
+    "AP": 0.6757144223854974,
+    "BCE": 0.6174716198328214,
+    "TPR_at_1pct_FPR": 0.010086893115391626,
+    "TP": 13882,
+    "FP": 8691,
+    "TN": 7306,
+    "FN": 2575,
+    "ACC": 0.6528625130954582,
+    "F1": 0.7113502434025109,
+    "precision": 0.6149825012182696,
+    "recall": 0.8435316278787143,
+    "FPR": 0.5432893667562668,
+    "threshold": 0.404811292886734
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "71a145b988a1889c679728d165fb890ac6f1dbed4b4138f0a8d791d5e1de4d84",
+  "checks": {
+    "IDs_labels_complete_unique": true,
+    "all_eligible_saved_VAL_verified": true,
+    "independent_float64_rank_AUROC": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  }
+}
