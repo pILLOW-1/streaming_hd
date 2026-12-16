@@ -1,19 +1,22 @@
 from pathlib import Path
+import sys
 import json,numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from aggregate import bins
-p=Path(__file__).resolve().parent
+p=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parent
 out=p/'result';out.mkdir(exist_ok=True)
+saved=json.loads((out/'index.json').read_text()) if (out/'index.json').exists() else {}
 domains=dict(Logic=200,Factuality=203,Science=218,Math=200,**{'Multi-hop':232})
 data={}
 for l in [1,3,20,31,57]:
  x=np.arange(l,dtype=float)[:,None];assert np.allclose(bins(x).mean(),x.mean())
 for d,n in domains.items():
  f=p/(d+'.summary.json')
- if not f.exists():continue
- a=json.loads(f.read_text());assert a['domain']==d and a['n']==n
+ if not f.exists() and d not in saved:continue
+ a=json.loads(f.read_text()) if f.exists() else saved[d]
+ assert a['domain']==d and a['n']==n
  for j in ['correction','reentry']:
   b=a[j];assert all(0<t<=min(n,k) for t,k in zip(b['trajectories'],b['n']))
   for h in (['H'] if d in ['Logic','Factuality'] else ['H','S']):
