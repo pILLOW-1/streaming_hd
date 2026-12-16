@@ -1,0 +1,25 @@
+{
+  "cell": "InternalMonologue.deepseek_r1_distill_llama_8b.Multi-hop",
+  "method": "InternalMonologue",
+  "model": "deepseek_r1_distill_llama_8b",
+  "level": "prefix",
+  "domain": "Multi-hop",
+  "positions": 3850,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "2f674ac396e5820d696b1671a6c7f1242316ca03645897e1f03e197b743e6adb",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8930084048489146,
+  "selection": {
+    "layer": 16,
+    "epoch": 5,
+    "update": 106
+  }
+}

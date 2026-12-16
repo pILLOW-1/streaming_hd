@@ -1,0 +1,25 @@
+{
+  "cell": "ReProbe.deepseek_r1_distill_llama_8b.Multi-hop",
+  "method": "ReProbe",
+  "model": "deepseek_r1_distill_llama_8b",
+  "level": "step",
+  "domain": "Multi-hop",
+  "positions": 3850,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "15f3f5638a391d915919dcbfdd397fc8d3d95edc8bd55a8922be9a3bac0cda16",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8775052664529065,
+  "selection": {
+    "layer": 15,
+    "epoch": 3,
+    "update": 249
+  }
+}

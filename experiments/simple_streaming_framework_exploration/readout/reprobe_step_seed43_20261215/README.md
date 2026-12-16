@@ -26,7 +26,7 @@ Compare [this readout](https://aclanthology.org/2026.acl-long.536.pdf) on the re
 |Configuration|Math|Science|Logic|Multi-hop|Fact|
 |---|---|---|---|---|---|
 |ReProbe / Qwen||88.676|91.563||88.944|
-|ReProbe / DeepSeek|||92.424||84.719|
+|ReProbe / DeepSeek|||92.424|87.751|84.719|
 |ReProbe / Gemma|||92.246|||
 
 ## Prefix TEST AUROC (%)

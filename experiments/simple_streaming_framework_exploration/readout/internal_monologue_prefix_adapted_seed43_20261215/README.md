@@ -31,5 +31,5 @@ Compare [this readout](https://arxiv.org/pdf/2605.18549) on the retained reasoni
 |Configuration|Math|Science|Logic|Multi-hop|Fact|
 |---|---|---|---|---|---|
 |MIM / Qwen||74.175|82.296||89.918|
-|MIM / DeepSeek|||93.593||76.981|
+|MIM / DeepSeek|||93.593|89.301|76.981|
 |MIM / Gemma|||82.093|||
