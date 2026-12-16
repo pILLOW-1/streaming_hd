@@ -1,0 +1,47 @@
+# Qwen token uncertainty at error transitions
+
+Determine whether uncertainty changes separate correction from persistence and re-entry from continued recovery. Exploratory seed 43 VAL only. No training, TEST, generation or backbone replay. Read only ordered retained_original_step_ids. Generator token context remains original. Labels define event subsets only.
+
+| Configuration | Evidence |
+|---|---|
+| H | Entropy of full model softmax in nats |
+| S | Negative log probability of observed token in nats |
+
+| Training parameter | Value |
+|---|---|
+| Fits and selection | None |
+| Bins | 20 per step, fractional token overlap |
+| Windows | Previous and current retained step |
+| Contrasts | Current mean, standard deviation, first fifth minus previous last fifth, first minus last fifth |
+| Eligibility | Prior positive Prefix, current Step zero, adjacent retained steps with complete predictive rows |
+| Uncertainty | Trajectory bootstrap, 95% |
+| Controls | Prior run length, step position, current step length |
+
+Status: VAL diagnostics only. Blank cells indicate unavailable or pending measurements. No detector was trained.
+
+The L64 output at token i−1 predicts token i. Missing first-token predictions exclude affected pairs. Each eligible position has equal weight. Events are positive. AUROC (%) uses the raw score without flipping. Prior duration is used only for adjustment. Adjusted differences are OLS event coefficients controlling log prior run length, log retained position and log current token count. Intervals resample trajectories 1,000 times and are pointwise. Logic and Fact have token hashes only. Their entropy uses the pinned output weights without target-ID alignment verification. Fact offsets were checked by reconstruction because the legacy receipt lacks the offset digest.
+
+## Entropy
+
+### Correction vs persistence
+
+| Score | Logic | Fact | Science | Math | Multi-hop |
+|---|---:|---:|---:|---:|---:|
+| Mean | 48.33 | 55.36 |  |  |  |
+| SD | 46.35 | 56.67 |  |  |  |
+| Boundary change | 47.15 | 50.49 |  |  |  |
+| Start minus end | 47.69 | 48.92 |  |  |  |
+
+### Re-entry vs continued recovery
+
+| Score | Logic | Fact | Science | Math | Multi-hop |
+|---|---:|---:|---:|---:|---:|
+| Mean | 55.01 | 56.90 |  |  |  |
+| SD | 54.35 | 54.35 |  |  |  |
+| Boundary change | 51.95 | 50.29 |  |  |  |
+| Start minus end | 51.77 | 49.19 |  |  |  |
+
+Event minus control by within-step position, with pointwise 95% intervals.
+
+![Entropy](result/H.png)
+
