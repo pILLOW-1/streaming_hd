@@ -1,0 +1,25 @@
+{
+  "cell": "ReProbe.deepseek_r1_distill_llama_8b.Factuality",
+  "method": "ReProbe",
+  "model": "deepseek_r1_distill_llama_8b",
+  "level": "step",
+  "domain": "Factuality",
+  "positions": 743,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "23e0734060fd0557ec9eb4a892206e9c2981ca523401ca94c68aec8d21e4ea1a",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8471877163686719,
+  "selection": {
+    "layer": 13,
+    "epoch": 1,
+    "update": 17
+  }
+}
