@@ -1,0 +1,1229 @@
+{
+  "Science": {
+    "all_steps": 39445,
+    "trajectories": 218,
+    "matched_steps": 2279,
+    "digest": "949b653ecd9992df2ee578fb5e2a8e898efccb9fd4bbcc844c7bad12c63d9b8c",
+    "all": {
+      "n": 31103,
+      "active": 18437,
+      "recovered": 12666,
+      "trajectories": 146,
+      "oracle": {
+        "hit_U": 92,
+        "hit_R": 71,
+        "trajectories": 20,
+        "auc": 0.4996922038211544
+      },
+      "wd": {
+        "hit_U": 1084,
+        "hit_R": 752,
+        "trajectories": 78,
+        "auc": 0.4999163315969479
+      },
+      "control": {
+        "hit_U": 1084,
+        "hit_R": 752,
+        "trajectories": 78,
+        "auc": 0.4997116344519013
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 1,
+        "trajectories": 1,
+        "auc": 0.4999605242381178
+      },
+      "broad": {
+        "hit_U": 1011,
+        "hit_R": 617,
+        "trajectories": 128,
+        "auc": 0.5030611476018714
+      },
+      "broad_wd": {
+        "hit_U": 10376,
+        "hit_R": 7238,
+        "trajectories": 143,
+        "auc": 0.507262356148992
+      },
+      "broad_control": {
+        "hit_U": 10376,
+        "hit_R": 7238,
+        "trajectories": 143,
+        "auc": 0.49566511727780593
+      },
+      "matched": {
+        "pairs": 101705,
+        "rows": 21401,
+        "oracle": 0.49773364141389315,
+        "wd": 0.4923209281746227,
+        "control": 0.49189813676810384,
+        "denied": 0.49997050292512657,
+        "broad": 0.5020992084951575,
+        "broad_wd": 0.4948429280762991,
+        "broad_control": 0.48975468266063615
+      },
+      "oracle_difference_ci_pp": [
+        -0.8322170802506824,
+        0.26725771171628404
+      ]
+    },
+    "prev_U": {
+      "n": 19049,
+      "active": 16152,
+      "recovered": 2897,
+      "trajectories": 146,
+      "oracle": {
+        "hit_U": 73,
+        "hit_R": 31,
+        "trajectories": 17,
+        "auc": 0.4969094196264244
+      },
+      "wd": {
+        "hit_U": 917,
+        "hit_R": 204,
+        "trajectories": 67,
+        "auc": 0.49327696641997676
+      },
+      "control": {
+        "hit_U": 917,
+        "hit_R": 204,
+        "trajectories": 67,
+        "auc": 0.4931777407859713
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 1,
+        "trajectories": 1,
+        "auc": 0.49982740766309974
+      },
+      "broad": {
+        "hit_U": 847,
+        "hit_R": 219,
+        "trajectories": 114,
+        "auc": 0.48842194141845086
+      },
+      "broad_wd": {
+        "hit_U": 9058,
+        "hit_R": 1631,
+        "trajectories": 142,
+        "auc": 0.4941537978948009
+      },
+      "broad_control": {
+        "hit_U": 9058,
+        "hit_R": 1631,
+        "trajectories": 142,
+        "auc": 0.498900610749485
+      },
+      "matched": {
+        "pairs": 53739,
+        "rows": 12578,
+        "oracle": 0.49879975436833585,
+        "wd": 0.49546884013472525,
+        "control": 0.4949384990416643,
+        "denied": 0.4999441746217831,
+        "broad": 0.4963806546456019,
+        "broad_wd": 0.4866298219170435,
+        "broad_control": 0.48897448780215486
+      },
+      "oracle_difference_ci_pp": [
+        -2.6299786520086674,
+        0.35583705303302837
+      ]
+    },
+    "prev_R": {
+      "n": 12054,
+      "active": 2285,
+      "recovered": 9769,
+      "trajectories": 119,
+      "oracle": {
+        "hit_U": 19,
+        "hit_R": 40,
+        "trajectories": 11,
+        "auc": 0.5021102567784084
+      },
+      "wd": {
+        "hit_U": 167,
+        "hit_R": 548,
+        "trajectories": 56,
+        "auc": 0.5087315231295889
+      },
+      "control": {
+        "hit_U": 167,
+        "hit_R": 548,
+        "trajectories": 56,
+        "auc": 0.5084947629407811
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 164,
+        "hit_R": 398,
+        "trajectories": 71,
+        "auc": 0.5155156545075265
+      },
+      "broad_wd": {
+        "hit_U": 1318,
+        "hit_R": 5607,
+        "trajectories": 114,
+        "auc": 0.5207948467364165
+      },
+      "broad_control": {
+        "hit_U": 1318,
+        "hit_R": 5607,
+        "trajectories": 114,
+        "auc": 0.5014234058389946
+      },
+      "matched": {
+        "pairs": 47966,
+        "rows": 8823,
+        "oracle": 0.49653921527748823,
+        "wd": 0.48879414585331277,
+        "control": 0.48849184839261145,
+        "denied": 0.5,
+        "broad": 0.5085060251011133,
+        "broad_wd": 0.5040445315431764,
+        "broad_control": 0.4906287787182588
+      },
+      "oracle_difference_ci_pp": [
+        -0.147788480667598,
+        1.1932813016514827
+      ]
+    },
+    "linked": {
+      "n": 1836,
+      "active": 1084,
+      "recovered": 752,
+      "trajectories": 78,
+      "oracle": {
+        "hit_U": 92,
+        "hit_R": 71,
+        "trajectories": 20,
+        "auc": 0.4952279775457329
+      },
+      "wd": {
+        "hit_U": 1084,
+        "hit_R": 752,
+        "trajectories": 78,
+        "auc": 0.5586400594724032
+      },
+      "control": {
+        "hit_U": 1084,
+        "hit_R": 752,
+        "trajectories": 78,
+        "auc": 0.5
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 99,
+        "hit_R": 65,
+        "trajectories": 37,
+        "auc": 0.5024461215356835
+      },
+      "broad_wd": {
+        "hit_U": 971,
+        "hit_R": 703,
+        "trajectories": 77,
+        "auc": 0.5139278038392086
+      },
+      "broad_control": {
+        "hit_U": 971,
+        "hit_R": 703,
+        "trajectories": 77,
+        "auc": 0.48045801601633037
+      },
+      "matched": {
+        "pairs": 1341,
+        "rows": 659,
+        "oracle": 0.49328859060402686,
+        "wd": 0.5320656226696495,
+        "control": 0.5,
+        "denied": 0.5,
+        "broad": 0.5372856077554065,
+        "broad_wd": 0.5369127516778524,
+        "broad_control": 0.4873228933631618
+      },
+      "oracle_difference_ci_pp": [
+        -8.273546617785003,
+        4.207775297681151
+      ]
+    }
+  },
+  "Math": {
+    "all_steps": 87108,
+    "trajectories": 200,
+    "matched_steps": 6558,
+    "digest": "c31f82eae21d61fb0231032179c161fb1a11b8a1db8b7728fbf88538993e2bf9",
+    "all": {
+      "n": 75666,
+      "active": 50066,
+      "recovered": 25600,
+      "trajectories": 106,
+      "oracle": {
+        "hit_U": 295,
+        "hit_R": 87,
+        "trajectories": 34,
+        "auc": 0.501246892383304
+      },
+      "wd": {
+        "hit_U": 4396,
+        "hit_R": 1412,
+        "trajectories": 80,
+        "auc": 0.5163006210708115
+      },
+      "control": {
+        "hit_U": 4396,
+        "hit_R": 1412,
+        "trajectories": 80,
+        "auc": 0.5163239242949307
+      },
+      "denied": {
+        "hit_U": 20,
+        "hit_R": 8,
+        "trajectories": 14,
+        "auc": 0.5000434863480206
+      },
+      "broad": {
+        "hit_U": 2816,
+        "hit_R": 2046,
+        "trajectories": 98,
+        "auc": 0.4881619403013023
+      },
+      "broad_wd": {
+        "hit_U": 29186,
+        "hit_R": 15603,
+        "trajectories": 106,
+        "auc": 0.4749849659387109
+      },
+      "broad_control": {
+        "hit_U": 29186,
+        "hit_R": 15603,
+        "trajectories": 106,
+        "auc": 0.4867291589164802
+      },
+      "matched": {
+        "pairs": 696521,
+        "rows": 49394,
+        "oracle": 0.5008463492127301,
+        "wd": 0.5067521295122474,
+        "control": 0.5065805625386743,
+        "denied": 0.5001342385943855,
+        "broad": 0.4974157275947172,
+        "broad_wd": 0.4869817277583878,
+        "broad_control": 0.4874978643859984
+      },
+      "oracle_difference_ci_pp": [
+        0.011466150723813752,
+        0.5413986202003527
+      ]
+    },
+    "prev_U": {
+      "n": 51570,
+      "active": 44267,
+      "recovered": 7303,
+      "trajectories": 106,
+      "oracle": {
+        "hit_U": 265,
+        "hit_R": 52,
+        "trajectories": 31,
+        "auc": 0.49943301960476905
+      },
+      "wd": {
+        "hit_U": 3974,
+        "hit_R": 502,
+        "trajectories": 74,
+        "auc": 0.5103668036770175
+      },
+      "control": {
+        "hit_U": 3974,
+        "hit_R": 502,
+        "trajectories": 74,
+        "auc": 0.5105172729728535
+      },
+      "denied": {
+        "hit_U": 17,
+        "hit_R": 5,
+        "trajectories": 11,
+        "auc": 0.49984969155449255
+      },
+      "broad": {
+        "hit_U": 2312,
+        "hit_R": 873,
+        "trajectories": 97,
+        "auc": 0.4663443036361012
+      },
+      "broad_wd": {
+        "hit_U": 25719,
+        "hit_R": 4564,
+        "trajectories": 105,
+        "auc": 0.45322701965922924
+      },
+      "broad_control": {
+        "hit_U": 25719,
+        "hit_R": 4564,
+        "trajectories": 105,
+        "auc": 0.4780242399032416
+      },
+      "matched": {
+        "pairs": 381691,
+        "rows": 29804,
+        "oracle": 0.5014435760864154,
+        "wd": 0.5069571983620258,
+        "control": 0.506654597567142,
+        "denied": 0.5002475824685413,
+        "broad": 0.4977940271056954,
+        "broad_wd": 0.4843014375502697,
+        "broad_control": 0.4897521817386315
+      },
+      "oracle_difference_ci_pp": [
+        -0.5293499818972349,
+        0.30598898106568456
+      ]
+    },
+    "prev_R": {
+      "n": 24096,
+      "active": 5799,
+      "recovered": 18297,
+      "trajectories": 91,
+      "oracle": {
+        "hit_U": 30,
+        "hit_R": 35,
+        "trajectories": 14,
+        "auc": 0.5016302119245815
+      },
+      "wd": {
+        "hit_U": 422,
+        "hit_R": 910,
+        "trajectories": 53,
+        "auc": 0.5114998776251327
+      },
+      "control": {
+        "hit_U": 422,
+        "hit_R": 910,
+        "trajectories": 53,
+        "auc": 0.5115181191096463
+      },
+      "denied": {
+        "hit_U": 3,
+        "hit_R": 3,
+        "trajectories": 6,
+        "auc": 0.5001766846345524
+      },
+      "broad": {
+        "hit_U": 504,
+        "hit_R": 1173,
+        "trajectories": 60,
+        "auc": 0.5114013330825989
+      },
+      "broad_wd": {
+        "hit_U": 3467,
+        "hit_R": 11039,
+        "trajectories": 87,
+        "auc": 0.5074872882393846
+      },
+      "broad_control": {
+        "hit_U": 3467,
+        "hit_R": 11039,
+        "trajectories": 87,
+        "auc": 0.4972693755879062
+      },
+      "matched": {
+        "pairs": 314830,
+        "rows": 19590,
+        "oracle": 0.5001222882190388,
+        "wd": 0.5065035098307022,
+        "control": 0.5064908045611918,
+        "denied": 0.4999968236826224,
+        "broad": 0.4969570879522282,
+        "broad_wd": 0.49023123590509166,
+        "broad_control": 0.4847647936981863
+      },
+      "oracle_difference_ci_pp": [
+        0.04514329616922801,
+        0.6227505153072718
+      ]
+    },
+    "linked": {
+      "n": 5808,
+      "active": 4396,
+      "recovered": 1412,
+      "trajectories": 80,
+      "oracle": {
+        "hit_U": 295,
+        "hit_R": 87,
+        "trajectories": 34,
+        "auc": 0.5027458647701877
+      },
+      "wd": {
+        "hit_U": 4396,
+        "hit_R": 1412,
+        "trajectories": 80,
+        "auc": 0.4951882119207005
+      },
+      "control": {
+        "hit_U": 4396,
+        "hit_R": 1412,
+        "trajectories": 80,
+        "auc": 0.5
+      },
+      "denied": {
+        "hit_U": 2,
+        "hit_R": 2,
+        "trajectories": 3,
+        "auc": 0.49951926422939213
+      },
+      "broad": {
+        "hit_U": 557,
+        "hit_R": 252,
+        "trajectories": 61,
+        "auc": 0.4741179207469062
+      },
+      "broad_wd": {
+        "hit_U": 4110,
+        "hit_R": 1343,
+        "trajectories": 79,
+        "auc": 0.47654109324211813
+      },
+      "broad_control": {
+        "hit_U": 4110,
+        "hit_R": 1343,
+        "trajectories": 79,
+        "auc": 0.49190385542355014
+      },
+      "matched": {
+        "pairs": 6382,
+        "rows": 1984,
+        "oracle": 0.5050141021623316,
+        "wd": 0.5187245377624569,
+        "control": 0.5,
+        "denied": 0.49835474772798494,
+        "broad": 0.5092447508617988,
+        "broad_wd": 0.4813538075838295,
+        "broad_control": 0.4960827326856785
+      },
+      "oracle_difference_ci_pp": [
+        -2.822298509317896,
+        4.082939135697639
+      ]
+    }
+  },
+  "Factuality": {
+    "all_steps": 4167,
+    "trajectories": 203,
+    "matched_steps": 43,
+    "digest": "d7fd7f315b299241a2b1134368c2f9f86e305e0ce72f555d15ce8786168bb4f9",
+    "all": {
+      "n": 2002,
+      "active": 1616,
+      "recovered": 386,
+      "trajectories": 115,
+      "oracle": {
+        "hit_U": 7,
+        "hit_R": 1,
+        "trajectories": 3,
+        "auc": 0.5008705047965937
+      },
+      "wd": {
+        "hit_U": 29,
+        "hit_R": 8,
+        "trajectories": 13,
+        "auc": 0.4985980544297953
+      },
+      "control": {
+        "hit_U": 29,
+        "hit_R": 8,
+        "trajectories": 13,
+        "auc": 0.4986100779767096
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 272,
+        "hit_R": 47,
+        "trajectories": 93,
+        "auc": 0.5232775868260401
+      },
+      "broad_wd": {
+        "hit_U": 944,
+        "hit_R": 247,
+        "trajectories": 112,
+        "auc": 0.49176627507310317
+      },
+      "broad_control": {
+        "hit_U": 944,
+        "hit_R": 247,
+        "trajectories": 112,
+        "auc": 0.4721310213922947
+      },
+      "matched": {
+        "pairs": 1213,
+        "rows": 832,
+        "oracle": 0.4975267930750206,
+        "wd": 0.4859851607584501,
+        "control": 0.48639736191261335,
+        "denied": 0.5,
+        "broad": 0.47361912613355317,
+        "broad_wd": 0.48351195383347073,
+        "broad_control": 0.46331409727947237
+      },
+      "oracle_difference_ci_pp": [
+        -0.6412336300410244,
+        0.9520696041754555
+      ]
+    },
+    "prev_U": {
+      "n": 1672,
+      "active": 1515,
+      "recovered": 157,
+      "trajectories": 115,
+      "oracle": {
+        "hit_U": 7,
+        "hit_R": 1,
+        "trajectories": 3,
+        "auc": 0.4991255176473061
+      },
+      "wd": {
+        "hit_U": 29,
+        "hit_R": 3,
+        "trajectories": 11,
+        "auc": 0.49988228122175277
+      },
+      "control": {
+        "hit_U": 29,
+        "hit_R": 3,
+        "trajectories": 11,
+        "auc": 0.500016816968321
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 258,
+        "hit_R": 25,
+        "trajectories": 87,
+        "auc": 0.5055306804565807
+      },
+      "broad_wd": {
+        "hit_U": 883,
+        "hit_R": 95,
+        "trajectories": 106,
+        "auc": 0.49725883416367117
+      },
+      "broad_control": {
+        "hit_U": 883,
+        "hit_R": 95,
+        "trajectories": 106,
+        "auc": 0.48887137121355445
+      },
+      "matched": {
+        "pairs": 989,
+        "rows": 628,
+        "oracle": 0.4969666329625885,
+        "wd": 0.4838220424671385,
+        "control": 0.48432760364004046,
+        "denied": 0.5,
+        "broad": 0.46562184024266934,
+        "broad_wd": 0.4908998988877654,
+        "broad_control": 0.4641051567239636
+      },
+      "oracle_difference_ci_pp": [
+        -1.82969252442058,
+        0.9866849806122568
+      ]
+    },
+    "prev_R": {
+      "n": 330,
+      "active": 101,
+      "recovered": 229,
+      "trajectories": 46,
+      "oracle": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "wd": {
+        "hit_U": 0,
+        "hit_R": 5,
+        "trajectories": 2,
+        "auc": 0.4890829694323144
+      },
+      "control": {
+        "hit_U": 0,
+        "hit_R": 5,
+        "trajectories": 2,
+        "auc": 0.4890829694323144
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 14,
+        "hit_R": 22,
+        "trajectories": 18,
+        "auc": 0.5212719961952527
+      },
+      "broad_wd": {
+        "hit_U": 61,
+        "hit_R": 152,
+        "trajectories": 39,
+        "auc": 0.48888840849150417
+      },
+      "broad_control": {
+        "hit_U": 61,
+        "hit_R": 152,
+        "trajectories": 39,
+        "auc": 0.47010246876216005
+      },
+      "matched": {
+        "pairs": 224,
+        "rows": 204,
+        "oracle": 0.5,
+        "wd": 0.4955357142857143,
+        "control": 0.4955357142857143,
+        "denied": 0.5,
+        "broad": 0.5089285714285714,
+        "broad_wd": 0.45089285714285715,
+        "broad_control": 0.45982142857142855
+      },
+      "oracle_difference_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "linked": {
+      "n": 37,
+      "active": 29,
+      "recovered": 8,
+      "trajectories": 13,
+      "oracle": {
+        "hit_U": 7,
+        "hit_R": 1,
+        "trajectories": 3,
+        "auc": 0.5581896551724138
+      },
+      "wd": {
+        "hit_U": 29,
+        "hit_R": 8,
+        "trajectories": 13,
+        "auc": 0.4676724137931034
+      },
+      "control": {
+        "hit_U": 29,
+        "hit_R": 8,
+        "trajectories": 13,
+        "auc": 0.5
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 5,
+        "hit_R": 1,
+        "trajectories": 4,
+        "auc": 0.5237068965517241
+      },
+      "broad_wd": {
+        "hit_U": 29,
+        "hit_R": 7,
+        "trajectories": 13,
+        "auc": 0.8663793103448276
+      },
+      "broad_control": {
+        "hit_U": 29,
+        "hit_R": 7,
+        "trajectories": 13,
+        "auc": 0.5625
+      },
+      "matched": {
+        "pairs": 1,
+        "rows": 2,
+        "oracle": 0.5,
+        "wd": 0.0,
+        "control": 0.5,
+        "denied": 0.5,
+        "broad": 0.5,
+        "broad_wd": 1.0,
+        "broad_control": 0.5
+      },
+      "oracle_difference_ci_pp": [
+        -41.55585106382979,
+        44.55409356725146
+      ]
+    }
+  },
+  "Logic": {
+    "all_steps": 10647,
+    "trajectories": 200,
+    "matched_steps": 15,
+    "digest": "7a5ece29eae88c78f7dc3a113cbf571fe816221e0200d9983eb7d476b5232e6f",
+    "all": {
+      "n": 2426,
+      "active": 1096,
+      "recovered": 1330,
+      "trajectories": 46,
+      "oracle": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "wd": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "control": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 85,
+        "hit_R": 69,
+        "trajectories": 38,
+        "auc": 0.5128375226387136
+      },
+      "broad_wd": {
+        "hit_U": 862,
+        "hit_R": 983,
+        "trajectories": 46,
+        "auc": 0.552115004664947
+      },
+      "broad_control": {
+        "hit_U": 862,
+        "hit_R": 983,
+        "trajectories": 46,
+        "auc": 0.5236993030020306
+      },
+      "matched": {
+        "pairs": 1680,
+        "rows": 1114,
+        "oracle": 0.5,
+        "wd": 0.5,
+        "control": 0.5,
+        "denied": 0.5,
+        "broad": 0.4976190476190476,
+        "broad_wd": 0.493452380952381,
+        "broad_control": 0.4928571428571429
+      },
+      "oracle_difference_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "prev_U": {
+      "n": 1151,
+      "active": 865,
+      "recovered": 286,
+      "trajectories": 46,
+      "oracle": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "wd": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "control": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 75,
+        "hit_R": 24,
+        "trajectories": 34,
+        "auc": 0.5013945591980274
+      },
+      "broad_wd": {
+        "hit_U": 688,
+        "hit_R": 207,
+        "trajectories": 44,
+        "auc": 0.5264258862524759
+      },
+      "broad_control": {
+        "hit_U": 688,
+        "hit_R": 207,
+        "trajectories": 44,
+        "auc": 0.5357997493835644
+      },
+      "matched": {
+        "pairs": 757,
+        "rows": 501,
+        "oracle": 0.5,
+        "wd": 0.5,
+        "control": 0.5,
+        "denied": 0.5,
+        "broad": 0.4907529722589168,
+        "broad_wd": 0.5158520475561427,
+        "broad_control": 0.4940554821664465
+      },
+      "oracle_difference_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "prev_R": {
+      "n": 1275,
+      "active": 231,
+      "recovered": 1044,
+      "trajectories": 33,
+      "oracle": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "wd": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "control": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 10,
+        "hit_R": 45,
+        "trajectories": 22,
+        "auc": 0.5000932975070906
+      },
+      "broad_wd": {
+        "hit_U": 174,
+        "hit_R": 776,
+        "trajectories": 33,
+        "auc": 0.5342671377154136
+      },
+      "broad_control": {
+        "hit_U": 174,
+        "hit_R": 776,
+        "trajectories": 33,
+        "auc": 0.5049758670448325
+      },
+      "matched": {
+        "pairs": 923,
+        "rows": 613,
+        "oracle": 0.5,
+        "wd": 0.5,
+        "control": 0.5,
+        "denied": 0.5,
+        "broad": 0.5032502708559047,
+        "broad_wd": 0.4750812567713976,
+        "broad_control": 0.49187432286023836
+      },
+      "oracle_difference_ci_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Multi-hop": {
+    "all_steps": 11316,
+    "trajectories": 232,
+    "matched_steps": 1013,
+    "digest": "4798cc4676b860fe8075ea7a28cc1b0aa0ed13f8df58cf2bad4df49c3694e298",
+    "all": {
+      "n": 6814,
+      "active": 5806,
+      "recovered": 1008,
+      "trajectories": 132,
+      "oracle": {
+        "hit_U": 118,
+        "hit_R": 8,
+        "trajectories": 29,
+        "auc": 0.5061936475129724
+      },
+      "wd": {
+        "hit_U": 662,
+        "hit_R": 78,
+        "trajectories": 82,
+        "auc": 0.5188315214419675
+      },
+      "control": {
+        "hit_U": 662,
+        "hit_R": 78,
+        "trajectories": 82,
+        "auc": 0.5183195134753867
+      },
+      "denied": {
+        "hit_U": 4,
+        "hit_R": 0,
+        "trajectories": 3,
+        "auc": 0.5003444712366517
+      },
+      "broad": {
+        "hit_U": 946,
+        "hit_R": 136,
+        "trajectories": 128,
+        "auc": 0.514007130007819
+      },
+      "broad_wd": {
+        "hit_U": 4781,
+        "hit_R": 794,
+        "trajectories": 132,
+        "auc": 0.5602700784355538
+      },
+      "broad_control": {
+        "hit_U": 4781,
+        "hit_R": 794,
+        "trajectories": 132,
+        "auc": 0.5178800392587853
+      },
+      "matched": {
+        "pairs": 4435,
+        "rows": 2711,
+        "oracle": 0.5041713641488162,
+        "wd": 0.5021420518602029,
+        "control": 0.50304396843292,
+        "denied": 0.5001127395715896,
+        "broad": 0.5189402480270575,
+        "broad_wd": 0.5375422773393461,
+        "broad_control": 0.5347237880496054
+      },
+      "oracle_difference_ci_pp": [
+        0.35723829153081854,
+        2.0770168682088874
+      ]
+    },
+    "prev_U": {
+      "n": 5896,
+      "active": 5424,
+      "recovered": 472,
+      "trajectories": 132,
+      "oracle": {
+        "hit_U": 114,
+        "hit_R": 4,
+        "trajectories": 28,
+        "auc": 0.5062715614219289
+      },
+      "wd": {
+        "hit_U": 630,
+        "hit_R": 38,
+        "trajectories": 78,
+        "auc": 0.5184889193040348
+      },
+      "control": {
+        "hit_U": 630,
+        "hit_R": 38,
+        "trajectories": 78,
+        "auc": 0.5178209839508024
+      },
+      "denied": {
+        "hit_U": 4,
+        "hit_R": 0,
+        "trajectories": 3,
+        "auc": 0.5003687315634219
+      },
+      "broad": {
+        "hit_U": 889,
+        "hit_R": 84,
+        "trajectories": 126,
+        "auc": 0.49296753912304386
+      },
+      "broad_wd": {
+        "hit_U": 4473,
+        "hit_R": 363,
+        "trajectories": 129,
+        "auc": 0.5623802794235289
+      },
+      "broad_control": {
+        "hit_U": 4473,
+        "hit_R": 363,
+        "trajectories": 129,
+        "auc": 0.5278001724913755
+      },
+      "matched": {
+        "pairs": 3429,
+        "rows": 2116,
+        "oracle": 0.5062700495771362,
+        "wd": 0.5084572761738116,
+        "control": 0.5093321668124817,
+        "denied": 0.5001458151064451,
+        "broad": 0.5239136774569846,
+        "broad_wd": 0.5577427821522309,
+        "broad_control": 0.5488480606590843
+      },
+      "oracle_difference_ci_pp": [
+        -0.2323623134761267,
+        2.19660071669906
+      ]
+    },
+    "prev_R": {
+      "n": 918,
+      "active": 382,
+      "recovered": 536,
+      "trajectories": 44,
+      "oracle": {
+        "hit_U": 4,
+        "hit_R": 4,
+        "trajectories": 5,
+        "auc": 0.5015042588106587
+      },
+      "wd": {
+        "hit_U": 32,
+        "hit_R": 40,
+        "trajectories": 20,
+        "auc": 0.5041586895366101
+      },
+      "control": {
+        "hit_U": 32,
+        "hit_R": 40,
+        "trajectories": 20,
+        "auc": 0.5045713839181059
+      },
+      "denied": {
+        "hit_U": 0,
+        "hit_R": 0,
+        "trajectories": 0,
+        "auc": 0.5
+      },
+      "broad": {
+        "hit_U": 57,
+        "hit_R": 52,
+        "trajectories": 31,
+        "auc": 0.5260998671563648
+      },
+      "broad_wd": {
+        "hit_U": 308,
+        "hit_R": 431,
+        "trajectories": 44,
+        "auc": 0.4958291005704462
+      },
+      "broad_control": {
+        "hit_U": 308,
+        "hit_R": 431,
+        "trajectories": 44,
+        "auc": 0.5010891224505744
+      },
+      "matched": {
+        "pairs": 1006,
+        "rows": 595,
+        "oracle": 0.4970178926441352,
+        "wd": 0.48061630218687873,
+        "control": 0.481610337972167,
+        "denied": 0.5,
+        "broad": 0.5019880715705766,
+        "broad_wd": 0.4686878727634195,
+        "broad_control": 0.4865805168986084
+      },
+      "oracle_difference_ci_pp": [
+        -1.0753516576370596,
+        1.4392024010145439
+      ]
+    },
+    "linked": {
+      "n": 740,
+      "active": 662,
+      "recovered": 78,
+      "trajectories": 82,
+      "oracle": {
+        "hit_U": 118,
+        "hit_R": 8,
+        "trajectories": 29,
+        "auc": 0.5378418157874352
+      },
+      "wd": {
+        "hit_U": 662,
+        "hit_R": 78,
+        "trajectories": 82,
+        "auc": 0.5580312185297079
+      },
+      "control": {
+        "hit_U": 662,
+        "hit_R": 78,
+        "trajectories": 82,
+        "auc": 0.5
+      },
+      "denied": {
+        "hit_U": 2,
+        "hit_R": 0,
+        "trajectories": 1,
+        "auc": 0.5015105740181269
+      },
+      "broad": {
+        "hit_U": 177,
+        "hit_R": 20,
+        "trajectories": 54,
+        "auc": 0.5054806723991014
+      },
+      "broad_wd": {
+        "hit_U": 662,
+        "hit_R": 78,
+        "trajectories": 82,
+        "auc": 0.5912832132620652
+      },
+      "broad_control": {
+        "hit_U": 662,
+        "hit_R": 78,
+        "trajectories": 82,
+        "auc": 0.5
+      },
+      "matched": {
+        "pairs": 55,
+        "rows": 70,
+        "oracle": 0.5363636363636364,
+        "wd": 0.42727272727272725,
+        "control": 0.5,
+        "denied": 0.5,
+        "broad": 0.5909090909090909,
+        "broad_wd": 0.6,
+        "broad_control": 0.5
+      },
+      "oracle_difference_ci_pp": [
+        -5.366276712643444,
+        15.103360705441487
+      ]
+    }
+  }
+}
