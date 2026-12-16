@@ -4,40 +4,40 @@
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ReProbeFilter |  | 88.333 |  |
+| ReProbeFilter | 90.861 | 88.333 |  |
 
 ## Step TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ReProbeFilter |  | 92.955 |  |
+| ReProbeFilter | 93.372 | 92.955 |  |
 
 ## Step TEST A_post (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ReProbeFilter |  | 84.138 |  |
+| ReProbeFilter | 85.248 | 84.138 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ReProbeFilter |  | 89.608 |  |
+| ReProbeFilter | 84.247 | 89.608 |  |
 
 ## Prefix TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ReProbeFilter |  | 94.239 |  |
+| ReProbeFilter | 93.638 | 94.239 |  |
 
 ## Prefix TEST A_post (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ReProbeFilter |  | 70.983 |  |
+| ReProbeFilter | 49.804 | 70.983 |  |
 
 ## Selected layer / epoch
 
 |Configuration|Logic|Fact|Science|
 |---|---:|---:|---:|
-| ReProbeFilter |  | 47 / 14 |  |
+| ReProbeFilter | 51 / 8 | 47 / 14 |  |
