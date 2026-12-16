@@ -1,0 +1,25 @@
+{
+  "cell": "RSP.gemma_4_31b_it.Science",
+  "method": "RSP",
+  "model": "gemma_4_31b_it",
+  "level": "prefix",
+  "domain": "Science",
+  "positions": 9091,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "2b6598bec6d94e704edb70a6ea1a90c24ff3c764f677704cef85c466549f90f6",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8007635909953437,
+  "selection": {
+    "layer": 59,
+    "epoch": 2,
+    "update": 40
+  }
+}

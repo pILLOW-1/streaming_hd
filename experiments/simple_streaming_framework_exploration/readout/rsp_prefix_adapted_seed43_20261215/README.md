@@ -32,4 +32,4 @@ Compare [this readout](https://arxiv.org/pdf/2609.39220) on the retained reasoni
 |---|---|---|---|---|---|
 |RSP / Qwen||75.173|83.406||87.562|
 |RSP / DeepSeek|||92.238|85.089|70.509|
-|RSP / Gemma|||81.030|||
+|RSP / Gemma||80.076|81.030|||
