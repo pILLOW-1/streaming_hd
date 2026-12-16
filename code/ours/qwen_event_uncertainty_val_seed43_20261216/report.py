@@ -51,5 +51,13 @@ for h,title in [('H','Entropy'),('S','Surprisal')]:
    ax.set_xticks([-.5,.5],['Previous','Current'])
  fig.tight_layout();fig.savefig(out/(h+'.png'),dpi=190);plt.close(fig)
  text+='Event minus control by within-step position, with pointwise 95% intervals.\n\n!['+title+'](result/'+h+'.png)\n\n'
+paired=p/'Science.paired.json'
+if paired.exists():
+ import shutil
+ shutil.copyfile(paired,out/paired.name)
+if (out/paired.name).exists():
+ text+='## Science within-trajectory sensitivity check\n\nEach trajectory with both classes contributes one AUROC. Intervals use 2,000 trajectory resamples. This follow-up was chosen after inspecting pooled VAL results.\n\n| Event | Trajectories | Entropy AUROC (%) | Surprisal AUROC (%) |\n|---|---:|---:|---:|\n'
+ for k,v in json.loads((out/paired.name).read_text()).items():
+  text+='| '+k+' | '+str(v['paired_trajectories'])+' | '+' | '.join('%.2f [%.2f, %.2f]'%(100*x,100*l,100*u) for x,l,u in zip(v['mean_auc'],*v['ci']))+' |\n'
 (p/'README.md').write_text(text)
 

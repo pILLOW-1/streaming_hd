@@ -69,3 +69,11 @@ Event minus control by within-step position, with pointwise 95% intervals.
 
 ![Surprisal](result/S.png)
 
+## Science within-trajectory sensitivity check
+
+Each trajectory with both classes contributes one AUROC. Intervals use 2,000 trajectory resamples. This follow-up was chosen after inspecting pooled VAL results.
+
+| Event | Trajectories | Entropy AUROC (%) | Surprisal AUROC (%) |
+|---|---:|---:|---:|
+| correction | 110 | 47.96 [43.54, 52.37] | 49.79 [45.10, 54.25] |
+| reentry | 79 | 49.70 [45.76, 53.91] | 47.62 [43.93, 51.61] |
