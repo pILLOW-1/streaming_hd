@@ -27,19 +27,19 @@ The L64 output at token i−1 predicts token i. Missing first-token predictions 
 
 | Score | Logic | Fact | Science | Math | Multi-hop |
 |---|---:|---:|---:|---:|---:|
-| Mean | 48.33 | 55.36 |  |  | 51.47 |
-| SD | 46.35 | 56.67 |  |  | 50.74 |
-| Boundary change | 47.15 | 50.49 |  |  | 50.00 |
-| Start minus end | 47.69 | 48.92 |  |  | 47.40 |
+| Mean | 48.33 | 55.36 | 55.51 |  | 51.47 |
+| SD | 46.35 | 56.67 | 55.47 |  | 50.74 |
+| Boundary change | 47.15 | 50.49 | 51.76 |  | 50.00 |
+| Start minus end | 47.69 | 48.92 | 51.25 |  | 47.40 |
 
 ### Re-entry vs continued recovery
 
 | Score | Logic | Fact | Science | Math | Multi-hop |
 |---|---:|---:|---:|---:|---:|
-| Mean | 55.01 | 56.90 |  |  | 47.03 |
-| SD | 54.35 | 54.35 |  |  | 47.19 |
-| Boundary change | 51.95 | 50.29 |  |  | 47.89 |
-| Start minus end | 51.77 | 49.19 |  |  | 47.47 |
+| Mean | 55.01 | 56.90 | 45.59 |  | 47.03 |
+| SD | 54.35 | 54.35 | 46.34 |  | 47.19 |
+| Boundary change | 51.95 | 50.29 | 46.48 |  | 47.89 |
+| Start minus end | 51.77 | 49.19 | 47.73 |  | 47.47 |
 
 Event minus control by within-step position, with pointwise 95% intervals.
 
@@ -51,19 +51,19 @@ Event minus control by within-step position, with pointwise 95% intervals.
 
 | Score | Logic | Fact | Science | Math | Multi-hop |
 |---|---:|---:|---:|---:|---:|
-| Mean |  |  |  |  | 50.71 |
-| SD |  |  |  |  | 50.04 |
-| Boundary change |  |  |  |  | 48.58 |
-| Start minus end |  |  |  |  | 47.58 |
+| Mean |  |  | 55.38 |  | 50.71 |
+| SD |  |  | 55.23 |  | 50.04 |
+| Boundary change |  |  | 51.77 |  | 48.58 |
+| Start minus end |  |  | 51.27 |  | 47.58 |
 
 ### Re-entry vs continued recovery
 
 | Score | Logic | Fact | Science | Math | Multi-hop |
 |---|---:|---:|---:|---:|---:|
-| Mean |  |  |  |  | 46.36 |
-| SD |  |  |  |  | 46.61 |
-| Boundary change |  |  |  |  | 47.73 |
-| Start minus end |  |  |  |  | 46.18 |
+| Mean |  |  | 45.83 |  | 46.36 |
+| SD |  |  | 46.73 |  | 46.61 |
+| Boundary change |  |  | 47.21 |  | 47.73 |
+| Start minus end |  |  | 48.14 |  | 46.18 |
 
 Event minus control by within-step position, with pointwise 95% intervals.
 
