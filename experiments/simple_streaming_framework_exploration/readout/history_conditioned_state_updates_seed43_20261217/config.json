@@ -1,0 +1,52 @@
+{
+  "identity": "history_conditioned_state_updates_seed43_20261217_joint",
+  "arm": "HistoryGate",
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "model": "Qwen3.8-27B",
+  "layers": {
+    "Science": 47,
+    "Logic": 48,
+    "Factuality": 47
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "step_pool": "Fixed exponential, exp(3*j/max(n-1,1)) normalized within retained step",
+  "history": "Construct each trajectory from ordered retained_original_step_ids before detection on TRAIN, VAL and TEST. Frozen generator token representations follow the original text; original IDs are retained on outputs.",
+  "recurrence": "Initialize p_prev=omega_prev=0 for each trajectory. With qbar=stop_gradient(q), p=qbar+(1-qbar)*(p_prev*(1-rho)+omega_prev*eta), omega=(1-qbar)*(p_prev*rho+omega_prev*(1-eta)). Both states propagate gradients across retained steps.",
+  "loss": "Joint marginal Step and Prefix BCE. Stop gradient on q only in recurrence.",
+  "batch_minimum_supervised_positions": 256,
+  "batch_unit": "complete shuffled trajectories with overflow",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "max_epochs": 100,
+  "patience": 10,
+  "selection": "Fixed original layers, VAL mean AUROC then AP then lower BCE",
+  "frozen_test_evaluations_per_domain": "one per arm",
+  "resources": {
+    "deadline": 1797429990,
+    "max_cards": 4,
+    "max_hourly_USD": 3.56
+  },
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "heads": "rho and eta each linear sigmoid on step. Shared sigmoid gate on |step - previous mean|, initialized to 0.05",
+  "historical_control": "error_state_filter_current_step_wd1e2_seed43_20261209",
+  "variants": [
+    "HistoryGate"
+  ],
+  "candidates": {
+    "Science": [
+      47
+    ],
+    "Logic": [
+      48
+    ],
+    "Factuality": [
+      47
+    ]
+  }
+}
