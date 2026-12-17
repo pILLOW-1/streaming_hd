@@ -1,0 +1,79 @@
+# Frozen Step with history-conditioned transitions
+
+Can trajectory context and supervision across intervals improve Prefix ranking without changing Step predictions?
+
+| Configuration | Event inputs | Additional loss |
+|---|---|---|
+| Original WD | Current step | None |
+| E2 | Current step and mean of previous retained steps | None |
+| E3 | Same as E2 | Interval negative log likelihood, unit weight |
+
+| Parameter | Setting |
+|---|---|
+| Model | Frozen Qwen3.8-27B, separate detector per domain |
+| Layers for all heads | Logic 48, Fact 47, Science 47 |
+| Seeds | Split 43, training 42 |
+| History | Ordered retained original IDs only in every split. Original text for frozen generator. Labels only as targets. Reset mean to zero per trajectory. |
+| Step | Exp-3, original WD weights on TRAIN, exact saved scores on VAL and TEST |
+| Events | Two independent linear heads, zero initial history weights |
+| Training | Whole trajectories to 256 positions, Adam 0.001, weight decay 0.01, 100 epochs, patience 10 |
+| Objective | Marginal Step (constant) and Prefix BCE. E3 averages endpoint transition NLL over eligible starts at or after first positive Prefix, then over nonempty lags 1, 2, 4, 8, 16, 32. |
+| Selection | Separate VAL Prefix AUROC, then AP, lower mean BCE, earlier epoch |
+| Evaluation | One frozen TEST per arm. Verify saved predictions independently. Additional replay waived by user. |
+
+Status 2/6 verified. [Details](result/RESULTS.md)
+
+## Step TEST AUROC (%)
+
+| Configuration | Logic | Fact | Science | Mean |
+|---|---:|---:|---:|---:|
+| Original WD |  | 90.126 |  |  |
+| E2 |  | 90.126 |  |  |
+| E3 |  | 90.126 |  |  |
+
+## Step TEST A_pre (%)
+
+| Configuration | Logic | Fact | Science | Mean |
+|---|---:|---:|---:|---:|
+| Original WD |  | 93.191 |  |  |
+| E2 |  | 93.191 |  |  |
+| E3 |  | 93.191 |  |  |
+
+## Step TEST A_post (%)
+
+| Configuration | Logic | Fact | Science | Mean |
+|---|---:|---:|---:|---:|
+| Original WD |  | 87.344 |  |  |
+| E2 |  | 87.344 |  |  |
+| E3 |  | 87.344 |  |  |
+
+## Prefix TEST AUROC (%)
+
+| Configuration | Logic | Fact | Science | Mean |
+|---|---:|---:|---:|---:|
+| Original WD |  | 90.588 |  |  |
+| E2 |  | 90.496 |  |  |
+| E3 |  | 90.391 |  |  |
+
+## Prefix TEST A_pre (%)
+
+| Configuration | Logic | Fact | Science | Mean |
+|---|---:|---:|---:|---:|
+| Original WD |  | 95.045 |  |  |
+| E2 |  | 95.275 |  |  |
+| E3 |  | 95.029 |  |  |
+
+## Prefix TEST A_post (%)
+
+| Configuration | Logic | Fact | Science | Mean |
+|---|---:|---:|---:|---:|
+| Original WD |  | 72.663 |  |  |
+| E2 |  | 71.273 |  |  |
+| E3 |  | 71.741 |  |  |
+
+## Selected epochs by Prefix VAL AUROC
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| E2 |  | 9 |  |
+| E3 |  | 13 |  |

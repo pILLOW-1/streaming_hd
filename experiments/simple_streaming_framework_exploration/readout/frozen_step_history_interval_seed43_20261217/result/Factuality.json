@@ -1,0 +1,154 @@
+{
+  "E2": {
+    "val": {
+      "step": {
+        "AUROC": 0.9010804393332178,
+        "A_pre": 0.9348336924218795,
+        "A_post": 0.8708340177342874,
+        "r": 0.5273972602739726
+      },
+      "prefix": {
+        "AUROC": 0.8918082192413044,
+        "A_pre": 0.9396288940136661,
+        "A_post": 0.6707924581172277,
+        "r": 0.17788018433179723
+      }
+    },
+    "selection": {
+      "layer": 47,
+      "epoch": 9,
+      "metrics": {
+        "mean_AUROC": 0.896444329287261,
+        "mean_AP": 0.6708549512503594,
+        "mean_BCE": 0.3146166895162922,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8918082192413044
+      },
+      "sha": "53e973d58d3eb9c247f45a8b0ce6e9b83f79eac8cc8c3d9f44ed9e5b2c0dfe26",
+      "valsha": "baec7c4d95e32e7da4567c031916f83f3cb2471a6450fe2b2a934f8b699ea3da",
+      "trained_epochs": 19
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 9,
+        "metrics": {
+          "mean_AUROC": 0.896444329287261,
+          "mean_AP": 0.6708549512503594,
+          "mean_BCE": 0.3146166895162922,
+          "step_AUROC": 0.9010804393332178,
+          "prefix_AUROC": 0.8918082192413044
+        },
+        "sha": "53e973d58d3eb9c247f45a8b0ce6e9b83f79eac8cc8c3d9f44ed9e5b2c0dfe26",
+        "valsha": "baec7c4d95e32e7da4567c031916f83f3cb2471a6450fe2b2a934f8b699ea3da",
+        "trained_epochs": 19
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.9049557636272134,
+        "A_pre": 0.9527500297859799,
+        "A_post": 0.7127321092222474,
+        "r": 0.19912790697674418
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "step_layer": 47,
+    "arm": "E2",
+    "n": 3897,
+    "test_sha": "217e84746c1e1ed761b14f8c3a7eba2302965b9623c1a15ea86ea2b75346792e",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "E3": {
+    "val": {
+      "step": {
+        "AUROC": 0.9010804393332178,
+        "A_pre": 0.9348336924218795,
+        "A_post": 0.8708340177342874,
+        "r": 0.5273972602739726
+      },
+      "prefix": {
+        "AUROC": 0.8934842355699448,
+        "A_pre": 0.9447304364618677,
+        "A_post": 0.656636509167897,
+        "r": 0.17788018433179723
+      }
+    },
+    "selection": {
+      "layer": 47,
+      "epoch": 13,
+      "metrics": {
+        "mean_AUROC": 0.8972823374515813,
+        "mean_AP": 0.6711502453470874,
+        "mean_BCE": 0.3164798916471002,
+        "step_AUROC": 0.9010804393332178,
+        "prefix_AUROC": 0.8934842355699448
+      },
+      "sha": "008043b372742449c089cdb386754e73e2f8d805c930ae919ef34015b30a74a1",
+      "valsha": "9e5f27c063e9416fc828038d45e2570c12ca27ff4437cc224af00f5697fedd4b",
+      "trained_epochs": 23
+    },
+    "candidates": [
+      {
+        "layer": 47,
+        "epoch": 13,
+        "metrics": {
+          "mean_AUROC": 0.8972823374515813,
+          "mean_AP": 0.6711502453470874,
+          "mean_BCE": 0.3164798916471002,
+          "step_AUROC": 0.9010804393332178,
+          "prefix_AUROC": 0.8934842355699448
+        },
+        "sha": "008043b372742449c089cdb386754e73e2f8d805c930ae919ef34015b30a74a1",
+        "valsha": "9e5f27c063e9416fc828038d45e2570c12ca27ff4437cc224af00f5697fedd4b",
+        "trained_epochs": 23
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908501,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.9039140837446131,
+        "A_pre": 0.9502872820631635,
+        "A_post": 0.7174058189743855,
+        "r": 0.19912790697674418
+      }
+    },
+    "domain": "Factuality",
+    "layer": 47,
+    "step_layer": 47,
+    "arm": "E3",
+    "n": 3897,
+    "test_sha": "e27cc191d98c415134ed2da87fd63095fb2ec10f2fa67aa951a7e2372291651e",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  },
+  "Original WD": {
+    "test": {
+      "step": {
+        "AUROC": 0.9012607959908502,
+        "A_pre": 0.9319053746529888,
+        "A_post": 0.8734446901817434,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AUROC": 0.9058795573825261,
+        "A_pre": 0.9504486709182234,
+        "A_post": 0.7266271372499047,
+        "r": 0.19912790697674418
+      }
+    }
+  }
+}
