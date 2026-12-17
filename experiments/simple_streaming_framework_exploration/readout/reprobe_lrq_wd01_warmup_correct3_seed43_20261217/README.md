@@ -21,4 +21,4 @@ Test the combined effect of stronger weight decay, warmup, linear decay and corr
 
 Use ordered retained_original_step_ids on all splits. Frozen token features preserve original context. Labels serve as targets only. Keep Step detached in the filter. Combine saved VAL logits from the two selected checkpoints. Evaluate frozen TEST once with each branch using its own selected encoder. Metrics are unweighted. Verify saved predictions. Additional model replay waived.
 
-Status: [Verified results](result/RESULTS.md) for Factuality.
+Status: [Verified results](result/RESULTS.md) for Logic, Factuality.
