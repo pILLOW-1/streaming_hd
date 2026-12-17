@@ -1,0 +1,25 @@
+{
+  "cell": "ReProbe.gemma_4_31b_it.Factuality",
+  "method": "ReProbe",
+  "model": "gemma_4_31b_it",
+  "level": "step",
+  "domain": "Factuality",
+  "positions": 3599,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "93a7f8238a045f0992cd120819c9adffed1d97df080ad1e9341338856a9d3bc4",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8830779024193459,
+  "selection": {
+    "layer": 29,
+    "epoch": 4,
+    "update": 288
+  }
+}
