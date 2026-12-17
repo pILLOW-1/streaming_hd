@@ -17,4 +17,4 @@ Can the same within-step contextual features improve both new-error detection an
 
 Use ordered retained_original_step_ids on all splits. Generator features follow original text. Labels are targets only. Step and Prefix BCE train the shared encoder. Stop gradients through Step probability in the state recursion. Evaluate frozen TEST once. Independent model replay waived.
 
-Status: [Verified results](result/RESULTS.md) for Logic, Factuality.
+Status: [Verified results](result/RESULTS.md) for Logic, Factuality, Science.
