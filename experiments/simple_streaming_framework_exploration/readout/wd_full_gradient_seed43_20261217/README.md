@@ -22,52 +22,52 @@ Does allowing Prefix loss to update the Step head improve error tracking after t
 | Selection | VAL mean AUROC, then AP, then lower BCE |
 | Evaluation | One frozen TEST pass per domain. Independent saved-score checks. Extra model replay waived by user instruction. |
 
-Status 1/3 domains verified. [Details](result/RESULTS.md)
+Status 2/3 domains verified. [Details](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 90.126 |  |  |
-| Full gradient |  | 88.653 |  |  |
-| Change (pp) |  | -1.473 |  |  |
+| WD | 91.404 | 90.126 |  |  |
+| Full gradient | 86.240 | 88.653 |  |  |
+| Change (pp) | -5.164 | -1.473 |  |  |
 
 ## Step TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 93.191 |  |  |
-| Full gradient |  | 92.533 |  |  |
-| Change (pp) |  | -0.658 |  |  |
+| WD | 93.960 | 93.191 |  |  |
+| Full gradient | 88.242 | 92.533 |  |  |
+| Change (pp) | -5.719 | -0.658 |  |  |
 
 ## Step TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 87.344 |  |  |
-| Full gradient |  | 85.131 |  |  |
-| Change (pp) |  | -2.213 |  |  |
+| WD | 85.690 | 87.344 |  |  |
+| Full gradient | 81.766 | 85.131 |  |  |
+| Change (pp) | -3.925 | -2.213 |  |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 90.588 |  |  |
-| Full gradient |  | 90.104 |  |  |
-| Change (pp) |  | -0.484 |  |  |
+| WD | 86.191 | 90.588 |  |  |
+| Full gradient | 83.919 | 90.104 |  |  |
+| Change (pp) | -2.272 | -0.484 |  |  |
 
 ## Prefix TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 95.045 |  |  |
-| Full gradient |  | 95.183 |  |  |
-| Change (pp) |  | 0.138 |  |  |
+| WD | 94.999 | 95.045 |  |  |
+| Full gradient | 92.753 | 95.183 |  |  |
+| Change (pp) | -2.246 | 0.138 |  |  |
 
 ## Prefix TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 72.663 |  |  |
-| Full gradient |  | 69.678 |  |  |
-| Change (pp) |  | -2.985 |  |  |
+| WD | 53.890 | 72.663 |  |  |
+| Full gradient | 51.522 | 69.678 |  |  |
+| Change (pp) | -2.368 | -2.985 |  |  |
