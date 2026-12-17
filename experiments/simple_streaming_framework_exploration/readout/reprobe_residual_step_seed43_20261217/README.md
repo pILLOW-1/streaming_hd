@@ -18,4 +18,4 @@ Test whether within-step token interaction adds evidence to the fixed exponentia
 | Batch | Whole trajectories through 256 positions, except tail |
 | Max epochs / patience | 100 / 10 |
 
-Retained original step IDs define history and evaluation. Frozen token features retain original text context. Bidirectional attention stays within each retained step. Labels are targets only. Position Step and Prefix BCE, detached Step in recurrence. Each arm independently selects a joint epoch by mean VAL AUROC, AP then lower BCE. One frozen TEST evaluation per arm, no model replay. [Verified results](result/RESULTS.md) for Logic, Factuality.
+Retained original step IDs define history and evaluation. Frozen token features retain original text context. Bidirectional attention stays within each retained step. Labels are targets only. Position Step and Prefix BCE, detached Step in recurrence. Each arm independently selects a joint epoch by mean VAL AUROC, AP then lower BCE. One frozen TEST evaluation per arm, no model replay. [Verified results](result/RESULTS.md) for Logic, Factuality, Science.
