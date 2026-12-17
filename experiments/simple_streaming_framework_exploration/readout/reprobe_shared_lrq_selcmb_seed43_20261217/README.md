@@ -19,4 +19,4 @@ Test whether separate optimization rates and checkpoint selection help three non
 
 All splits use ordered retained_original_step_ids with original generator context. Labels serve as targets only. Train with Step and Prefix BCE and stop gradients through Step in the filter. Each epoch uses its own complete model. Select Step and Prefix epochs separately by position VAL AUROC, AP and lower BCE. Combine Step from the first and event logits from the second with their respective encoders. Reuse saved VAL logits. Run frozen TEST once, verify saved predictions, waive model replay.
 
-Status: [Verified results](result/RESULTS.md) for Logic, Factuality.
+Status: [Verified results](result/RESULTS.md) for Logic, Factuality, Science.
