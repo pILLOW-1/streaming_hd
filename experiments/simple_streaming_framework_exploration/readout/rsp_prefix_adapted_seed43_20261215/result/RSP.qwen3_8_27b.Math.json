@@ -1,0 +1,25 @@
+{
+  "cell": "RSP.qwen3_8_27b.Math",
+  "method": "RSP",
+  "model": "qwen3_8_27b",
+  "level": "prefix",
+  "domain": "Math",
+  "positions": 93819,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "92d3a55e6245e45a6c327b49b0f8d712ced0516984e91cd781b0ef786a5e638d",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.6723366594771892,
+  "selection": {
+    "layer": 51,
+    "epoch": 2,
+    "update": 38
+  }
+}
