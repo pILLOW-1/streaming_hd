@@ -1,0 +1,25 @@
+{
+  "cell": "ReProbe.deepseek_r1_distill_llama_8b.Science",
+  "method": "ReProbe",
+  "model": "deepseek_r1_distill_llama_8b",
+  "level": "step",
+  "domain": "Science",
+  "positions": 31527,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "7eec8e8b03dd8354c15f139603a196ae9dafcdbe7ceafa07d5bbef2572ed4c0d",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8850198350265059,
+  "selection": {
+    "layer": 18,
+    "epoch": 2,
+    "update": 1608
+  }
+}
