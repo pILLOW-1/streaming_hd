@@ -24,52 +24,52 @@ The Step probability is detached in both transitions.
 | Selection | VAL mean AUROC, then AP, then lower BCE |
 | Evaluation | One frozen TEST pass per domain. Independent saved-score checks. Extra model replay waived by user instruction. |
 
-Status 1/3 domains verified. [Details](result/RESULTS.md)
+Status 2/3 domains verified. [Details](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 90.126 |  |  |
-| L2 input |  | 78.988 |  |  |
-| Change (pp) |  | -11.138 |  |  |
+| WD | 91.404 | 90.126 |  |  |
+| L2 input | 56.195 | 78.988 |  |  |
+| Change (pp) | -35.209 | -11.138 |  |  |
 
 ## Step TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 93.191 |  |  |
-| L2 input |  | 82.775 |  |  |
-| Change (pp) |  | -10.415 |  |  |
+| WD | 93.960 | 93.191 |  |  |
+| L2 input | 61.633 | 82.775 |  |  |
+| Change (pp) | -32.327 | -10.415 |  |  |
 
 ## Step TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 87.344 |  |  |
-| L2 input |  | 75.550 |  |  |
-| Change (pp) |  | -11.795 |  |  |
+| WD | 85.690 | 87.344 |  |  |
+| L2 input | 44.037 | 75.550 |  |  |
+| Change (pp) | -41.654 | -11.795 |  |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 90.588 |  |  |
-| L2 input |  | 80.718 |  |  |
-| Change (pp) |  | -9.870 |  |  |
+| WD | 86.191 | 90.588 |  |  |
+| L2 input | 80.726 | 80.718 |  |  |
+| Change (pp) | -5.466 | -9.870 |  |  |
 
 ## Prefix TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 95.045 |  |  |
-| L2 input |  | 87.604 |  |  |
-| Change (pp) |  | -7.441 |  |  |
+| WD | 94.999 | 95.045 |  |  |
+| L2 input | 90.206 | 87.604 |  |  |
+| Change (pp) | -4.792 | -7.441 |  |  |
 
 ## Prefix TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD |  | 72.663 |  |  |
-| L2 input |  | 53.025 |  |  |
-| Change (pp) |  | -19.638 |  |  |
+| WD | 53.890 | 72.663 |  |  |
+| L2 input | 45.954 | 53.025 |  |  |
+| Change (pp) | -7.937 | -19.638 |  |  |
