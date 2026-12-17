@@ -1,0 +1,55 @@
+{
+  "identity": "event_contrastive_filter_seed43_20261217",
+  "arm": "E1-E4",
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "model": "Qwen3.8-27B",
+  "layers": {
+    "Science": 47,
+    "Logic": 48,
+    "Factuality": 47
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "step_pool": "Fixed exponential, exp(3*j/max(n-1,1)) normalized within retained step",
+  "history": "Construct each trajectory from ordered retained_original_step_ids before detection on TRAIN, VAL and TEST. Frozen generator token representations follow the original text; original IDs are retained on outputs.",
+  "recurrence": "Initialize p_prev=omega_prev=0 for each trajectory. With qbar=stop_gradient(q), p=qbar+(1-qbar)*(p_prev*(1-rho)+omega_prev*eta), omega=(1-qbar)*(p_prev*rho+omega_prev*(1-eta)). Both states propagate gradients across retained steps.",
+  "loss": "Marginal BCE Step + Prefix with stopped q. E1 projection only; E2 adds correction, E3 adds re-entry, E4 adds both. Weight 0.1 each, temperature 0.1. Only cross-trajectory anchors with positives and negatives.",
+  "batch_minimum_supervised_positions": 256,
+  "batch_unit": "complete shuffled trajectories with overflow",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "max_epochs": 100,
+  "patience": 10,
+  "selection": "Fixed original layers, VAL mean AUROC then AP then lower BCE",
+  "frozen_test_evaluations_per_domain": "one per arm",
+  "resources": {
+    "deadline": 1797469160,
+    "max_cards": 3,
+    "max_hourly_USD": 2.67
+  },
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "heads": "Step linear on e. Independent 5120 to 64 bias-free projections, then linear event logits. L2 normalization for contrast only.",
+  "historical_control": "error_state_filter_current_step_wd1e2_seed43_20261209",
+  "variants": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+  ],
+  "candidates": {
+    "Science": [
+      47
+    ],
+    "Logic": [
+      48
+    ],
+    "Factuality": [
+      47
+    ]
+  }
+}

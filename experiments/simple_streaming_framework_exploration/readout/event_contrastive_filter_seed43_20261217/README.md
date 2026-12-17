@@ -1,0 +1,85 @@
+# Event-contrastive error-state filter
+
+Can discrimination of correction and re-entry across trajectories improve post-error Prefix ranking? E0 uses the [accepted WD control](../error_state_filter_current_step_wd1e2_seed43_20261209/result/RESULTS.md).
+
+| Configuration | Projection per event | Correction SupCon | Re-entry SupCon |
+|---|---|---|---|
+| E1 | 64 | No | No |
+| E2 | 64 | Yes | No |
+| E3 | 64 | No | Yes |
+| E4 | 64 | Yes | Yes |
+
+| Training parameter | Setting |
+|---|---|
+| Model | Qwen3.8-27B, separate domain fits, seed43 split |
+| Layers | Logic 48, Fact 47, Science 47. Within-step exponential pooling (3). |
+| History | Ordered retained_original_step_ids only, original generator context. Labels only for training targets, pair membership and evaluation. |
+| Main objective | Joint Step and Prefix marginal BCE, stopped Step in recurrence. Train all heads from scratch. |
+| Pair targets | Step-negative only. Previously unresolved predicts correction. Previously recovered predicts re-entry. |
+| SupCon | Other trajectories within risk set. Require same and different labels. Mean over eligible anchors per head. Unit vectors, temperature 0.1, coefficient 0.1 per head. Empty terms skipped. |
+| Optimizer | Adam, lr 0.001, weight decay 0.01, initialization and shuffle seed 42 |
+| Batch | Complete shuffled trajectories through 256 positions with overflow |
+| Selection | Up to 100 epochs, patience 10. VAL mean AUROC, AP, lower BCE independently for each arm. |
+| Evaluation | One frozen TEST per fit. Saved prediction checks, no model replay by user instruction. Anchor counts at selected epoch list eligible rows, valid anchors and valid positive-class anchors. |
+
+Status: 4/12 domain configurations verified. [Details](result/RESULTS.md)
+
+## Step TEST AUROC (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| E0 (WD) | 91.404 | 90.126 | 87.380 |
+| E1 |  | 90.235 |  |
+| E2 |  | 89.868 |  |
+| E3 |  | 90.126 |  |
+| E4 |  | 90.126 |  |
+
+## Step TEST A_pre (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| E0 (WD) | 93.960 | 93.191 | 91.604 |
+| E1 |  | 93.181 |  |
+| E2 |  | 92.834 |  |
+| E3 |  | 93.191 |  |
+| E4 |  | 93.191 |  |
+
+## Step TEST A_post (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| E0 (WD) | 85.690 | 87.344 | 86.201 |
+| E1 |  | 87.560 |  |
+| E2 |  | 87.176 |  |
+| E3 |  | 87.344 |  |
+| E4 |  | 87.344 |  |
+
+## Prefix TEST AUROC (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| E0 (WD) | 86.191 | 90.588 | 77.535 |
+| E1 |  | 90.415 |  |
+| E2 |  | 90.400 |  |
+| E3 |  | 90.300 |  |
+| E4 |  | 90.282 |  |
+
+## Prefix TEST A_pre (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| E0 (WD) | 94.999 | 95.045 | 94.652 |
+| E1 |  | 95.249 |  |
+| E2 |  | 95.518 |  |
+| E3 |  | 95.433 |  |
+| E4 |  | 95.446 |  |
+
+## Prefix TEST A_post (%)
+
+| Configuration | Logic | Fact | Science |
+|---|---:|---:|---:|
+| E0 (WD) | 53.890 | 72.663 | 64.852 |
+| E1 |  | 70.971 |  |
+| E2 |  | 69.817 |  |
+| E3 |  | 69.656 |  |
+| E4 |  | 69.514 |  |
