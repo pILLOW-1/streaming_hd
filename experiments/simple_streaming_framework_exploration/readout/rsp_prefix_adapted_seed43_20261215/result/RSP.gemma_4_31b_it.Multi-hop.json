@@ -1,0 +1,25 @@
+{
+  "cell": "RSP.gemma_4_31b_it.Multi-hop",
+  "method": "RSP",
+  "model": "gemma_4_31b_it",
+  "level": "prefix",
+  "domain": "Multi-hop",
+  "positions": 1865,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "2d79f7c0dc4b9e77512e3db5024074d0a1ffe2a57c77e9411d84c4945151b756",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.9127034128084152,
+  "selection": {
+    "layer": 40,
+    "epoch": 2,
+    "update": 44
+  }
+}
