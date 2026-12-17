@@ -1,0 +1,207 @@
+{
+  "status": "VERIFIED",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8716654331509994,
+      "AP": 0.24895182284511563,
+      "ACC": 0.9124299007826462,
+      "F1": 0.2951388888888889,
+      "precision": 0.20404663923182442,
+      "recall": 0.5331541218637993,
+      "FPR": 0.07406343736039313,
+      "TP": 595,
+      "FP": 2321,
+      "TN": 29017,
+      "FN": 521,
+      "steps": 32454,
+      "positive": 1116,
+      "negative": 31338,
+      "missing": 0,
+      "threshold": 0.09271400421857834,
+      "TPR_at_1pct_FPR": 0.17652329749103943,
+      "BCE": 0.11329997422469865
+    },
+    "prefix": {
+      "AUROC": 0.7802772132158567,
+      "AP": 0.7391436180259406,
+      "ACC": 0.6934738398964688,
+      "F1": 0.7481518987341772,
+      "precision": 0.641235950180098,
+      "recall": 0.8978550161025703,
+      "FPR": 0.5167843970744515,
+      "TP": 14776,
+      "FP": 8267,
+      "TN": 7730,
+      "FN": 1681,
+      "steps": 32454,
+      "positive": 16457,
+      "negative": 15997,
+      "missing": 0,
+      "threshold": 0.36609897017478943,
+      "TPR_at_1pct_FPR": 0.051224402989609286,
+      "BCE": 0.55494633965723
+    }
+  },
+  "selection": {
+    "domain": "Science",
+    "weight_decay": 0.0,
+    "arm": "WD0",
+    "layer": 47,
+    "epoch": 47,
+    "metrics": {
+      "mean_AUROC": 0.801034411351446,
+      "mean_AP": 0.47576323749030924,
+      "mean_BCE": 0.3587069149863082,
+      "step_AUROC": 0.8451263705479373,
+      "prefix_AUROC": 0.7569424521549547
+    },
+    "val_correction_rho": {
+      "AUROC": 0.5790993960668096,
+      "n_correction": 2897,
+      "n_continuation": 16151,
+      "positive": "current Prefix=0",
+      "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+    },
+    "trained_epochs": 57,
+    "checkpoint_sha256": "6bff61f4a959be4cdfbe207876175dd9e5edd7a0c2489977072a6c41958588a4",
+    "val_prediction_sha256": "2351ce7633e396fe3b67a13fe2e6c8cb813158a015f7f9982a23e65de9165b59"
+  },
+  "prediction_sha256": "0e995f756e1944dd1e7c54df8f85d797f7107baf68065adad1ed935e2a3fdeaf",
+  "sweep": {
+    "winner": "WD0",
+    "candidates": [
+      {
+        "domain": "Science",
+        "weight_decay": 0.001,
+        "arm": "WD1e3",
+        "layer": 47,
+        "epoch": 32,
+        "metrics": {
+          "mean_AUROC": 0.7506673879724252,
+          "mean_AP": 0.42675033971680854,
+          "mean_BCE": 0.39117409282349147,
+          "step_AUROC": 0.7637751712923965,
+          "prefix_AUROC": 0.7375596046524538
+        },
+        "val_correction_rho": {
+          "AUROC": 0.5616760976038037,
+          "n_correction": 2897,
+          "n_continuation": 16151,
+          "positive": "current Prefix=0",
+          "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+        },
+        "trained_epochs": 42,
+        "checkpoint_sha256": "3d6af5db753d47517dd690cba9ea19b7361b6ae0fe2de6d288b12c18e93ad8b2",
+        "val_prediction_sha256": "af5b93f2c4e1632e192ab87a2f579a73ea7a79ddd97b4a85f37fb152c06d85aa"
+      },
+      {
+        "domain": "Science",
+        "weight_decay": 0.0001,
+        "arm": "WD1e4",
+        "layer": 47,
+        "epoch": 49,
+        "metrics": {
+          "mean_AUROC": 0.7843524900507319,
+          "mean_AP": 0.45521349129406996,
+          "mean_BCE": 0.36892334570648583,
+          "step_AUROC": 0.8186796654735697,
+          "prefix_AUROC": 0.750025314627894
+        },
+        "val_correction_rho": {
+          "AUROC": 0.5721116986058844,
+          "n_correction": 2897,
+          "n_continuation": 16151,
+          "positive": "current Prefix=0",
+          "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+        },
+        "trained_epochs": 59,
+        "checkpoint_sha256": "a0d9512bb77b47b02d144dd42bdab7a404917ee6f8c7623200cd9d6512da18ea",
+        "val_prediction_sha256": "69feb95cd10ca1f49f2bc699fec22ba3fab454d3bd84a8e18a160fb623ecbc8f"
+      },
+      {
+        "domain": "Science",
+        "weight_decay": 0.0,
+        "arm": "WD0",
+        "layer": 47,
+        "epoch": 47,
+        "metrics": {
+          "mean_AUROC": 0.801034411351446,
+          "mean_AP": 0.47576323749030924,
+          "mean_BCE": 0.3587069149863082,
+          "step_AUROC": 0.8451263705479373,
+          "prefix_AUROC": 0.7569424521549547
+        },
+        "val_correction_rho": {
+          "AUROC": 0.5790993960668096,
+          "n_correction": 2897,
+          "n_continuation": 16151,
+          "positive": "current Prefix=0",
+          "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+        },
+        "trained_epochs": 57,
+        "checkpoint_sha256": "6bff61f4a959be4cdfbe207876175dd9e5edd7a0c2489977072a6c41958588a4",
+        "val_prediction_sha256": "2351ce7633e396fe3b67a13fe2e6c8cb813158a015f7f9982a23e65de9165b59"
+      }
+    ]
+  },
+  "val": {
+    "step": {
+      "AUROC": 0.8451263705479373,
+      "A_pre": 0.9002777578650104,
+      "A_post": 0.8332087910810677,
+      "r": 0.82230858714044
+    },
+    "prefix": {
+      "AUROC": 0.7569424521549547,
+      "A_pre": 0.9566601825729991,
+      "A_post": 0.6513755640175152,
+      "r": 0.6542017457775942
+    }
+  },
+  "test": {
+    "step": {
+      "AUROC": 0.8716654331509994,
+      "A_pre": 0.91272807541554,
+      "A_post": 0.8602004779265136,
+      "r": 0.7817346352670879
+    },
+    "prefix": {
+      "AUROC": 0.7802772132158569,
+      "A_pre": 0.9594875344406073,
+      "A_post": 0.6475028235218638,
+      "r": 0.5744202037882102
+    }
+  },
+  "domain": "Science",
+  "n": 32454,
+  "layer": 47,
+  "extra_replay": "WAIVED",
+  "l2_old": {
+    "step": {
+      "AUROC": 0.5602116197061476,
+      "A_pre": 0.5742470629231382,
+      "A_post": 0.5562928332091186,
+      "r": 0.7817346352670879
+    },
+    "prefix": {
+      "AUROC": 0.727929392135638,
+      "A_pre": 0.933962146267733,
+      "A_post": 0.5752826416588394,
+      "r": 0.5744202037882102
+    }
+  },
+  "wd": {
+    "step": {
+      "AUROC": 0.8738024261314546,
+      "A_pre": 0.9160354309459432,
+      "A_post": 0.8620106981156535,
+      "r": 0.7817346352670879
+    },
+    "prefix": {
+      "AUROC": 0.7753474117285366,
+      "A_pre": 0.9465244440752087,
+      "A_post": 0.648524772027139,
+      "r": 0.5744202037882102
+    }
+  }
+}
