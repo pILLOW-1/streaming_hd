@@ -1,0 +1,53 @@
+{
+  "domain": "Factuality",
+  "n": 3897,
+  "trajectories": 203,
+  "source": {
+    "layer": 47,
+    "n": 3897,
+    "sha": "f177a2066ce325b298044def9f1ef08bcb7ebda71f547dbfb54a3fcfebe13bbf",
+    "testsha": "d88cd765f2c17cd4df14bebb38e853fcba9cea50ec73aa14cca321c6a983a053",
+    "checkpoint": "9cabc54c4dfea1b5582bff4aa92ae7e82963705771ffdd55d9bec67c6d649fbe",
+    "baseline": [
+      90.58795573825262,
+      95.04486709182234,
+      72.66271372499047
+    ],
+    "step": 90.12607959908502,
+    "rp": "5e36c4181e2c635a5df73faef954be924c9156044d72f42e4b757b9e134c8a2b",
+    "step_layer": 48,
+    "auc": 0.88944083357663
+  },
+  "wd": {
+    "step": {
+      "AUROC": 0.9012607959908502,
+      "A_pre": 0.9319053746529887,
+      "A_post": 0.8734446901817434,
+      "r": 0.5241912396221013
+    },
+    "prefix": {
+      "AUROC": 0.9058795573825262,
+      "A_pre": 0.9504486709182234,
+      "A_post": 0.7266271372499047,
+      "r": 0.19912790697674418
+    }
+  },
+  "test": {
+    "step": {
+      "AUROC": 0.88944083357663,
+      "A_pre": 0.9212001525062253,
+      "A_post": 0.8606128772352931,
+      "r": 0.5241912396221013
+    },
+    "prefix": {
+      "AUROC": 0.8922536655713301,
+      "A_pre": 0.941388122374337,
+      "A_post": 0.6946399013490177,
+      "r": 0.19912790697674418
+    }
+  },
+  "max_WD_error": 1.1714081560310063e-07,
+  "prediction_SHA256": "f4d716384d516343746b466a2c2cec1a7c05fe67121a74eaab5eb08d8f357ac4",
+  "additional_model_replay": "WAIVED",
+  "model_forward_calls": 0
+}
