@@ -112,7 +112,24 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td><strong>88.68</strong></td>
 <td><strong>91.56</strong></td>
 <td></td>
-<td><strong>88.94</strong></td>
+<td>88.94</td>
+</tr>
+<tr><td>ReProbe (all layers)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>89.28</strong></td>
 </tr>
 
 <tr><td>Ours</td>

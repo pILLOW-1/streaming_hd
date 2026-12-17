@@ -1,0 +1,71 @@
+{
+  "domain": "Factuality",
+  "method": "ReProbe",
+  "level": "step",
+  "model": "qwen3_8_27b",
+  "selection": {
+    "layer": "concat_1_64",
+    "epoch": 2,
+    "update": 760,
+    "metrics": {
+      "AUROC": 0.8936836619054246,
+      "AP": 0.45534611294999905,
+      "BCE": 0.227418234391304,
+      "TPR_at_1pct_FPR": 0.15902964959568733
+    },
+    "checkpoint_SHA256": "88a0fa563220532269260e454b07bd74f34a6788a688a2909a41646763157f3d",
+    "VAL_SHA256": "4af289c5894d85bb28a4083865a1c071a0ffcadd2a5e50301fc6ef1c304728e0"
+  },
+  "threshold": {
+    "value": 0.11874622851610184,
+    "comparison": "score > threshold",
+    "VAL_F1": 0.5116279069767442,
+    "VAL_precision": 0.4498977505112474,
+    "tie": "precision then largest threshold"
+  },
+  "positions": 3897,
+  "metrics": {
+    "AUROC": 0.8928039955441293,
+    "AP": 0.4660384044664061,
+    "BCE": 0.26275053747766336,
+    "TPR_at_1pct_FPR": 0.1608910891089109,
+    "TP": 222,
+    "FP": 278,
+    "TN": 3215,
+    "FN": 182,
+    "ACC": 0.8819604824223762,
+    "F1": 0.4911504424778761,
+    "precision": 0.444,
+    "recall": 0.5495049504950495,
+    "FPR": 0.07958774692241626,
+    "threshold": 0.11874622851610184
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "b2b171759ac083c22e1261e3bf67fff44024d5ccd5c19ce8bc8662b8ccdbbf74",
+  "checks": {
+    "IDs_labels_complete_unique": true,
+    "all_eligible_saved_VAL_verified": true,
+    "independent_float64_rank_AUROC": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "candidates": [
+    {
+      "layer": "concat_1_64",
+      "epoch": 2,
+      "update": 760,
+      "metrics": {
+        "AUROC": 0.8936836619054246,
+        "AP": 0.45534611294999905,
+        "BCE": 0.227418234391304,
+        "TPR_at_1pct_FPR": 0.15902964959568733
+      },
+      "checkpoint_SHA256": "88a0fa563220532269260e454b07bd74f34a6788a688a2909a41646763157f3d",
+      "VAL_SHA256": "4af289c5894d85bb28a4083865a1c071a0ffcadd2a5e50301fc6ef1c304728e0"
+    }
+  ],
+  "frozen_TEST_calls": 1,
+  "configuration": "ReProbe (all layers)",
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED"
+}
