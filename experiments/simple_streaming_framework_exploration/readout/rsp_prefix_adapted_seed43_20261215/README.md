@@ -31,5 +31,5 @@ Compare [this readout](https://arxiv.org/pdf/2609.39220) on the retained reasoni
 |Configuration|Math|Science|Logic|Multi-hop|Fact|
 |---|---|---|---|---|---|
 |RSP / Qwen|67.234|75.173|83.406|90.997|87.562|
-|RSP / DeepSeek||91.203|92.238|85.089|70.509|
+|RSP / DeepSeek|87.938|91.203|92.238|85.089|70.509|
 |RSP / Gemma||80.076|81.030|91.270|89.069|

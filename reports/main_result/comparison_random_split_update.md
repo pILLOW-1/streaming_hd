@@ -280,7 +280,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 </tr>
 
 <tr><td>RSP</td>
-<td></td>
+<td>87.94</td>
 <td>91.20</td>
 <td>92.24</td>
 <td>85.09</td>
