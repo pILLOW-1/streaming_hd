@@ -1,0 +1,42 @@
+{
+  "identity": "qf_future_write_seed43_20261217",
+  "arm": "FutureWrite",
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "model": "Qwen3.8-27B",
+  "layers": {
+    "Logic": 48,
+    "Factuality": 47,
+    "Science": 47
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "step_pool": "Fixed exponential, exp(3*j/max(n-1,1)) normalized within retained step",
+  "history": "Construct each trajectory from ordered retained_original_step_ids before detection on TRAIN, VAL and TEST. Frozen generator token representations follow the original text; original IDs are retained on outputs.",
+  "recurrence": "k=m_prev*(1-rho)+r_prev*eta; p=sg(q)+(1-sg(q))*k; g=sigmoid(sg(zq)+v(e)); m=g+(1-g)*k; r=(1-g)*(m_prev*rho+r_prev*(1-eta))",
+  "loss": "Ordinary position Step and Prefix BCE",
+  "batch_minimum_supervised_positions": 256,
+  "batch_unit": "complete shuffled trajectories with overflow",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "max_epochs": 100,
+  "patience": 10,
+  "selection": "Ordinary mean VAL AUROC then mean AP then lower mean BCE",
+  "frozen_test_evaluations_per_domain": 0,
+  "resources": {
+    "max_cards": 1,
+    "deadline": 1797492930,
+    "max_hourly_USD": 0.89
+  },
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "heads": "Step, correction, re-entry, zero-initialized write residual",
+  "historical_control": "error_state_filter_current_step_wd1e2_seed43_20261209",
+  "variants": [
+    "FutureWrite"
+  ],
+  "candidates": "fixed",
+  "weight_decay": 0.01
+}
