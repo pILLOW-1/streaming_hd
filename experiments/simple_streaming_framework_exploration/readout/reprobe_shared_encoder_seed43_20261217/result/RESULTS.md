@@ -8,43 +8,43 @@ Fixed layers. Independent epoch selection for each arm. Seed43 split. TEST repla
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD 1e-2 |  | 90.126 |  | 90.126 |
-| Shared |  | 87.999 |  | 87.999 |
+| WD 1e-2 | 91.404 | 90.126 |  | 90.765 |
+| Shared | 91.907 | 87.999 |  | 89.953 |
 
 ### Step A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD 1e-2 |  | 93.191 |  | 93.191 |
-| Shared |  | 90.749 |  | 90.749 |
+| WD 1e-2 | 93.960 | 93.191 |  | 93.575 |
+| Shared | 93.922 | 90.749 |  | 92.336 |
 
 ### Step A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD 1e-2 |  | 87.344 |  | 87.344 |
-| Shared |  | 85.502 |  | 85.502 |
+| WD 1e-2 | 85.690 | 87.344 |  | 86.517 |
+| Shared | 87.402 | 85.502 |  | 86.452 |
 
 ### Prefix AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD 1e-2 |  | 90.588 |  | 90.588 |
-| Shared |  | 86.663 |  | 86.663 |
+| WD 1e-2 | 86.191 | 90.588 |  | 88.390 |
+| Shared | 85.843 | 86.663 |  | 86.253 |
 
 ### Prefix A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD 1e-2 |  | 95.045 |  | 95.045 |
-| Shared |  | 92.997 |  | 92.997 |
+| WD 1e-2 | 94.999 | 95.045 |  | 95.022 |
+| Shared | 94.683 | 92.997 |  | 93.840 |
 
 ### Prefix A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| WD 1e-2 |  | 72.663 |  | 72.663 |
-| Shared |  | 61.190 |  | 61.190 |
+| WD 1e-2 | 53.890 | 72.663 |  | 63.276 |
+| Shared | 53.420 | 61.190 |  | 57.305 |
 
 ## VAL
 
@@ -52,40 +52,40 @@ Fixed layers. Independent epoch selection for each arm. Seed43 split. TEST repla
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Shared |  | 89.659 |  | 89.659 |
+| Shared | 93.771 | 89.659 |  | 91.715 |
 
 ### Step A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Shared |  | 93.087 |  | 93.087 |
+| Shared | 94.953 | 93.087 |  | 94.020 |
 
 ### Step A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Shared |  | 86.587 |  | 86.587 |
+| Shared | 89.816 | 86.587 |  | 88.202 |
 
 ### Prefix AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Shared |  | 87.380 |  | 87.380 |
+| Shared | 85.526 | 87.380 |  | 86.453 |
 
 ### Prefix A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Shared |  | 92.950 |  | 92.950 |
+| Shared | 90.194 | 92.950 |  | 91.572 |
 
 ### Prefix A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Shared |  | 61.634 |  | 61.634 |
+| Shared | 57.091 | 61.634 |  | 59.363 |
 
 ## Selected epochs
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| Shared |  | 3 |  |
+| Shared | 26 | 3 |  |
