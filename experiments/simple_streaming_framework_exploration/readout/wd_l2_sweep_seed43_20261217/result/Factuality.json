@@ -1,0 +1,207 @@
+{
+  "status": "VERIFIED",
+  "metrics": {
+    "step": {
+      "AUROC": 0.8895372073708945,
+      "AP": 0.48607694732381923,
+      "ACC": 0.8683602771362586,
+      "F1": 0.5118934348239772,
+      "precision": 0.41576506955177744,
+      "recall": 0.6658415841584159,
+      "FPR": 0.10821643286573146,
+      "TP": 269,
+      "FP": 378,
+      "TN": 3115,
+      "FN": 135,
+      "steps": 3897,
+      "positive": 404,
+      "negative": 3493,
+      "missing": 0,
+      "threshold": 0.20516163110733032,
+      "TPR_at_1pct_FPR": 0.17574257425742573,
+      "BCE": 0.22608520662846981
+    },
+    "prefix": {
+      "AUROC": 0.8992953792867201,
+      "AP": 0.8619175302954536,
+      "ACC": 0.7800872465999487,
+      "F1": 0.7983054836432102,
+      "precision": 0.7019867549668874,
+      "recall": 0.9252591380250955,
+      "FPR": 0.3488372093023256,
+      "TP": 1696,
+      "FP": 720,
+      "TN": 1344,
+      "FN": 137,
+      "steps": 3897,
+      "positive": 1833,
+      "negative": 2064,
+      "missing": 0,
+      "threshold": 0.2914345860481262,
+      "TPR_at_1pct_FPR": 0.09929078014184398,
+      "BCE": 0.3996340811055499
+    }
+  },
+  "selection": {
+    "domain": "Factuality",
+    "weight_decay": 0.0,
+    "arm": "WD0",
+    "layer": 47,
+    "epoch": 100,
+    "metrics": {
+      "mean_AUROC": 0.8889608445110806,
+      "mean_AP": 0.6595451740946865,
+      "mean_BCE": 0.31376009699008706,
+      "step_AUROC": 0.892740691719756,
+      "prefix_AUROC": 0.8851809973024053
+    },
+    "val_correction_rho": {
+      "AUROC": 0.5744297996678649,
+      "n_correction": 157,
+      "n_continuation": 1515,
+      "positive": "current Prefix=0",
+      "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+    },
+    "trained_epochs": 100,
+    "checkpoint_sha256": "127dda263b768ee7969d767c1fa2746eb08a9774d13383d8dce0579f6d4345e6",
+    "val_prediction_sha256": "b3ed1a38aa036c7cea2b7e2e5fef2f89d185e51f5b02a153044c05c694844bcc"
+  },
+  "prediction_sha256": "74c9e96f8bc4d76df44e60e2ab965a340b74d0b47fec3d520af079a5a19b5ec4",
+  "sweep": {
+    "winner": "WD0",
+    "candidates": [
+      {
+        "domain": "Factuality",
+        "weight_decay": 0.001,
+        "arm": "WD1e3",
+        "layer": 47,
+        "epoch": 92,
+        "metrics": {
+          "mean_AUROC": 0.8483733444688089,
+          "mean_AP": 0.5949771125730969,
+          "mean_BCE": 0.3759873925968195,
+          "step_AUROC": 0.8463434342860552,
+          "prefix_AUROC": 0.8504032546515626
+        },
+        "val_correction_rho": {
+          "AUROC": 0.5562632696390658,
+          "n_correction": 157,
+          "n_continuation": 1515,
+          "positive": "current Prefix=0",
+          "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+        },
+        "trained_epochs": 100,
+        "checkpoint_sha256": "6d4dd2f6f16ce808976ecbb6e8bb73f1bdbf459b744887b75ebac1b7ae03c447",
+        "val_prediction_sha256": "e5b97a7e085bae62fa826f0c35e4fe73e2da49c155c4774a278c1d630ae11d8f"
+      },
+      {
+        "domain": "Factuality",
+        "weight_decay": 0.0001,
+        "arm": "WD1e4",
+        "layer": 47,
+        "epoch": 99,
+        "metrics": {
+          "mean_AUROC": 0.876944325324796,
+          "mean_AP": 0.6419523589719633,
+          "mean_BCE": 0.3320204526038571,
+          "step_AUROC": 0.8784150716174495,
+          "prefix_AUROC": 0.8754735790321426
+        },
+        "val_correction_rho": {
+          "AUROC": 0.5587647936768199,
+          "n_correction": 157,
+          "n_continuation": 1515,
+          "positive": "current Prefix=0",
+          "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+        },
+        "trained_epochs": 100,
+        "checkpoint_sha256": "1a623c36a919d64e0679ad955b0f4167462395c86edafa24b2688156e67806ac",
+        "val_prediction_sha256": "998ecd3380b40498928250c7b23775ce981c4b5f5f6c6d7d45fb5e897ef702e6"
+      },
+      {
+        "domain": "Factuality",
+        "weight_decay": 0.0,
+        "arm": "WD0",
+        "layer": 47,
+        "epoch": 100,
+        "metrics": {
+          "mean_AUROC": 0.8889608445110806,
+          "mean_AP": 0.6595451740946865,
+          "mean_BCE": 0.31376009699008706,
+          "step_AUROC": 0.892740691719756,
+          "prefix_AUROC": 0.8851809973024053
+        },
+        "val_correction_rho": {
+          "AUROC": 0.5744297996678649,
+          "n_correction": 157,
+          "n_continuation": 1515,
+          "positive": "current Prefix=0",
+          "eligibility": "immediately preceding original step has known Prefix=1 and current Step=0"
+        },
+        "trained_epochs": 100,
+        "checkpoint_sha256": "127dda263b768ee7969d767c1fa2746eb08a9774d13383d8dce0579f6d4345e6",
+        "val_prediction_sha256": "b3ed1a38aa036c7cea2b7e2e5fef2f89d185e51f5b02a153044c05c694844bcc"
+      }
+    ]
+  },
+  "val": {
+    "step": {
+      "AUROC": 0.892740691719756,
+      "A_pre": 0.927195172888364,
+      "A_post": 0.8618658969063282,
+      "r": 0.5273972602739726
+    },
+    "prefix": {
+      "AUROC": 0.8851809973024053,
+      "A_pre": 0.9380295218612673,
+      "A_post": 0.6409277128127424,
+      "r": 0.17788018433179723
+    }
+  },
+  "test": {
+    "step": {
+      "AUROC": 0.8895372073708947,
+      "A_pre": 0.9210333488222469,
+      "A_post": 0.8609481374134137,
+      "r": 0.5241912396221013
+    },
+    "prefix": {
+      "AUROC": 0.8992953792867202,
+      "A_pre": 0.9463852361871438,
+      "A_post": 0.7099047869353817,
+      "r": 0.19912790697674418
+    }
+  },
+  "domain": "Factuality",
+  "n": 3897,
+  "layer": 47,
+  "extra_replay": "WAIVED",
+  "l2_old": {
+    "step": {
+      "AUROC": 0.7898764289540893,
+      "A_pre": 0.8277506225351777,
+      "A_post": 0.7554979965500647,
+      "r": 0.5241912396221013
+    },
+    "prefix": {
+      "AUROC": 0.8071840228878824,
+      "A_pre": 0.876040487810191,
+      "A_post": 0.53025035739743,
+      "r": 0.19912790697674418
+    }
+  },
+  "wd": {
+    "step": {
+      "AUROC": 0.9012607959908502,
+      "A_pre": 0.9319053746529888,
+      "A_post": 0.8734446901817434,
+      "r": 0.5241912396221013
+    },
+    "prefix": {
+      "AUROC": 0.9058795573825261,
+      "A_pre": 0.9504486709182234,
+      "A_post": 0.7266271372499047,
+      "r": 0.19912790697674418
+    }
+  }
+}
