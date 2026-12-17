@@ -16,7 +16,7 @@ Compare [this readout](https://arxiv.org/pdf/2609.39220) on the retained reasoni
 |schedule|constant|
 |dropout|0.1|
 
-9/15 independently verified. Blank cells are pending. [Result index](result/index.json)
+10/15 independently verified. Blank cells are pending. [Result index](result/index.json)
 
 ## Step TEST AUROC (%)
 
@@ -30,6 +30,6 @@ Compare [this readout](https://arxiv.org/pdf/2609.39220) on the retained reasoni
 
 |Configuration|Math|Science|Logic|Multi-hop|Fact|
 |---|---|---|---|---|---|
-|RSP / Qwen||75.173|83.406||87.562|
+|RSP / Qwen||75.173|83.406|90.997|87.562|
 |RSP / DeepSeek||91.203|92.238|85.089|70.509|
 |RSP / Gemma||80.076|81.030|||

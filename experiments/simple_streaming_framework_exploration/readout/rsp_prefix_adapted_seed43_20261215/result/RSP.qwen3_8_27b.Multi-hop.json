@@ -1,0 +1,25 @@
+{
+  "cell": "RSP.qwen3_8_27b.Multi-hop",
+  "method": "RSP",
+  "model": "qwen3_8_27b",
+  "level": "prefix",
+  "domain": "Multi-hop",
+  "positions": 10143,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "fbdf7d8a0520592b1dd9b2ff4da2c98e5ec8dc86923ab41a502d0df8ba0a077b",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.9099726044588244,
+  "selection": {
+    "layer": 63,
+    "epoch": 2,
+    "update": 44
+  }
+}
