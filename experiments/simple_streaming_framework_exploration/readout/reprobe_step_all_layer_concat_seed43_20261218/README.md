@@ -6,7 +6,7 @@ Use the upstream [UncertaintyHeadClaim](https://github.com/ReProbe/ReProbe/blob/
 
 |Configuration|Token input|Scope|Status|
 |---|---|---|---|
-|ReProbe (all layers)|Decoder outputs 1 through 64 concatenated in order|Qwen Logic, Fact, Science|1/3 accepted|
+|ReProbe (all layers)|Decoder outputs 1 through 64 concatenated in order|Qwen Logic, Fact, Science|2/3 accepted|
 
 |Parameter|Value|
 |---|---|
@@ -24,7 +24,7 @@ Use only ordered retained original step IDs with frozen original tokens. Labels 
 
 |Configuration|Logic|Fact|Science|
 |---|---|---|---|
-|ReProbe (all layers)||89.280||
+|ReProbe (all layers)|80.568|89.280||
 
 ## Prefix TEST AUROC (%)
 
