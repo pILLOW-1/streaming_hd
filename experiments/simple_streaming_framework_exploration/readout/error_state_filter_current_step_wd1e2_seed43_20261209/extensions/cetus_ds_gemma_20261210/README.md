@@ -19,12 +19,12 @@ Only independently accepted results appear below; blanks are unfinished. AUROC i
 
 | Model | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| DS | 85.83 | 87.22 |  | 86.01 | 85.74 |
-| Gemma | 88.26 | 84.77 | 88.68 |  | 87.68 |
+| DS | 85.83 | 87.22 | 91.30 | 86.01 | 85.74 |
+| Gemma | 88.26 | 84.77 | 88.68 | 91.05 | 87.68 |
 
 ## Prefix TEST AUROC
 
 | Model | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| DS | 89.36 | 92.81 |  | 89.71 | 80.32 |
-| Gemma | 88.73 | 80.76 | 82.85 |  | 93.37 |
+| DS | 89.36 | 92.81 | 94.16 | 89.71 | 80.32 |
+| Gemma | 88.73 | 80.76 | 82.85 | 92.86 | 93.37 |
