@@ -18,19 +18,19 @@ Do local changes help detect new errors while longer context helps track previou
 
 Use ordered retained_original_step_ids on all splits. Frozen token states retain original text context. Labels are training targets or evaluation groups only. Select by mean VAL AUROC, then AP and lower BCE. One frozen TEST per domain on previously inspected splits. Verify saved predictions. Additional replay waived by user instruction.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Transition + prefix | 91.60 | 90.10 |  |
+| Transition + prefix | 91.60 | 90.10 | 87.02 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Transition + prefix | 86.17 | 90.61 |  |
+| Transition + prefix | 86.17 | 90.61 | 77.98 |
 
 ## Frozen checkpoints
 
@@ -38,3 +38,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 9 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 8 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
