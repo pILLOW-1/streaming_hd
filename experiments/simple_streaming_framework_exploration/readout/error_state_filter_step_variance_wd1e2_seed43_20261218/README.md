@@ -18,22 +18,23 @@ Does token dispersion add new-error evidence beyond the weighted mean?
 
 Use ordered retained_original_step_ids on all splits. Frozen token states retain original text context. Labels are training targets or evaluation groups only. Select by mean VAL AUROC, then AP and lower BCE. One frozen TEST per domain on previously inspected splits. Verify saved predictions. Additional replay waived by user instruction.
 
-Status: Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality accepted. Remaining domains pending.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Step variance |  | 90.20 |  |
+| Step variance | 91.11 | 90.20 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Step variance |  | 90.52 |  |
+| Step variance | 85.82 | 90.52 |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 13 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 8 | [Metrics](result/Factuality.json) |
