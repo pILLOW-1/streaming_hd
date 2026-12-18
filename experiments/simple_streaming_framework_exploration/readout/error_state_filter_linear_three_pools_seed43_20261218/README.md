@@ -17,19 +17,19 @@ Test whether different token evidence is useful for new errors, corrections and 
 
 Only ordered retained_original_step_ids participate on every split. Frozen token states retain original text context. Labels are targets only. Select by joint VAL mean AUROC, then AP and lower BCE. One frozen TEST per domain. Verify saved predictions, no additional replay. Previously inspected TEST split.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| E3 | 91.09 | 89.02 |  |
+| E3 | 91.09 | 89.02 | 86.75 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| E3 | 85.76 | 89.93 |  |
+| E3 | 85.76 | 89.93 | 77.82 |
 
 ## Frozen checkpoints
 
@@ -37,3 +37,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 40 | 10 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 5 | [Metrics](result/Factuality.json) |
+| Science | 34 | 3 | [Metrics](result/Science.json) |
