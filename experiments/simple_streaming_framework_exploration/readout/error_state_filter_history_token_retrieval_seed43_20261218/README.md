@@ -13,23 +13,23 @@ Test whether corrections and re-entry depend on earlier token evidence selected 
 | Batch | Full shuffled trajectories targeting 256 positions with overflow |
 | Loss | Marginal Step BCE + Prefix BCE |
 | Schedule | 100 epochs maximum, patience 10 |
-| Depth | 1 through 64 independently per Qwen domain |
+| Depth | Logic and Fact 1 through 64. Science fixed at the main model layer 47 by user request. Other Science candidates excluded. |
 
 Only ordered retained_original_step_ids participate on every split. Frozen token states retain original text context. Labels are targets only. Select by joint VAL mean AUROC, then AP and lower BCE. One frozen TEST per domain. Verify saved predictions, no additional replay. Previously inspected TEST split.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Retrieval | 91.96 | 89.87 |  |
+| Retrieval | 91.96 | 89.87 | 87.10 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Retrieval | 86.07 | 90.42 |  |
+| Retrieval | 86.07 | 90.42 | 73.64 |
 
 ## Frozen checkpoints
 
@@ -37,3 +37,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 46 | 11 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 5 | [Metrics](result/Factuality.json) |
+| Science | 47 | 19 | [Metrics](result/Science.json) |
