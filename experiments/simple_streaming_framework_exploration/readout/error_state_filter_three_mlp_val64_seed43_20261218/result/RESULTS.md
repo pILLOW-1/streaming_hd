@@ -6,46 +6,46 @@ All positives enter both comparisons. Negatives are split by prior positive Pref
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD |  | 90.126 |  |  |
-| ThreeMLP64 |  | 89.793 |  |  |
+| Original WD | 91.404 | 90.126 |  |  |
+| ThreeMLP64 | 90.401 | 89.793 |  |  |
 
 ## Step TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD |  | 93.191 |  |  |
-| ThreeMLP64 |  | 91.779 |  |  |
+| Original WD | 93.960 | 93.191 |  |  |
+| ThreeMLP64 | 93.456 | 91.779 |  |  |
 
 ## Step TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD |  | 87.344 |  |  |
-| ThreeMLP64 |  | 87.990 |  |  |
+| Original WD | 85.690 | 87.344 |  |  |
+| ThreeMLP64 | 83.571 | 87.990 |  |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD |  | 90.588 |  |  |
-| ThreeMLP64 |  | 88.821 |  |  |
+| Original WD | 86.191 | 90.588 |  |  |
+| ThreeMLP64 | 84.758 | 88.821 |  |  |
 
 ## Prefix TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD |  | 95.045 |  |  |
-| ThreeMLP64 |  | 94.459 |  |  |
+| Original WD | 94.999 | 95.045 |  |  |
+| ThreeMLP64 | 94.039 | 94.459 |  |  |
 
 ## Prefix TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD |  | 72.663 |  |  |
-| ThreeMLP64 |  | 66.147 |  |  |
+| Original WD | 53.890 | 72.663 |  |  |
+| ThreeMLP64 | 50.718 | 66.147 |  |  |
 
 ## Layer / Step epoch / Prefix epoch
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ThreeMLP64 |  | 50 / 3 / 3 |  |
+| ThreeMLP64 | 50 / 10 / 10 | 50 / 3 / 3 |  |
