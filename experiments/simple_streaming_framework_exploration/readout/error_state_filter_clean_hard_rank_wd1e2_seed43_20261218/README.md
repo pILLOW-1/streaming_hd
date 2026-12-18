@@ -18,19 +18,19 @@ Can the Step head separate new errors from high-scoring clean steps across traje
 
 Use ordered retained_original_step_ids on all splits. Frozen token states retain original text context. Labels are training targets or evaluation groups only. Select by mean VAL AUROC, then AP and lower BCE. One frozen TEST per domain on previously inspected splits. Verify saved predictions. Additional replay waived by user instruction.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Hard 10% | 89.98 | 87.55 |  |
+| Hard 10% | 89.98 | 87.55 | 79.89 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Hard 10% | 85.07 | 89.90 |  |
+| Hard 10% | 85.07 | 89.90 | 77.58 |
 
 ## Frozen checkpoints
 
@@ -38,3 +38,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 11 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 16 | [Metrics](result/Factuality.json) |
+| Science | 47 | 10 | [Metrics](result/Science.json) |
