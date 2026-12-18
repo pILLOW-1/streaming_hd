@@ -1,0 +1,95 @@
+{
+  "identity": "local_history_oof_router_seed43_20261218",
+  "arm": "LocalHistoryRouter",
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "layers": {
+    "Science": 47,
+    "Logic": 48,
+    "Factuality": 47
+  },
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "folds": 3,
+  "seed": 42,
+  "split_seed": 43,
+  "experts": {
+    "Logic": {
+      "local": 13,
+      "history": 5,
+      "val": {
+        "local": [
+          "error_state_filter_current_step_wd1e2_seed43_20261209/Logic/CurrentStepFilterWD1e2/layer_48/val.npz",
+          "3b5f98a53401ca1677813a3ea73b31b3d1376f11a8e5b8759b3318cffe595734"
+        ],
+        "history": [
+          "frozen_step_history_interval_seed43_20261217/Logic/48/E2/val.npz",
+          "6a31edf6a8075082bd571c12c0e7335f57e086b9d069127d8cc27d4ad059ec44"
+        ],
+        "check": 0.8586739245991661
+      },
+      "test": {
+        "local": [
+          "error_state_filter_current_step_wd1e2_seed43_20261209/Logic/CurrentStepFilterWD1e2/test.npz",
+          "5eb03e45deaeecf042cb51ba8c7ee7505fa41c5111d4698f4d181f45e9dc16fc"
+        ],
+        "history": [
+          "frozen_step_history_interval_seed43_20261217/Logic/E2/test.npz",
+          "530c7c426852c942e531b573a2d1e75b1bf1482a35a1cb26a32eafe8073ed65e"
+        ]
+      }
+    },
+    "Factuality": {
+      "local": 8,
+      "history": 9,
+      "val": {
+        "local": [
+          "error_state_filter_current_step_wd1e2_seed43_20261209/Factuality/CurrentStepFilterWD1e2/layer_47/val.npz",
+          "57d8150c99433d724ebc4477e6a1d50c23a96a6b2c83cfb5e3fd65591613c566"
+        ],
+        "history": [
+          "frozen_step_history_interval_seed43_20261217/Factuality/47/E2/val.npz",
+          "baec7c4d95e32e7da4567c031916f83f3cb2471a6450fe2b2a934f8b699ea3da"
+        ],
+        "check": 0.8918082192413044
+      },
+      "test": {
+        "local": [
+          "error_state_filter_current_step_wd1e2_seed43_20261209/Factuality/CurrentStepFilterWD1e2/test.npz",
+          "d88cd765f2c17cd4df14bebb38e853fcba9cea50ec73aa14cca321c6a983a053"
+        ],
+        "history": [
+          "frozen_step_history_interval_seed43_20261217/Factuality/E2/test.npz",
+          "217e84746c1e1ed761b14f8c3a7eba2302965b9623c1a15ea86ea2b75346792e"
+        ]
+      }
+    },
+    "Science": {
+      "local": 3,
+      "history": 6,
+      "val": {
+        "local": [
+          "error_state_filter_current_step_wd1e2_seed43_20261209/Science/CurrentStepFilterWD1e2/layer_47/val.npz",
+          "b9b466b6a014d9b83270a4e395e2c7f6bf5d784417a4abcc57459dfd64b9cc45"
+        ],
+        "history": [
+          "frozen_step_history_interval_seed43_20261217/Science/47/E2/val.npz",
+          "00906d4fbe5ea7ff27b884f8e848e22416031bcb5b763eb96671738440f8b616"
+        ],
+        "check": 0.6954646149618737
+      },
+      "test": {
+        "local": [
+          "error_state_filter_current_step_wd1e2_seed43_20261209/Science/CurrentStepFilterWD1e2/test.npz",
+          "4f133c43c090bb596169d8086436f324dbeb8895815d70fe68d4d20677dc8f8d"
+        ],
+        "history": [
+          "frozen_step_history_interval_seed43_20261217/Science/E2/test.npz",
+          "ccaa2e74dd6b7abbb73cf6ff857900a49130d3b16beee11ebeb2b3f50cbb8b3f"
+        ]
+      }
+    }
+  }
+}
