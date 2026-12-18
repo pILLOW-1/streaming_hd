@@ -17,19 +17,19 @@ Test whether evidence of inherited errors can separate new errors from inherited
 
 Use ordered retained_original_step_ids on all splits. Frozen token states retain original text context. Labels are targets only. Select by mean corrected VAL AUROC, then AP and lower BCE. One frozen TEST per domain on previously inspected splits. Verify saved predictions. Additional replay waived by user instruction.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Persistence | 91.24 | 89.88 |  |
+| Persistence | 91.24 | 89.88 | 86.20 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Persistence | 85.21 | 89.55 |  |
+| Persistence | 85.21 | 89.55 | 75.92 |
 
 ## Frozen checkpoints
 
@@ -37,3 +37,6 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 5 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 12 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
+
+[Saved score diagnostics](result/onset.json) compare WD, raw and corrected outputs at matched positions.
