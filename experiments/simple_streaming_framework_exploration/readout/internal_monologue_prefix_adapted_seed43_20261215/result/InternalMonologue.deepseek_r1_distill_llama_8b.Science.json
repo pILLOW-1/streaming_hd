@@ -1,0 +1,25 @@
+{
+  "cell": "InternalMonologue.deepseek_r1_distill_llama_8b.Science",
+  "method": "InternalMonologue",
+  "model": "deepseek_r1_distill_llama_8b",
+  "level": "prefix",
+  "domain": "Science",
+  "positions": 31527,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "718d7a7338d2f98c090ecbc37d0eed72103dcec5a1deab699b023bfa6a26918c",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.9247715783492435,
+  "selection": {
+    "layer": 13,
+    "epoch": 5,
+    "update": 100
+  }
+}
