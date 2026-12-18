@@ -17,22 +17,23 @@ Test whether the two transition heads separate true changes better with direct t
 
 Training operates directly on logits. The recurrence in config.json is used only for evaluation, so no training gradients traverse it. Only ordered retained_original_step_ids participate on every split. Frozen token states retain original text context. Labels are targets only. Select by joint VAL mean AUROC, then AP and lower BCE. One frozen TEST per domain. Verify saved predictions, no additional replay. Previously inspected TEST split.
 
-Status: Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality accepted. Remaining domains pending.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Direct |  | 90.13 |  |
+| Direct | 91.60 | 90.13 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Direct |  | 90.47 |  |
+| Direct | 86.14 | 90.47 |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 9 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 8 | [Metrics](result/Factuality.json) |
