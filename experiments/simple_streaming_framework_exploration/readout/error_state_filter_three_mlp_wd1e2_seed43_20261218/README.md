@@ -17,22 +17,23 @@ Can nonlinear classifiers improve the fixed current-step representation?
 
 Use only ordered retained_original_step_ids on all splits. Frozen token features keep original context. Labels are targets only. Select by joint mean VAL AUROC, then AP and lower BCE. One frozen TEST per domain on previously inspected splits. Verify saved predictions. Additional replay waived by user instruction.
 
-Status: Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality accepted. Remaining domains pending.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| MLP |  | 89.79 |  |
+| MLP | 90.20 | 89.79 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| MLP |  | 89.08 |  |
+| MLP | 84.59 | 89.08 |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 10 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 3 | [Metrics](result/Factuality.json) |
