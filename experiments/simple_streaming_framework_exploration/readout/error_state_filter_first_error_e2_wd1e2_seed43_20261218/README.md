@@ -17,22 +17,23 @@ Test whether separating first-error detection from later errors prevents early f
 
 Only ordered retained_original_step_ids participate on every split. Frozen token states retain original text context. Labels are targets only. Select by joint VAL mean AUROC, then AP and lower BCE. One frozen TEST per domain. Verify saved predictions, no additional replay. Previously inspected TEST split.
 
-Status: Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality accepted. Remaining domains pending.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| E2 |  | 89.70 |  |
+| E2 | 91.70 | 89.70 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| E2 |  | 89.21 |  |
+| E2 | 85.85 | 89.21 |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 8 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 7 | [Metrics](result/Factuality.json) |
