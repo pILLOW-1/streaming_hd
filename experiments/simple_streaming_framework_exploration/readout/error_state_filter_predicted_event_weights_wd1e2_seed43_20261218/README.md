@@ -17,22 +17,24 @@ Align training weights with the influence of each event on the current Prefix pr
 
 Only ordered retained_original_step_ids participate on every split. Frozen token states retain original text context. Labels are targets only. Select by joint VAL mean AUROC, then AP and lower BCE. One frozen TEST per domain. Verify saved predictions, no additional replay. Previously inspected TEST split.
 
-Status: Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Predicted |  | 90.13 |  |
+| Predicted | 91.60 | 90.13 | 87.38 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Predicted |  | 90.30 |  |
+| Predicted | 85.49 | 90.30 | 77.26 |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 9 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 8 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
