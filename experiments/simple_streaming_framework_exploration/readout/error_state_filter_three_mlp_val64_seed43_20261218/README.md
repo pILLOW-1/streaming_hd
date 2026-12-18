@@ -19,52 +19,52 @@ Use only ordered retained_original_step_ids on all splits. Frozen token features
 
 Select one common layer per domain by the same joint VAL criterion. Reuse existing TEST if the same checkpoint wins. Other layers use original FP32 exp(3r) pools.
 
-Status 2/3 verified. [Details](result/RESULTS.md)
+Status 3/3 verified. [Details](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD | 91.404 | 90.126 |  |  |
-| ThreeMLP64 | 90.401 | 89.793 |  |  |
+| Original WD | 91.404 | 90.126 | 87.380 | 89.637 |
+| ThreeMLP64 | 90.401 | 89.793 | 86.846 | 89.013 |
 
 ## Step TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD | 93.960 | 93.191 |  |  |
-| ThreeMLP64 | 93.456 | 91.779 |  |  |
+| Original WD | 93.960 | 93.191 | 91.604 | 92.918 |
+| ThreeMLP64 | 93.456 | 91.779 | 92.111 | 92.448 |
 
 ## Step TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD | 85.690 | 87.344 |  |  |
-| ThreeMLP64 | 83.571 | 87.990 |  |  |
+| Original WD | 85.690 | 87.344 | 86.201 | 86.412 |
+| ThreeMLP64 | 83.571 | 87.990 | 85.376 | 85.646 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD | 86.191 | 90.588 |  |  |
-| ThreeMLP64 | 84.758 | 88.821 |  |  |
+| Original WD | 86.191 | 90.588 | 77.535 | 84.771 |
+| ThreeMLP64 | 84.758 | 88.821 | 76.258 | 83.279 |
 
 ## Prefix TEST A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD | 94.999 | 95.045 |  |  |
-| ThreeMLP64 | 94.039 | 94.459 |  |  |
+| Original WD | 94.999 | 95.045 | 94.652 | 94.899 |
+| ThreeMLP64 | 94.039 | 94.459 | 95.915 | 94.805 |
 
 ## Prefix TEST A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| Original WD | 53.890 | 72.663 |  |  |
-| ThreeMLP64 | 50.718 | 66.147 |  |  |
+| Original WD | 53.890 | 72.663 | 64.852 | 63.802 |
+| ThreeMLP64 | 50.718 | 66.147 | 61.695 | 59.520 |
 
 ## Layer / Step epoch / Prefix epoch
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| ThreeMLP64 | 50 / 10 / 10 | 50 / 3 / 3 |  |
+| ThreeMLP64 | 50 / 10 / 10 | 50 / 3 / 3 | 51 / 16 / 16 |
