@@ -18,19 +18,19 @@ Does ranking the first error above the strongest earlier false alarm improve ear
 
 Use ordered retained_original_step_ids on all splits. Frozen token states retain original text context. Labels are training targets or evaluation groups only. Select by mean VAL AUROC, then AP and lower BCE. One frozen TEST per domain on previously inspected splits. Verify saved predictions. Additional replay waived by user instruction.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Peak | 83.38 | 85.82 |  |
+| Peak | 83.38 | 85.82 | 79.37 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Peak | 84.23 | 88.99 |  |
+| Peak | 84.23 | 88.99 | 76.23 |
 
 ## Frozen checkpoints
 
@@ -38,3 +38,6 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 5 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 14 | [Metrics](result/Factuality.json) |
+| Science | 47 | 12 | [Metrics](result/Science.json) |
+
+[Saved score diagnostics](result/diagnostics.json) compare WD and peak ranking at matched positions. The win rate requires the first positive to strictly exceed all earlier Step scores. Recall and early alarms use each model’s VAL-selected Step threshold.
