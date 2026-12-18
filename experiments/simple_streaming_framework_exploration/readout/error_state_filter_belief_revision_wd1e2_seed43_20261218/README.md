@@ -18,19 +18,19 @@ Can the current step revise an earlier error assessment before correction and re
 
 Use ordered retained_original_step_ids on all splits. Frozen token states retain original text context. Labels are targets only. Select by mean VAL AUROC, then AP and lower BCE. One frozen TEST per domain on previously inspected splits. Verify saved predictions. Additional replay waived by user instruction.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Revision | 91.29 | 90.17 |  |
+| Revision | 91.29 | 90.17 | 87.38 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Revision | 83.62 | 88.49 |  |
+| Revision | 83.62 | 88.49 | 74.01 |
 
 ## Frozen checkpoints
 
@@ -38,3 +38,6 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 6 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 9 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
+
+[Saved score diagnostics](result/diagnostics.json) compare WD and revision outputs at matched positions.
