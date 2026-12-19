@@ -19,24 +19,25 @@ Use every stride-one window of widths 1, 4, 16, 64 and the full step, deduplicat
 
 Use ordered retained_original_step_ids for all splits. Frozen features retain original context. Labels serve as targets only. Reset history at each trajectory. Select by mean VAL AUROC, AP and lower BCE. One frozen TEST on previously inspected splits. Independent replay waived by user instruction.
 
-Status Factuality accepted.
+Status Logic, Factuality accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 1e-2 | 91.404 | 90.126 | 87.380 | 89.637 |
-| SpanPrefix |  | 89.413 |  |  |
+| SpanPrefix | 92.180 | 89.413 |  |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 1e-2 | 86.191 | 90.588 | 77.535 | 84.771 |
-| SpanPrefix |  | 89.914 |  |  |
+| SpanPrefix | 86.119 | 89.914 |  |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 5 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 4 | [Metrics](result/Factuality.json) |
