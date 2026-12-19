@@ -1,0 +1,70 @@
+{
+  "RPResidual": {
+    "val": {
+      "step": {
+        "AUROC": 0.9475174061963471,
+        "A_pre": 0.9602335772968248,
+        "A_post": 0.9050026230982537,
+        "r": 0.23023631014520263
+      },
+      "prefix": {
+        "AUROC": 0.8630629705227442,
+        "A_pre": 0.9091560536710867,
+        "A_post": 0.5823110407597942,
+        "r": 0.14102428162443006
+      }
+    },
+    "selection": {
+      "layer": 48,
+      "epoch": 34,
+      "metrics": {
+        "mean_AUROC": 0.9052901883595457,
+        "mean_AP": 0.35045596665477485,
+        "mean_BCE": 0.14726570684481474,
+        "step_AUROC": 0.9475174061963471,
+        "prefix_AUROC": 0.8630629705227442
+      },
+      "sha": "34ad41cbfc79bd2c439d2a2f457bdcf7c3b8626301a4be9bc68c59e0c865c7b6",
+      "valsha": "119a11e9997d5d7537390439143a818e91636fdb3658d0d87a37acc9e82e6fc6",
+      "trained_epochs": 44
+    },
+    "candidates": [
+      {
+        "layer": 48,
+        "epoch": 34,
+        "metrics": {
+          "mean_AUROC": 0.9052901883595457,
+          "mean_AP": 0.35045596665477485,
+          "mean_BCE": 0.14726570684481474,
+          "step_AUROC": 0.9475174061963471,
+          "prefix_AUROC": 0.8630629705227442
+        },
+        "sha": "34ad41cbfc79bd2c439d2a2f457bdcf7c3b8626301a4be9bc68c59e0c865c7b6",
+        "valsha": "119a11e9997d5d7537390439143a818e91636fdb3658d0d87a37acc9e82e6fc6",
+        "trained_epochs": 44
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.9153465844406093,
+        "A_pre": 0.9398814139960363,
+        "A_post": 0.8604947817009392,
+        "r": 0.3090549233052944
+      },
+      "prefix": {
+        "AUROC": 0.8628884093416613,
+        "A_pre": 0.9517187357759981,
+        "A_post": 0.5370993320664401,
+        "r": 0.2142454637664826
+      }
+    },
+    "domain": "Logic",
+    "layer": 48,
+    "step_layer": 48,
+    "arm": "RPResidual",
+    "n": 10228,
+    "test_sha": "98f162ce88b77b3565a8139f61f3e84fb6f746480496201939f367e87537b41e",
+    "frozen_step_exact": false,
+    "extra_model_replay": "waived"
+  }
+}

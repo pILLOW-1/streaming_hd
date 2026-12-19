@@ -18,7 +18,7 @@ Test whether step-local contextual evidence complements the Exp-3 representation
 
 Only ordered retained_original_step_ids contribute on all splits, with original generator context and IDs. Labels are targets and evaluation strata only. Evaluate each frozen winner once on TEST. Additional inference replay waived by user instruction.
 
-Status: 1/3 verified. Archived WD serves as reference.
+Status: 2/3 verified. Archived WD serves as reference.
 
 ## Step TEST AUROC (%)
 
@@ -26,7 +26,7 @@ Status: 1/3 verified. Archived WD serves as reference.
 |---|---:|---:|---:|
 | WD | 91.404 | 90.126 | 87.380 |
 | ReProbe + frozen WD events | 91.563 | 88.944 | 88.676 |
-| RPResidual |  | 90.251 |  |
+| RPResidual | 91.535 | 90.251 |  |
 
 ## Prefix TEST AUROC (%)
 
@@ -34,4 +34,4 @@ Status: 1/3 verified. Archived WD serves as reference.
 |---|---:|---:|---:|
 | WD | 86.191 | 90.588 | 77.535 |
 | ReProbe + frozen WD events | 86.042 | 89.225 | 78.313 |
-| RPResidual |  | 90.164 |  |
+| RPResidual | 86.289 | 90.164 |  |
