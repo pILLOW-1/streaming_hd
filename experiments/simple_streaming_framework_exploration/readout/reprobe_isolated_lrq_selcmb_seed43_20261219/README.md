@@ -17,4 +17,4 @@ Test whether blocking Prefix gradients into the token encoder preserves Step dis
 
 Use ordered retained_original_step_ids on all splits. Frozen token features follow original text. Labels are targets only. Stop Step gradients in the recurrence. Select Step and Prefix epochs independently by VAL AUROC, AP and lower BCE. Combine their logits using their respective encoders. Evaluate frozen TEST once. Independent replay waived by instruction.
 
-Status [Verified results](result/RESULTS.md) for Factuality.
+Status [Verified results](result/RESULTS.md) for Logic, Factuality.
