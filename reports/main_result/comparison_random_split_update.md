@@ -262,7 +262,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 </tr>
 
 <tr><td>MIM</td>
-<td></td>
+<td>89.16</td>
 <td>92.48</td>
 <td>93.59</td>
 <td><strong>89.30</strong></td>
