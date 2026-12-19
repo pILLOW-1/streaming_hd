@@ -1,0 +1,808 @@
+{
+  "val": {
+    "step": {
+      "AUROC": 0.932396662841761,
+      "A_pre": 0.9473263021037648,
+      "A_post": 0.8824814509480626,
+      "r": 0.23023631014520263
+    }
+  },
+  "selection": {
+    "layer": 48,
+    "epoch": 33,
+    "metrics": {
+      "AUROC": 0.932396662841761,
+      "AP": 0.17645205567842412,
+      "BCE": 0.041182437238858956
+    },
+    "sha": "63952600a5863f3f7703533190cc0264c6462e8bee394180a8478bec6bd7525c",
+    "valsha": "ea50b289ffeb3d7c03a25af29c479c0d7b87e638776c000b6b235e6e2b4b0ec3",
+    "trained_epochs": 43
+  },
+  "candidates": [
+    {
+      "layer": 1,
+      "epoch": 12,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "b148150719a67ea027a02f11322bc48e8e204d572bab0c2a6d2a9bd00563d7a9",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 22
+    },
+    {
+      "layer": 2,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.5278908952867385,
+        "AP": 0.011084898660478104,
+        "BCE": 0.057541468444888264
+      },
+      "sha": "895b3c2b0e85792280228a666c0a6f0bef0ab350768ae835bd5f87d3cc836285",
+      "valsha": "712eeae9d3f4a47f7aa1e051c3c4fbaa973080d7b17265f78e35e5492a3c7fea",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 3,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "88742ff262cfe96405362afa13885d24596870bf516725f6e8a51ff9d3dda338",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 4,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "d233bb05cf0bf675cf1c9ade043671133c20d670d79587595b3f3feccd74632d",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 5,
+      "epoch": 5,
+      "metrics": {
+        "AUROC": 0.5182038185786881,
+        "AP": 0.010718129502693982,
+        "BCE": 0.05774087198443951
+      },
+      "sha": "1397661e74e71619a327b2348ab4d8ba020857152e9433425f061f6025ec9f95",
+      "valsha": "3e2e2763684459f2d763b41558a2c2a001decb56a860e109853ffeb1337b8bab",
+      "trained_epochs": 15
+    },
+    {
+      "layer": 6,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.503463984056183,
+        "AP": 0.010402874976357102,
+        "BCE": 0.05753727586902677
+      },
+      "sha": "9d8effd684692adb5c146d292c7339c77d4713134aa48818dd9db0743862cd85",
+      "valsha": "10c8e404af234cd5d79da47e3de32a4c04cd1690ced501537e99344f1b19d690",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 7,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "4341eb3f4d0f746c143cef5a26e076c637fdada0edf08d5bcf2a4f1921efe77a",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 8,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "6c654c8d99e58820dcb45c9e4ebc8f054300ceb86f7ebc975aa55379187f23e6",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 9,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "8d6e9c25b37615ba7ba953aecd51fa45ccb88d21e3611b2e143f9c83228c927d",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 10,
+      "epoch": 5,
+      "metrics": {
+        "AUROC": 0.5120626881896693,
+        "AP": 0.010584316615785147,
+        "BCE": 0.05774276453598975
+      },
+      "sha": "91987f02c87c7f7e44747c3096564aafcd96263e7715260bd1c0006e2398def7",
+      "valsha": "4534fc88fceec315664d64a12bc0dbe136015b5ae4ca5e6b05512ff7a98a687d",
+      "trained_epochs": 15
+    },
+    {
+      "layer": 11,
+      "epoch": 15,
+      "metrics": {
+        "AUROC": 0.5552637027962074,
+        "AP": 0.01160485678210121,
+        "BCE": 0.057610322436140386
+      },
+      "sha": "728b9f0ba7d6417b1d8c0bc967d770ee3f93a44b7403d4fe0f4bc8fe40e491a9",
+      "valsha": "1cbf8505fd4534f735a9cdd871331428fde4b04d2765d5c28a83dec38fd04941",
+      "trained_epochs": 25
+    },
+    {
+      "layer": 12,
+      "epoch": 3,
+      "metrics": {
+        "AUROC": 0.5151569793023718,
+        "AP": 0.010651272790909353,
+        "BCE": 0.05836903999930784
+      },
+      "sha": "ebcf44a617062adaaa716eee870a451dce7c55fa5a1337409aa9da799bfa46fa",
+      "valsha": "bec905a33be94b9cd6057ae2c264ff5765065cbeacd8acad44592f90d9f3ec25",
+      "trained_epochs": 13
+    },
+    {
+      "layer": 13,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "edc0974b5beb2d05a07a815ed3952b8244d241f5c5750f10479681b5abd9076f",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 14,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.6389441535023769,
+        "AP": 0.015051809423291599,
+        "BCE": 0.057433704765066484
+      },
+      "sha": "a50c3bd026ab9a0928cb64a411d7bf816f26207d060f6fe5a2c73f25213c0383",
+      "valsha": "90f47b6eff9f6ef17fcaf6fe5e0041212fb0a9149e96c50ff9407bf20c570f21",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 15,
+      "epoch": 3,
+      "metrics": {
+        "AUROC": 0.6009326442751516,
+        "AP": 0.015226216029667897,
+        "BCE": 0.058408481079117794
+      },
+      "sha": "08247489b3ba322e0039d33438aa14e059fe6d497b933ffb2a9cbf0ad70c2906",
+      "valsha": "8ee6871f902b56d660562e77cd1b50a0d4322584451250bd8e0af5a4979207bd",
+      "trained_epochs": 13
+    },
+    {
+      "layer": 16,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.5120506095404074,
+        "AP": 0.010850075231346134,
+        "BCE": 0.05751678595055159
+      },
+      "sha": "3b173650aec190ea0150760b5ecbb2ecbfe01526bdb0146f367d9cbf51f9bb2f",
+      "valsha": "d5dd9b5ab90e009e04110b9f997d71e393f5ee11226367753f494507fa655eb6",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 17,
+      "epoch": 3,
+      "metrics": {
+        "AUROC": 0.5301452888954076,
+        "AP": 0.011576620824676141,
+        "BCE": 0.05846390880511757
+      },
+      "sha": "41763395ca3ca3eadbf181e0f7dde83edf5704218ee87d6866767d8cf9c4c7e7",
+      "valsha": "a5874eff9050a3778c1709016be8c6a6cf2f56e9953a3fbb03f04d98776f207e",
+      "trained_epochs": 13
+    },
+    {
+      "layer": 18,
+      "epoch": 3,
+      "metrics": {
+        "AUROC": 0.5101128490945327,
+        "AP": 0.010605333927756186,
+        "BCE": 0.05847632618562512
+      },
+      "sha": "cc808dbc9dfc08ee1ea3bd378a15c97837d8203222c72ee529af152928dde65c",
+      "valsha": "2d575f425b14934441c6e57780c4ffe06dbd92fecc969ed320efb4b9793a1d27",
+      "trained_epochs": 13
+    },
+    {
+      "layer": 19,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.5018980734554428,
+        "AP": 0.010370510040539266,
+        "BCE": 0.057518355355332375
+      },
+      "sha": "23797648baac5fc1b8c104b7163293e35a574c01e42f5a5fd3c6af0548eff766",
+      "valsha": "1f6f44634a700868c00875a31df014ec7c749ec15aabc013a74770c877f4122e",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 20,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.5,
+        "AP": 0.010331548793087255,
+        "BCE": 0.05751954936057134
+      },
+      "sha": "1efebee695552b1a9cc328077009743d05890405ece82acad60e3a5b8d69b650",
+      "valsha": "381724d8e56e6469080aa8c734bf74b7ead5511fba61ac12d40819123ece0931",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 21,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.6972611662798622,
+        "AP": 0.026695842493353807,
+        "BCE": 0.05739789144592737
+      },
+      "sha": "bc791b7043511081b7f9ce5f93d3bcce4f7bfc4782c4bc1942759866c13b4956",
+      "valsha": "19a0e2d86a084c13eebaa20006375be8b22f0c39e56400a164b813e426c40621",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 22,
+      "epoch": 7,
+      "metrics": {
+        "AUROC": 0.7032129207036676,
+        "AP": 0.01790760676610556,
+        "BCE": 0.05740226341540454
+      },
+      "sha": "1a8dfab26318c638b3a94cc7e6ccee7d6d1ec1c4930f29e73c84df7cec8eaada",
+      "valsha": "8402f4cb7d51864ee84201121a11bbbb5a97ef2f2c84aec50ae2b399c8d19bb4",
+      "trained_epochs": 17
+    },
+    {
+      "layer": 23,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.675986351126334,
+        "AP": 0.017906332342298523,
+        "BCE": 0.057473726350012036
+      },
+      "sha": "a30d32903e429b9b0ea0554ad536c3211fad68812201fa1114425f24bd59c5fb",
+      "valsha": "a6ff5a5c1cc69caef904da91198131b94069bf0ba25ae8573c3d0ba82829468b",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 24,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.6751024528285609,
+        "AP": 0.0175166531958676,
+        "BCE": 0.05747332696944989
+      },
+      "sha": "b908454545f3962a771aef40fbcd2158b265ad9a3c8e0dd7c6f8aa5957a2f246",
+      "valsha": "01c27c3b83955c91ba6ef031bdddf91b9d78ece823ec13425aef5b40ea0eb965",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 25,
+      "epoch": 1,
+      "metrics": {
+        "AUROC": 0.6384308109087458,
+        "AP": 0.016461819627251878,
+        "BCE": 0.05758897616463036
+      },
+      "sha": "51900b3499ca5641dca2472a0fe9094805b805b2871b1c70ec98ab57c14cc4bb",
+      "valsha": "61065dbf06d2473d32ec846bdcdd49a5d9720238234bdc4f914a030ca4b05279",
+      "trained_epochs": 11
+    },
+    {
+      "layer": 26,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.678835618211152,
+        "AP": 0.018888379160740997,
+        "BCE": 0.05740897759625459
+      },
+      "sha": "5a9661cf88d93dd6fe1722d130cae78a3586bb05bb0b62d28410b9284cda90f3",
+      "valsha": "94caf7ab8ba32c65a3a8ebeb1126251afd3dfc306ec3b4547844c6fc109731c7",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 27,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.654086465873502,
+        "AP": 0.025991132141216778,
+        "BCE": 0.057495644445998494
+      },
+      "sha": "7c6d4a61e7513769e43bb01d3eb2d92c0596447272b84e676e99ccb467448506",
+      "valsha": "aab9e710178a49fa39935427d61f5618a1606026caf99507f9ac95d8a9bc45fa",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 28,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.5219205915087095,
+        "AP": 0.020192511451252712,
+        "BCE": 0.05758258903560037
+      },
+      "sha": "a749858d66c998bc33fa9edb2d87786533ef1deb972bd05f58a1b0f87b999e51",
+      "valsha": "36efce525a41b7c21e673072a4fc742301db89a6cd1f5d4a085f405072921ca6",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 29,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.5001898073455442,
+        "AP": 0.010335431739171286,
+        "BCE": 0.05752448015269109
+      },
+      "sha": "50b509735db50a10d864e1b1e2cd9259d9be34e74161c81effbbbc1a41b708f7",
+      "valsha": "468867438c8d222ef5d502d24f0cbfc672f51a1480462c1d39b408585d3a08dc",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 30,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.708999887841114,
+        "AP": 0.017988181790794273,
+        "BCE": 0.05744573895690337
+      },
+      "sha": "cbd9f4404c96748dc7bdb72de539f7246215909a3c093b3975a705ecfb8708c8",
+      "valsha": "8a77d60e28b2fd0a97e25f3423c733a542fc4370ffad99050fff7aa32bf7d3ea",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 31,
+      "epoch": 9,
+      "metrics": {
+        "AUROC": 0.6022392952970917,
+        "AP": 0.014468972896960175,
+        "BCE": 0.05745821659514408
+      },
+      "sha": "236b814a9d4505ab464392526cabb2d847eda597256931ce3453f41e902a07ed",
+      "valsha": "286e1a9d84366e5e5be0a4478b68ee7964cec9ab22dd718541b39497f429e95a",
+      "trained_epochs": 19
+    },
+    {
+      "layer": 32,
+      "epoch": 1,
+      "metrics": {
+        "AUROC": 0.6767520512134729,
+        "AP": 0.021073426896613765,
+        "BCE": 0.05747781793109548
+      },
+      "sha": "f9858354de6c46f647e40a2bb00bccf4510ef1bcaac36d8cb0431d6651a32391",
+      "valsha": "d7d3d22dfd616352f65e8a210538e99a0ea815b2aa71b573ef141c44711394d6",
+      "trained_epochs": 11
+    },
+    {
+      "layer": 33,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.5134465562908194,
+        "AP": 0.0217380909688602,
+        "BCE": 0.057554833144265634
+      },
+      "sha": "b4ad63c0971a7ad6e8fb194d44b76f948fb682b0960081d621de171ce612f0aa",
+      "valsha": "5037ba72124cea2a3e91a24d5e9e1f154fa20a0e772a83394839e26e0b58dff0",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 34,
+      "epoch": 7,
+      "metrics": {
+        "AUROC": 0.6719024735348167,
+        "AP": 0.01588447627586089,
+        "BCE": 0.05791728807270285
+      },
+      "sha": "2cced5c043b668dec1f1a1a21c7875e71e516b8f5af1641993a33a69c9ab37e9",
+      "valsha": "3bc3dc106ee3ad47b0c6efdf61492466cbf814d09bfc713549e2a2b44fad73a8",
+      "trained_epochs": 17
+    },
+    {
+      "layer": 35,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.7768007971908513,
+        "AP": 0.024799492569359406,
+        "BCE": 0.05734592924708921
+      },
+      "sha": "ab242b1c457aaa07d4549b8f7df9cbb3158d42800ec6af7f30b58624e8045398",
+      "valsha": "a0d8d6409b1c80f2545ac0cd0858ed2d5911171e13b127e4d2de971af5af45ae",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 36,
+      "epoch": 7,
+      "metrics": {
+        "AUROC": 0.7588152570595391,
+        "AP": 0.03688851453924679,
+        "BCE": 0.05733071565737227
+      },
+      "sha": "24889b3f4545d16c7a7f26601c9a7284633aee638d2cefd4d36fed6ac7d31c85",
+      "valsha": "3c768c5c7c4b3878800c1ac708a463cdd4ee6db4b486b646fb6276eceab79bcb",
+      "trained_epochs": 17
+    },
+    {
+      "layer": 37,
+      "epoch": 5,
+      "metrics": {
+        "AUROC": 0.9028557377897798,
+        "AP": 0.18040337524353664,
+        "BCE": 0.05407139396705518
+      },
+      "sha": "781c403ce2f36599c5a57b49104dae050490f3149d840f4e68a6e6636b232639",
+      "valsha": "334f5bcdbea4791629229258dd4dd73251144a0dd19ab3d4490776295390fae7",
+      "trained_epochs": 15
+    },
+    {
+      "layer": 38,
+      "epoch": 7,
+      "metrics": {
+        "AUROC": 0.7672970571233835,
+        "AP": 0.05628668263966227,
+        "BCE": 0.06053367405803067
+      },
+      "sha": "454968fc0260123b8e61d508b72dbb6f52cbaa55c596c4d4888bcafa7c899b81",
+      "valsha": "f8c48b6dabb8889abba2f3c7f2a49ce808e5767f7648f3adb102ce768b82f243",
+      "trained_epochs": 17
+    },
+    {
+      "layer": 39,
+      "epoch": 21,
+      "metrics": {
+        "AUROC": 0.9234645017125799,
+        "AP": 0.15539694576162788,
+        "BCE": 0.04255710738170306
+      },
+      "sha": "a696e938fb470938b501d5e275be8c9425743b8f0f98e9340d37b3aa3bb2ee66",
+      "valsha": "258eb90e952396e00c9ee3a6d05edf35c4302d7c9f8f90bb3ab5ff27ea45ce74",
+      "trained_epochs": 31
+    },
+    {
+      "layer": 40,
+      "epoch": 5,
+      "metrics": {
+        "AUROC": 0.8715987817819459,
+        "AP": 0.07873940266802495,
+        "BCE": 0.055981999955687714
+      },
+      "sha": "d58ef1152b9171a693b96defb828b73ad11d12389722bb1683d1f20490ec90a6",
+      "valsha": "f4cb035b7061b382c40756f1c5cc1a29b1c09cf356ce7c58d2c0f0a9bc26fa7c",
+      "trained_epochs": 15
+    },
+    {
+      "layer": 41,
+      "epoch": 5,
+      "metrics": {
+        "AUROC": 0.8769552313492714,
+        "AP": 0.16963770116884935,
+        "BCE": 0.05263608275493347
+      },
+      "sha": "a99aac9ccac9f905e89f44ce25c7e68073d76a3adb26671c69eb043a13175c47",
+      "valsha": "4cf7deeecb76666511571ee4d94c20afb368907e93e6469b76aad650221b4a81",
+      "trained_epochs": 15
+    },
+    {
+      "layer": 42,
+      "epoch": 7,
+      "metrics": {
+        "AUROC": 0.8888652109018437,
+        "AP": 0.21438225310147244,
+        "BCE": 0.04663307839917315
+      },
+      "sha": "9c3053f7e6e33da0288f0e29f2fb101b7d83118b0a59fe44188b46aadb2a34d1",
+      "valsha": "79072ba1ce589dcf2feafd65d7542e84ec4c233e5106d9c8a5d9611eebcf5e08",
+      "trained_epochs": 17
+    },
+    {
+      "layer": 43,
+      "epoch": 7,
+      "metrics": {
+        "AUROC": 0.5579960658113833,
+        "AP": 0.011672942350637299,
+        "BCE": 0.057735837472546826
+      },
+      "sha": "2847fe020d647953f10bd7e5aea2a03995a03d1effaff61e2a466a9044a0b931",
+      "valsha": "6155c5c7c9f49ae0f926ec916ac4fe31730d5543c6c0944bfd6fa93bb09bad6e",
+      "trained_epochs": 17
+    },
+    {
+      "layer": 44,
+      "epoch": 6,
+      "metrics": {
+        "AUROC": 0.8777123038297945,
+        "AP": 0.11969167053141799,
+        "BCE": 0.047250515471207954
+      },
+      "sha": "a1e0400c8d2f3ae5cb22e82140dafe8dd6711e2df56d75d8980e255376ad06f2",
+      "valsha": "474037834a2f19582bc846cbc26f3684cac51579b764d50cee2f170892477c3b",
+      "trained_epochs": 16
+    },
+    {
+      "layer": 45,
+      "epoch": 5,
+      "metrics": {
+        "AUROC": 0.9083687784171793,
+        "AP": 0.1878964534331638,
+        "BCE": 0.05243877673601959
+      },
+      "sha": "4de5545cd47536a2ced6bd328f6505f11a9dfe1996c26d99381752b314e0e8d7",
+      "valsha": "5dc89870b9c53bbf0d0f49bbaf35bcc4c9ce097520e3ff9ab58f61386ee4d5e8",
+      "trained_epochs": 15
+    },
+    {
+      "layer": 46,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.7537853624026158,
+        "AP": 0.027110729856835523,
+        "BCE": 0.05746707938881657
+      },
+      "sha": "a38ede794315a27144afc071298114f320f7c54c60ba4e2ef31826c916630f86",
+      "valsha": "ac6cbbd9f245b3dd33ccc8c43d81cf951d7440ce1dfaea8c78f90394d877b72a",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 47,
+      "epoch": 3,
+      "metrics": {
+        "AUROC": 0.7637467970010439,
+        "AP": 0.03819651533830661,
+        "BCE": 0.05819167785715455
+      },
+      "sha": "9d1ab9ab9d42412a40c8f120f1e33226b11ba06903c8541fe0f1a6ed4b985e3b",
+      "valsha": "706d84255cd224e43d3d042276ef3c237e345463e0484f4f7a9ab0c7bb9a4cbc",
+      "trained_epochs": 13
+    },
+    {
+      "layer": 48,
+      "epoch": 33,
+      "metrics": {
+        "AUROC": 0.932396662841761,
+        "AP": 0.17645205567842412,
+        "BCE": 0.041182437238858956
+      },
+      "sha": "63952600a5863f3f7703533190cc0264c6462e8bee394180a8478bec6bd7525c",
+      "valsha": "ea50b289ffeb3d7c03a25af29c479c0d7b87e638776c000b6b235e6e2b4b0ec3",
+      "trained_epochs": 43
+    },
+    {
+      "layer": 49,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.9107439585184673,
+        "AP": 0.14776768093192977,
+        "BCE": 0.04845636143216647
+      },
+      "sha": "4cf1a0c987285abec75e6d0bba0eecf549d30476d748a2c034c8c04de861a4a0",
+      "valsha": "9584d079182d6f5eb1c1cd24ba6f7159b9a183071363831561d3d5ed66635ee6",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 50,
+      "epoch": 2,
+      "metrics": {
+        "AUROC": 0.7965782912162337,
+        "AP": 0.050495770055927786,
+        "BCE": 0.05734579564016699
+      },
+      "sha": "5cdc5ed68dcec05395e92baeeaab3da20a3fc1fe5d4f5393013e04143a89683b",
+      "valsha": "cd69d11efa8788455748f5f2696b566cff199713d462b4b4a1291035e2dcba12",
+      "trained_epochs": 12
+    },
+    {
+      "layer": 51,
+      "epoch": 8,
+      "metrics": {
+        "AUROC": 0.9282968241780046,
+        "AP": 0.18867783130542978,
+        "BCE": 0.041651704786126245
+      },
+      "sha": "6d3287d2fa429fd2b09d1b6ab781ffaa4afdc15bbeebb99d351e45b5ef2e3f74",
+      "valsha": "785135f74465989079ce8d16434bcb696cd638ead89a7a4b10d7156ec5f3913e",
+      "trained_epochs": 18
+    },
+    {
+      "layer": 52,
+      "epoch": 3,
+      "metrics": {
+        "AUROC": 0.7896934611369459,
+        "AP": 0.05322436582960426,
+        "BCE": 0.058116818473097166
+      },
+      "sha": "a9a8f6ed84760760806f5a1a1b54323053a5196cb43cd5300aa0380f45816a08",
+      "valsha": "cbb5d5c6534df06710d2af672fd892ab1082231219a452c8e745089ad90f3423",
+      "trained_epochs": 13
+    },
+    {
+      "layer": 53,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.8917502825541167,
+        "AP": 0.16991004581429162,
+        "BCE": 0.05576848047449306
+      },
+      "sha": "7768d16dee4bab9401360768cb6001f453e17b702ffd977ab0ca64192c8adf2a",
+      "valsha": "81598ac064926bff9de915c1f3b7143c9e201e77f1b3c1cdf91a5d0ac4f4fad7",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 54,
+      "epoch": 10,
+      "metrics": {
+        "AUROC": 0.9154611024355734,
+        "AP": 0.18544680614151152,
+        "BCE": 0.05416446665847808
+      },
+      "sha": "40c033577f2ecdaab20d1277d0dc7613d855c68a32533fd029e9ae35b89ddf39",
+      "valsha": "b35af5f31cfd8aca044f492ac83b837ca8b3b9d67ea67209795023b6706738c8",
+      "trained_epochs": 20
+    },
+    {
+      "layer": 55,
+      "epoch": 8,
+      "metrics": {
+        "AUROC": 0.9263599264927916,
+        "AP": 0.180364267321042,
+        "BCE": 0.04428151191942463
+      },
+      "sha": "b27f992cae88de46bcbc8893092101a6e8ffafa34021e294ee2b7274605ce837",
+      "valsha": "abf660a13277a4d045ff07e0dec4df510048444075a49e0e3a03456430272bb0",
+      "trained_epochs": 18
+    },
+    {
+      "layer": 56,
+      "epoch": 10,
+      "metrics": {
+        "AUROC": 0.9100373575366456,
+        "AP": 0.16733701956886585,
+        "BCE": 0.045777895666005014
+      },
+      "sha": "8a89ee186b3dfaf00fc86c4832a5102bc4dd758e067a0655ba6413c071286343",
+      "valsha": "054d2240960949fd16cc39814a0e4596b56f52ae4b28883fd3e1ee5d8130fdc5",
+      "trained_epochs": 20
+    },
+    {
+      "layer": 57,
+      "epoch": 21,
+      "metrics": {
+        "AUROC": 0.904721026340083,
+        "AP": 0.1712262689796587,
+        "BCE": 0.043979870213034296
+      },
+      "sha": "662980d5d4af0e0816a3b6891d5dcf51fa759c73c30de0d5b21cf3b3d89ee5d8",
+      "valsha": "65feccccb15872026600983b2a4e954db51aa3523c690fc3207157bf05614098",
+      "trained_epochs": 31
+    },
+    {
+      "layer": 58,
+      "epoch": 8,
+      "metrics": {
+        "AUROC": 0.8902706480195329,
+        "AP": 0.17832867429521743,
+        "BCE": 0.05220130729509141
+      },
+      "sha": "d953dfa0d851f9aa696c0b57aff5b7e2674c11477750ded937796daceff0e6cb",
+      "valsha": "65cb297b0ea4bf00667a85c209780082897131ee3946870aedbf5c1e011140e6",
+      "trained_epochs": 18
+    },
+    {
+      "layer": 59,
+      "epoch": 21,
+      "metrics": {
+        "AUROC": 0.9221833021301561,
+        "AP": 0.17825540194639125,
+        "BCE": 0.04230344387906093
+      },
+      "sha": "0d83f1f0a3448c08a100fd6c0e774d90b3a8a78d0a27d93ec2bcb281e6ca7ee6",
+      "valsha": "1fe877a392b931266eac0b580f5b6163571f9ed77669f048eff42165989f345e",
+      "trained_epochs": 31
+    },
+    {
+      "layer": 60,
+      "epoch": 19,
+      "metrics": {
+        "AUROC": 0.8909142674730604,
+        "AP": 0.14752370661950953,
+        "BCE": 0.04454079144044622
+      },
+      "sha": "4c7ecff5a31bb051f57b57ec638417ff166b0d1ed03fa180ef585d8d14a28702",
+      "valsha": "39b3ec0075e468e21f091aa75b78bb44e5e9fd9769bacb9a085838de450c2510",
+      "trained_epochs": 29
+    },
+    {
+      "layer": 61,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.8813479772576289,
+        "AP": 0.0965563250368128,
+        "BCE": 0.052663899954131635
+      },
+      "sha": "f80926ca1801b642054875cd597fa911131b44fd3949c25b5d87207c0a009d31",
+      "valsha": "ac8d760a15f33c4b8446ff800d1c2809dd76f3bf39faa297e4f70b381ec50603",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 62,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.8699392616494259,
+        "AP": 0.07606598661663153,
+        "BCE": 0.055193362951758286
+      },
+      "sha": "4bc1bd09a9b4a35588cd2d00fda26dda09942cff6a6aada4153b05a83e5d0383",
+      "valsha": "219a3bfdcef0f1cb4a5db93e8e4be41dde893f5a8cc01d1533232f49301b99f6",
+      "trained_epochs": 14
+    },
+    {
+      "layer": 63,
+      "epoch": 5,
+      "metrics": {
+        "AUROC": 0.8727786069866359,
+        "AP": 0.08255556555086012,
+        "BCE": 0.05732857937510635
+      },
+      "sha": "aa39466228dee0afe7997af7bb6cb6e8a1747c0f216a4cba6da6d277d65b57b0",
+      "valsha": "047820cca85681ef9c6e3e95dffc18cab697dc5f60eec9158c243aa92359b631",
+      "trained_epochs": 15
+    },
+    {
+      "layer": 64,
+      "epoch": 4,
+      "metrics": {
+        "AUROC": 0.8294835514679872,
+        "AP": 0.0525179304797853,
+        "BCE": 0.05318866759163615
+      },
+      "sha": "4844ac8dff99a9cae5885c3616d4f9a8ffeec00518835003e9c6d9b6f1329c37",
+      "valsha": "366cf0549ea421cd45d44dd5a3c6680042ce13fef504fac97c8876d441de6c1a",
+      "trained_epochs": 14
+    }
+  ],
+  "test": {
+    "step": {
+      "AUROC": 0.9067840520067743,
+      "A_pre": 0.9317495860435546,
+      "A_post": 0.8509693358220806,
+      "r": 0.3090549233052944
+    }
+  },
+  "domain": "Logic",
+  "layer": 48,
+  "step_layer": 48,
+  "arm": "ReProbeStepWD",
+  "n": 10228,
+  "test_sha": "1840082e28f04e604a45daaf2eb54165bb967c620ed8bf86090ddfdbde2d9d88",
+  "frozen_step_exact": false,
+  "extra_model_replay": "waived"
+}
