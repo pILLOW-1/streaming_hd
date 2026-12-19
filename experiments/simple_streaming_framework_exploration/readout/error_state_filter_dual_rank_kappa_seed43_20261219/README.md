@@ -17,19 +17,19 @@ Test whether ranking new errors against both negative groups improves Step while
 
 Only ordered retained original step IDs enter the detector on each split. Original frozen token features, exp(3r) pooling and three linear heads. Stop Step gradients through the filter. Labels only define training targets and evaluation groups. Freeze before one TEST per domain, verify saved predictions. Additional replay waived. Previously inspected splits.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| DualRankKappa | 89.67 | 90.11 |  |
+| DualRankKappa | 89.67 | 90.11 | 87.65 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| DualRankKappa | 86.22 | 90.47 |  |
+| DualRankKappa | 86.22 | 90.47 | 77.47 |
 
 ## Frozen checkpoints
 
@@ -37,3 +37,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 3 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 5 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
