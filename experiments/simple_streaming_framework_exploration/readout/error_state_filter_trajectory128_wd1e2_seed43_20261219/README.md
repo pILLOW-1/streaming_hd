@@ -17,19 +17,19 @@ Test whether more frequent updates improve the main filter while retaining compl
 
 Use ordered retained_original_step_ids for detection on all splits. Frozen token features retain original text context. Labels serve as targets only. Select by mean VAL AUROC, AP and lower BCE. Evaluate frozen TEST once. Independent replay waived by user instruction.
 
-Status Logic, Factuality accepted.
+Status Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Trajectory128 | 91.27 | 89.88 |  |
+| Trajectory128 | 91.27 | 89.88 | 86.79 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| Trajectory128 | 86.11 | 89.39 |  |
+| Trajectory128 | 86.11 | 89.39 | 77.34 |
 
 ## Frozen checkpoints
 
@@ -37,3 +37,4 @@ Status Logic, Factuality accepted.
 |---|---|---|---|
 | Logic | 48 | 6 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 3 | [Metrics](result/Factuality.json) |
+| Science | 47 | 12 | [Metrics](result/Science.json) |
