@@ -17,4 +17,4 @@ Test whether nonlinear token features improve detection while retaining the orig
 
 Use ordered retained_original_step_ids on every split. Frozen token features follow original text. Labels are targets only. Reset history per trajectory. Select a common epoch by mean VAL AUROC, AP and lower BCE. Evaluate frozen TEST once on the previously inspected split. Independent replay waived by instruction.
 
-Status [Verified results](result/RESULTS.md) for Logic, Factuality.
+Status [Verified results](result/RESULTS.md) for Logic, Factuality, Science.
