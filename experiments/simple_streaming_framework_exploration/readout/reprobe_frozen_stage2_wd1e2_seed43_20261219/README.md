@@ -18,7 +18,7 @@ Test whether correction and re-entry can be learned on a stable ReProbe represen
 
 Only ordered retained_original_step_ids contribute on all splits. Original generator context and step IDs are preserved. Labels serve only as targets and evaluation strata. One frozen TEST per domain, no additional model replay per user instruction. VAL and TEST reuse the saved Step predictions, extracting the encoder features once for the new heads.
 
-Status: 1/3 verified. Archived WD serves as reference.
+Status: 2/3 verified. Archived WD serves as reference.
 
 ## Step TEST AUROC (%)
 
@@ -26,7 +26,7 @@ Status: 1/3 verified. Archived WD serves as reference.
 |---|---:|---:|---:|
 | WD | 91.404 | 90.126 | 87.380 |
 | ReProbe + frozen WD events | 91.563 | 88.944 | 88.676 |
-| RPStage2 |  | 88.944 |  |
+| RPStage2 | 91.563 | 88.944 |  |
 
 ## Prefix TEST AUROC (%)
 
@@ -34,4 +34,4 @@ Status: 1/3 verified. Archived WD serves as reference.
 |---|---:|---:|---:|
 | WD | 86.191 | 90.588 | 77.535 |
 | ReProbe + frozen WD events | 86.042 | 89.225 | 78.313 |
-| RPStage2 |  | 88.689 |  |
+| RPStage2 | 86.059 | 88.689 |  |
