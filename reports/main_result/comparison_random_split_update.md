@@ -80,7 +80,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 <td>76.21</td>
 </tr>
 <tr><td>Streaming</td>
-<td><strong>85.88</strong></td>
+<td>85.88</td>
 <td>87.50</td>
 <td>90.82</td>
 <td>87.17</td>
@@ -98,7 +98,7 @@ AUROC (%), higher is better. Bold marks the highest available value in each colu
 </tr>
 
 <tr><td>ReProbe</td>
-<td></td>
+<td><strong>87.52</strong></td>
 <td><strong>88.50</strong></td>
 <td><strong>92.42</strong></td>
 <td><strong>87.75</strong></td>

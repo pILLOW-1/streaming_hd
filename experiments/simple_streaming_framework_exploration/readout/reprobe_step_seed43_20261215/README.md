@@ -19,14 +19,14 @@ Compare [this readout](https://aclanthology.org/2026.acl-long.536.pdf) on the re
 |encoder_layers|1|
 |attention_heads|16|
 
-11/15 independently verified. Blank cells are pending. [Result index](result/index.json)
+12/15 independently verified. Blank cells are pending. [Result index](result/index.json)
 
 ## Step TEST AUROC (%)
 
 |Configuration|Math|Science|Logic|Multi-hop|Fact|
 |---|---|---|---|---|---|
 |ReProbe / Qwen||88.676|91.563||88.944|
-|ReProbe / DeepSeek||88.502|92.424|87.751|84.719|
+|ReProbe / DeepSeek|87.518|88.502|92.424|87.751|84.719|
 |ReProbe / Gemma|88.948||92.246|93.826|88.308|
 
 ## Prefix TEST AUROC (%)
