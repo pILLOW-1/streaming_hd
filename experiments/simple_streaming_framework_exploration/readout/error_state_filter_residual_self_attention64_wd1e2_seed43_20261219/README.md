@@ -19,21 +19,21 @@ One bidirectional self-attention head over each retained step. Use bias-free Q, 
 
 Use ordered retained_original_step_ids for all splits. Frozen features retain original context. Labels serve as targets only. Reset history at each trajectory. Select by mean VAL AUROC, AP and lower BCE. One frozen TEST on previously inspected splits. Independent replay waived by user instruction.
 
-Status Logic, Factuality accepted.
+Status Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 1e-2 | 91.404 | 90.126 | 87.380 | 89.637 |
-| ResidualSelfAttention64 | 91.192 | 88.473 |  |  |
+| ResidualSelfAttention64 | 91.192 | 88.473 | 86.693 | 88.786 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 1e-2 | 86.191 | 90.588 | 77.535 | 84.771 |
-| ResidualSelfAttention64 | 85.930 | 88.848 |  |  |
+| ResidualSelfAttention64 | 85.930 | 88.848 | 77.676 | 84.151 |
 
 ## Frozen checkpoints
 
@@ -41,3 +41,4 @@ Status Logic, Factuality accepted.
 |---|---|---|---|
 | Logic | 48 | 4 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 3 | [Metrics](result/Factuality.json) |
+| Science | 47 | 8 | [Metrics](result/Science.json) |
