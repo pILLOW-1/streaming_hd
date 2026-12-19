@@ -1,0 +1,74 @@
+{
+  "RPStage2": {
+    "val": {
+      "step": {
+        "AUROC": 0.8598040138630976,
+        "A_pre": 0.9114472753413779,
+        "A_post": 0.8486444999771212,
+        "r": 0.82230858714044
+      },
+      "prefix": {
+        "AUROC": 0.7158105601636084,
+        "A_pre": 0.9657398225436735,
+        "A_post": 0.58370283778602,
+        "r": 0.6542017457775942
+      }
+    },
+    "selection": {
+      "layer": 49,
+      "epoch": 18,
+      "metrics": {
+        "mean_AUROC": 0.787807287013353,
+        "mean_AP": 0.4646319258530742,
+        "mean_BCE": 0.3921061523813251,
+        "step_AUROC": 0.8598040138630976,
+        "prefix_AUROC": 0.7158105601636084,
+        "prefix_AP": 0.6909225032009677,
+        "prefix_BCE": 0.6237403139993704
+      },
+      "sha": "6ef36f49ef0b909ebcb8ec2987af6ab9dfc089b03f1eadc71671abfa395e7248",
+      "valsha": "ba18eabc6136f6ef2831522cb32c78e0d7c68a0855ef0ef9d86f9c98cf4508d0",
+      "trained_epochs": 28
+    },
+    "candidates": [
+      {
+        "layer": 49,
+        "epoch": 18,
+        "metrics": {
+          "mean_AUROC": 0.787807287013353,
+          "mean_AP": 0.4646319258530742,
+          "mean_BCE": 0.3921061523813251,
+          "step_AUROC": 0.8598040138630976,
+          "prefix_AUROC": 0.7158105601636084,
+          "prefix_AP": 0.6909225032009677,
+          "prefix_BCE": 0.6237403139993704
+        },
+        "sha": "6ef36f49ef0b909ebcb8ec2987af6ab9dfc089b03f1eadc71671abfa395e7248",
+        "valsha": "ba18eabc6136f6ef2831522cb32c78e0d7c68a0855ef0ef9d86f9c98cf4508d0",
+        "trained_epochs": 28
+      }
+    ],
+    "test": {
+      "step": {
+        "AUROC": 0.8867562563891765,
+        "A_pre": 0.9233781886017313,
+        "A_post": 0.8765311761240988,
+        "r": 0.7817346352670879
+      },
+      "prefix": {
+        "AUROC": 0.7752893404403403,
+        "A_pre": 0.971601953515293,
+        "A_post": 0.6298441048527598,
+        "r": 0.5744202037882102
+      }
+    },
+    "domain": "Science",
+    "layer": 49,
+    "step_layer": 49,
+    "arm": "RPStage2",
+    "n": 32454,
+    "test_sha": "de6224b8d1b7a6e3c1c10cebb6c58d35025d6fa26ef16ea77faaf93d4724a204",
+    "frozen_step_exact": true,
+    "extra_model_replay": "waived"
+  }
+}
