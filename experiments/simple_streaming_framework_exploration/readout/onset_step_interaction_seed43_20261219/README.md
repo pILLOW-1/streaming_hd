@@ -18,20 +18,20 @@ Test whether a previous change in representation helps separate a new error from
 
 Use ordered retained_original_step_ids only on every split. Original generator context and IDs retained. Labels serve only as targets and evaluation strata. No additional model replay per user instruction.
 
-Status: 4/6 verified. Archived WD serves as reference.
+Status: 6/6 verified. Archived WD serves as reference.
 
 ## Step TEST AUROC (%)
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
 | WD | 91.404 | 90.126 | 87.380 |
-| E1 | 91.497 | 89.861 |  |
-| E3 | 91.497 | 89.845 |  |
+| E1 | 91.497 | 89.861 | 86.926 |
+| E3 | 91.497 | 89.845 | 86.175 |
 
 ## Prefix TEST AUROC (%)
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
 | WD | 86.191 | 90.588 | 77.535 |
-| E1 | 85.969 | 89.827 |  |
-| E3 | 85.627 | 90.381 |  |
+| E1 | 85.969 | 89.827 | 77.671 |
+| E3 | 85.627 | 90.381 | 77.614 |
