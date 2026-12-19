@@ -19,4 +19,4 @@ Measure the combined effect of the official claim projection, target embedding a
 
 Use ordered retained_original_step_ids on all splits. Frozen token features follow original text. Labels are targets only. Stop gradients through Step probability in the recurrence and at both event head inputs. Select Step and Prefix epochs independently by VAL AUROC, AP and lower BCE. Combine their logits using their respective encoders. Evaluate frozen TEST once. Independent replay waived by instruction.
 
-Status [Verified results](result/RESULTS.md) for Factuality.
+Status [Verified results](result/RESULTS.md) for Logic, Factuality.
