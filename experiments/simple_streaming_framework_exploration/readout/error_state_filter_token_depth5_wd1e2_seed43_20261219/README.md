@@ -19,24 +19,25 @@ Use layers 46-50 for Logic and 45-49 for Fact and Science. Each token uses a sha
 
 Use ordered retained_original_step_ids for all splits. Frozen features retain original context. Labels serve as targets only. Reset history at each trajectory. Select by mean VAL AUROC, AP and lower BCE. One frozen TEST on previously inspected splits. Independent replay waived by user instruction.
 
-Status Factuality accepted.
+Status Logic, Factuality accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 1e-2 | 91.404 | 90.126 | 87.380 | 89.637 |
-| TokenDepth5 |  | 89.022 |  |  |
+| TokenDepth5 | 88.815 | 89.022 |  |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 1e-2 | 86.191 | 90.588 | 77.535 | 84.771 |
-| TokenDepth5 |  | 89.929 |  |  |
+| TokenDepth5 | 84.961 | 89.929 |  |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 6 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 5 | [Metrics](result/Factuality.json) |
