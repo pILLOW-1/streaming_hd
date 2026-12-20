@@ -18,4 +18,4 @@ Does weighting later tokens after Step self-attention improve ranking relative t
 
 Use ordered retained_original_step_ids before detection on every split. Original generator context stays frozen. Labels are targets only. No prompt in the attention bank. First step has no history and Prefix equals Step. Select Step and Prefix epochs separately by VAL AUROC, AP and lower BCE. Combine selected Step logits and selected transition logits before the original recurrence. Frozen TEST once per domain, saved-score verification only. Extra replay waived by user.
 
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
