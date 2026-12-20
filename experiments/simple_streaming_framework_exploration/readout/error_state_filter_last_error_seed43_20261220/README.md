@@ -21,19 +21,19 @@ S[i,t] = sigmoid(w1.e[i] + w2.e[t] + w3.(e[i] * e[t]) + b). Detach all q in Pref
 Use ordered retained_original_step_ids before detection for every split. Original frozen generator context and original IDs retained. Labels are targets only. Independent domain fits. Select epoch by VAL mean AUROC, mean AP, then lower mean BCE. One frozen TEST per domain. Verify saved IDs, coverage, labels, scores and AUROC decomposition. Extra inference waived by user. Previously inspected split.
 Index pairs are AC weight, AC AUROC and other AUROC (Step AB, Prefix BC), all fractions.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| LastError | 91.60 | 89.87 |  |
+| LastError | 91.60 | 89.87 | 87.14 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| LastError | 86.52 | 90.56 |  |
+| LastError | 86.52 | 90.56 | 74.55 |
 
 ## Frozen checkpoints
 
@@ -41,3 +41,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 9 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 5 | [Metrics](result/Factuality.json) |
+| Science | 47 | 11 | [Metrics](result/Science.json) |
