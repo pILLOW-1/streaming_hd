@@ -1,0 +1,101 @@
+{
+  "E0": {
+    "val": {
+      "step": {
+        "AC": 0.9483106968315324,
+        "specific": 0.8727971395692916,
+        "AUROC": 0.9403845324268594,
+        "A_pre": 0.9561437329776622,
+        "A_post": 0.8876957955482276,
+        "r": 0.23023631014520263
+      },
+      "prefix": {
+        "AC": 0.8678478133042866,
+        "specific": 0.8581170979550147,
+        "AUROC": 0.8589973435869389,
+        "A_pre": 0.9055851819788331,
+        "A_post": 0.5752318707954096,
+        "r": 0.14102428162443006
+      }
+    },
+    "selection": {
+      "sha": "1f69136f0a150b4f15b41dd8a9b7dc244735904278c908c9238a936a2c53c131",
+      "valsha": "a286c57dc212e7cb8e8c34b15a4a8e60caaec1ad51b01e83a835fbe2b7e7be1c",
+      "layer": 48,
+      "step_epoch": 13,
+      "prefix_epoch": 5,
+      "trained_epochs": 23
+    },
+    "domain": "Logic",
+    "positions": 10647,
+    "sha": "a286c57dc212e7cb8e8c34b15a4a8e60caaec1ad51b01e83a835fbe2b7e7be1c",
+    "replay": "waived",
+    "test_evaluations": 0
+  },
+  "E1": {
+    "val": {
+      "step": {
+        "AC": 0.9481121253891904,
+        "specific": 0.8716011836265002,
+        "AUROC": 0.9400812720543194,
+        "A_pre": 0.9561269207921902,
+        "A_post": 0.8864348347448099,
+        "r": 0.23023631014520263
+      },
+      "prefix": {
+        "AC": 0.8679577023549031,
+        "specific": 0.8580699294370475,
+        "AUROC": 0.8589643825792879,
+        "A_pre": 0.9056537042210515,
+        "A_post": 0.5745807776018994,
+        "r": 0.14102428162443006
+      }
+    },
+    "selection": {
+      "sha": "4f614b2688b12cee4ab29e2b8dc30c239467a9da4e842a51bdb90bbe7704753d",
+      "valsha": "10d2eb3e45c93f6ea23bb98cafedc3d19db69f40d038d2631638fac9567799bb",
+      "layer": 48,
+      "step_epoch": 13,
+      "prefix_epoch": 5,
+      "trained_epochs": 23
+    },
+    "domain": "Logic",
+    "positions": 10647,
+    "sha": "10d2eb3e45c93f6ea23bb98cafedc3d19db69f40d038d2631638fac9567799bb",
+    "replay": "waived",
+    "test_evaluations": 0
+  },
+  "E2": {
+    "val": {
+      "step": {
+        "AC": 0.9483116607705729,
+        "specific": 0.8724642446161434,
+        "AUROC": 0.9403504533807276,
+        "A_pre": 0.9561246791674607,
+        "A_post": 0.8876114816757851,
+        "r": 0.23023631014520263
+      },
+      "prefix": {
+        "AC": 0.8674535622367241,
+        "specific": 0.8578843232362665,
+        "AUROC": 0.8587499616326895,
+        "A_pre": 0.9053878379212442,
+        "A_post": 0.5746797091412743,
+        "r": 0.14102428162443006
+      }
+    },
+    "selection": {
+      "sha": "007067f12014cd2001d5c82b72408fb7e4ecb73556a220ee0e3ada26c9783c67",
+      "valsha": "59b92fb3893be984401c64c1524de221b319653fea297017df922bac2ad5e24a",
+      "layer": 48,
+      "step_epoch": 13,
+      "prefix_epoch": 5,
+      "trained_epochs": 23
+    },
+    "domain": "Logic",
+    "positions": 10647,
+    "sha": "59b92fb3893be984401c64c1524de221b319653fea297017df922bac2ad5e24a",
+    "replay": "waived",
+    "test_evaluations": 0
+  }
+}
