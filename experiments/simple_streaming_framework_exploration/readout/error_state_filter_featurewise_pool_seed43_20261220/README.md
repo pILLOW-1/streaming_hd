@@ -17,4 +17,4 @@ Test whether distinct feature channels benefit from selecting different tokens. 
 
 Fit each domain separately from scratch. Select by mean VAL AUROC, then AP and lower BCE. Evaluate frozen weights once on TEST. Independent replay waived by user. Construct each split from ordered retained_original_step_ids before detection. Preserve IDs on predictions and original generator context. Labels are targets only.
 
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
