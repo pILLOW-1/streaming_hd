@@ -20,22 +20,23 @@ A is new error, B inherited error, C clean or recovered. s is the Step logit and
 
 Use ordered retained_original_step_ids only on every split. Frozen generator features retain original context. Labels are targets and training group indicators only. Select jointly by VAL mean AUROC, mean AP, lower mean BCE. One frozen TEST per domain. Independently verify saved scores. Extra model replay waived by direct instruction. Previously inspected split.
 
-Status: Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality accepted. Remaining domains pending.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| JointTriplet |  | 90.09 |  |
+| JointTriplet | 89.25 | 90.09 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| JointTriplet |  | 90.40 |  |
+| JointTriplet | 86.17 | 90.40 |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 3 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 5 | [Metrics](result/Factuality.json) |
