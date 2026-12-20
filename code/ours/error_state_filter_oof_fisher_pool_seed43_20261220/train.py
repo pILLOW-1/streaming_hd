@@ -153,7 +153,7 @@ def learn_weights(data,rows):
    _,at=train_head(ids[cut:],index(tr,ids[:cut]))
    net,_=train_head(ids,count=at)
    with torch.no_grad():
-    vals=torch.cat([net(v[j]).squeeze(-1).double().cpu() for j in np.array_split(ix,1+len(ix)//256)]).numpy()
+    vals=torch.cat([net(v[j].cuda()).squeeze(-1).double().cpu() for j in np.array_split(ix,1+len(ix)//256)]).numpy()
    snap(path,ix=ix,values=vals,epoch=at)
   with np.load(path) as fdata:
    assert np.array_equal(ix,fdata['ix'])
@@ -184,7 +184,10 @@ def load(parts):
   if part=='train':learn_weights(data.data[part],data.rows[part])
   weights=m.rd(root/'weights.json')['weights']
   v,tr,e=data.rows[part]
-  pooled={k:torch.einsum('bkd,k->bd',v,v.new_tensor(weights[k])) for k in keys}
+  pooled={k:torch.empty_like(e) for k in keys}
+  for i in range(0,len(v),512):
+   token_bins=v[i:i+512].cuda()
+   for k in keys:pooled[k][i:i+512]=torch.einsum('bkd,k->bd',token_bins,token_bins.new_tensor(weights[k]))
   data.rows[part]=pooled,tr,e
   del v
   torch.cuda.empty_cache()

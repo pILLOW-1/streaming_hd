@@ -23,7 +23,13 @@ def prepare(rows,q=None):
 @torch.no_grad()
 def bins(rows):
  z,lens,ends,tr,e=rows
- out=torch.empty((len(lens),8,5120),device='cuda')
+ if len(lens)>40000:
+  import tempfile,shutil
+  assert shutil.disk_usage('/tmp').free>len(lens)*8*5120*4+2**30
+  with tempfile.TemporaryFile(dir='/tmp') as fp:
+   fp.truncate(len(lens)*8*5120*4)
+   out=torch.from_numpy(np.memmap(fp,dtype=np.float32,mode='r+',shape=(len(lens),8,5120)))
+ else:out=torch.empty((len(lens),8,5120),device='cuda')
  for first in range(0,len(lens),256):
   last=min(first+256,len(lens))
   n=lens[first:last,None]
@@ -38,7 +44,7 @@ def bins(rows):
    ix=np.repeat(a.ravel()-lo-offset,lengths)+np.arange(lengths.sum())
    v=v[torch.as_tensor(ix,device='cuda')]
   out[first:last]=torch.segment_reduce(v,'mean',lengths=torch.as_tensor(lengths,device='cuda')).view(-1,8,5120)
- assert torch.isfinite(out).all()
+ assert all(torch.isfinite(u.cuda()).all() for u in out.split(512))
  return out,tr,e
 
 def block(rows,ids):

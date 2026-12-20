@@ -22,4 +22,6 @@ Test whether correcting for redundant token evidence improves Step and Prefix ra
 
 Each retained position gets eight out-of-fold logits. Fix the resulting weights and refit all three heads from scratch. The readout changes during refitting, so the Fisher solution carries no optimality guarantee for the final model. Choose epochs by mean VAL AUROC, then AP and lower BCE. Evaluate frozen models once on TEST. Independent replay waived by user. Every split uses ordered retained_original_step_ids before detection and preserves original IDs. Generator features retain original text context. Labels serve only as targets.
 
-Status: Logic, Factuality verified. [Results](result/RESULTS.md)
+Logic and Fact used the original code at commit ee7e93d. Science exceeded device memory while preparing bins before its first fold. The rerun used the same card and stored large tensors on local disk with chunked GPU transfers. The statistical protocol is unchanged.
+
+Status: Logic, Factuality, Science verified. [Results](result/RESULTS.md)
