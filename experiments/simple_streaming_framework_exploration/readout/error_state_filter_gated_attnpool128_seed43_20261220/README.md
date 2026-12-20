@@ -16,18 +16,18 @@ Test whether content-selected tokens improve the current-step readout while reta
 
 Use ordered retained_original_step_ids in every split. Original frozen token features retain their original context. Labels are targets only. Keep original position IDs. Select each domain independently by mean Step and Prefix VAL AUROC, AP, then lower BCE. Evaluate TEST once after freezing. Verify saved predictions without model replay (waived).
 
-Status: independently verified on Factuality. [Verified results](result/RESULTS.md)
+Status: independently verified on Logic, Factuality. [Verified results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD 1e-2 |  | 90.126 |  |
-| GatedPool128 |  | 88.910 |  |
+| WD 1e-2 | 91.404 | 90.126 |  |
+| GatedPool128 | 88.168 | 88.910 |  |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| WD 1e-2 |  | 90.588 |  |
-| GatedPool128 |  | 89.263 |  |
+| WD 1e-2 | 86.191 | 90.588 |  |
+| GatedPool128 | 83.702 | 89.263 |  |
