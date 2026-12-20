@@ -21,4 +21,4 @@ Which part of ReProbe improves detection with identical current-step masked mean
 
 Construct each trajectory from ordered retained_original_step_ids before detection on TRAIN, VAL and TEST. Frozen generator token representations follow the original text; original IDs are retained on outputs. Labels are targets only. Fit independently from scratch. Select each arm by Step VAL AUROC, AP, then lower BCE. Evaluate frozen TEST once. Independent replay waived by user. Step only, no Prefix detector.
 
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
