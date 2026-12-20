@@ -1,0 +1,78 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "cell": "ReProbe.qwen3_8_27b.Multi-hop",
+  "method": "ReProbe",
+  "model": "qwen3_8_27b",
+  "domain": "Multi-hop",
+  "level": "step",
+  "metrics": {
+    "AUROC": 0.9362963984050698,
+    "AP": 0.6476644344121918,
+    "BCE": 0.1626178837166923,
+    "TPR_at_1pct_FPR": 0.4318181818181818,
+    "TP": 453,
+    "FP": 381,
+    "TN": 9058,
+    "FN": 251,
+    "ACC": 0.93769101843636,
+    "F1": 0.5890767230169051,
+    "precision": 0.5431654676258992,
+    "recall": 0.6434659090909091,
+    "FPR": 0.04036444538616379,
+    "threshold": 0.07695180177688599
+  },
+  "selection": {
+    "layer": 50,
+    "epoch": 2,
+    "update": 468,
+    "metrics": {
+      "AUROC": 0.9426263502189831,
+      "AP": 0.6260479829454024,
+      "BCE": 0.15024977563756586,
+      "TPR_at_1pct_FPR": 0.3788732394366197
+    },
+    "identity": {
+      "source_freeze": "9c46eb2b71ae307ce19dfaef400dbf8672cd36ef70f1891838ff6e392019b693",
+      "config_SHA256": "a200b8d1758b08514dad33afb2b75d829252f26e8fea5cd6532e56661848627c",
+      "layer": 50
+    },
+    "checkpoint_SHA256": "d3a781c015be855986b8f415fd45bc7eae01e246e3fc018bec7763d1efdfb910",
+    "VAL_SHA256": "353fa7b0095052e8ebef7266c00575a635453e93bec6df1dd5184a086fbad85c",
+    "threshold": {
+      "value": 0.07695180177688599,
+      "comparison": "score > threshold",
+      "VAL_F1": 0.6110397946084724,
+      "VAL_precision": 0.5613207547169812,
+      "tie": "precision then largest threshold"
+    },
+    "source_freeze": "9c46eb2b71ae307ce19dfaef400dbf8672cd36ef70f1891838ff6e392019b693",
+    "TEST_policy": "selected once",
+    "extra_model_replay": "WAIVED"
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "positions": 10143,
+  "recipe": {
+    "level": "step",
+    "epochs": 5,
+    "lr": 0.0005,
+    "weight_decay": 0.1,
+    "batch": 128,
+    "warmup": 0.05,
+    "schedule": "linear",
+    "pos_weight_correct": 3,
+    "hidden": 512,
+    "encoder_layers": 1,
+    "attention_heads": 16,
+    "paper": "https://aclanthology.org/2026.acl-long.536.pdf"
+  },
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "prediction_SHA256": "d462b3a0510520689b6bda91064207fbe1f2ee6a4216159545f9e1b456abcaf3"
+}
