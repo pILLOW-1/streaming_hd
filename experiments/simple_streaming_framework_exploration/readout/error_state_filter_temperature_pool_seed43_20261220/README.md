@@ -20,4 +20,4 @@ Test whether adapting evidence concentration to the step improves local detectio
 
 Use ordered retained_original_step_ids before detection in every split. Frozen generator inputs retain the original text context. Labels are targets only. Save original position IDs. Select each arm independently by mean VAL AUROC, then mean AP and lower BCE. Evaluate frozen weights once on TEST. Independent replay waived by user.
 
-Status: Logic, Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality, Science verified. [Results](result/RESULTS.md)
