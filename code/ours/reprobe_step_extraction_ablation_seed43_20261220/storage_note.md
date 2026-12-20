@@ -1,0 +1,1 @@
+Workers retried before any TEST. During the run, the result directory prefix in base.py and source_cache.py was changed from /workspace/qwen_relation/results to /tmp on each instance. Inputs and model code were unchanged. Verified files were copied to verified/ on the original network volume.

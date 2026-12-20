@@ -1,0 +1,114 @@
+{
+  "E0": {
+    "domain": "Factuality",
+    "selection": {
+      "epoch": 1,
+      "layer": 48,
+      "sha": "e1b6fa70e89b9375d7d0a0aa6d510dcaf767062e9d6978d1d7d06cc7d5def3f5",
+      "valsha": "fa3eb64c9df1505f04fa044cb6fb7c4e5dbcdbdcf91da68ac9b53be785599787",
+      "rank": [
+        0.8944263929402207,
+        0.4618820053570032,
+        -0.205652242421578
+      ]
+    },
+    "val": {
+      "AUROC": 0.8944263929402207,
+      "AP": 0.4618820053570032,
+      "BCE": 0.205652242421578
+    },
+    "test": {
+      "AUROC": 0.8886202390637004,
+      "AP": 0.45406093591655994,
+      "BCE": 0.23958561206303342
+    },
+    "test_evaluations": 1,
+    "positions": 3897,
+    "sha": "3981edf938119e57b804b0f4d991a27f3f443faa9e45de8bb811bbc2ed0f9feb",
+    "replay": "waived"
+  },
+  "E1": {
+    "domain": "Factuality",
+    "selection": {
+      "epoch": 1,
+      "layer": 48,
+      "sha": "ddca868dbb4bf19d52f2e4c38f660f8cfc793e6ee04e844b92c04506256382c4",
+      "valsha": "431dd88cf12463aee68ce4a6874d4175bcfc3c610c9260e93f9053909db3a7ee",
+      "rank": [
+        0.8923764268814668,
+        0.44262118979645987,
+        -0.21132371109791628
+      ]
+    },
+    "val": {
+      "AUROC": 0.8923764268814668,
+      "AP": 0.44262118979645987,
+      "BCE": 0.21132371109791628
+    },
+    "test": {
+      "AUROC": 0.8856206047172137,
+      "AP": 0.4609586260073673,
+      "BCE": 0.24241237948481395
+    },
+    "test_evaluations": 1,
+    "positions": 3897,
+    "sha": "79afc19c969ea07e794e061910b7e6db47345ba69f1312b803aa36cd40dbf5f2",
+    "replay": "waived"
+  },
+  "E2": {
+    "domain": "Factuality",
+    "selection": {
+      "epoch": 1,
+      "layer": 48,
+      "sha": "9e504ea5c73fba309ed5bcbb39de7c250c12a2a5d2176d3f71889b2f89344802",
+      "valsha": "5ef5f17b1a7f9fa936832600fa71424591dbf7695a68fcc26c25856aadf41e83",
+      "rank": [
+        0.8901198310606427,
+        0.43298361728963236,
+        -0.21089576359516163
+      ]
+    },
+    "val": {
+      "AUROC": 0.8901198310606427,
+      "AP": 0.43298361728963236,
+      "BCE": 0.21089576359516163
+    },
+    "test": {
+      "AUROC": 0.8872065205375389,
+      "AP": 0.4572714408809959,
+      "BCE": 0.2381099722310522
+    },
+    "test_evaluations": 1,
+    "positions": 3897,
+    "sha": "eab3dc9331467f2c551f654cffd2532e4957cb8ffb8fb8d4494b4e77fe7af391",
+    "replay": "waived"
+  },
+  "E3": {
+    "domain": "Factuality",
+    "selection": {
+      "epoch": 1,
+      "layer": 48,
+      "sha": "e2e0581d0ee116c1acfdf6c3ea60e8cb5f5b94d997cfeff967a318468f8020fa",
+      "valsha": "ac94dc3ada4aee32c23a1fb775369ab72ccfe56cde9b633c2935cca9ee441e1f",
+      "rank": [
+        0.9005997233575419,
+        0.4586368590924785,
+        -0.20062527153843404
+      ]
+    },
+    "val": {
+      "AUROC": 0.9005997233575419,
+      "AP": 0.4586368590924785,
+      "BCE": 0.20062527153843404
+    },
+    "test": {
+      "AUROC": 0.8923079539560026,
+      "AP": 0.4707328198222631,
+      "BCE": 0.2292157456576258
+    },
+    "test_evaluations": 1,
+    "positions": 3897,
+    "sha": "8c51f4a895a51480e9370de471adc84d3e6976ac3aff6022d349bf2c166c1cc3",
+    "replay": "waived"
+  }
+}
