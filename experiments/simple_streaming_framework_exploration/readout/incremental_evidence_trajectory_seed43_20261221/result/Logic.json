@@ -1,0 +1,98 @@
+{
+  "E1": {
+    "domain": "Logic",
+    "selection": {
+      "layer": 47,
+      "epoch": 19,
+      "update": 1841,
+      "sha": "cb423095a7e6e2d3e6fc47a5ce55bde6add7801d67975bd65fde578b9146b6cd",
+      "valsha": "bcf6c3a3f1b00b7718f4100447e863b9cca05a32d11b49b8277c2e99f8d37b56",
+      "rank": [
+        0.8883320248129967,
+        0.18238812353001832,
+        -0.05740866259308949
+      ],
+      "native_val_sha": "309faab9dea8a0fadc78607f4ffbc468c9a3f208fcce60de7956c037b5359cbc"
+    },
+    "val": {
+      "AUROC": 0.8883320248129967,
+      "AP": 0.18238812353001832,
+      "BCE": 0.05740866259308949,
+      "TPR_at_1pct_FPR": 0.38181818181818183
+    },
+    "test": {
+      "AUROC": 0.8577581733264141,
+      "AP": 0.1299784369424268,
+      "BCE": 0.06523195165214227,
+      "TPR_at_1pct_FPR": 0.24390243902439024
+    },
+    "test_evaluations": 1,
+    "positions": 10228,
+    "sha": "2ef3f220bff1f1903c12b72c84b149cc1d48f22c13a54b5d2a51a0b06aeea775",
+    "replay": "waived"
+  },
+  "E2": {
+    "domain": "Logic",
+    "selection": {
+      "layer": 47,
+      "epoch": 10,
+      "update": 965,
+      "sha": "c8ba94e8e18107c793b196bbd9a2258f43c053071199361a9f0d50af50549336",
+      "valsha": "c1f81cf239d4e1e9ee0b01270944dbc8114b8ae656a3771669522f19937ad474",
+      "rank": [
+        0.9114760109398052,
+        0.169255764106624,
+        -0.04358561354061116
+      ],
+      "native_val_sha": "47fb8f588d97b19f1a22ba4ba8b5569bb2454e734a1c6f029f8f1e7788521ff2"
+    },
+    "val": {
+      "AUROC": 0.9114760109398052,
+      "AP": 0.169255764106624,
+      "BCE": 0.04358561354061116,
+      "TPR_at_1pct_FPR": 0.2818181818181818
+    },
+    "test": {
+      "AUROC": 0.900730942984838,
+      "AP": 0.19164257744967902,
+      "BCE": 0.04874306285002932,
+      "TPR_at_1pct_FPR": 0.34146341463414637
+    },
+    "test_evaluations": 1,
+    "positions": 10228,
+    "sha": "bcca329c943d04cc4327598f867e12f01e812a1f5e7077ad2149c0130eca992d",
+    "replay": "waived"
+  },
+  "E3": {
+    "domain": "Logic",
+    "selection": {
+      "layer": 47,
+      "epoch": 9,
+      "update": 870,
+      "sha": "4458ab8545a5f0767c5454614f729c3ef18c332db57fbd46b1050f6a14c70f8e",
+      "valsha": "aaac36e92c18a2829f78990545e4f17a5a6b454af02e2f5176c6ec90a398952d",
+      "rank": [
+        0.9187102590870266,
+        0.1591361761430602,
+        -0.062054767803394306
+      ],
+      "native_val_sha": "96837f36d15a5197b23a627bb54f3f7176ee60f0cc6b6cf816d4861be312b74d"
+    },
+    "val": {
+      "AUROC": 0.9187102590870266,
+      "AP": 0.1591361761430602,
+      "BCE": 0.062054767803394306,
+      "TPR_at_1pct_FPR": 0.24545454545454545
+    },
+    "test": {
+      "AUROC": 0.8979958404235205,
+      "AP": 0.13543026844886433,
+      "BCE": 0.06645872011069578,
+      "TPR_at_1pct_FPR": 0.21951219512195122
+    },
+    "test_evaluations": 1,
+    "positions": 10228,
+    "sha": "3030ab7874de51b93d9c011f93d71ae323fbc974d686c2d51ebb3f30addbbd92",
+    "replay": "waived"
+  }
+}

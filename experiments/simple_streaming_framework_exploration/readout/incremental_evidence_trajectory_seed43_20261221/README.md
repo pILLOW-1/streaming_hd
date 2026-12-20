@@ -16,4 +16,4 @@ Test conditional token evidence and within-step supervision.
 |Loss|unweighted BCE, plus E3 within-step auxiliary BCE|
 
 Ordered retained_original_step_ids only, original frozen text features and IDs. Each step starts fresh. Labels are targets only. Select by Step VAL AUROC, AP, lower BCE. One frozen TEST, replay waived by instruction. No Prefix probe. Compare with historical training at the same layers.
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
