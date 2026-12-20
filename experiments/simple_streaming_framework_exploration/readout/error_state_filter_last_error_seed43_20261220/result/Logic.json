@@ -1,0 +1,116 @@
+{
+  "checks": {
+    "TEST_model_replays": 0,
+    "additional_model_replay_requirement": "WAIVED_BY_DIRECT_HUMAN",
+    "finite_valid_NUR": true,
+    "fixed_layer_VAL_selection": true,
+    "fixed_layer_candidates": true,
+    "fixed_layer_saved_VAL_recomputed": true,
+    "ids_labels_coverage": true,
+    "independent_AUROC_AP": true
+  },
+  "configuration": "LastError",
+  "decomposition": {
+    "prefix": {
+      "A_post": 0.5406701852394642,
+      "A_pre": 0.9536416620620595,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool",
+      "n_negative_post": 1901,
+      "n_negative_pre": 6972,
+      "n_positive": 1355,
+      "r": 0.2142454637664826
+    },
+    "step": {
+      "A_post": 0.8635744762827072,
+      "A_pre": 0.9393935159632317,
+      "history": "strictly earlier retained Prefix=1; fixed full positive pool",
+      "n_negative_post": 3123,
+      "n_negative_pre": 6982,
+      "n_positive": 123,
+      "r": 0.3090549233052944
+    }
+  },
+  "domain": "Logic",
+  "metrics": {
+    "prefix": {
+      "ACC": 0.8520727414939382,
+      "AP": 0.4971994832783376,
+      "AUROC": 0.8651643964878734,
+      "BCE": 0.31114962315575906,
+      "F1": 0.43013182674199624,
+      "FN": 784,
+      "FP": 729,
+      "FPR": 0.08215935985574215,
+      "TN": 8144,
+      "TP": 571,
+      "TPR_at_1pct_FPR": 0.18523985239852397,
+      "missing": 0,
+      "negative": 8873,
+      "positive": 1355,
+      "precision": 0.43923076923076926,
+      "recall": 0.42140221402214023,
+      "steps": 10228,
+      "threshold": 0.5251260210568857
+    },
+    "step": {
+      "ACC": 0.9840633554947203,
+      "AP": 0.20725613700707923,
+      "AUROC": 0.9159612684696862,
+      "BCE": 0.046382591737611126,
+      "F1": 0.3236514522821577,
+      "FN": 84,
+      "FP": 79,
+      "FPR": 0.007817911924789709,
+      "TN": 10026,
+      "TP": 39,
+      "TPR_at_1pct_FPR": 0.3252032520325203,
+      "missing": 0,
+      "negative": 10105,
+      "positive": 123,
+      "precision": 0.3305084745762712,
+      "recall": 0.3170731707317073,
+      "steps": 10228,
+      "threshold": 0.08912304051287044
+    }
+  },
+  "model": "qwen3_8_27b",
+  "positions": 10228,
+  "prediction_sha256": "deda94ba73e698f3ae4eb661a53085e7ac07ac6fac1a29537bcc12d0795e1261",
+  "selection": {
+    "arm": "LastError",
+    "checkpoint_sha256": "9f87f52bd84d8e16eb1ec63b67fadcc572bceb9094a5e6d196ec2e9f8f13e4d2",
+    "domain": "Logic",
+    "epoch": 9,
+    "layer": 48,
+    "metrics": {
+      "mean_AP": 0.36650080940670465,
+      "mean_AUROC": 0.9032392793272216,
+      "mean_BCE": 0.17507893161045643,
+      "prefix_AUROC": 0.8603881585923243,
+      "step_AUROC": 0.9460904000621189
+    },
+    "trained_epochs": 19,
+    "val_prediction_sha256": "c66a61705f6ff9e27e37077a902ec56e12060d2584d67749b0e98c4b7037643a"
+  },
+  "source_sha256": {
+    "accept.py": "85b6da349fa360d4c8b6aa0413b2f1fab1ea1ac2cd3638b8e3473f3740ccc60a",
+    "cache_fit.py": "ddd95ebfaa6b7022caabb081bed39c005bf71fd25aa2cab5571f00ccf1f1b4fb",
+    "controller_e3.py": "ddb290b8d93991bee5659a7f1bdbd805046c2295100b3b5ac004627443be661d",
+    "direct_io.py": "348c9c932488ae228d6a6696aea8ecc8bc31cc599515c6cfc0bb629347d5be57",
+    "fast_inputs.py": "ff0b4cb5ba7a88e9a9a6189c51204ac619e2b1519c85f33966ec46f157aff30f",
+    "feature_inputs.py": "a122c9ba1c8e8e513fd2fe801eb904452512efea75e3d5a57dc3c3b19c589664",
+    "packed_host.py": "73756c99efa1a6ef2350e578d0e13aab4c759dab790d65d97bdcc15950e355e4",
+    "pool_gate.py": "57415448d1e751f2ef55f72f452f2d72015ab1165bdaeb203c6fbd8ed60b4bc3",
+    "pool_v4.py": "7088c8bf52a35c21bdc6f315407d46d4ffc2f8d46616fac8bf6869f6a25b48b6",
+    "retained_history.py": "785420c0e14b0e5719180afb2d8cee7856e5f12b2c423ddf7d689b2b49f0d90a",
+    "source_cache.py": "c149f112391b5d18f3c3506d9ac1117165a4d5989206f1c4ae7124039b1f040d",
+    "state_model.py": "10ab452dc5324f2f399a97aa9f82f61022f92c62d887a18618694910ffed2419",
+    "test_retained_history.py": "5251ff9c33763d3f859dc5cbaaa5610995a8dc9124a7627be499c15e750938be",
+    "test_state_model.py": "a4b4ab120eb2e9f026fd978dea65c4bdde38ec199adb72c1b848cb65599609b9",
+    "worker_v4.py": "f5a4d21c8e53283df2d8c75bb99c19d61f4adfd2eea665c3f1829ec459b3276a"
+  },
+  "split_seed": 43,
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "training_seed": 42
+}
