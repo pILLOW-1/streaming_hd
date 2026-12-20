@@ -23,4 +23,4 @@ Construct each trajectory from ordered retained_original_step_ids before detecti
 
 Use the unchanged Qwen paper baseline fit.py, metrics.py, models.py and recipes.json from qwen_paper_three_seed43_20261216. Each fit resets the seed independently. E3 calls the original factory. Only E0-E2 replace the model factory. Share read-only data, store temporary files on instance disk, and verify frozen artifacts on the network volume. Fixed layers, no search. Independent replay waived by user.
 
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
