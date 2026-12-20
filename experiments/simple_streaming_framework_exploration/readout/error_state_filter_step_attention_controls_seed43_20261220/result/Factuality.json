@@ -19,18 +19,36 @@
       }
     },
     "selection": {
-      "sha": "50472a7bb629bef734bb3d44170a007875c2890400ecc45be88ee34cf76fc93e",
-      "valsha": "2375484d0159a1d6060eeb2127890fdbe47ba6f2e28f6fcbc639e801c836d0b1",
       "layer": 47,
       "step_epoch": 3,
       "prefix_epoch": 7,
-      "trained_epochs": 17
+      "trained_epochs": 17,
+      "sha": "50472a7bb629bef734bb3d44170a007875c2890400ecc45be88ee34cf76fc93e",
+      "valsha": "2375484d0159a1d6060eeb2127890fdbe47ba6f2e28f6fcbc639e801c836d0b1"
     },
     "domain": "Factuality",
-    "positions": 4167,
-    "sha": "2375484d0159a1d6060eeb2127890fdbe47ba6f2e28f6fcbc639e801c836d0b1",
-    "replay": "waived",
-    "test_evaluations": 0
+    "test_evaluations": 1,
+    "test": {
+      "step": {
+        "AC": 0.913597791465193,
+        "specific": 0.8547952940850417,
+        "AUROC": 0.8895414591559356,
+        "A_pre": 0.9209454790244368,
+        "A_post": 0.8610360080246147,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AC": 0.8599218570112825,
+        "specific": 0.8897620442549407,
+        "AUROC": 0.883185156286344,
+        "A_pre": 0.9346124307702869,
+        "A_post": 0.6763499136538428,
+        "r": 0.19912790697674418
+      }
+    },
+    "positions": 3897,
+    "sha": "36a2e60c78b9293a75395a7bbc897b2b677ffbb243af152c3918bb7b1319d04f",
+    "replay": "waived"
   },
   "E1": {
     "val": {
@@ -52,18 +70,36 @@
       }
     },
     "selection": {
-      "sha": "067ac4e9ffd5748dceff1b176def04e963bd25ac057ed128902f1778db4a8359",
-      "valsha": "8576356b9e8361c14276997569afe0c2c04f0e7739da6bf5429c9662488d0e42",
       "layer": 47,
       "step_epoch": 3,
       "prefix_epoch": 7,
-      "trained_epochs": 17
+      "trained_epochs": 17,
+      "sha": "067ac4e9ffd5748dceff1b176def04e963bd25ac057ed128902f1778db4a8359",
+      "valsha": "8576356b9e8361c14276997569afe0c2c04f0e7739da6bf5429c9662488d0e42"
     },
     "domain": "Factuality",
-    "positions": 4167,
-    "sha": "8576356b9e8361c14276997569afe0c2c04f0e7739da6bf5429c9662488d0e42",
-    "replay": "waived",
-    "test_evaluations": 0
+    "test_evaluations": 1,
+    "test": {
+      "step": {
+        "AC": 0.9158187984496124,
+        "specific": 0.8520394376736484,
+        "AUROC": 0.8897264118052228,
+        "A_pre": 0.9236590175263013,
+        "A_post": 0.8589257615002353,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AC": 0.8602324621997084,
+        "specific": 0.890958197037013,
+        "AUROC": 0.8841861310936027,
+        "A_pre": 0.9358398441689942,
+        "A_post": 0.6764401755860057,
+        "r": 0.19912790697674418
+      }
+    },
+    "positions": 3897,
+    "sha": "1decb01b0ba68d03f957d1510e1ec4f2814b5abba737a5d000614509c3d2e820",
+    "replay": "waived"
   },
   "E2": {
     "val": {
@@ -85,17 +121,35 @@
       }
     },
     "selection": {
-      "sha": "c3888d18cf46cd3ed51793e915c6f021ddf77cfd50816d58d5d46f54cf87939d",
-      "valsha": "a84d9f28531946e53d520430523298da5f2dbbd433916aa364d42c1bd79db127",
       "layer": 47,
       "step_epoch": 3,
       "prefix_epoch": 7,
-      "trained_epochs": 17
+      "trained_epochs": 17,
+      "sha": "c3888d18cf46cd3ed51793e915c6f021ddf77cfd50816d58d5d46f54cf87939d",
+      "valsha": "a84d9f28531946e53d520430523298da5f2dbbd433916aa364d42c1bd79db127"
     },
     "domain": "Factuality",
-    "positions": 4167,
-    "sha": "a84d9f28531946e53d520430523298da5f2dbbd433916aa364d42c1bd79db127",
-    "replay": "waived",
-    "test_evaluations": 0
+    "test_evaluations": 1,
+    "test": {
+      "step": {
+        "AC": 0.9138052613400875,
+        "specific": 0.8545545247316895,
+        "AUROC": 0.8895655526045018,
+        "A_pre": 0.9211703661340863,
+        "A_post": 0.860877840924453,
+        "r": 0.5241912396221013
+      },
+      "prefix": {
+        "AC": 0.8603931614091641,
+        "specific": 0.8897440748395636,
+        "AUROC": 0.8832750246345001,
+        "A_pre": 0.9346097904618196,
+        "A_post": 0.6768118423654997,
+        "r": 0.19912790697674418
+      }
+    },
+    "positions": 3897,
+    "sha": "41cc9002a96cf895c569be82bbf2d54a59902f11347d07f49b73b0a8f1e760d2",
+    "replay": "waived"
   }
 }

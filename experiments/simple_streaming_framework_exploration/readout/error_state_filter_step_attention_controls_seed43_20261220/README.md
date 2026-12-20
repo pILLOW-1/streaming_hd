@@ -19,6 +19,6 @@ Does content-dependent token interaction improve new-error ranking beyond indepe
 | Batch | Complete trajectories to at least 256 positions, retain remainder |
 | Epoch cap / patience | 100 / 10 for both tasks |
 
-Within each domain match initialization, trajectory order and dropout. Q/K parameters are present but inactive for fixed attention. Use ordered retained_original_step_ids before detection, original positions on predictions. Generator context stays frozen. Labels are targets only. Select Step and Prefix epochs separately by VAL AUROC, AP, then lower BCE. Combine saved Step and event logits. Only TRAIN and VAL are authorized. Report VAL ranking with tied pairs worth half. No TEST or independent inference replay.
+Within each domain match initialization, trajectory order and dropout. Q/K parameters are present but inactive for fixed attention. Use ordered retained_original_step_ids before detection, original positions on predictions. Generator context stays frozen. Labels are targets only. Select Step and Prefix epochs separately by VAL AUROC, AP, then lower BCE. Combine saved Step and event logits. Training uses TRAIN and VAL only. A subsequent authorization adds one frozen TEST per arm via evaluate.py (evaluation.json). Report VAL ranking with tied pairs worth half. Independent inference replay waived.
 
 Status: Logic, Factuality verified. [Results](result/RESULTS.md)
