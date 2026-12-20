@@ -1,0 +1,25 @@
+{
+  "cell": "ReProbe.deepseek_r1_distill_llama_8b.Math",
+  "method": "ReProbe",
+  "model": "deepseek_r1_distill_llama_8b",
+  "level": "step",
+  "domain": "Math",
+  "positions": 49215,
+  "split_seed": 43,
+  "training_seed": 42,
+  "prediction_SHA256": "c83e355519581d527354bdab6f6aa34e288df39cc1200a87a798351aa07aedd8",
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "AUROC": 0.8751760018689346,
+  "selection": {
+    "layer": 17,
+    "epoch": 2,
+    "update": 2202
+  }
+}
