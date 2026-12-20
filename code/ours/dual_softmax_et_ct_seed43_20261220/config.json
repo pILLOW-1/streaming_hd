@@ -1,0 +1,36 @@
+{
+  "identity": "dual_softmax_et_ct_seed43_20261220",
+  "arm": "DualCE",
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "model": "Qwen3.8-27B",
+  "split_seed": 43,
+  "training_seed": 42,
+  "step_pool": "Fixed exponential, exp(3*j/max(n-1,1)) normalized within retained step",
+  "history": "Construct each trajectory from ordered retained_original_step_ids before detection on TRAIN, VAL and TEST. Frozen generator token representations follow the original text; original IDs are retained on outputs.",
+  "recurrence": "None; softmax(s,b,0), Step=A, Prefix=A+B",
+  "loss": "CE with target 2-Prefix-Step",
+  "batch_minimum_supervised_positions": 256,
+  "batch_unit": "complete shuffled trajectories with overflow",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "max_epochs": 100,
+  "patience": 10,
+  "selection": "Joint VAL mean AUROC, mean AP, lower mean BCE",
+  "frozen_test_evaluations_per_domain": "one at selected epoch",
+  "resources": "One card, 0.89 USD max, deadline 1797733750",
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "heads": "s=linear(e), b=linear(c); c uses retained prefix tokens with decay .003",
+  "variants": [
+    "DualCE"
+  ],
+  "layers": {
+    "Logic": 48,
+    "Factuality": 47,
+    "Science": 47
+  }
+}
