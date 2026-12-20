@@ -1,13 +1,13 @@
 {
-  "cell": "ReProbe.deepseek_r1_distill_llama_8b.Science",
+  "cell": "ReProbe.gemma_4_31b_it.Science",
   "method": "ReProbe",
-  "model": "deepseek_r1_distill_llama_8b",
+  "model": "gemma_4_31b_it",
   "level": "step",
   "domain": "Science",
-  "positions": 31527,
+  "positions": 9091,
   "split_seed": 43,
   "training_seed": 42,
-  "prediction_SHA256": "7eec8e8b03dd8354c15f139603a196ae9dafcdbe7ceafa07d5bbef2572ed4c0d",
+  "prediction_SHA256": "afaf9b0d6e4f59083b3d24579aa7d055369c4ce47da2448ef9ad43617f03ebc8",
   "checks": {
     "all_eligible_saved_VAL_verified": true,
     "global_ownVAL_selection": true,
@@ -16,10 +16,10 @@
     "additional_model_replay": "WAIVED",
     "new_TEST_inference": 0
   },
-  "AUROC": 0.8850198350265059,
+  "AUROC": 0.8625628709778195,
   "selection": {
-    "layer": 18,
+    "layer": 39,
     "epoch": 2,
-    "update": 1608
+    "update": 506
   }
 }
