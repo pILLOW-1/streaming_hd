@@ -20,19 +20,23 @@ A is new error, B inherited error, C clean or recovered. s is the Step logit and
 
 Use ordered retained_original_step_ids only on every split. Frozen generator features retain original context. Labels are targets and training group indicators only. Select jointly by VAL mean AUROC, mean AP, lower mean BCE. One frozen TEST per domain. Independently verify saved scores. Extra model replay waived by direct instruction. Previously inspected split.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Science resumed after a GPU memory limit using bounded_fit.py fit Science 47 0. Large batches accumulate exact first derivatives in blocks before the same optimizer update. The blocked loss and gradients were checked against enumeration. No triples were sampled or dropped.
+
+The result index gives the AC weight, AC AUROC and remaining AUROC (AB for Step, BC for Prefix) in that order. All three are fractions.
+
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| JointTriplet | 89.25 | 90.09 |  |
+| JointTriplet | 89.25 | 90.09 | 87.49 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| JointTriplet | 86.17 | 90.40 |  |
+| JointTriplet | 86.17 | 90.40 | 76.08 |
 
 ## Frozen checkpoints
 
@@ -40,3 +44,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 3 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 5 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
