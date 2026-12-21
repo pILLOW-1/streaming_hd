@@ -16,4 +16,4 @@ Measure Step performance with an independent stopping criterion at the original 
 
 Use ordered retained_original_step_ids on all splits. Frozen features follow original text. Preserve original IDs. Labels only serve as targets and evaluation strata. Rank by Step VAL AUROC, AP and lower BCE. One frozen TEST per domain. Independent replay waived by user.
 
-Status: Logic, Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality, Science verified. [Results](result/RESULTS.md)

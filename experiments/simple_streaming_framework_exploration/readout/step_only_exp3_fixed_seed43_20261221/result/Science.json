@@ -1,0 +1,36 @@
+{
+  "StepOnly": {
+    "val": {
+      "step": {
+        "AC": 0.8625934192770555,
+        "specific": 0.8235609889602638,
+        "AUROC": 0.843540549116868,
+        "A_pre": 0.8988861231304167,
+        "A_post": 0.8315810081418799,
+        "r": 0.82230858714044
+      }
+    },
+    "selection": {
+      "sha": "cf58d9e2063ccaa2dc13df9799f352c5fbfd63b48f7227b61ce2cacf06d7055c",
+      "valsha": "01ee8fe0edb2e33192ffbebecbe456dd102dc55e68ba181bb3f5bf0118b7df0c",
+      "layer": 47,
+      "step_epoch": 3,
+      "trained_epochs": 13
+    },
+    "domain": "Science",
+    "test_evaluations": 1,
+    "test": {
+      "step": {
+        "AC": 0.8934706731526498,
+        "specific": 0.8532931407134208,
+        "AUROC": 0.8738024261314548,
+        "A_pre": 0.9160354964472112,
+        "A_post": 0.8620106798272757,
+        "r": 0.7817346352670879
+      }
+    },
+    "positions": 32454,
+    "sha": "88f986c89e1ac4ce5bab2f0ff25f998af20f8b62ad8d0dfe9d619af0024ca814",
+    "replay": "waived"
+  }
+}
