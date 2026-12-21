@@ -19,4 +19,4 @@ All parameters trained from scratch together. Only the Step probability is detac
 
 Use ordered retained_original_step_ids on all splits. Frozen features follow original text. Preserve original IDs. Labels only serve as targets and evaluation strata. Joint VAL selection by mean AUROC, AP and lower BCE. One frozen TEST per domain. Independent replay waived by user.
 
-Status: Logic, Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality, Science verified. [Results](result/RESULTS.md)
