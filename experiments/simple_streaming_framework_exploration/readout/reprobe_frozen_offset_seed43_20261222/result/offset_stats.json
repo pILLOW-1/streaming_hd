@@ -1,0 +1,44 @@
+{
+  "Logic": {
+    "n": 10228,
+    "mean": -0.06017463566610822,
+    "std": 4.529373992199709e-06,
+    "p05_p95": [
+      -0.060181951709091665,
+      -0.06016845628619194
+    ],
+    "mean_abs_step_change": 0.0003454458930991366,
+    "step_pair_gain": 0.0,
+    "step_pairs": 1242915,
+    "prefix_pair_gain": 1597.0,
+    "prefix_pairs": 12022915
+  },
+  "Factuality": {
+    "n": 3897,
+    "mean": -0.02857553886576115,
+    "std": 0.0006478164664775536,
+    "p05_p95": [
+      -0.02860804907977572,
+      -0.028557977080345198
+    ],
+    "mean_abs_step_change": 0.0016744799547931568,
+    "step_pair_gain": 1.0,
+    "step_pairs": 1411172,
+    "prefix_pair_gain": 364.0,
+    "prefix_pairs": 3783312
+  },
+  "Science": {
+    "n": 32454,
+    "mean": 0.0,
+    "std": 0.0,
+    "p05_p95": [
+      0.0,
+      0.0
+    ],
+    "mean_abs_step_change": 0.0,
+    "step_pair_gain": 0.0,
+    "step_pairs": 34973208,
+    "prefix_pair_gain": 0.0,
+    "prefix_pairs": 263262629
+  }
+}
