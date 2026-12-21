@@ -1,0 +1,47 @@
+{
+  "identity": "reprobe_shared_linear_adamw_seed43_20261221",
+  "arm": "SharedAdamW",
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "model": "Qwen3.8-27B",
+  "layers": {
+    "Logic": 48,
+    "Factuality": 47,
+    "Science": 47
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "step_pool": "5120-1024-512 LN GELU MLP with dropout 0.1, target embedding, one 16-head FFN2048 Transformer, masked mean",
+  "history": "Construct each trajectory from ordered retained_original_step_ids before detection on TRAIN, VAL and TEST. Frozen generator token representations follow the original text; original IDs are retained on outputs.",
+  "recurrence": "Original WD with detached Step probability in both state updates",
+  "loss": "Ordinary position Step and Prefix BCE",
+  "batch_minimum_supervised_positions": 128,
+  "batch_unit": "complete shuffled trajectories with overflow",
+  "optimizer": "AdamW fused, exclude bias and 1D parameters from decay",
+  "lr": 0.0005,
+  "max_epochs": 5,
+  "patience": null,
+  "selection": "Joint mean VAL AUROC, AP, lower BCE",
+  "frozen_test_evaluations_per_domain": 1,
+  "resources": {
+    "max_cards": 3,
+    "max_hourly_USD": 2.67,
+    "deadline": 1797831560
+  },
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "heads": "Three independent linear heads on one shared 512D vector",
+  "historical_control": "error_state_filter_current_step_wd1e2_seed43_20261209",
+  "variants": [
+    "SharedAdamW"
+  ],
+  "candidates": "fixed",
+  "weight_decay": 0.1,
+  "gradient": "Prefix trains shared encoder via event heads only",
+  "event_pool": "Shared Step encoding",
+  "warmup": 0.05,
+  "schedule": "linear decay",
+  "clip_norm": 1.0
+}
