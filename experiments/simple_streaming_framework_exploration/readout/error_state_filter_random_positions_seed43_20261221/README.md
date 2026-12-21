@@ -17,24 +17,25 @@ Test whether mixing supervision positions across trajectories improves generaliz
 
 Use ordered retained_original_step_ids for detection on all splits. Frozen token features retain original text context. Labels serve as targets only. Select by mean VAL AUROC, AP and lower BCE. Evaluate frozen TEST once. Independent replay waived by user instruction.
 
-Status Factuality accepted.
+Status Logic, Factuality accepted.
 
 ## Step TEST AUROC (%)
 
 | Sampling | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | Trajectory | 91.404 | 90.126 | 87.380 | 89.637 |
-| RandomPositions256 |  | 90.378 |  |  |
+| RandomPositions256 | 91.023 | 90.378 |  |  |
 
 ## Prefix TEST AUROC (%)
 
 | Sampling | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | Trajectory | 86.191 | 90.588 | 77.535 | 84.771 |
-| RandomPositions256 |  | 90.823 |  |  |
+| RandomPositions256 | 86.256 | 90.823 |  |  |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 14 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 4 | [Metrics](result/Factuality.json) |
