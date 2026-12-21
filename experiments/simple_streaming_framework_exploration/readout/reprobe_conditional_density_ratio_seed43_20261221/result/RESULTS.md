@@ -6,13 +6,13 @@ Means cover completed domains only. Prefix is outside this experiment.
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| CDR |  | 87.333 |  | 87.333 |
+| CDR | 90.249 | 87.333 |  | 88.791 |
 
 ## VAL Step AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| CDR |  | 86.703 |  | 86.703 |
+| CDR | 91.443 | 86.703 |  | 89.073 |
 
 ## TEST Step AUROC change (pp)
 
@@ -20,12 +20,12 @@ Same-layer controls from [the incremental experiment](../../reprobe_incremental_
 
 | CDR minus reference | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| E0 |  | -1.757 |  | -1.757 |
-| E2 |  | -0.964 |  | -0.964 |
-| E3 |  | +0.218 |  | +0.218 |
+| E0 | -1.677 | -1.757 |  | -1.717 |
+| E2 | +2.271 | -0.964 |  | +0.653 |
+| E3 | +0.916 | +0.218 |  | +0.567 |
 
 ## Selected epochs
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| CDR |  | 5 |  |
+| CDR | 5 | 5 |  |
