@@ -1,0 +1,36 @@
+{
+  "StepOnly": {
+    "val": {
+      "step": {
+        "AC": 0.952396834424191,
+        "specific": 0.8923146473779385,
+        "AUROC": 0.9460904000621189,
+        "A_pre": 0.9578327972114189,
+        "A_post": 0.9068312973094508,
+        "r": 0.23023631014520263
+      }
+    },
+    "selection": {
+      "sha": "283c89f58cdd55e518e6d15aaf65fd114d087f77ab67b3f71c1fc14856120edb",
+      "valsha": "967e8ed48f62c71724eb15ff31a6bd562a00aecbc742a3b5684592b39f461388",
+      "layer": 48,
+      "step_epoch": 9,
+      "trained_epochs": 19
+    },
+    "domain": "Logic",
+    "test_evaluations": 1,
+    "test": {
+      "step": {
+        "AC": 0.9256820957705802,
+        "specific": 0.8459507971703094,
+        "AUROC": 0.9159612684696862,
+        "A_pre": 0.9393935159632318,
+        "A_post": 0.8635744762827072,
+        "r": 0.3090549233052944
+      }
+    },
+    "positions": 10228,
+    "sha": "0acfafd2d7acc0cbd8d056e4b9d54642d5f8df2cb9e1407cdf5f0121b0a0e0f7",
+    "replay": "waived"
+  }
+}
