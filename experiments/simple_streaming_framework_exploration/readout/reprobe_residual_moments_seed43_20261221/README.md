@@ -17,4 +17,4 @@ Test whether the distribution of contextual token deviations adds information be
 |BCE|correct class weight 3, negate logits for error scores|
 
 Ordered retained_original_step_ids only, original frozen text features and IDs. Each step starts fresh. Labels are targets only. Select by Step VAL AUROC, AP, lower BCE. One frozen TEST, replay waived by instruction. No Prefix probe. Weighted logits are ranking scores.
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
