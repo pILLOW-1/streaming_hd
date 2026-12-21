@@ -17,24 +17,26 @@ Test whether evidence lost to cancellation during fixed pooling is useful. With 
 
 Use ordered retained_original_step_ids for detection on all splits. Frozen token features retain original text context. Labels serve as targets only. Select by mean VAL AUROC, AP and lower BCE. Evaluate frozen TEST once. Independent replay waived by user instruction.
 
-Status Factuality accepted.
+Status Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 0.01 | 91.404 | 90.126 | 87.380 | 89.637 |
-| Jensen128 |  | 90.126 |  |  |
+| Jensen128 | 91.404 | 90.126 | 87.379 | 89.636 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
 | WD 0.01 | 86.191 | 90.588 | 77.535 | 84.771 |
-| Jensen128 |  | 90.589 |  |  |
+| Jensen128 | 86.027 | 90.589 | 77.545 | 84.720 |
 
 ## Frozen checkpoints
 
 | Domain | Layer | Epoch | Receipt |
 |---|---|---|---|
+| Logic | 48 | 13 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 8 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
