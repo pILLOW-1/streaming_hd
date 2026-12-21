@@ -18,4 +18,4 @@ Test whether within-step interactions correct remaining errors without changing 
 
 Use ordered retained_original_step_ids on every split. Reset state by trajectory. Generator features retain original text. Labels only serve as targets and metrics. Independent domain fits. Require both VAL AUROCs to match or beat WD. Maximize the smaller gain, then the sum, then prefer a smaller scale and earlier epoch. Freeze before TEST. Reuse saved WD predictions for fallback. No extra model replay by user instruction.
 
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
