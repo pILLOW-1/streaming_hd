@@ -24,19 +24,19 @@ Index pairs are AC weight, AC AUROC and other AUROC (Step AB, Prefix BC), all fr
 
 Runtime uses instance-local training storage. For Science, link the historical learnable-aggregation input directory under /tmp/qwen_relation/results to its namesake under /workspace/qwen_relation/results. Only the immutable input index is reused.
 
-Status: Logic, Factuality accepted. Remaining domains pending.
+Status: Logic, Factuality, Science accepted.
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| StateStep | 91.94 | 89.98 |  |
+| StateStep | 91.94 | 89.98 | 87.16 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---|---|---|
-| StateStep | 86.11 | 90.17 |  |
+| StateStep | 86.11 | 90.17 | 77.73 |
 
 ## Frozen checkpoints
 
@@ -44,3 +44,4 @@ Status: Logic, Factuality accepted. Remaining domains pending.
 |---|---|---|---|
 | Logic | 48 | 8 | [Metrics](result/Logic.json) |
 | Factuality | 47 | 8 | [Metrics](result/Factuality.json) |
+| Science | 47 | 3 | [Metrics](result/Science.json) |
