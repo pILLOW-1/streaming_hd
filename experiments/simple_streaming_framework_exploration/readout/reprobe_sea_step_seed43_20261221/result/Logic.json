@@ -1,0 +1,34 @@
+{
+  "SEA": {
+    "domain": "Logic",
+    "selection": {
+      "layer": 47,
+      "epoch": 2,
+      "update": 454,
+      "sha": "ad899e22cfc0e795d63c3a9366328c08b33bf72590b876d0838a100d6a2d3c50",
+      "valsha": "82c9c243e119da2277ef86d4f51ecb9248dcca21daaa713d41ff3d7bee5581f3",
+      "rank": [
+        0.9379839008860552,
+        0.23573549052902268,
+        -0.04548450055239048
+      ],
+      "native_val_sha": "f1d22140ba0cce15dfc568dbd477327580895ac714867b9bb00b94ac0783658f"
+    },
+    "val": {
+      "AUROC": 0.9379839008860552,
+      "AP": 0.23573549052902268,
+      "BCE": 0.04548450055239048,
+      "TPR_at_1pct_FPR": 0.33636363636363636
+    },
+    "test": {
+      "AUROC": 0.9142644509077451,
+      "AP": 0.16675249745970344,
+      "BCE": 0.06028828199311673,
+      "TPR_at_1pct_FPR": 0.2682926829268293
+    },
+    "test_evaluations": 1,
+    "positions": 10228,
+    "sha": "cc830900860ec0fbe6c0161467320a959a3a95b93da6e27c18c8d6f7bbfe0fba",
+    "replay": "waived"
+  }
+}
