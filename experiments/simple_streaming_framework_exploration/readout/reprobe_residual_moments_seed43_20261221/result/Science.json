@@ -1,0 +1,98 @@
+{
+  "E1": {
+    "domain": "Science",
+    "selection": {
+      "layer": 49,
+      "epoch": 2,
+      "update": 1842,
+      "sha": "9b74ebd5e5314ad69fdd6107c16c1542a1de76dfce4d6050d9a61d226bdcdb1e",
+      "valsha": "f7a6e051dda1192b1bba0f6aa72a0d23d817cac6273f6f667611fbd77240b5fc",
+      "rank": [
+        0.8583624936848324,
+        0.23256294975941655,
+        -0.160697636027359
+      ],
+      "native_val_sha": "e9b5eaf8c9a47498a2c337bbd5c30fa0774dd626faca49813b5817cd859e67b1"
+    },
+    "val": {
+      "AUROC": 0.8583624936848324,
+      "AP": 0.23256294975941655,
+      "BCE": 0.160697636027359,
+      "TPR_at_1pct_FPR": 0.14250462677359654
+    },
+    "test": {
+      "AUROC": 0.8858475464990229,
+      "AP": 0.2659934311386785,
+      "BCE": 0.12872918270998537,
+      "TPR_at_1pct_FPR": 0.19623655913978494
+    },
+    "test_evaluations": 1,
+    "positions": 32454,
+    "sha": "9d316a56294f20132615692ec4fe9c829614c1f35ca4edc93736ebfe6f090cff",
+    "replay": "waived"
+  },
+  "E2": {
+    "domain": "Science",
+    "selection": {
+      "layer": 49,
+      "epoch": 2,
+      "update": 1842,
+      "sha": "012e32d97cbc7d617e5c49d3d92492a3f18c9452c9b41edc81be1b13df2f37d0",
+      "valsha": "c72ccd7c02e54bd73a95f5359e43c9772cbc7ea66742ae8466a0d75d88e253ea",
+      "rank": [
+        0.85755601318774,
+        0.2326648718825084,
+        -0.15964712703629244
+      ],
+      "native_val_sha": "cbda26e99e188c221cf4acfa1a7f9d55fad22f9c148fa44a3dba72fa682366c6"
+    },
+    "val": {
+      "AUROC": 0.85755601318774,
+      "AP": 0.2326648718825084,
+      "BCE": 0.15964712703629244,
+      "TPR_at_1pct_FPR": 0.1462060456508328
+    },
+    "test": {
+      "AUROC": 0.8852622127200913,
+      "AP": 0.27703404296465306,
+      "BCE": 0.12685429842217852,
+      "TPR_at_1pct_FPR": 0.20878136200716846
+    },
+    "test_evaluations": 1,
+    "positions": 32454,
+    "sha": "700d5e4239f0fa6280ee7ec99b601e9eb7f3f091bb2b1d143526b8ce862477af",
+    "replay": "waived"
+  },
+  "E3": {
+    "domain": "Science",
+    "selection": {
+      "layer": 49,
+      "epoch": 2,
+      "update": 1842,
+      "sha": "3174f4f70b67b5cbf58dbd69179a789ada68f498eeaf6257368354c8b46278d4",
+      "valsha": "07cae58237d9934623c3b41b42b25c08cce1541ca4b80a68da9499a3ca2400f9",
+      "rank": [
+        0.8575311814660792,
+        0.2352214611456861,
+        -0.15796681809895974
+      ],
+      "native_val_sha": "4cd2e605a6f4488a43c16ae1e11f9e5e5f445b1fd2f98d5afde3ec2e25f94c04"
+    },
+    "val": {
+      "AUROC": 0.8575311814660792,
+      "AP": 0.2352214611456861,
+      "BCE": 0.15796681809895974,
+      "TPR_at_1pct_FPR": 0.13942011104256632
+    },
+    "test": {
+      "AUROC": 0.8848780615149745,
+      "AP": 0.2710321982554118,
+      "BCE": 0.12577922454281304,
+      "TPR_at_1pct_FPR": 0.19444444444444445
+    },
+    "test_evaluations": 1,
+    "positions": 32454,
+    "sha": "b2f444aeeafa12118acef5ba7823f1d95c86062d2d70b42b7e87bc23e2a8dfe7",
+    "replay": "waived"
+  }
+}
