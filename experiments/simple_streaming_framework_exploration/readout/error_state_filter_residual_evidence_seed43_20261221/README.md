@@ -20,4 +20,4 @@ Test whether nonlinear evidence, interactions and pooling improve Step with unch
 
 Use ordered retained_original_step_ids on all splits. Frozen features follow original text. Preserve original IDs. Labels only serve as targets. Rank by mean VAL AUROC, AP and lower BCE. One frozen TEST per arm. Independent replay waived by user.
 
-Status: Logic, Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality, Science verified. [Results](result/RESULTS.md)
