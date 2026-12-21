@@ -1,0 +1,35 @@
+{
+  "OT": {
+    "domain": "Factuality",
+    "selection": {
+      "layer": 48,
+      "epoch": 1,
+      "update": 95,
+      "sha": "17cdb4799f5cbd62c306c8da70baef89a9eb4c838b55b23660f6969c0b02fb8d",
+      "valsha": "ae883d841b88fe1f898d5f880650e2a24525c0a7ecf81dc65ba1f3b7c111436e",
+      "rank": [
+        0.8991469244118507,
+        0.4547999433293446,
+        -0.20301275991281587
+      ],
+      "native_val_sha": "1d15e7d337695934bc3169f061af023688ac4b5207cba46a565b6fcd342a7859"
+    },
+    "val": {
+      "AUROC": 0.8991469244118507,
+      "AP": 0.4547999433293446,
+      "BCE": 0.20301275991281587,
+      "TPR_at_1pct_FPR": 0.16442048517520216
+    },
+    "gamma": 0.0016056271269917488,
+    "test": {
+      "AUROC": 0.8872603764813928,
+      "AP": 0.4549109062267675,
+      "BCE": 0.23285970130585737,
+      "TPR_at_1pct_FPR": 0.10891089108910891
+    },
+    "test_evaluations": 1,
+    "positions": 3897,
+    "sha": "d66989e93b4ba83f2b7bfdc74da745d987ae2e40b2b3b5b1c0b7072e0f9bab8f",
+    "replay": "waived"
+  }
+}
