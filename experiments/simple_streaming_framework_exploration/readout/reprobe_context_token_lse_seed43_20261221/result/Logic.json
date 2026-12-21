@@ -1,0 +1,35 @@
+{
+  "LSE": {
+    "domain": "Logic",
+    "selection": {
+      "layer": 47,
+      "epoch": 2,
+      "update": 454,
+      "sha": "e6533ed54a9ca2c8b819cd5953c43f9ada59c2723a71a7a92d375a04c11a7ee2",
+      "valsha": "0ff5eca7b9a3fb2a508a59dd48aa5f7417007e569cb84a444675b4c72abf119c",
+      "rank": [
+        0.9431846221539683,
+        0.27727505622766974,
+        -0.044259108591705225
+      ],
+      "native_val_sha": "d28c67224860edc1ae4e04e268dc34458fedf2b5d678a1e27323275a9bcda87f"
+    },
+    "val": {
+      "AUROC": 0.9431846221539683,
+      "AP": 0.27727505622766974,
+      "BCE": 0.044259108591705225,
+      "TPR_at_1pct_FPR": 0.38181818181818183
+    },
+    "temperature": 1.0092040300369263,
+    "test": {
+      "AUROC": 0.9165638840950507,
+      "AP": 0.18801546144980635,
+      "BCE": 0.057910226176023115,
+      "TPR_at_1pct_FPR": 0.3008130081300813
+    },
+    "test_evaluations": 1,
+    "positions": 10228,
+    "sha": "24d70a2ccb81a46303463b02d9d773f063d2e715cf81ad66275c3143320cc1d0",
+    "replay": "waived"
+  }
+}
