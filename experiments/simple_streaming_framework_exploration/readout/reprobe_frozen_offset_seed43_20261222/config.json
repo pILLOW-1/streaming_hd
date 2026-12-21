@@ -1,0 +1,71 @@
+{
+  "identity": "reprobe_frozen_offset_seed43_20261222",
+  "arm": "FrozenOffset",
+  "domains": [
+    "Logic",
+    "Factuality",
+    "Science"
+  ],
+  "model": "Qwen3.8-27B",
+  "split_seed": 43,
+  "training_seed": 42,
+  "history": "Construct each trajectory from ordered retained_original_step_ids before detection on TRAIN, VAL and TEST. Frozen generator token representations follow the original text; original IDs are retained on outputs.",
+  "resources": {
+    "max_cards": 3,
+    "max_hourly_USD": 2.67,
+    "deadline": 1797899950
+  },
+  "split_sha256": "fe7281c09030c3f3c4cbc7b792a1b8a1dad0f5dafc68fc9a4bfb7c7a087c2124",
+  "layers": {
+    "Logic": 48,
+    "Factuality": 47,
+    "Science": 47
+  },
+  "variants": [
+    "FrozenOffset"
+  ],
+  "optimizer": "AdamW",
+  "lr": 0.0005,
+  "weight_decay": 0.1,
+  "warmup": 0.05,
+  "schedule": "linear",
+  "epochs": 5,
+  "batch_steps": 128,
+  "selection": "Require nonnegative Step and Prefix VAL changes, maximize smaller gain then sum then smaller scale and earlier epoch. Fallback to saved control.",
+  "correct_weight": 1,
+  "fused": true,
+  "historical_sha256": {
+    "fit.py": "b7114569ffe3f7dd447d7a4067fa5e1f89d33af0072f0732d7973851ce94df28",
+    "recipes.json": "5803b8b80d7b8bb9a906481bfecded58ac85878ce8d35ec264f6d551b016d103",
+    "metrics.py": "6eeb09d24ab3bfb68fd38b69db74d95effaf9c8accd10ce1293a31af53af8432",
+    "models.py": "5afa8cd3d8ce03b76dba24ce95bfee01425853c8b2a0f67475694e5980f5d635"
+  },
+  "parent_fit_sha256": "af0303be874a09c8d0c6ee6dc79820a453d26e6f9a245850fb4e11b35e41df1e",
+  "aggregation": "Frozen WD logit plus scaled residual from current-step ReProbe. Original frozen event heads.",
+  "pins": {
+    "Logic": {
+      "checkpoint": "0df708a2ab4c2d03f16dec0121669b647df63c33b984f8cfd6b1a9bdbac62f79",
+      "sha": "eec6a4970acabb8b7ed020fdf8fd864d5321f77b6c8bf5bc3ece1d9ab2fb6bdb",
+      "testsha": "5eb03e45deaeecf042cb51ba8c7ee7505fa41c5111d4698f4d181f45e9dc16fc",
+      "n": 10228
+    },
+    "Factuality": {
+      "checkpoint": "9cabc54c4dfea1b5582bff4aa92ae7e82963705771ffdd55d9bec67c6d649fbe",
+      "sha": "f177a2066ce325b298044def9f1ef08bcb7ebda71f547dbfb54a3fcfebe13bbf",
+      "testsha": "d88cd765f2c17cd4df14bebb38e853fcba9cea50ec73aa14cca321c6a983a053",
+      "n": 3897
+    },
+    "Science": {
+      "checkpoint": "536ca5d4776745eee8eff9826a54df455397411e9a1a98571d1db3efff4c63be",
+      "sha": "55283c52408736d98c4f9ec7311efd34224cfd94e2cdc8bc945c89f98190cb7e",
+      "testsha": "4f133c43c090bb596169d8086436f324dbeb8895815d70fe68d4d20677dc8f8d",
+      "n": 32454
+    }
+  },
+  "scales": [
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ]
+}
