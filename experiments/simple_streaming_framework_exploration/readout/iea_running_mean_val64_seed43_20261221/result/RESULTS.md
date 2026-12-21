@@ -6,11 +6,11 @@ Fixed layers only. The internal run name predates the user change to fixed layer
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| IEA |  | 80.551 |  |
+| IEA | 88.875 | 80.551 |  |
 
 ## VAL Step AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| IEA |  | 81.768 |  |
+| IEA | 90.155 | 81.768 |  |
 

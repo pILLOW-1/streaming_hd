@@ -15,4 +15,4 @@ Test whether sequential updates improve new-error detection.
 |Selection|Step VAL AUROC, AP, lower BCE, earlier epoch at fixed layers Logic 48, Factuality 47, Science 47. User superseded search before training|
 
 Use ordered retained_original_step_ids only on original frozen features. Labels only as targets. Preserve original IDs. One frozen TEST per domain after full selection. Additional replay waived. No Prefix task.
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)
