@@ -16,4 +16,4 @@ Test whether a distributional correction to Step evidence helps Prefix under the
 |Training|100 epochs maximum, patience 10|
 
 Use ordered retained_original_step_ids only on all splits. Frozen token states follow original text. Keep original IDs. Labels are targets only. Select one epoch by mean Step and Prefix VAL AUROC, then AP and lower BCE. One frozen TEST per domain, extra replay waived by instruction.
-Status: Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality verified. [Results](result/RESULTS.md)

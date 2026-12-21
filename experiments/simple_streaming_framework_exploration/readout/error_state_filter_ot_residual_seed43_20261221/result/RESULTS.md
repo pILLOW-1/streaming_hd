@@ -8,13 +8,13 @@ The reference is the archived WD 1e-2 control from error_state_filter_intra_inte
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | -0.002 |  | -0.002 |
+| OT | -0.001 | -0.002 |  | -0.002 |
 
 ### TEST Prefix AUROC change vs WD 1e-2 (pp)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | -0.002 |  | -0.002 |
+| OT | -0.042 | -0.002 |  | -0.022 |
 
 ## TEST
 
@@ -22,61 +22,61 @@ The reference is the archived WD 1e-2 control from error_state_filter_intra_inte
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 90.124 |  | 90.124 |
+| OT | 91.403 | 90.124 |  | 90.764 |
 
 ### Step A vs C (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 92.656 |  | 92.656 |
+| OT | 92.402 | 92.656 |  | 92.529 |
 
 ### Step A vs B (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 86.467 |  | 86.467 |
+| OT | 84.208 | 86.467 |  | 85.338 |
 
 ### Step A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 93.184 |  | 93.184 |
+| OT | 93.953 | 93.184 |  | 93.569 |
 
 ### Step A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 87.346 |  | 87.346 |
+| OT | 85.701 | 87.346 |  | 86.524 |
 
 ### Prefix AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 90.586 |  | 90.586 |
+| OT | 86.149 | 90.586 |  | 88.368 |
 
 ### Prefix A vs C (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 88.850 |  | 88.850 |
+| OT | 84.879 | 88.850 |  | 86.865 |
 
 ### Prefix B vs C (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 91.077 |  | 91.077 |
+| OT | 86.276 | 91.077 |  | 88.676 |
 
 ### Prefix A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 95.040 |  | 95.040 |
+| OT | 95.080 | 95.040 |  | 95.060 |
 
 ### Prefix A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 72.671 |  | 72.671 |
+| OT | 53.395 | 72.671 |  | 63.033 |
 
 ## VAL
 
@@ -84,64 +84,64 @@ The reference is the archived WD 1e-2 control from error_state_filter_intra_inte
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 90.109 |  | 90.109 |
+| OT | 94.425 | 90.109 |  | 92.267 |
 
 ### Step A vs C (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 92.773 |  | 92.773 |
+| OT | 95.107 | 92.773 |  | 93.940 |
 
 ### Step A vs B (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 86.555 |  | 86.555 |
+| OT | 88.605 | 86.555 |  | 87.580 |
 
 ### Step A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 93.483 |  | 93.483 |
+| OT | 95.753 | 93.483 |  | 94.618 |
 
 ### Step A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 87.087 |  | 87.087 |
+| OT | 89.986 | 87.087 |  | 88.536 |
 
 ### Prefix AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 88.919 |  | 88.919 |
+| OT | 86.668 | 88.919 |  | 87.794 |
 
 ### Prefix A vs C (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 87.733 |  | 87.733 |
+| OT | 88.088 | 87.733 |  | 87.911 |
 
 ### Prefix B vs C (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 89.189 |  | 89.189 |
+| OT | 86.527 | 89.189 |  | 87.858 |
 
 ### Prefix A_pre (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 93.698 |  | 93.698 |
+| OT | 91.171 | 93.698 |  | 92.435 |
 
 ### Prefix A_post (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| OT |  | 66.828 |  | 66.828 |
+| OT | 59.240 | 66.828 |  | 63.034 |
 
 ## Selected epochs (Step / Prefix)
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| OT |  | 8/8 |  |
+| OT | 13/13 | 8/8 |  |
