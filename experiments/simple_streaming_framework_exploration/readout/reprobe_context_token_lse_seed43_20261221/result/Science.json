@@ -1,0 +1,35 @@
+{
+  "LSE": {
+    "domain": "Science",
+    "selection": {
+      "layer": 49,
+      "epoch": 2,
+      "update": 1842,
+      "sha": "3e59e60419a76ceb6930d259f9246a1dc3bb9015858d9b61426ed27d62abee04",
+      "valsha": "cb0827d8cb50569a72b9aa870e29218e67e19e0ba0b900b892e8a8b43f741148",
+      "rank": [
+        0.8574684212263742,
+        0.2380775418955224,
+        -0.15793644479216912
+      ],
+      "native_val_sha": "b2bab6d0d95666d84ba6669f33f194644002e6ca9716e45f0bff38287ecaf6ef"
+    },
+    "val": {
+      "AUROC": 0.8574684212263742,
+      "AP": 0.2380775418955224,
+      "BCE": 0.15793644479216912,
+      "TPR_at_1pct_FPR": 0.15052436767427513
+    },
+    "temperature": 1.051092505455017,
+    "test": {
+      "AUROC": 0.887573796490159,
+      "AP": 0.27694546953204485,
+      "BCE": 0.1258184093676382,
+      "TPR_at_1pct_FPR": 0.20519713261648745
+    },
+    "test_evaluations": 1,
+    "positions": 32454,
+    "sha": "d7e2803c19534d83ff8707c4879898b1bce33ee69b41812934621c1ea82929cd",
+    "replay": "waived"
+  }
+}

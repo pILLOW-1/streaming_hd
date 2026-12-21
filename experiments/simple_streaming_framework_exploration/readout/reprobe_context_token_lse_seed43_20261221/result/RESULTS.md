@@ -6,24 +6,25 @@ Means cover completed domains only. Prefix is outside this experiment.
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| LSE | 91.656 | 89.268 |  | 90.462 |
+| LSE | 91.656 | 89.268 | 88.757 | 89.894 |
 
 ## VAL Step AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| LSE | 94.318 | 89.897 |  | 92.107 |
+| LSE | 94.318 | 89.897 | 85.747 | 89.987 |
 
 ## Selected epochs
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| LSE | 2 | 1 |  |
+| LSE | 2 | 1 | 2 |
 
 ## Learned temperatures
 
 - Logic 1.009204
 - Factuality 1.007858
+- Science 1.051093
 
 ## Matched training controls
 
@@ -33,3 +34,4 @@ Saved E0 from [the historical-training rerun](../../reprobe_incremental_evidence
 |---|---:|---:|---:|---:|
 | Logic | 91.563 | 91.927 | 91.656 | -0.270 |
 | Factuality | 88.944 | 89.091 | 89.268 | +0.177 |
+| Science | 88.676 | 87.998 | 88.757 | +0.760 |
