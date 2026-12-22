@@ -1,0 +1,79 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "cell": "InternalMonologue.qwen3_8_27b.Multi-hop",
+  "method": "InternalMonologue",
+  "model": "qwen3_8_27b",
+  "domain": "Multi-hop",
+  "level": "prefix",
+  "metrics": {
+    "AUROC": 0.9224817802154397,
+    "AP": 0.9396244491131818,
+    "BCE": 0.36307962844513225,
+    "TPR_at_1pct_FPR": 0.3946315438479493,
+    "TP": 5613,
+    "FP": 1046,
+    "TN": 3099,
+    "FN": 385,
+    "ACC": 0.8589174800354925,
+    "F1": 0.8869400331832188,
+    "precision": 0.84291935726085,
+    "recall": 0.9358119373124375,
+    "FPR": 0.25235223160434256,
+    "threshold": 0.42481303215026855
+  },
+  "selection": {
+    "layer": 50,
+    "epoch": 5,
+    "update": 94,
+    "metrics": {
+      "AUROC": 0.9272736232487868,
+      "AP": 0.9393440976127166,
+      "BCE": 0.3387957560862024,
+      "TPR_at_1pct_FPR": 0.32077782881641403
+    },
+    "identity": {
+      "source_freeze": "9c46eb2b71ae307ce19dfaef400dbf8672cd36ef70f1891838ff6e392019b693",
+      "config_SHA256": "1ee116b7f14376aac86cfd53ac807ce65f51ff6769d9528f99df12f0ba55ac14",
+      "layer": 50
+    },
+    "checkpoint_SHA256": "b9394256fc08ffda1dae3faaacc3b95b2604ccc202efcf2e28becbf25753b046",
+    "VAL_SHA256": "bb30dcae3c1b3b87564de076b5d3b09684ec916ca32d0a9c3f47e38c03887e93",
+    "threshold": {
+      "value": 0.42481303215026855,
+      "comparison": "score > threshold",
+      "VAL_F1": 0.8839441535776614,
+      "VAL_precision": 0.8417116742833403,
+      "tie": "precision then largest threshold"
+    },
+    "source_freeze": "9c46eb2b71ae307ce19dfaef400dbf8672cd36ef70f1891838ff6e392019b693",
+    "TEST_policy": "selected once",
+    "extra_model_replay": "WAIVED"
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "positions": 10143,
+  "recipe": {
+    "level": "prefix",
+    "epochs": 5,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch": 32,
+    "warmup": 0.05,
+    "schedule": "cosine",
+    "hidden": [
+      1024,
+      512,
+      256
+    ],
+    "paper": "https://arxiv.org/pdf/2605.18549"
+  },
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "prediction_SHA256": "eed614de9eb7f853aa87d13efc1d3a9a911c8ee9d8708f1b2d1d9fcbb7fabb6d"
+}

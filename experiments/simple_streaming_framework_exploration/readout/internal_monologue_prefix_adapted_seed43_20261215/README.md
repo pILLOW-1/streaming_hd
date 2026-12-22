@@ -16,7 +16,7 @@ Compare [this readout](https://arxiv.org/pdf/2605.18549) on the retained reasoni
 |schedule|cosine|
 |hidden|[1024, 512, 256]|
 
-11/15 independently verified. Blank cells are pending. [Result index](result/index.json)
+14/15 independently verified. Blank cells are pending. [Result index](result/index.json)
 
 ## Step TEST AUROC (%)
 
@@ -30,6 +30,6 @@ Compare [this readout](https://arxiv.org/pdf/2605.18549) on the retained reasoni
 
 |Configuration|Math|Science|Logic|Multi-hop|Fact|
 |---|---|---|---|---|---|
-|MIM / Qwen||74.175|82.296||89.918|
+|MIM / Qwen||74.175|82.296|92.248|89.918|
 |MIM / DeepSeek|89.160|92.477|93.593|89.301|76.981|
-|MIM / Gemma|88.926||82.093||92.631|
+|MIM / Gemma|88.926|78.176|82.093|93.536|92.631|
