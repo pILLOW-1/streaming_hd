@@ -16,16 +16,16 @@ Test whether separate nonlinear token representations improve new-error detectio
 | Epochs / patience | 100 / 10 |
 
 Use ordered retained_original_step_ids on all splits. Frozen features follow original text. Preserve IDs and use labels only as targets. Each domain independently selects from layers 1-64 by joint VAL mean AUROC, then AP and lower BCE. One frozen TEST per domain. Independent replay waived by user.
-Status Logic, Factuality verified. [Results](result/RESULTS.md)
+Status Logic, Factuality, Science verified. [Results](result/RESULTS.md)
 
 ## Step TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| IndependentMLPMean | 91.9704 | 88.3911 |  |
+| IndependentMLPMean | 91.9704 | 88.3911 | 86.2064 |
 
 ## Prefix TEST AUROC (%)
 
 | Configuration | Logic | Fact | Science |
 |---|---:|---:|---:|
-| IndependentMLPMean | 85.7836 | 88.8036 |  |
+| IndependentMLPMean | 85.7836 | 88.8036 | 77.6520 |
