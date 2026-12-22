@@ -1,0 +1,79 @@
+{
+  "status": "INDEPENDENT_SAVED_PREDICTIONS_ACCEPTED",
+  "cell": "InternalMonologue.gemma_4_31b_it.Math",
+  "method": "InternalMonologue",
+  "model": "gemma_4_31b_it",
+  "domain": "Math",
+  "level": "prefix",
+  "metrics": {
+    "AUROC": 0.8892586147511851,
+    "AP": 0.8859264157047266,
+    "BCE": 0.39305881021920797,
+    "TPR_at_1pct_FPR": 0.3273535220539829,
+    "TP": 4707,
+    "FP": 936,
+    "TN": 4454,
+    "FN": 1369,
+    "ACC": 0.7989708703994418,
+    "F1": 0.8033108627015957,
+    "precision": 0.8341307814992025,
+    "recall": 0.7746872942725477,
+    "FPR": 0.17365491651205936,
+    "threshold": 0.6695595383644104
+  },
+  "selection": {
+    "layer": 39,
+    "epoch": 3,
+    "update": 53,
+    "metrics": {
+      "AUROC": 0.9094100006659259,
+      "AP": 0.8994443352101745,
+      "BCE": 0.391562048341426,
+      "TPR_at_1pct_FPR": 0.35989717223650386
+    },
+    "identity": {
+      "source_freeze": "9c46eb2b71ae307ce19dfaef400dbf8672cd36ef70f1891838ff6e392019b693",
+      "config_SHA256": "6d12fc78b456b69be79c77ebb095af47206cec4c6b55a0209871f54ec34bdaa8",
+      "layer": 39
+    },
+    "checkpoint_SHA256": "22405f5bfd524bae8f5ab8f9ddce38017c596bab15cb34ee59a4131ccb67e508",
+    "VAL_SHA256": "42e863526a7634658af6339a5e7439e107aee26231d465e426fa960629dae118",
+    "threshold": {
+      "value": 0.6695595383644104,
+      "comparison": "score > threshold",
+      "VAL_F1": 0.8249937348592432,
+      "VAL_precision": 0.8047588005215124,
+      "tie": "precision then largest threshold"
+    },
+    "source_freeze": "9c46eb2b71ae307ce19dfaef400dbf8672cd36ef70f1891838ff6e392019b693",
+    "TEST_policy": "selected once",
+    "extra_model_replay": "WAIVED"
+  },
+  "split_seed": 43,
+  "training_seed": 42,
+  "positions": 11466,
+  "recipe": {
+    "level": "prefix",
+    "epochs": 5,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch": 32,
+    "warmup": 0.05,
+    "schedule": "cosine",
+    "hidden": [
+      1024,
+      512,
+      256
+    ],
+    "paper": "https://arxiv.org/pdf/2605.18549"
+  },
+  "checks": {
+    "all_eligible_saved_VAL_verified": true,
+    "global_ownVAL_selection": true,
+    "independent_float64_rank_AUROC": true,
+    "IDs_labels_complete_unique": true,
+    "additional_model_replay": "WAIVED",
+    "new_TEST_inference": 0
+  },
+  "prediction_SHA256": "9c41b7eda45275ab8d4074b7dee4f02ac80803be91e41a340ad9a014a5270d9c"
+}
