@@ -1,0 +1,34 @@
+{
+  "HaMITopK": {
+    "domain": "Factuality",
+    "selection": {
+      "layer": 48,
+      "epoch": 1,
+      "update": 95,
+      "sha": "6f7f76909226d385b0a55d85ca35f57796bf57512a018efb4319d20adc9c6388",
+      "valsha": "c79ae539365178f6d24d53ecf861e06f8b337e2e10dd0c664bf786f8056e8024",
+      "rank": [
+        0.8969950636078835,
+        0.4674328609822125,
+        -0.2017603072761931
+      ],
+      "native_val_sha": "3a796d6e392d03f98af088dfa589f103f0222499c781d4023c638aa58926d687"
+    },
+    "val": {
+      "AUROC": 0.8969950636078835,
+      "AP": 0.4674328609822125,
+      "BCE": 0.2017603072761931,
+      "TPR_at_1pct_FPR": 0.1940700808625337
+    },
+    "test": {
+      "AUROC": 0.8841820841116462,
+      "AP": 0.46140840038778774,
+      "BCE": 0.23546180064400554,
+      "TPR_at_1pct_FPR": 0.16831683168316833
+    },
+    "test_evaluations": 1,
+    "positions": 3897,
+    "sha": "4d94f1c95b5728a83525f46ee230ca0d3927a809d0de5b5a9464d8a90ebf43fe",
+    "replay": "waived"
+  }
+}
