@@ -19,4 +19,4 @@ Test whether restricting interactions to high-scoring tokens improves Step discr
 
 The auxiliary loss uses the original random Step batch. It equals paired HaMI loss for balanced batches. Hard selection transmits no classifier gradients to the selector. Use only ordered retained_original_step_ids across all splits. Frozen generator states follow original text. Keep original IDs. Labels are targets only. Select Step VAL AUROC, AP, lower BCE per domain. One frozen TEST per domain, verify saved scores without inference replay. Prefix out of scope.
 
-Status: Logic, Factuality verified. [Results](result/RESULTS.md)
+Status: Logic, Factuality, Science verified. [Results](result/RESULTS.md)

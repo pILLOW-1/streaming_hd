@@ -1,0 +1,34 @@
+{
+  "HaMITopK": {
+    "domain": "Science",
+    "selection": {
+      "layer": 49,
+      "epoch": 2,
+      "update": 1842,
+      "sha": "b843f575f5aaf489faad09c4db516c104d4a020c025b6296cf0e4dcb4c7cf9ac",
+      "valsha": "2eb9287027f63049897cb9fc5162cd24d75572c74591566eab57b19a0dfa0b46",
+      "rank": [
+        0.8501835606532702,
+        0.2224995639855073,
+        -0.15847906249818858
+      ],
+      "native_val_sha": "7a8fb72165ef9e8b9e439250cdf159ea20b90439a1ea55d7afab9d032a8c14ab"
+    },
+    "val": {
+      "AUROC": 0.8501835606532702,
+      "AP": 0.2224995639855073,
+      "BCE": 0.15847906249818858,
+      "TPR_at_1pct_FPR": 0.1338679827267119
+    },
+    "test": {
+      "AUROC": 0.8782594379102998,
+      "AP": 0.2797087744347593,
+      "BCE": 0.12623988398715477,
+      "TPR_at_1pct_FPR": 0.20967741935483872
+    },
+    "test_evaluations": 1,
+    "positions": 32454,
+    "sha": "fa1c39dfc3d7db87afc0d3ff143c2f4c7a01a464ca7e039af0ea4e4de1981e99",
+    "replay": "waived"
+  }
+}
