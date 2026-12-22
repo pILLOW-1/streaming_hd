@@ -6,13 +6,13 @@ Means cover completed domains only. Prefix is outside this experiment.
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| HaMITopK |  | 88.418 |  | 88.418 |
+| HaMITopK | 91.412 | 88.418 |  | 89.915 |
 
 ## VAL Step AUROC (%)
 
 | Configuration | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| HaMITopK |  | 89.700 |  | 89.700 |
+| HaMITopK | 94.009 | 89.700 |  | 91.854 |
 
 ## TEST Step AUROC change (pp)
 
@@ -20,8 +20,8 @@ Same-layer controls from [the standalone ReProbe control (E0)](../../reprobe_inc
 
 | HaMITopK minus reference | Logic | Fact | Science | Mean |
 |---|---:|---:|---:|---:|
-| [Main-table ReProbe](../../reprobe_step_seed43_20261215/result/) |  | -0.526 |  | -0.526 |
-| E0 |  | -0.673 |  | -0.673 |
+| [Main-table ReProbe](../../reprobe_step_seed43_20261215/result/) | -0.151 | -0.526 |  | -0.338 |
+| E0 | -0.514 | -0.673 |  | -0.593 |
 
 ## Prefix TEST AUROC (%)
 
@@ -33,4 +33,4 @@ Same-layer controls from [the standalone ReProbe control (E0)](../../reprobe_inc
 
 | Arm | Logic | Fact | Science |
 |---|---:|---:|---:|
-| HaMITopK |  | 1 |  |
+| HaMITopK | 5 | 1 |  |
