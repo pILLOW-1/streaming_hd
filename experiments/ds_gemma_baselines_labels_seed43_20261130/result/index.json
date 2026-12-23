@@ -603,6 +603,13 @@
       "method": "Streaming",
       "level": "step",
       "file": "gemma_4_31b_it.Science.streaming.step.json"
+    },
+    {
+      "model": "gemma_4_31b_it",
+      "domain": "Science",
+      "method": "HaMI",
+      "level": "step",
+      "file": "gemma_4_31b_it.Science.hami.step.json"
     }
   ]
 }
