@@ -6,7 +6,7 @@ AUROC (%). Blank cells are unfinished. Each generator/domain fits independently;
 
 | Configuration | Math | Science | Logic | Multi-hop | Factuality |
 |---|---:|---:|---:|---:|---:|
-| DS-L8 HaMI |  |  | **93.30** | **88.22** |  |
+| DS-L8 HaMI |  | **92.61** | **93.30** | **88.22** |  |
 | Gemma-4-31B HaMI |  |  | **82.08** | **94.08** | **90.97** |
 | Qwen HaMI |  |  |  | **91.05** |  |
 
